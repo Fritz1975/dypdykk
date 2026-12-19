@@ -49,7 +49,7 @@ function acct(mode=isAcct()?'meg':'inn'){
     pw=nw=>`<label for="ap" class="small">Passord${nw?' (minst 6 tegn)':''}</label><div class="pwrow"><input id="ap" class="f" type="password" autocomplete="${nw?'new-password':'current-password'}" minlength="6" required><button type="button" class="btn ghost sm" id="eye" aria-pressed="false">Vis</button></div>`;
   const body={
     inn:`<h2>Logg inn</h2><form id="af" class="aform">${em}${pw(0)}<button class="btn cta">Logg inn</button></form><p class="small"><button class="lnk" data-m="glemt">Glemt passord?</button></p><p>Ny her? <button class="lnk" data-m="ny">Opprett konto</button></p>`,
-    ny:`<h2>Opprett konto</h2><p class="small muted">Med konto følger dykkerjournalen, streaken og samlingen deg mellom enheter, og du kan komme på topplisten og i vennegrupper.</p><form id="af" class="aform"><label for="an2" class="small">Brukernavn</label><input id="an2" class="f" type="text" maxlength="24" required value="${esc(p.name)}" autocomplete="nickname">${em}${pw(1)}<button class="btn cta">Opprett konto</button></form><p>Har du konto? <button class="lnk" data-m="inn">Logg inn</button></p>`,
+    ny:`<h2>Opprett konto</h2><p class="small muted">Med konto følger dykkerjournalen, streaken og samlingen deg mellom enheter, du får ditt eget navn på topplisten, og du kan bli med i vennegrupper.</p><form id="af" class="aform"><label for="an2" class="small">Brukernavn</label><input id="an2" class="f" type="text" maxlength="24" required value="${esc(p.name)}" autocomplete="nickname">${em}${pw(1)}<button class="btn cta">Opprett konto</button></form><p>Har du konto? <button class="lnk" data-m="inn">Logg inn</button></p>`,
     glemt:`<h2>Glemt passord</h2><p class="small muted">Du får en e-post med en lenke for å velge nytt passord.</p><form id="af" class="aform">${em}<button class="btn cta">Send lenke</button></form><p><button class="lnk" data-m="inn">Tilbake</button></p>`,
     nytt:`<h2>Velg nytt passord</h2><form id="af" class="aform">${pw(1)}<button class="btn cta">Lagre passord</button></form>`,
     meg:`<div class="who">${avatar(coatOf(p),56)}<div><h2 style="margin:0">${esc(p.name||'Min konto')}</h2><p class="small muted" style="margin:0">Innlogget som ${esc(me?.email||'')}</p></div></div>
@@ -86,9 +86,9 @@ function boardRows(rows,max=100){return rows.slice(0,max).map((x,i)=>`<li class=
 async function boardBox(el,day,max){if(!el)return;if(!NET.ok){el.innerHTML=OFF;return}
   try{const[rows,n]=await Promise.all([rpc('day_board',{p_day:day}),rpc('day_count',{p_day:day})]);if(!el.isConnected)return;
     const mine=rows.find(x=>x.me);
-    el.innerHTML=`<p class="small muted">${dnice(day)} · ${fmt(n)} ${n===1?'dykker':'dykkere'} har fullført dykket. Listen viser kontoer med offentlig profil. Lik dybde gir delt plass. Dykk på nøyaktig 2 500 meter vises ikke, etter spillregelen.</p>
+    el.innerHTML=`<p class="small muted">${dnice(day)} · ${fmt(n)} ${n===1?'dykker':'dykkere'} har fullført dykket. Alle som har spilt er med – gjester vises som «Gjest #nummer» til de lager konto. Lik dybde gir delt plass. Dykk på nøyaktig 2 500 meter vises ikke, etter spillregelen.</p>
       ${rows.length?`<ol class="board">${boardRows(rows,max)}</ol>${mine&&rows.indexOf(mine)>=max?`<ol class="board">${boardRows([mine])}</ol>`:''}`:'<p class="muted">Ingen på topplisten ennå.</p>'}
-      ${isAcct()?'':'<p><button class="btn teal" data-acct>Opprett konto for å komme på topplisten</button></p>'}`;
+      ${isAcct()?'':'<p><button class="btn teal" data-acct>Opprett konto for å få navnet ditt på listen</button></p>'}`;
     el.querySelectorAll('[data-acct]').forEach(b=>b.onclick=()=>acct('ny'))}
   catch(e){el.innerHTML=`<p class="warn">Topplisten kunne ikke hentes nå.</p>`}}
 
@@ -103,7 +103,7 @@ async function catBoardBox(el,cat,lvl,per){if(!el)return;if(!NET.ok){el.innerHTM
   el.querySelectorAll('[data-per]').forEach(b=>b.onclick=()=>catBoardBox(el,cat,lvl,b.dataset.per));
   try{const rows=await rpc('cat_board',{p_cat:cat,p_lvl:lvl,p_from:per==='dag'?today():weekStart(),p_to:today()});const box=el.querySelector('.cbl');if(!box)return;
     box.innerHTML=rows.length?`<p class="small muted">${fmt(rows[0].n)} ${rows[0].n===1?'dykker':'dykkere'} ${per==='dag'?'i dag':'denne uka'}. Hver dykkers beste dykk teller.</p><ol class="board">${boardRows(rows,10)}</ol>${rows.find(x=>x.me)&&rows.findIndex(x=>x.me)>=10?`<ol class="board">${boardRows([rows.find(x=>x.me)])}</ol>`:''}`
-      :`<p class="small muted">Ingen på listen ${per==='dag'?'i dag':'denne uka'} ennå. ${isAcct()?'Bli den første!':'Opprett konto for å komme på listen.'}</p>`}
+      :`<p class="small muted">Ingen på listen ${per==='dag'?'i dag':'denne uka'} ennå. Bli den første!</p>`}
   catch{const box=el.querySelector('.cbl');box&&(box.innerHTML='<p class="warn small">Topplisten kunne ikke hentes nå.</p>')}}
 
 V.toppliste=()=>{const p=P();let day=today();
