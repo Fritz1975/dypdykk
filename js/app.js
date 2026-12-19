@@ -1,3 +1,7 @@
+// GitHub Pages lar nettleseren bruke en lagret side i opptil 10 min. Finnes en nyere versjon, hentes den med én gang (høyst én gang per fane).
+(function(){const mine=(document.currentScript?.src.match(/v=(\d+)/)||[])[1];if(!mine)return;
+  fetch(location.pathname,{cache:'no-store'}).then(r=>r.text()).then(t=>{const live=(t.match(/app\.js\?v=(\d+)/)||[])[1];
+    if(live&&live!==mine&&sessionStorage.getItem('ts-reload')!==live){sessionStorage.setItem('ts-reload',live);location.replace(location.pathname+'?v='+live+location.hash)}}).catch(()=>{})})();
 /* Dypdykk – spillet. Lagring på enheten bruker fortsatt nøklene ts-* fra Tankespor, så eksisterende fremgang følger med. */
 
 /* ---------- grunnlag ---------- */
