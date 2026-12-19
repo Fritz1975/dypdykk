@@ -229,6 +229,15 @@ function render(){curMap?.stop();curMap=null;clearInterval(S.tick);S.off?.();S.o
   if(room){({gd:gdRoom,duell:duelRoom,gruppe:joinGroupLink})[room[1]](room[2].toUpperCase());scrollTo(0,0);return}
   const v=V[h]?h:'hjem';V[v]();if(v!=='spill')scrollTo(0,0)}
 addEventListener('hashchange',render);
+// Etter fullført dagsdykk: vis resultatet, svarene og topplisten, og la spilleren dykke på nytt som øving
+function showToday(){const p=P(),dn=p.done[today()],h=p.hist.find(x=>x.kind==='daily'&&x.key===today()&&!x.practice);
+  const{close}=dialog(`<h2 style="margin:0">Dagens dykk</h2><p class="muted">${esc(dailyName(dailyIds(today())))} · ${dnice(today())}</p>
+   <p style="font:800 44px/1 Unbounded,sans-serif;margin:14px 0 4px;color:var(--turkis)">${fmt(dn.pts)} m</p><p class="small muted">${zoneOf(dn.pts)[0]}</p>
+   ${h?`<div class="qlist">${h.ans.map((a,i)=>`<div class="qrow"><span class="num">${i+1}</span><div><b>${esc(meta(a.id)?.q||'')}</b><br>${a.name?`<b>${esc(a.name)}</b> <span class="badge t-${a.tier}">${TIER[a.tier].n}</span>`:'<span class="muted">Ingen svar</span>'}</div><span class="p">+${a.pts} m</span></div>`).join('')}</div>`:''}
+   <div id="tb" style="margin-top:18px"></div>
+   <button class="btn cta" id="again" style="width:100%;margin-top:18px">Spill på nytt (øving)</button><p class="small muted" style="text-align:center">Et nytt forsøk teller ikke – resultatet ditt over står.</p>`,'Dagens dykk');
+  $('.panel').classList.add('sheet');window.boardBox?.($('#tb'),today(),10);
+  $('#again').onclick=()=>{close();start('daily',today(),dailyIds(today()),dailyName(dailyIds(today())))}}
 function playNow(){const r=S.run;if(r&&r.phase!=='end'&&(r.kind!=='daily'||r.key===today())){location.hash='spill';return}start('daily',today(),dailyIds(today()),dailyName(dailyIds(today())))}
 
 V.hjem=()=>{
@@ -237,7 +246,7 @@ V.hjem=()=>{
     <span class="tag">Dagens dykk · ${esc(dnice(today()))}</span>
     <h1 class="wordmark">Dypdykk</h1><p class="slogan">Fem spørsmål. Hvor dypt kommer du?</p>
     <p class="lead">Hvert spørsmål har hundrevis av riktige svar. Finn de sjeldneste, og dykk dypere enn resten.</p>
-    <div class="row"><button class="btn cta" id="go">${done?'Øv på dagens dykk':'Start dagens dykk'}</button><a class="btn glass" href="#kategorier">Velg kategori</a></div>
+    <div class="row"><button class="btn cta" id="go">${done?'Se dagens dykk':'Start dagens dykk'}</button><a class="btn glass" href="#kategorier">Velg kategori</a></div>
     <p class="sub"><a href="#gruppedykk">Dykk med venner</a> · <a href="#duell">Dykkerduell</a></p>
     <div class="status"><span class="pill" id="cnt" hidden></span>${st?`<span class="pill">${bubbles(st)} ${st} ${st===1?'dag':'dager'} på rad</span>`:''}${rec?`<span class="pill">Dykkerrekord ${fmt(rec)} m</span>`:''}${done?`<span class="pill">I dag: ${fmt(done.pts)} m</span>`:''}</div>
   </div></div></section>
@@ -255,7 +264,7 @@ V.hjem=()=>{
     <div class="card mode sister"><h3>Prøv også Tidsdykk</h3><p>Søsterspillet om historie: grav deg ned gjennom jordlagene og finn de sjeldneste svarene fra fortiden.</p><a class="btn ghost" href="https://tidsdykk.no/">Gå til Tidsdykk ↗</a></div></div></div></section>`;
   const stg=$('#st'),wide=()=>innerWidth>=860;
   curMap=makeSea(stg,{hero:true,figs:[['me',coatOf(p)]],x:wide()?720:540,camAt:wide()?72:62,camK:.5,rope:false,trail:trailOf(p)});curMap.place('me',58,-10);
-  $('#go').onclick=playNow;$('#cats').innerHTML=catCards(8);bindCats();
+  $('#go').onclick=done?showToday:playNow;$('#cats').innerHTML=catCards(8);bindCats();
   window.dayCount?.($('#cnt'));
   if(!p.seen)intro()};
 const bubbles=n=>`<span class="bubs3" aria-hidden="true">${'<i></i>'.repeat(Math.min(3,n))}</span>`;
