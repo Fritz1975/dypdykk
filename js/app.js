@@ -300,12 +300,12 @@ V.spill=()=>{
   if(r.phase==='end'){location.hash='resultat';return}
   if(!r.ids.every(id=>BANK[id])){app.innerHTML='<p class="wrap sec">Henter svarbankene …</p>';Promise.all(r.ids.map(loadBank)).then(render,()=>{app.innerHTML='<div class="wrap sec"><p>Svarbankene kunne ikke lastes.</p><a class="btn" href="#hjem">Til forsiden</a></div>'});return}
   const p=P(),id=r.ids[r.i],b=BANK[id],m=meta(id),A=r.ans[r.i];
-  app.innerHTML=`<div class="play"><section class="stage" id="st"></section><div class="wrap"><div class="layout"><div class="qcard">
-    <div class="qtop">${marks(r,r.i)}${r.notime?'<span class="pill soft">Uten tidspress</span>':`<div class="timer" id="tm"><svg viewBox="0 0 54 54"><circle cx="27" cy="27" r="23" fill="none" stroke="var(--line)" stroke-width="6"/><circle id="tr" cx="27" cy="27" r="23" fill="none" stroke="var(--turkis)" stroke-width="6" stroke-linecap="round" stroke-dasharray="144.5"/></svg><b id="tn">25</b></div>`}</div>
-    <div class="qmeta"><span class="pill soft">${icon(m.cat).replace('<svg','<svg width="20" height="20"')}${CATS[m.cat].n}</span><span class="small muted">Spørsmål ${r.i+1} av ${r.ids.length}</span></div>
+  app.innerHTML=`<div class="play"><div class="wrap"><div class="pbar"><b>Spørsmål ${r.i+1} av ${r.ids.length}</b>${marks(r,r.i)}<span class="ptot" id="ptot">${fmt(r.pts-(A?A.pts:0))} m</span></div>
+    <div class="qcard"><div class="qtop"><div class="qmeta"><span class="pill soft">${icon(m.cat).replace('<svg','<svg width="20" height="20"')}${CATS[m.cat].n}</span></div>${r.notime?'<span class="pill soft">Uten tidspress</span>':`<div class="timer" id="tm"><svg viewBox="0 0 54 54"><circle cx="27" cy="27" r="23" fill="none" stroke="var(--line)" stroke-width="6"/><circle id="tr" cx="27" cy="27" r="23" fill="none" stroke="var(--turkis)" stroke-width="6" stroke-linecap="round" stroke-dasharray="144.5"/></svg><b id="tn">25</b></div>`}</div>
     <h2 class="qtext">${esc(b.q)}</h2><p class="small muted" style="margin:0">Svar med: ${esc(b.hint)}</p>
-    <div id="body"></div><p class="sr" id="tlive" aria-live="polite"></p></div>
-    <aside class="side"><div class="card small"><b>Kriterier</b><br>${esc(b.def)}</div><div class="card small"><b>${esc(r.label)}</b><br>${r.practice?'Øvingsdykk: teller ikke i streak, rekord eller toppliste.':'Teller i streak, rekord og på topplisten.'} Sjeldne svar tar deg dypere: 50, 150, 300 eller 500 meter.</div></aside></div></div></div>`;
+    <div id="body"></div><p class="sr" id="tlive" aria-live="polite"></p></div></div>
+    <section class="stage" id="st"></section>
+    <div class="wrap"><aside class="side"><div class="card small"><b>Kriterier</b><br>${esc(b.def)}</div><div class="card small"><b>${esc(r.label)}</b><br>${r.practice?'Øvingsdykk: teller ikke i streak, rekord eller toppliste.':'Teller i streak, rekord og på topplisten.'} Sjeldne svar tar deg dypere: 50, 150, 300 eller 500 meter.</div></aside></div></div>`;
   const stg=$('#st');curMap=makeSea(stg,{figs:[['me',coatOf(p)]],rope:false,camK:.42});
   // Dykkeren står på dybden før dette spørsmålet; et godkjent svar tar den ned med en gang
   curMap.place('me',r.pts-(A?A.pts:0));curMap.follow('me');
@@ -337,7 +337,7 @@ function lock(a,input,corrected){
   const left=r.notime?0:Math.max(0,r.dl-Date.now()),tier=a?a.tier:'ingen',pts=TIER[tier].p;
   r.ans[r.i]={input,corrected,left,misses:r.miss||[],a:a&&{q:a.q,name:a.name,why:a.why,tier,rank:a.rank},pts,tier};r.pts+=pts;r.dl=null;saveRun();feedback(true)}
 async function feedback(fresh){
-  const r=S.run,A=r.ans[r.i],last=r.i===r.ids.length-1;
+  const r=S.run,A=r.ans[r.i],last=r.i===r.ids.length-1;$('#ptot')&&($('#ptot').textContent=fmt(r.pts)+' m');
   if($('#tn'))$('#tn').textContent='';$('#tr')?.setAttribute('stroke-dashoffset',144.5);
   $('#body').innerHTML=`<div class="fb" aria-live="polite">${A.a?`
     <p class="okline"><span class="okmark" aria-hidden="true">✓</span> Godkjent: <b>${esc(A.a.name)}</b> <span class="badge t-${A.tier}">${TIER[A.tier].n}</span> <span class="gain">+${A.pts} m</span></p>
@@ -345,7 +345,7 @@ async function feedback(fresh){
    :`<p class="okline"><span class="okmark no" aria-hidden="true">–</span> Tiden er ute <span class="gain zero">+0 m</span></p><p class="small muted" style="margin:0">Etter dykket kan du foreslå svar du mener burde vært godkjent.</p>`}
     <p class="depthnow">Dybde nå: <b>${fmt(r.pts)} m</b> · ${zoneOf(r.pts)[0]}</p>
     <div><button class="btn cta" id="next">${last?'Se hvor dypt du kom':'Neste spørsmål'}</button></div></div>`;
-  $('#undo')&&($('#undo').onclick=()=>{r.pts-=A.pts;r.dl=Date.now()+A.left;r.miss=A.misses;const inp=A.input;r.ans.length=r.i;saveRun();curMap.place('me',r.pts);curMap.follow('me');ask();$('#in').value=inp;$('#in').focus()});
+  $('#undo')&&($('#undo').onclick=()=>{r.pts-=A.pts;r.dl=Date.now()+A.left;r.miss=A.misses;const inp=A.input;r.ans.length=r.i;saveRun();curMap.place('me',r.pts);$('#ptot').textContent=fmt(r.pts)+' m';curMap.follow('me');ask();$('#in').value=inp;$('#in').focus()});
   $('#next').onclick=()=>{if(last){r.phase='end';saveRun();finish();location.hash='resultat'}else{r.i++;saveRun();render()}};
   if(fresh){$('#next').focus();if(A.a){snd(A.tier==='gull'?'perle':'boble');if(A.tier==='gull')goldFx();curMap.label('me',`+${A.pts} m`);await curMap.move('me',r.pts);
     if(A.tier==='gull'||A.tier==='sjelden')curMap.burst('me',A.tier==='gull'?'#FFD166':'#18C9C2')}}
