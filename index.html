@@ -38,6 +38,21 @@ nav.top a:hover{background:var(--card)}nav.top a.sister{margin-left:6px;box-shad
 #acct{margin-left:auto;display:flex;gap:8px;align-items:center}#acct .btn{white-space:nowrap}.hero .zl,.hero .tick{display:none}
 .me{display:flex;align-items:center;gap:8px;border:0;background:var(--card);padding:4px 12px 4px 4px;border-radius:999px;font-weight:700}
 @media(max-width:1080px){nav.top{display:none}}
+/* toppraden kan skjules: håndtaket midt under raden */
+header{transition:transform .38s var(--ease),margin-bottom .38s var(--ease),background .3s}
+.navtog{position:absolute;left:50%;top:100%;transform:translateX(-50%);width:60px;height:22px;padding:0;border:0;border-radius:0 0 14px 14px;background:rgba(8,33,59,.82);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:var(--ink);display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 10px rgba(0,0,0,.18)}
+.navtog:hover{color:var(--turkis)}.navtog svg{transition:transform .38s var(--ease)}
+.navtog::before{content:'';position:absolute;inset:-10px -8px}
+body.navhid header{transform:translateY(-100%);margin-bottom:calc(-1 * var(--hh,64px))}body.navhid .navtog svg{transform:rotate(180deg)}body.navhid .navtog{box-shadow:0 4px 10px rgba(0,0,0,.25),inset 0 0 0 1.5px rgba(242,250,255,.35)}
+body.noanim header,body.noanim .navtog svg,body.noanim .hero{transition:none!important}
+@media(prefers-reduced-motion:reduce){header,.navtog svg,.hero{transition:none!important}}
+/* PC: forsiden fyller hele skjermen, toppraden flyter over havet */
+@media(min-width:861px){header{background:linear-gradient(rgba(8,33,59,.72),rgba(8,33,59,0));-webkit-backdrop-filter:none;backdrop-filter:none;border-bottom-color:transparent}
+  header.up{background:rgba(8,33,59,.82);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom-color:var(--line)}
+  main .hero{margin-top:-64px;height:max(600px,100svh);transition:margin-top .38s var(--ease)}body.navhid main .hero{margin-top:0}
+  .navtog{background:rgba(8,33,59,.6)}header.up .navtog{background:rgba(8,33,59,.82)}}
+nav.top{padding:4px;border-radius:999px;background:rgba(242,250,255,.08);box-shadow:inset 0 0 0 1px rgba(242,250,255,.16);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+nav.top a{padding:8px 14px;opacity:.88}nav.top a:hover{opacity:1;background:rgba(242,250,255,.1)}nav.top a[aria-current]{opacity:1}
 /* bunnmeny på mobil */
 .tabbar{display:none}
 @media(max-width:1080px){
@@ -291,7 +306,11 @@ footer .btn{min-height:36px}.frow{display:flex;gap:14px;align-items:center;flex-
   <nav class="top" aria-label="Hovedmeny"><a href="#hjem" data-nav="hjem">Dagens dykk</a><a href="#kategorier" data-nav="kategorier">Kategorier</a><a href="#toppliste" data-nav="toppliste">Toppliste</a><a href="#gruppedykk" data-nav="gruppedykk">Gruppedykk</a><a href="#duell" data-nav="duell">Duell</a><a href="#journal" data-nav="journal">Dykkerjournal</a><a href="https://tidsdykk.no/" class="sister" title="Tidsdykk – historiespillet fra samme verksted">Tidsdykk <span aria-hidden="true">↗</span></a></nav>
   <div id="acct" hidden></div>
   <a class="sister-m" href="https://tidsdykk.no/" title="Tidsdykk – historiespillet">Tidsdykk ↗</a>
-</div></header>
+</div><button class="navtog" id="navtog" type="button" aria-label="Skjul menyen" aria-expanded="true"><svg viewBox="0 0 24 12" width="22" height="11" aria-hidden="true"><path d="M5 9l7-6 7 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></header>
+<script>(()=>{const h=document.querySelector('header'),b=document.getElementById('navtog'),K='ts-navhid',R=document.documentElement,hh=()=>R.style.setProperty('--hh',h.offsetHeight+'px');
+const set=(hid,anim)=>{hh();if(!anim)document.body.classList.add('noanim');document.body.classList.toggle('navhid',hid);b.setAttribute('aria-expanded',String(!hid));b.setAttribute('aria-label',hid?'Vis menyen':'Skjul menyen');if(!anim)requestAnimationFrame(()=>requestAnimationFrame(()=>document.body.classList.remove('noanim')))};
+set(localStorage.getItem(K)==='1',false);b.onclick=()=>{const hid=!document.body.classList.contains('navhid');set(hid,true);try{localStorage.setItem(K,hid?'1':'0')}catch(e){}};
+new ResizeObserver(hh).observe(h);addEventListener('scroll',()=>h.classList.toggle('up',scrollY>8),{passive:true})})()</script>
 <main id="app"><p class="wrap sec">Gjør klar dykket …</p></main>
 <footer><div class="wrap small muted">
   <p class="sisterline">Prøv også <a href="https://tidsdykk.no/"><b>Tidsdykk</b></a> – grav deg ned gjennom historien, ett jordlag om gangen.</p>
@@ -309,13 +328,13 @@ footer .btn{min-height:36px}.frow{display:flex;gap:14px;align-items:center;flex-
   <a href="#journal" data-nav="journal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="9" r="5"/><rect x="8" y="6.5" width="8" height="5" rx="2"/><path d="M4 21c1.4-3.6 4.4-5.5 8-5.5s6.6 1.9 8 5.5"/></svg>Profil</a>
 </nav>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.js"></script>
-<script src="norm.js?v=11"></script>
-<script src="js/art.js?v=11"></script>
+<script src="norm.js?v=12"></script>
+<script src="js/art.js?v=12"></script>
 <script>
 document.getElementById('lg').innerHTML=LOGO;
 document.head.insertAdjacentHTML('beforeend',`<link rel="icon" href="${FAVICON}"><link rel="apple-touch-icon" href="${FAVICON}">`);
 </script>
-<script src="js/app.js?v=11"></script>
-<script src="js/online.js?v=11"></script>
+<script src="js/app.js?v=12"></script>
+<script src="js/online.js?v=12"></script>
 </body>
 </html>
