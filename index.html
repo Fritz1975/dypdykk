@@ -34,7 +34,7 @@ header .wrap{display:flex;align-items:center;gap:14px;min-height:64px}
 .logo svg{width:38px;height:38px}
 nav.top{display:flex;gap:2px;margin-left:12px}
 nav.top a{white-space:nowrap;padding:9px 12px;border-radius:999px;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;transition:background var(--t-card)}
-nav.top a:hover{background:var(--card)}nav.top a[aria-current]{background:var(--card2);color:var(--lysbla)}
+nav.top a:hover{background:var(--card)}nav.top a.sister{margin-left:6px;box-shadow:inset 0 0 0 1.5px rgba(255,209,102,.55);color:var(--gul)}.sister-m{display:none}@media(max-width:1080px){.sister-m{display:inline-flex;align-items:center;min-height:38px;padding:0 12px;border-radius:12px;white-space:nowrap;text-decoration:none;font-weight:800;font-size:14px;color:var(--gul);box-shadow:inset 0 0 0 1.5px rgba(255,209,102,.55)}#acct[hidden]+.sister-m{margin-left:auto}header .wrap{gap:8px}}@media(max-width:420px){.logo{font-size:18px}.logo svg{width:32px;height:32px}#acct .btn.cta{padding:0 10px;font-size:14px}}.sisterline{font-size:16px;color:var(--ink)}.sisterline a{color:var(--gul)}nav.top a[aria-current]{background:var(--card2);color:var(--lysbla)}
 #acct{margin-left:auto;display:flex;gap:8px;align-items:center}#acct .btn{white-space:nowrap}.hero .zl,.hero .tick{display:none}
 .me{display:flex;align-items:center;gap:8px;border:0;background:var(--card);padding:4px 12px 4px 4px;border-radius:999px;font-weight:700}
 @media(max-width:1080px){nav.top{display:none}}
@@ -263,12 +263,14 @@ footer .btn{min-height:36px}
 <body>
 <header><div class="wrap">
   <a class="logo" href="#hjem" aria-label="Dypdykk, til forsiden"><span id="lg"></span>Dypdykk</a>
-  <nav class="top" aria-label="Hovedmeny"><a href="#hjem" data-nav="hjem">Dagens dykk</a><a href="#kategorier" data-nav="kategorier">Kategorier</a><a href="#toppliste" data-nav="toppliste">Toppliste</a><a href="#gruppedykk" data-nav="gruppedykk">Gruppedykk</a><a href="#duell" data-nav="duell">Duell</a><a href="#journal" data-nav="journal">Dykkerjournal</a></nav>
+  <nav class="top" aria-label="Hovedmeny"><a href="#hjem" data-nav="hjem">Dagens dykk</a><a href="#kategorier" data-nav="kategorier">Kategorier</a><a href="#toppliste" data-nav="toppliste">Toppliste</a><a href="#gruppedykk" data-nav="gruppedykk">Gruppedykk</a><a href="#duell" data-nav="duell">Duell</a><a href="#journal" data-nav="journal">Dykkerjournal</a><a href="https://tidsdykk.no/" class="sister" title="Tidsdykk – historiespillet fra samme verksted">Tidsdykk <span aria-hidden="true">↗</span></a></nav>
   <div id="acct" hidden></div>
+  <a class="sister-m" href="https://tidsdykk.no/" title="Tidsdykk – historiespillet">Tidsdykk ↗</a>
 </div></header>
 <main id="app"><p class="wrap sec">Gjør klar dykket …</p></main>
 <footer><div class="wrap small muted">
   <p>Dypdykk bruker svarbanker hentet fra <a href="https://www.wikidata.org">Wikidata</a> (fri lisens, CC0). Svarene er kontrollert automatisk mot kriteriene i hvert spørsmål, ikke lest gjennom av et menneske hvert for seg. Sjeldenheten er et redaksjonelt anslag til det finnes nok spillerdata.</p>
+  <p class="sisterline">Prøv også <a href="https://tidsdykk.no/"><b>Tidsdykk</b></a> – grav deg ned gjennom historien, ett jordlag om gangen.</p>
   <p class="row"><a href="#regler">Regler</a> · <a href="#arkiv">Tidligere dykk</a> · <a href="#toppliste">Toppliste</a> · <a href="#duell">Dykkerduell</a> · <a href="#venner">Vennegrupper</a> · <a href="#redaktor">Redaktør</a></p>
   <p class="row"><button class="btn ghost sm" id="sndf"></button><label class="chk" style="margin:0"><input type="checkbox" id="fx"> Skru av dekorative effekter</label></p>
 </div></footer>

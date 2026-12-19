@@ -236,7 +236,8 @@ V.hjem=()=>{
     <div class="card mode"><h3>Gruppedykk</h3><p>Én vert, en kode og alle på hver sin mobil. Alle dykker samtidig, og dybden avsløres etter hvert spørsmål.</p><a class="btn teal" href="#gruppedykk">Start et gruppedykk</a></div>
     <div class="card mode"><h3>Dykkerduell</h3><p>To spillere bytter på å svare innen ti sekunder. Den som går tom for tid, taper.</p><a class="btn teal" href="#duell">Utfordre noen</a></div>
     <div class="card mode"><h3>Dykkerjournal</h3><p>${p.hist.length?`${p.hist.length} dykk, dypeste ${fmt(deepest(p))} m og ${Object.keys(p.rew).length} gjenstander i samlingen.`:'Ingen dykk ennå. Det første dykket starter journalen din.'}</p><a class="btn ghost" href="#journal">Åpne journalen</a></div>
-    <div class="card mode"><h3>Tidligere dykk</h3><p>Spill dagsrunder du har gått glipp av, som øving.</p><a class="btn ghost" href="#arkiv">Åpne arkivet</a></div></div></div></section>`;
+    <div class="card mode"><h3>Tidligere dykk</h3><p>Spill dagsrunder du har gått glipp av, som øving.</p><a class="btn ghost" href="#arkiv">Åpne arkivet</a></div>
+    <div class="card mode sister"><h3>Prøv også Tidsdykk</h3><p>Søsterspillet om historie: grav deg ned gjennom jordlagene og finn de sjeldneste svarene fra fortiden.</p><a class="btn ghost" href="https://tidsdykk.no/">Gå til Tidsdykk ↗</a></div></div></div></section>`;
   const stg=$('#st'),wide=()=>innerWidth>=860;
   curMap=makeSea(stg,{hero:true,figs:[['me',coatOf(p)]],x:wide()?720:540,camAt:wide()?72:62,camK:.5,rope:false,trail:trailOf(p)});curMap.place('me',58,-10);
   $('#go').onclick=playNow;$('#cats').innerHTML=catCards(8);bindCats();
