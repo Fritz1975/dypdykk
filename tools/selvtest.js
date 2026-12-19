@@ -6,7 +6,8 @@ const h = fs.readFileSync(path.join(ROOT, 'js/app.js'), 'utf8');
 // Henter vurderingskoden rett fra spillets egen fil (ikke ekstern kode, derfor eval), så testen alltid prøver det spillerne får
 const src = h.slice(h.indexOf('/* ---------- svarbanker'), h.indexOf('/* ---------- havet'));
 globalThis.fetch = async u => ({ ok: true, json: async () => JSON.parse(fs.readFileSync(path.join(ROOT, u))) });
-eval(src.replace('let IDX=[]', 'var IDX=[]') + ';globalThis.J={loadBank,judge}');
+const top = h.slice(h.indexOf('const pad='), h.indexOf('function toast('));
+eval(top + src.replace('let IDX=[]', 'var IDX=[]') + ';globalThis.J={loadBank,judge}');
 const T = [
   ['pattedyr', 'løve', 'Løve', 'exact'], ['pattedyr', 'Løven', 'Løve', 'exact'], ['pattedyr', 'løver', 'Løve', 'exact'],
   ['pattedyr', 'nebbdir', 'Nebbdyr', 'fuzzy'], ['pattedyr', 'pizza', null],
@@ -24,5 +25,6 @@ const T = [
     else { assert(r && r.a && r.a.name === want, `${id} «${input}» → ${r && r.a && r.a.name}, ventet ${want}`); if (kind) assert.strictEqual(r.kind, kind, `${id} «${input}» type`) }
     ok++;
   }
+  for (const id of ["pattedyr","fjell"]) { const b = await J.loadBank(id), g = b.a.filter(x => x.tier === "gull"); assert.strictEqual(g.length, 1, id + ": ett gullsvar"); console.log(id, "gullsvar i dag:", g[0].name, "rang", g[0].rank, "av", b.a.length) }
   console.log(`selvtest: ${ok} av ${T.length} bestått`);
 })().catch(e => { console.error(e.message); process.exit(1) });
