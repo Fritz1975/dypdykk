@@ -149,6 +149,7 @@ select.f option{background:#0B2A48}
 .sug{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px;padding:12px 14px;border-radius:14px;background:var(--card2)}
 .fb{display:grid;gap:10px;margin-top:10px;animation:pagein .25s var(--ease)}
 .okline{font-size:20px;margin:0;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.gain{font:800 20px Unbounded,sans-serif;color:var(--gul);animation:pop .5s var(--ease)}.gain.zero{color:var(--soft)}.depthnow{margin:0;font-size:17px}.depthnow b{font:800 20px Unbounded,sans-serif;color:var(--turkis)}
 .okmark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--turkis);color:var(--navy);font-weight:900}.okmark.no{background:#3A4A5E;color:var(--lys)}
 .badge{display:inline-flex;align-items:center;padding:3px 10px;border-radius:10px;font:800 13px Figtree,sans-serif;color:#fff;vertical-align:middle}
 .t-vanlig{background:#2D6E8C}.t-mindre{background:var(--turkis);color:#04201d}.t-sjelden{background:#8A63F5}.t-gull{background:var(--gul);color:#2a1a00}.t-ingen{background:#3A4A5E}
@@ -282,13 +283,13 @@ footer .btn{min-height:36px}
   <a href="#journal" data-nav="journal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="9" r="5"/><rect x="8" y="6.5" width="8" height="5" rx="2"/><path d="M4 21c1.4-3.6 4.4-5.5 8-5.5s6.6 1.9 8 5.5"/></svg>Profil</a>
 </nav>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.js"></script>
-<script src="norm.js"></script>
-<script src="js/art.js"></script>
+<script src="norm.js?v=3"></script>
+<script src="js/art.js?v=3"></script>
 <script>
 document.getElementById('lg').innerHTML=LOGO;
 document.head.insertAdjacentHTML('beforeend',`<link rel="icon" href="${FAVICON}"><link rel="apple-touch-icon" href="${FAVICON}">`);
 </script>
-<script src="js/app.js"></script>
-<script src="js/online.js"></script>
+<script src="js/app.js?v=3"></script>
+<script src="js/online.js?v=3"></script>
 </body>
 </html>

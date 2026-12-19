@@ -229,7 +229,7 @@ V.hjem=()=>{
   <section class="sec"><div class="wrap"><h2>Slik dykker du</h2><div class="steps">
     <div class="card step"><span class="n">1</span><b>Skriv ett svar</b>Fem spørsmål med hundrevis av riktige svar hver. Du har 25 sekunder. Et svar som ikke står i svarbanken, koster 3 sekunder, og du prøver igjen.</div>
     <div class="card step"><span class="n">2</span><b>Sjeldent gir dybde</b>Vanlig svar gir 50 meter, mindre vanlig 150, sjeldent 300 og ekstremt sjeldent 500. Et vanlig svar er like riktig – det er bare flere som kommer på det.</div>
-    <div class="card step"><span class="n">3</span><b>Se hvor dypt du kom</b>Dybden avsløres når du er ferdig. 2 500 meter er havets dypeste punkt.</div></div></div></section>
+    <div class="card step"><span class="n">3</span><b>Se hvor dypt du kom</b>Etter hvert svar ser du hvor sjeldent det var, og dykkeren går ned. 2 500 meter er havets dypeste punkt.</div></div></div></section>
   <section class="sec deep"><div class="wrap"><h2>Havets soner</h2><p class="muted">Poengene dine blir meter. Hver sone har sitt eget liv.</p><div class="zones scroll" id="zs">${ZONES.map(([n,m,d],i)=>`<div class="zone z${i}"><b>${n}</b><span>${fmt(m)}–${fmt(ZONES[i+1]?.[1]??2500)} m</span><p>${d}</p></div>`).join('')}</div></div></section>
   <section class="sec"><div class="wrap"><div class="hrow"><h2>Velg kategori</h2><a href="#kategorier">Alle kategorier</a></div><div class="grid cats" id="cats"></div></div></section>
   <section class="sec alt"><div class="wrap"><div class="steps">
@@ -250,7 +250,7 @@ function catCards(max=99){return Object.entries(CATS).map(([c,o])=>{const bs=c==
 function bindCats(){document.querySelectorAll('[data-cat]').forEach(b=>b.onclick=()=>catPanel(b.dataset.cat))}
 function intro(){
   const{close}=dialog(`<h2>Velkommen til Dypdykk</h2><p>Hvert spørsmål har mange riktige svar. Skriv ett, og jo færre som ville kommet på det, desto dypere dykker du.</p>
-  <ul><li>Fem spørsmål, 25 sekunder hver. Enter sender svaret.</li><li>Står ikke svaret i svarbanken, mister du 3 sekunder og kan prøve igjen.</li><li>Tydelige skrivefeil rettes automatisk, og du kan angre rettingen.</li><li>Dybden avsløres når alle fem er besvart. Maks er 2 500 meter.</li><li>Et dykk på nøyaktig 2 500 meter lagres i journalen din, men kommer ikke på den offentlige topplisten.</li></ul>
+  <ul><li>Fem spørsmål, 25 sekunder hver. Enter sender svaret.</li><li>Står ikke svaret i svarbanken, mister du 3 sekunder og kan prøve igjen.</li><li>Tydelige skrivefeil rettes automatisk, og du kan angre rettingen.</li><li>Etter hvert svar ser du hvor sjeldent det var og hvor mange meter det ga. Maks er 2 500 meter.</li><li>Et dykk på nøyaktig 2 500 meter lagres i journalen din, men kommer ikke på den offentlige topplisten.</li></ul>
   <button class="btn cta" id="ok">Skjønner</button>`,'Velkommen');
   $('#ok').onclick=()=>{close();const p=P();p.seen=true;saveP(p)};$('#ok').focus()}
 function catPanel(c){
@@ -284,10 +284,10 @@ V.spill=()=>{
     <div class="qmeta"><span class="pill soft">${icon(m.cat).replace('<svg','<svg width="20" height="20"')}${CATS[m.cat].n}</span><span class="pill soft">${['Lett','Middels','Vanskelig'][m.lvl-1]}</span><span class="small muted">Spørsmål ${r.i+1} av ${r.ids.length}</span></div>
     <h2 class="qtext">${esc(b.q)}</h2><p class="small muted" style="margin:0">Svar med: ${esc(b.hint)}</p>
     <div id="body"></div><p class="sr" id="tlive" aria-live="polite"></p></div>
-    <aside class="side"><div class="card small"><b>Kriterier</b><br>${esc(b.def)}</div><div class="card small"><b>${esc(r.label)}</b><br>${r.practice?'Øvingsdykk: teller ikke i streak, rekord eller toppliste.':'Teller i streak, rekord og på topplisten.'} Dybden avsløres når alle fem er besvart.</div></aside></div></div></div>`;
+    <aside class="side"><div class="card small"><b>Kriterier</b><br>${esc(b.def)}</div><div class="card small"><b>${esc(r.label)}</b><br>${r.practice?'Øvingsdykk: teller ikke i streak, rekord eller toppliste.':'Teller i streak, rekord og på topplisten.'} Sjeldne svar tar deg dypere: 50, 150, 300 eller 500 meter.</div></aside></div></div></div>`;
   const stg=$('#st');curMap=makeSea(stg,{figs:[['me',coatOf(p)]],rope:false,camK:.42});
-  // Under runden viser dykkeren bare fremdrift, ikke dybde, så sjeldenheten ikke avsløres før resultatet
-  const prog=k=>k*26;curMap.place('me',prog(r.i));curMap.follow('me');
+  // Dykkeren står på dybden før dette spørsmålet; et godkjent svar tar den ned med en gang
+  curMap.place('me',r.pts-(A?A.pts:0));curMap.follow('me');
   A?feedback(false):ask()};
 function ask(){
   const r=S.run,b=BANK[r.ids[r.i]];
@@ -319,14 +319,16 @@ async function feedback(fresh){
   const r=S.run,A=r.ans[r.i],last=r.i===r.ids.length-1;
   if($('#tn'))$('#tn').textContent='';$('#tr')?.setAttribute('stroke-dashoffset',144.5);
   $('#body').innerHTML=`<div class="fb" aria-live="polite">${A.a?`
-    <p class="okline"><span class="okmark" aria-hidden="true">✓</span> Godkjent: <b>${esc(A.a.name)}</b></p>
-    ${A.corrected?`<p class="small" style="margin:0">Rettet fra «${esc(A.input)}». <button class="btn ghost sm" id="undo">Angre</button></p>`:''}
-    <p class="small muted" style="margin:0">Hvor sjeldent svaret er, og hvor dypt det tar deg, ser du når dykket er fullført.</p>`
-   :`<p class="okline"><span class="okmark no" aria-hidden="true">–</span> Tiden er ute</p><p class="small muted" style="margin:0">Etter dykket kan du foreslå svar du mener burde vært godkjent.</p>`}
+    <p class="okline"><span class="okmark" aria-hidden="true">✓</span> Godkjent: <b>${esc(A.a.name)}</b> <span class="badge t-${A.tier}">${TIER[A.tier].n}</span> <span class="gain">+${A.pts} m</span></p>
+    ${A.corrected?`<p class="small" style="margin:0">Rettet fra «${esc(A.input)}». <button class="btn ghost sm" id="undo">Angre</button></p>`:''}`
+   :`<p class="okline"><span class="okmark no" aria-hidden="true">–</span> Tiden er ute <span class="gain zero">+0 m</span></p><p class="small muted" style="margin:0">Etter dykket kan du foreslå svar du mener burde vært godkjent.</p>`}
+    <p class="depthnow">Dybde nå: <b>${fmt(r.pts)} m</b> · ${zoneOf(r.pts)[0]}</p>
     <div><button class="btn cta" id="next">${last?'Se hvor dypt du kom':'Neste spørsmål'}</button></div></div>`;
-  $('#undo')&&($('#undo').onclick=()=>{r.pts-=A.pts;r.dl=Date.now()+A.left;r.miss=A.misses;const inp=A.input;r.ans.length=r.i;saveRun();ask();$('#in').value=inp;$('#in').focus()});
+  $('#undo')&&($('#undo').onclick=()=>{r.pts-=A.pts;r.dl=Date.now()+A.left;r.miss=A.misses;const inp=A.input;r.ans.length=r.i;saveRun();curMap.place('me',r.pts);curMap.follow('me');ask();$('#in').value=inp;$('#in').focus()});
   $('#next').onclick=()=>{if(last){r.phase='end';saveRun();finish();location.hash='resultat'}else{r.i++;saveRun();render()}};
-  if(fresh){if(A.a){snd('boble');curMap.pose('me','d-stroke',900)}$('#next').focus()}}
+  if(fresh){$('#next').focus();if(A.a){snd(A.tier==='gull'?'perle':'boble');curMap.label('me',`+${A.pts} m`);await curMap.move('me',r.pts);
+    if(A.tier==='gull'||A.tier==='sjelden')curMap.burst('me',A.tier==='gull'?'#FFD166':'#18C9C2')}}
+  else curMap.place('me',r.pts),curMap.follow('me')}
 function finish(){
   const r=S.run,p=P();if(r.saved)return;r.saved=1;
   const prevBest=bestDaily(p),rec={d:today(),kind:r.kind,key:r.key,label:r.label,pts:r.pts,practice:r.practice,ans:r.ans.map((a,i)=>({id:r.ids[i],input:a.input,name:a.a?.name||null,tier:a.tier,pts:a.pts,misses:a.misses}))};
@@ -457,7 +459,7 @@ V.arkiv=()=>{
   ['#fd','#fc','#fl','#fs'].forEach(s=>$(s).onchange=draw);draw()};
 
 V.regler=()=>{app.innerHTML=`<section class="sec"><div class="wrap" style="max-width:760px"><h1>Regler</h1>
-  <h3>Dagens dykk</h3><p>Fem spørsmål fra fem kategorier, de samme for alle samme dag. Du har 25 sekunder per spørsmål. Enter sender svaret. Dybden avsløres når alle fem er besvart.</p>
+  <h3>Dagens dykk</h3><p>Fem spørsmål fra fem kategorier, de samme for alle samme dag. Du har 25 sekunder per spørsmål. Enter sender svaret. Etter hvert svar ser du sjeldenheten og hvor mange meter det ga.</p>
   <h3>Feil svar</h3><p>Står svaret ikke i svarbanken, mister du 3 sekunder og kan prøve igjen. Samme feil to ganger koster ikke mer. Et navn som kan bety flere svar, gir ingen straff: du velger det du mener.</p>
   <h3>Autoretting</h3><p>En tydelig skrivefeil rettes til det eneste svaret den kan bety, og du ser «Rettet fra …» med knappen Angre til du går videre. Et gyldig svar rettes aldri om til et annet. Reglene er like for alle moduser.</p>
   <h3>Gyldighet og sjeldenhet</h3><p>Gyldig betyr at svaret oppfyller kriteriene i spørsmålet. Sjeldenhet sier hvor få som kommer på det. Vanlig svar 50 m, mindre vanlig 150 m, sjeldent 300 m, ekstremt sjeldent 500 m. Ett poeng er én meter, og 2 500 meter er maks. Inntil det finnes nok svar fra ekte spillere, er sjeldenheten et redaksjonelt anslag ut fra hvor kjent svaret er (antall språk med Wikipedia-artikkel). Verdiene er faste for hver versjon av en svarbank og endres aldri midt i en runde. Ingen prosentandeler vises før de bygger på ekte spillerdata.</p>
