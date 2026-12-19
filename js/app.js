@@ -302,11 +302,11 @@ V.spill=()=>{
   if(r.phase==='end'){location.hash='resultat';return}
   if(!r.ids.every(id=>BANK[id])){app.innerHTML='<p class="wrap sec">Henter svarbankene …</p>';Promise.all(r.ids.map(loadBank)).then(render,()=>{app.innerHTML='<div class="wrap sec"><p>Svarbankene kunne ikke lastes.</p><a class="btn" href="#hjem">Til forsiden</a></div>'});return}
   const p=P(),id=r.ids[r.i],b=BANK[id],m=meta(id),A=r.ans[r.i];
-  app.innerHTML=`<div class="play"><div class="wrap"><div class="pbar"><b>Spørsmål ${r.i+1} av ${r.ids.length}</b>${marks(r,r.i)}<span class="ptot" id="ptot">${fmt(r.pts-(A?A.pts:0))} m</span></div>
+  app.innerHTML=`<div class="play"><div class="pfold"><div class="wrap"><div class="pbar"><b>Spørsmål ${r.i+1} av ${r.ids.length}</b>${marks(r,r.i)}<span class="ptot" id="ptot">${fmt(r.pts-(A?A.pts:0))} m</span></div>
     <div class="qcard"><div class="qtop"><div class="qmeta"><span class="pill soft">${icon(m.cat).replace('<svg','<svg width="20" height="20"')}${CATS[m.cat].n}</span></div>${r.notime?'<span class="pill soft">Uten tidspress</span>':`<div class="timer" id="tm"><svg viewBox="0 0 54 54"><circle cx="27" cy="27" r="23" fill="none" stroke="var(--line)" stroke-width="6"/><circle id="tr" cx="27" cy="27" r="23" fill="none" stroke="var(--turkis)" stroke-width="6" stroke-linecap="round" stroke-dasharray="144.5"/></svg><b id="tn">25</b></div>`}</div>
     <h2 class="qtext">${esc(b.q)}</h2><p class="small muted" style="margin:0">Svar med: ${esc(b.hint)}</p>
     <div id="body"></div><p class="sr" id="tlive" aria-live="polite"></p></div></div>
-    <section class="stage" id="st"></section>
+    <section class="stage" id="st"></section></div>
     <div class="wrap"><aside class="side"><div class="card small"><b>Kriterier</b><br>${esc(b.def)}</div><div class="card small"><b>${esc(r.label)}</b><br>${r.practice?'Øvingsdykk: teller ikke i streak, rekord eller toppliste.':'Teller i streak, rekord og på topplisten.'} Sjeldne svar tar deg dypere: 50, 150, 300 eller 500 meter.</div></aside></div></div>`;
   const stg=$('#st');curMap=makeSea(stg,{figs:[['me',coatOf(p)]],rope:false,camK:.42});
   // Dykkeren står på dybden før dette spørsmålet; et godkjent svar tar den ned med en gang

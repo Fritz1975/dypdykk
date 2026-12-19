@@ -18,7 +18,7 @@ const dlead=(G,nm)=>{const a=dsum(G,0),b=dsum(G,1);return a===b?(a?'Helt likt':'
 function duelView(G,h){
   clearInterval(S.tick);curMap?.stop();
   const nm=s=>G.names[s]||'Dykker '+(s+1);
-  app.innerHTML=`<div class="duel live"><div class="wrap">
+  app.innerHTML=`<div class="duel live"><div class="pfold"><div class="wrap">
    <div class="dhud"><div class="drnd"><b id="drn"></b><span class="dmk" id="dmk" aria-hidden="true"></span></div>
     ${[0,1].map(s=>`<div class="dpl s${s}" id="dp${s}"><span class="dnm">${esc(nm(s))}</span><b class="dpt"><span id="dt${s}">0</span> m</b><small>Runden: <span id="dr${s}">0</span> m</small></div>`).join('')}
     <p class="dlead" id="dlead" aria-live="polite"></p></div>
@@ -26,7 +26,7 @@ function duelView(G,h){
     <h2 class="qtext" id="dqt"></h2><p class="small muted" id="dqh" style="margin:0"></p>
     <form class="ansrow" id="f" autocomplete="off"><label class="sr" for="in">Svar</label><input id="in" enterkeyhint="send" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="Skriv svaret ditt"><button class="btn cta">Send</button></form>
     <div class="msg" id="msg" aria-live="polite"></div></div></div>
-   <section class="stage" id="st"></section>
+   <section class="stage" id="st"></section></div>
    <div class="wrap"><details class="dhist"><summary>Svarene så langt</summary><div id="dh"></div></details><p class="small muted" style="margin-top:12px">${DRULE}</p></div>
    <div class="dov" id="dov" hidden></div></div>`;
   curMap=makeSea($('#st'),{figs:[0,1].map(s=>['p'+s,G.suits?.[s]||(s?'korall':'gul'),nm(s)]),rope:false,max:9000,camK:.42});

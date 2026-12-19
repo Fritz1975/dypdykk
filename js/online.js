@@ -189,7 +189,7 @@ async function gdRoom(code){
   async function send(a,input){if(L.mine!=null)return;L.mine={a,input};const t=a?a.tier:'ingen';
     try{await rpc('room_answer',{p_code:code,p_qid:a?.q||null,p_name:a?.name||null,p_tier:t,p_pts:TIER[t].p})}catch(e){toast(e.message)}if(a){snd('boble');curMap?.pose('f'+L.pl.find(x=>x.user_id===me.id)?.seat,'d-stroke',900)}drawQ()}
   function draw(s){const k=s.r.phase+s.r.i+'|'+s.pl.length;L.pl=s.pl;L.r=s.r;if(k===L.key)return;
-    if(s.r.phase==='q'&&!L.key.startsWith('q'+s.r.i)){L.mine=null;L.rv=0}L.key=k;sea();
+    if(s.r.phase==='q'&&!L.key.startsWith('q'+s.r.i)){L.mine=null;L.rv=0}L.key=k;sea();app.querySelector('.gd')?.classList.toggle('live',/q|reveal/.test(s.r.phase));
     ({lobby:drawLobby,q:drawQ,reveal:drawReveal,end:drawEnd})[s.r.phase]()}
   function drawLobby(){const r=L.r;
     $('#lb').innerHTML=host?`<p class="muted" style="margin:0">${esc(r.label)} · ${r.ids.length} spørsmål · ${r.q_secs} sekunder</p><h1 style="margin:.2em 0">Gå til Gruppedykk og skriv koden</h1><div class="bigcode">${esc(code)}</div>
