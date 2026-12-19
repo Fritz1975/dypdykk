@@ -72,7 +72,7 @@ const B = {
   cocktail: { cat: 'mat', lvl: 3, q: 'Nevn en cocktail eller blandingsdrink', hint: 'Navnet på drinken', min: 3, cap: 500, why: 'Cocktail',
     def: 'Navngitte cocktailer og blandingsdrinker.', where: C('Q134768') },
   bakverk: { cat: 'mat', lvl: 2, q: 'Nevn et bakverk', hint: 'Kake, brød, bolle …', nb: 1, min: 2, cap: 800, why: 'Bakverk',
-    def: 'Kaker, brød, kjeks, boller og annet bakverk med norsk navn i Wikidata.', where: C('Q13360264', 'Q13266', 'Q7802', 'Q13276') },
+    def: 'Kaker, brød, kjeks, boller og annet bakverk med norsk navn i Wikidata.', where: C('Q13360264', 'Q13266', 'Q7802', 'Q13276', 'Q477248') },
   // ---- Film og TV
   animasjon: { cat: 'film', lvl: 1, q: 'Nevn en animasjonsfilm', hint: 'Filmtittel', min: 12, cap: 1500, why: 'Animasjonsfilm', y: 'P577', yl: 'utgitt',
     def: 'Animerte spillefilmer og kortfilmer fra hele verden.', where: `?i wdt:P31/wdt:P279* wd:Q202866.` },
@@ -100,7 +100,7 @@ const B = {
   // ---- Sport
   vinter: { cat: 'sport', lvl: 1, q: 'Nevn en norsk vinteridrettsutøver', hint: 'Navnet på utøveren', person: 1, min: 3, cap: 1500, why: 'Norsk vinteridrettsutøver',
     def: 'Norske langrennsløpere, skiskyttere, alpinister, hoppere, kombinertløpere, skøyteløpere og snowboardere.',
-    where: H(['Q13382576', 'Q16029547', 'Q4144610', 'Q13382603', 'Q10866633', 'Q13382981', 'Q15117395', 'Q10843263'], NO) },
+    where: H(['Q13382608', 'Q16029547', 'Q4144610', 'Q13382603', 'Q10866633', 'Q13382605', 'Q15709642', 'Q18617021'], NO) },
   premier: { cat: 'sport', lvl: 2, q: 'Nevn en fotballklubb som har spilt i Premier League', hint: 'Klubbnavn', min: 1, cap: 100, why: 'Premier League-klubb',
     def: 'Klubber som har deltatt i engelsk Premier League (fra 1992).', where: `?i wdt:P118 wd:Q9448; wdt:P31/wdt:P279* wd:Q476028.` },
   idrett: { cat: 'sport', lvl: 1, q: 'Nevn en idrett', hint: 'Navnet på idretten', nb: 1, min: 5, cap: 1000, why: 'Idrett',
@@ -134,7 +134,7 @@ const B = {
   sprakprog: { cat: 'tek', lvl: 2, q: 'Nevn et programmeringsspråk', hint: 'Navnet på språket', min: 5, cap: 1000, why: 'Programmeringsspråk',
     def: 'Programmeringsspråk fra hele datahistorien.', where: `?i wdt:P31/wdt:P279* wd:Q9143.` },
   bilmerke: { cat: 'tek', lvl: 1, q: 'Nevn et bilmerke', hint: 'Navnet på bilmerket', min: 5, cap: 1000, why: 'Bilmerke',
-    def: 'Bilmerker og bilprodusenter, også nedlagte.', where: C('Q1814208', 'Q786820') },
+    def: 'Bilmerker og bilprodusenter, også nedlagte.', where: C('Q10429667', 'Q786820') },
   romsonde: { cat: 'tek', lvl: 3, q: 'Nevn en romsonde eller et romteleskop', hint: 'Navnet på romfartøyet', min: 5, cap: 600, why: 'Romsonde', y: 'P619', yl: 'skutt opp',
     def: 'Ubemannede romsonder og romteleskoper som er skutt opp.', where: `{ ${C('Q26529', 'Q148578')} } ?i wdt:P619 ?d.` },
   // ---- Bøker og litteratur
@@ -179,7 +179,7 @@ const B = {
     def: 'Monarker og statsoverhoder som døde før 1900.',
     where: `?i wdt:P31 wd:Q5; wdt:P570 ?d. ?i wdt:P39 ?pos. ?pos wdt:P279* wd:Q116. FILTER(YEAR(?d) < 1900)` },
   oppdager: { cat: 'hist', lvl: 2, q: 'Nevn en oppdagelsesreisende', hint: 'Navnet på personen', person: 1, min: 8, cap: 1200, why: 'Oppdagelsesreisende',
-    def: 'Personer med oppdagelsesreisende eller polfarer som yrke i Wikidata.', where: H(['Q11900058', 'Q18810049']) },
+    def: 'Personer med oppdagelsesreisende eller polfarer som yrke i Wikidata.', where: H(['Q11900058', 'Q13382749']) },
   slag: { cat: 'hist', lvl: 3, q: 'Nevn et slag som fant sted før 1900', hint: 'Slagets navn eller sted', min: 6, cap: 1500, why: 'Slag',
     def: 'Slag med kjent dato før 1900.',
     where: `?i wdt:P31/wdt:P279* wd:Q178561. OPTIONAL { ?i wdt:P585 ?d1 } OPTIONAL { ?i wdt:P580 ?d2 } FILTER(YEAR(COALESCE(?d1, ?d2)) < 1900)` },
