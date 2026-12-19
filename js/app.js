@@ -196,10 +196,15 @@ function themeIds(cat,lvl,seed=Math.random()+'',n=5){const r=rng(seed),pool=live
 const S={run:ld('run',null)};
 const saveRun=()=>{sv('run',S.run);window.claude?.hot?.snapshot?.(()=>({run:S.run}))};
 async function start(kind,key,ids,label,opt={}){
-  app.innerHTML='<p class="wrap sec">Gjør klar dykket …</p>';
-  try{await Promise.all(ids.map(loadBank))}catch(e){app.innerHTML='<div class="wrap sec"><h2>Svarbankene kunne ikke lastes</h2><p>Sjekk nettforbindelsen og prøv igjen.</p><a class="btn" href="#hjem">Til forsiden</a></div>';return}
+  const ov=diveIn(),t0=Date.now();
+  try{await Promise.all(ids.map(loadBank))}catch(e){ov.remove();app.innerHTML='<div class="wrap sec"><h2>Svarbankene kunne ikke lastes</h2><p>Sjekk nettforbindelsen og prøv igjen.</p><a class="btn" href="#hjem">Til forsiden</a></div>';return}
   const replay=kind==='daily'&&P().done[key];
-  S.run={kind,key,ids,label,i:0,pts:0,ans:[],phase:'q',practice:!!replay||kind!=='daily',notime:!!opt.notime};saveRun();location.hash='spill';render()}
+  await new Promise(r=>setTimeout(r,Math.max(0,(calm()?0:1100)-(Date.now()-t0))));
+  S.run={kind,key,ids,label,i:0,pts:0,ans:[],phase:'q',practice:!!replay||kind!=='daily',notime:!!opt.notime};saveRun();location.hash='spill';render();
+  ov.classList.add('out');setTimeout(()=>ov.remove(),calm()?0:600)}
+// Overgangen inn i et dykk: vannet stiger over skjermen og bobler går opp, så kommer første spørsmål
+function diveIn(){document.querySelector('.divein')?.remove();const o=document.createElement('div');o.className='divein';o.setAttribute('role','status');
+  o.innerHTML=`<div class="dwater"></div>${Array.from({length:14},(_,i)=>`<i style="--x:${(i*37)%100}%;--d:${(i%5)*.12}s;--s:${8+(i*7)%18}px"></i>`).join('')}<p>Dykker ned …</p>`;document.body.append(o);return o}
 const ROUNDT=25000;
 
 /* ---------- visninger og navigasjon ---------- */
@@ -255,22 +260,17 @@ function intro(){
   $('#ok').onclick=()=>{close();const p=P();p.seen=true;saveP(p)};$('#ok').focus()}
 function catPanel(c){
   const bs=c==='blanding'?live():live().filter(b=>b.cat===c),lvls=[1,2,3].filter(l=>bs.some(b=>b.lvl===l));let lvl=0;
+  // Spørsmålene vises ikke på forhånd: spilleren velger bare kategori og nivå
   const{close}=dialog(`<div class="phead">${icon(c)}<h2 style="margin:0">${CATS[c].n}</h2></div><p class="muted">${esc(CATS[c].d)}</p>
-  <div class="lvls" style="grid-template-columns:repeat(${lvls.length+1},minmax(0,1fr))"><button data-l="0" aria-pressed="true">Blandet<br><span class="small muted">${bs.length} temaer</span></button>${lvls.map(l=>`<button data-l="${l}" aria-pressed="false">${['Lett','Middels','Vanskelig'][l-1]}<br><span class="small muted">${bs.filter(b=>b.lvl===l).length} temaer</span></button>`).join('')}</div>
-  <p class="small muted">Ekspertnivå vises når det finnes nok ferdige spørsmål.</p><p class="small muted" id="fill"></p><ul class="qs" id="ql"></ul>
-  <label class="chk"><input type="checkbox" id="nt"> Uten tidspress (øving)</label><button class="btn cta" id="sb" style="width:100%">Start øvingsdykk</button>`,CATS[c].n);
-  const draw=()=>{document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.l===lvl));const here=lvl?bs.filter(b=>b.lvl===lvl):bs;
-    $('#ql').innerHTML=here.map(b=>`<li><b>${esc(b.q)}</b><br><span class="small muted">${fmt(b.n)} godkjente svar · ${['Lett','Middels','Vanskelig'][b.lvl-1]}</span></li>`).join('');
-    $('#fill').textContent=here.length>=5?'Dykket får fem av disse spørsmålene.':`Her finnes ${here.length} spørsmål. Dykket fylles opp med ${lvl?'nærliggende nivåer og ':''}andre kategorier.`};
-  document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{lvl=+b.dataset.l;draw()});draw();
+  <p class="small" style="margin:14px 0 0;font-weight:700">Velg nivå</p>
+  <div class="lvls" style="grid-template-columns:repeat(${lvls.length+1},minmax(0,1fr))"><button data-l="0" aria-pressed="true">Blandet</button>${lvls.map(l=>`<button data-l="${l}" aria-pressed="false">${['Lett','Middels','Vanskelig'][l-1]}</button>`).join('')}</div>
+  <label class="chk"><input type="checkbox" id="nt"> Uten tidspress (øving)</label><button class="btn cta" id="sb" style="width:100%">Dykk ned</button>`,CATS[c].n);
+  document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{lvl=+b.dataset.l;document.querySelectorAll('[data-l]').forEach(x=>x.setAttribute('aria-pressed',x===b))});
   $('#sb').onclick=()=>{const nt=$('#nt').checked;close();start('tema',c+'-'+lvl,themeIds(c,lvl),CATS[c].n+' · '+(['Blandet','Lett','Middels','Vanskelig'][lvl]),{notime:nt})};$('#sb').focus()}
 V.kategorier=()=>{
-  app.innerHTML=`<section class="sec"><div class="wrap"><h1>Kategorier</h1><p class="muted">Velg en kategori og et nivå for et øvingsdykk. Øvingsdykk teller ikke i streak eller på topplisten.</p>
-  <label class="sr" for="tq">Søk etter tema</label><input type="search" id="tq" placeholder="Søk etter tema, for eksempel ost eller måner"><ul class="qs" id="tr"></ul>
+  app.innerHTML=`<section class="sec"><div class="wrap"><h1>Kategorier</h1><p class="muted">Velg en kategori og et nivå for et øvingsdykk. Spørsmålene får du se når du er under vann. Øvingsdykk teller ikke i streak eller på topplisten.</p>
   <div class="grid cats" id="cats" style="margin-top:18px"></div></div></section>`;
-  $('#cats').innerHTML=catCards();bindCats();
-  $('#tq').oninput=e=>{const t=norm(e.target.value);$('#tr').innerHTML=t?live().filter(b=>norm(b.q).includes(t)).slice(0,12).map(b=>`<li><button class="lnk" data-q="${b.id}"><b>${esc(b.q)}</b></button> <span class="small muted">${CATS[b.cat].n} · ${fmt(b.n)} svar</span></li>`).join('')||'<li class="muted">Ingen temaer med det navnet.</li>':'';
-    document.querySelectorAll('[data-q]').forEach(x=>x.onclick=()=>{const b=meta(x.dataset.q);start('tema',b.cat+'-'+b.lvl,[b.id,...themeIds(b.cat,b.lvl).filter(i=>i!==b.id).slice(0,4)],CATS[b.cat].n)})}};
+  $('#cats').innerHTML=catCards();bindCats()};
 
 /* ---------- spill ---------- */
 function marks(r,cur){return `<div class="marks" aria-label="Spørsmål ${Math.min(cur+1,r.ids.length)} av ${r.ids.length}">${r.ids.map((_,i)=>`<i class="${i<cur?'done':i===cur?'on':''}"><svg viewBox="0 0 20 20" aria-hidden="true">${i<cur?'<path d="M5 10.5l3.2 3L15 6.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>':'<circle cx="10" cy="10" r="4" fill="currentColor"/>'}</svg></i>`).join('')}</div>`}

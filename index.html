@@ -225,6 +225,13 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;p
 .toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:60;background:var(--lys);color:var(--mork);padding:12px 18px;border-radius:14px;font-weight:700;max-width:92vw;animation:pagein .25s var(--ease)}
 footer{padding:30px 0 40px;border-top:1px solid var(--line);margin-top:30px}footer p{margin:.4em 0}
 footer .btn{min-height:36px}
+.divein{position:fixed;inset:0;z-index:70;pointer-events:none;overflow:hidden}
+.divein .dwater{position:absolute;inset:0;background:linear-gradient(180deg,#2FC6C9 0,#0A5F92 45%,#08213B 100%);animation:fillup .9s cubic-bezier(.6,0,.2,1) both}
+.divein .dwater::before{content:"";position:absolute;left:-10%;right:-10%;top:-28px;height:56px;background:radial-gradient(40px 28px at 50% 100%,#2FC6C9 98%,transparent) 0 0/80px 56px repeat-x}
+.divein i{position:absolute;left:var(--x);bottom:-30px;width:var(--s);height:var(--s);border-radius:50%;border:2px solid rgba(223,248,255,.8);animation:bubup 1.4s ease-in var(--d) both}
+.divein p{position:absolute;left:0;right:0;top:46%;text-align:center;font:800 clamp(24px,4vw,40px) Unbounded,sans-serif;color:#F2FAFF;animation:pagein .5s .45s both}
+.divein.out{animation:fade .55s reverse forwards}
+@keyframes fillup{from{transform:translateY(105%)}}@keyframes bubup{to{transform:translateY(-110vh)}}
 /* ---------- havet: bevegelse i illustrasjonene ---------- */
 .sea .tick{fill:#F2FAFF;fill-opacity:.45;font:700 15px Figtree,sans-serif}
 .sea .zl{fill:#F2FAFF;fill-opacity:.55;font:700 22px Unbounded,sans-serif}
@@ -283,13 +290,13 @@ footer .btn{min-height:36px}
   <a href="#journal" data-nav="journal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="9" r="5"/><rect x="8" y="6.5" width="8" height="5" rx="2"/><path d="M4 21c1.4-3.6 4.4-5.5 8-5.5s6.6 1.9 8 5.5"/></svg>Profil</a>
 </nav>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.js"></script>
-<script src="norm.js?v=5"></script>
-<script src="js/art.js?v=5"></script>
+<script src="norm.js?v=6"></script>
+<script src="js/art.js?v=6"></script>
 <script>
 document.getElementById('lg').innerHTML=LOGO;
 document.head.insertAdjacentHTML('beforeend',`<link rel="icon" href="${FAVICON}"><link rel="apple-touch-icon" href="${FAVICON}">`);
 </script>
-<script src="js/app.js?v=5"></script>
-<script src="js/online.js?v=5"></script>
+<script src="js/app.js?v=6"></script>
+<script src="js/online.js?v=6"></script>
 </body>
 </html>
