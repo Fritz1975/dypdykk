@@ -237,49 +237,46 @@ function ansBox(el,b,send){
       if(!ch.length)$('#msg',el).textContent=`«${v}» kan bety flere svar. Skriv mer presist.`;el.querySelectorAll('[data-ch]').forEach(x=>x.onclick=()=>send(ch[+x.dataset.ch],v));return}
     snd('feil');$('#msg',el).innerHTML=`<span class="warn">«${esc(v)}» står ikke i svarbanken.</span> Prøv igjen.`;inp.select()}}
 
-/* Dykkerduell over nett: serveren holder tur, tiprosekundersfrist og brukte svar */
-async function newDuel(id,msg){
+/* Dykkerduell over nett: serveren holder runde, tur, 15-sekundersfrist og brukte svar (duell3.sql). Skjermen og reglene er de samme som på samme enhet (duell.js). */
+async function newDuel(mode,msg){
   if(!NET.ok){msg.textContent='Duell over nett er ikke tilgjengelig i denne visningen.';return}
-  try{await ensureUser();location.hash='duell-'+await rpc('create_room',{p_mode:'duell',p_ids:[id],p_label:meta(id).q,p_name:P().name||'Dykker 1',p_secs:10,p_suit:coatOf(P())})}catch(e){msg.textContent=e.message}}
+  const ids=duelPick(mode),label=mode==='blandet'?'Blandet':CATS[mode].n;
+  try{await ensureUser();location.hash='duell-'+await rpc('create_room',{p_mode:'duell',p_ids:ids,p_label:label,p_name:P().name||'Dykker 1',p_secs:15,p_suit:coatOf(P())})}catch(e){msg.textContent=e.message}}
 async function duelRoom(code){
   if(!NET.ok){location.hash='duell';return}
   app.innerHTML='<p class="wrap sec">Kobler til duellen …</p>';
   let st;try{await ensureUser();st=await roomState(code)}catch{st={}}
   if(!st.r){app.innerHTML=`<div class="wrap sec"><h2>Fant ikke duell ${esc(code)}</h2><a class="btn" href="#duell">Tilbake</a></div>`;return}
   if(!st.pl.some(x=>x.user_id===me.id)){if(st.pl.length>=2){app.innerHTML=`<div class="wrap sec"><h2>Duellen er full</h2><a class="btn" href="#duell">Lag en egen</a></div>`;return}return joinForm(code,'duell',()=>duelRoom(code))}
-  const id=st.r.ids[0];try{await loadBank(id)}catch{app.innerHTML='<p class="wrap sec">Svarbanken kunne ikke lastes.</p>';return}
-  const b=BANK[id],D={r:null,pl:[],seat:st.pl.find(x=>x.user_id===me.id).seat,key:'',to:0,n:-1};
-  app.innerHTML=`<div class="duel"><section class="stage" id="st"></section><div class="wrap"><div class="qcard" id="dq"></div></div></div>`;
-  const sea=()=>{if(D.n===D.pl.length)return;D.n=D.pl.length;curMap?.stop();$('#st').innerHTML='';
-    curMap=makeSea($('#st'),{figs:[0,1].map(s=>{const x=D.pl.find(p=>p.seat===s);return['p'+s,x?.suit||(s?'korall':'gul'),x?.name||'Venter …']}),rope:false,max:6000,camK:.4})};
-  let busy=false;const upd=async()=>{if(busy)return;busy=true;try{const s=await roomState(code);if(s.r)draw(s)}finally{busy=false}};
-  watchRoom(code,upd);draw(st);
-  S.tick=setInterval(()=>{const r=D.r;if(!r||r.phase!=='q')return;const left=new Date(r.turn_start)-snow()+10000;setClock(left,10000);
-    if(left<-500&&Date.now()-D.to>1500){D.to=Date.now();rpc('duel_timeout',{p_code:code}).catch(()=>{})}},100);
+  const seat=st.pl.find(x=>x.user_id===me.id).seat,mode=()=>{const c=new Set(D.r.ids.map(id=>meta(id)?.cat));return c.size===1?[...c][0]:'blandet'};
+  const D={r:null,pl:[],v:null,G:null,ids:'',to:0,busy:false};
   const nm=s=>D.pl.find(x=>x.seat===s)?.name||'Dykker '+(s+1);
-  function draw(s){D.pl=s.pl;const r=s.r,k=[r.phase,r.turn,r.used.length,r.loser,s.pl.length].join('|');D.r=r;if(k===D.key)return;const was=D.key;D.key=k;sea();
-    if(r.phase==='lobby'){$('#dq').innerHTML=`<h1 style="margin-top:0">Dykkerduell</h1><p class="qtext" style="font-size:22px">${esc(b.q)}</p>
-      ${s.pl.length<2?`<p>Send koden eller lenken til motstanderen din:</p><div class="bigcode">${esc(code)}</div><p class="small"><span class="code">${esc(roomLink('duell',code))}</span> <button class="btn ghost sm" id="cp">Kopier lenke</button></p><p class="muted">Venter på dykker 2 …</p>`
-       :`<p>${esc(nm(0))} mot ${esc(nm(1))}. ${esc(nm(0))} begynner. Hver tur har 10 sekunder.</p><button class="btn cta" id="ds">Start duellen</button>`}`;
-      $('#cp')&&($('#cp').onclick=async()=>{try{await navigator.clipboard.writeText(roomLink('duell',code));toast('Lenken er kopiert.')}catch{toast('Kopiering ble ikke tillatt her.')}});
-      $('#ds')&&($('#ds').onclick=e=>{e.target.disabled=true;rpc('duel_start',{p_code:code}).catch(err=>toast(err.message))});return}
-    const mine=r.turn===D.seat&&r.phase==='q';
-    if(!$('#f')||was.split('|')[0]!=='q'){
-      $('#dq').innerHTML=`<div class="qtop"><span class="turn" id="who"></span><span class="score" id="sc"></span>${clockSVG(true)}</div><h2 class="qtext">${esc(b.q)}</h2><p class="small muted">${esc(b.def)}</p>
-       <form class="ansrow" id="f" autocomplete="off"><label class="sr" for="in">Svar</label><input id="in" enterkeyhint="send" autocapitalize="off" spellcheck="false"><button class="btn cta">Send</button></form><div class="msg" id="msg" aria-live="polite"></div><div class="used" id="used"></div>`;
-      $('#f').onsubmit=async e=>{e.preventDefault();const inp=$('#in'),v=inp.value.trim();if(!v||D.r.turn!==D.seat||D.r.phase!=='q')return;const j=judge(b,v);
-        if(!j?.a){$('#msg').innerHTML=`<span class="warn">${j?.amb?`«${esc(v)}» er uklart – skriv mer presist.`:`«${esc(v)}» er ikke godkjent.`}</span> Klokka går.`;inp.select();return}
-        if(D.r.used.some(u=>u.q===j.a.q)){$('#msg').innerHTML=`<span class="warn">${esc(j.a.name)} er allerede brukt.</span> Klokka går.`;inp.select();return}
-        const res=await rpc('duel_answer',{p_code:code,p_qid:j.a.q,p_name:j.a.name,p_tier:j.a.tier,p_pts:TIER[j.a.tier].p}).catch(err=>err.message);
-        if(res==='ok'){inp.value='';$('#msg').textContent=`${j.a.name}${j.kind==='fuzzy'?' (rettet)':''} – ${TIER[j.a.tier].n}, ${TIER[j.a.tier].p} m.`;snd('ok');upd()}
-        else{$('#msg').innerHTML=`<span class="warn">${res==='brukt'?esc(j.a.name)+' er allerede brukt.':esc(res)}</span>`;inp.select()}}}
-    if(r.phase==='q'&&mine&&was&&was.split('|')[1]!==String(r.turn))snd('duell');
-    $('#who').textContent=r.phase==='q'?(mine?'Din tur':nm(r.turn)+' sin tur'):'Ferdig';$('#who').className='turn s'+r.turn;
-    $('#sc').textContent=`${nm(0)} ${fmt(r.scores[0])} m – ${fmt(r.scores[1])} m ${nm(1)}`;
-    $('#used').innerHTML=r.used.map(l=>`<span class="pill s${l.seat}">${esc(l.name)} · ${l.pts}</span>`).join('');
-    [0,1].forEach(s=>curMap.move('p'+s,r.scores[s],{cam:false}));curMap.follow('p'+r.turn);
-    const inp=$('#in');if(inp){inp.disabled=!mine;inp.placeholder=mine?'Skriv et svar':'Vent på tur';if(mine)inp.focus({preventScroll:true})}
-    if(r.phase==='end'){clearInterval(S.tick);const w=1-r.loser,rare=[...r.used].sort((a,b)=>b.pts-a.pts)[0];$('#f')?.remove();setClock(0,10000);
-      if(D.logged!==r.used.length+':'+r.loser){D.logged=r.used.length+':'+r.loser;const q=P();q.duels.unshift({d:today(),vs:nm(1-D.seat),won:w===D.seat,pts:[r.scores[D.seat],r.scores[1-D.seat]]});q.duels=q.duels.slice(0,50);const nu=unlock(q);saveP(q);nu.forEach(x=>toast('Nytt i samlingen: '+x.n))}
-      $('#msg').innerHTML=`<div class="win">${w===D.seat?'Du vinner!':esc(nm(w))+' vinner!'}</div><p>${esc(nm(r.loser))} gikk tom for tid. ${r.used.length} godkjente svar (${r.used.filter(u=>u.seat===0).length}–${r.used.filter(u=>u.seat===1).length}). Dybde: ${fmt(r.scores[0])} m – ${fmt(r.scores[1])} m.${rare?` Sjeldneste svar: <b>${esc(rare.name)}</b> (${esc(nm(rare.seat))}).`:''}</p><button class="btn cta" id="again">Omkamp</button> <a class="btn ghost" href="#duell">Ny duell</a>`;
-      curMap.follow('p'+w);curMap.flag('p'+w);snd('slutt');$('#again').onclick=e=>{e.target.disabled=true;rpc('duel_start',{p_code:code}).then(()=>{D.key='';upd()}).catch(err=>toast(err.message))}}}}
+  let busy=false;const upd=async()=>{if(busy)return;busy=true;try{const s=await roomState(code);if(s.r)await draw(s)}finally{busy=false}};
+  const tick=()=>{if(Date.now()-D.to<1200)return;D.to=Date.now();rpc('duel_timeout',{p_code:code}).then(upd).catch(()=>{})};
+  watchRoom(code,upd);
+  function lobby(s){clearInterval(S.tick);D.v=null;const r=s.r,ok=r.ids.length===3;
+    app.innerHTML=`<section class="sec"><div class="wrap" style="max-width:640px"><div class="card"><h1 style="margin-top:0">Dykkerduell</h1>
+     <p><b>${esc(r.label||'Blandet')}</b> · tre runder · 15 sekunder per tur</p>
+     <ul class="small">${[0,1].map(x=>`<li>${esc(nm(x))}${s.pl.some(p=>p.seat===x)?' er med':' – venter …'}</li>`).join('')}</ul>
+     ${!ok?'<p class="warn">Denne duellen ble laget i en eldre versjon. Lag en ny duell.</p>':s.pl.length<2?`<p>Send koden eller lenken til motstanderen din:</p><div class="bigcode">${esc(code)}</div><p class="small"><span class="code">${esc(roomLink('duell',code))}</span> <button class="btn ghost sm" id="cp">Kopier lenke</button></p><p class="muted">Venter på dykker 2 …</p>`
+       :`<p>Begge er klare. Hvem som starter, trekkes når duellen begynner.</p><button class="btn cta" id="ds">Start duellen</button>`}
+     <p class="small muted">${DRULE}</p></div></div></section>`;
+    $('#cp')&&($('#cp').onclick=async()=>{try{await navigator.clipboard.writeText(roomLink('duell',code));toast('Lenken er kopiert.')}catch{toast('Kopiering ble ikke tillatt her.')}});
+    $('#ds')&&($('#ds').onclick=e=>{e.target.disabled=true;rpc('duel_start',{p_code:code}).then(upd).catch(err=>{e.target.disabled=false;toast(err.message)})})}
+  async function draw(s){D.pl=s.pl;const r=s.r;D.r=r;
+    if(r.phase==='lobby'||r.ids.length!==3)return lobby(s);
+    if(D.ids!==r.ids.join()){try{await Promise.all(r.ids.map(loadBank))}catch{app.innerHTML='<p class="wrap sec">Svarbankene kunne ikke lastes.</p>';return}}
+    const ts=Date.parse(r.turn_start)-NET.off,read=r.phase==='q'&&Date.now()<ts;
+    const G0={ids:r.ids,names:[nm(0),nm(1)],suits:[0,1].map(x=>D.pl.find(p=>p.seat===x)?.suit),rnd:r.rnd,starter:r.starter,turn:r.turn,last:r.last_turn,
+      used:r.used.map(u=>({...u,r:u.r||1})),phase:r.phase==='q'?(read?'read':'q'):r.phase,dl:r.phase==='pause'?Date.parse(r.next_at)-NET.off:read?ts:ts+DSECS};
+    if(!D.v||D.ids!==r.ids.join()){D.ids=r.ids.join();D.G=G0;D.logged=false;
+      D.v=duelView(D.G,{mine:G=>G.turn===seat,go:()=>{D.G.phase='q';D.G.dl=ts+DSECS;snd('duell');D.v.upd()},
+        submit:async(j,v)=>{if(D.busy)return;D.busy=true;const res=await rpc('duel_answer',{p_code:code,p_qid:j.a.q,p_name:j.a.name,p_tier:j.a.tier,p_pts:TIER[j.a.tier].p}).catch(e=>e.message);D.busy=false;
+          if(res==='ok'){$('#in').value='';upd()}else{$('#msg').innerHTML=`<span class="warn">${res==='brukt'?esc(j.a.name)+' er allerede brukt.':res==='tiden er ute'?'Tiden er ute.':esc(res)}</span>`;$('#in').select()}},
+        timeout:tick,next:tick,
+        again:()=>rpc('duel_start',{p_code:code,p_ids:duelPick(mode(),D.r.ids)}).then(()=>{D.ids='';upd()}).catch(e=>toast(e.message)),
+        record:()=>{if(D.logged)return;D.logged=true;const a=dsum(D.G,seat),b=dsum(D.G,1-seat),q=P();q.duels.unshift({d:today(),vs:nm(1-seat),won:a===b?null:a>b,pts:[a,b]});q.duels=q.duels.slice(0,50);const nu=unlock(q);saveP(q);nu.forEach(x=>toast('Nytt i samlingen: '+x.n))}})}
+    else{const was=D.G.turn+'|'+D.G.rnd;Object.assign(D.G,G0);if(was!==D.G.turn+'|'+D.G.rnd&&D.G.phase==='q'&&D.G.turn===seat)snd('duell');
+      if(D.G.last&&D.G.phase==='q')D.v.flash(`Tiden er ute! ${nm(D.G.turn)} får en siste tur.`)}
+    D.v.upd()}
+  await draw(st)}

@@ -36,7 +36,7 @@ function snd(kind){if(!SND.on)return;try{const c=SND.ctx||=new AudioContext(),t=
   const tone=(f,f2,at,len,type='sine',vol=.12)=>{const o=c.createOscillator(),g=c.createGain();o.type=type;o.frequency.setValueAtTime(f,t+at);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+at+len);
     g.gain.setValueAtTime(0,t+at);g.gain.linearRampToValueAtTime(vol,t+at+.015);g.gain.exponentialRampToValueAtTime(.001,t+at+len);o.connect(g).connect(c.destination);o.start(t+at);o.stop(t+at+len+.02)};
   ({boble:()=>tone(320,780,0,.16),ok:()=>{tone(523,0,0,.14);tone(784,0,.09,.2)},perle:()=>{tone(1318,0,0,.5,'triangle',.08);tone(1976,0,.08,.6,'sine',.05)},
-    rekord:()=>[523,659,784,1046].forEach((f,i)=>tone(f,0,i*.1,.3,'triangle',.09)),duell:()=>tone(880,0,0,.12,'square',.04),slutt:()=>[392,523,659].forEach(f=>tone(f,0,0,.9,'sine',.06)),feil:()=>tone(220,180,0,.18,'sine',.06)})[kind]?.()}catch{}}
+    rekord:()=>[523,659,784,1046].forEach((f,i)=>tone(f,0,i*.1,.3,'triangle',.09)),duell:()=>tone(880,0,0,.12,'square',.04),tikk:()=>tone(660,0,0,.06,'sine',.035),slutt:()=>[392,523,659].forEach(f=>tone(f,0,0,.9,'sine',.06)),feil:()=>tone(220,180,0,.18,'sine',.06)})[kind]?.()}catch{}}
 function sndToggle(b){b.setAttribute('aria-pressed',SND.on);b.textContent=SND.on?'Lyd: på':'Lyd: av';b.onclick=()=>{SND.on=!SND.on;sv('lyd',SND.on);b.setAttribute('aria-pressed',SND.on);b.textContent=SND.on?'Lyd: på':'Lyd: av';snd('boble')}}
 
 /* ---------- kategorier ---------- */
@@ -144,11 +144,13 @@ function makeSea(stage,o={}){
     [0,1,2,3,4,5].map(i=>`<circle class="rise" style="--dl:${i*.07}s" cx="${x-30+i*12}" cy="${y-10}" r="${3+i%3*2}" fill="none" stroke="#DFF8FF" stroke-width="2"/>`).join(''));setTimeout(()=>fx.innerHTML='',1600)}
   function flag(id){const{x,y}=at(id);pose(id,'d-cheer',1600);fx.insertAdjacentHTML('beforeend',`<g class="treasure"><circle cx="${x+90}" cy="${y+10}" r="36" fill="url(#lampg)"/><circle cx="${x+90}" cy="${y+10}" r="11" fill="#FFF7E0"/><circle cx="${x+86}" cy="${y+6}" r="3.5" fill="#fff"/></g>`)}
   function label(id,t){const{x,y}=at(id);fx.insertAdjacentHTML('beforeend',`<text class="plus" x="${x+70}" y="${y-30}">${esc(t)}</text>`)}
+  // Poengtall som henger ved dykkeren mens den svømmer, og tones ut
+  function ptag(id,t,cls=''){const f=el(id);if(!f)return;f.querySelectorAll('.ptag').forEach(x=>x.classList.add('old'));f.insertAdjacentHTML('beforeend',`<g class="ptag ${cls}"><text x="64" y="-34">${esc(t)}</text></g>`);const g=f.lastElementChild;setTimeout(()=>g.remove(),1300)}
   async function pan(to,ms=1800){if(calm())return camY(yOf(to));const y0=V.tgt,y1=yOf(to),t0=performance.now();
     await new Promise(r=>{const step=t=>{const k=Math.min(1,(t-t0)/ms),e=1-(1-k)**3;camY(y0+(y1-y0)*e);if(k<1)requestAnimationFrame(step);else r()};requestAnimationFrame(step)})}
   const ro=new ResizeObserver(size);ro.observe(stage);size();
   for(const f of figs)place(f[0],0);light(0);
-  return{place,light,move,burst,flag,pose,label,pan,follow,camY,stop:()=>ro.disconnect(),svg,at}}
+  return{place,light,move,burst,flag,pose,label,tag:ptag,pan,follow,camY,stop:()=>ro.disconnect(),svg,at}}
 
 /* ---------- spillerdata (på denne enheten, og på kontoen når man er logget inn) ---------- */
 const P=()=>{const p=ld('prof',{});return{name:'',hist:[],done:{},coll:[],trail:'turkis',coat:'gul',reports:[],seen:false,cats:{},rew:{},recs:0,duels:[],groups:[],...p}};
@@ -490,46 +492,7 @@ V.regler=()=>{app.innerHTML=`<section class="sec"><div class="wrap" style="max-w
   <h3>Foreslå svar</h3><p>Etter dykket kan du foreslå svar som mangler. Et forslag gir aldri poeng i et dykk som er spilt. Godkjente forslag legges inn i neste versjon av svarbanken, likt for alle.</p>
   <h3>Svarbankene</h3><p>Svarene er hentet fra Wikidata fordi de oppfyller kriteriene, og navnevarianter på flere språk teller som samme svar. De er kontrollert automatisk, ikke lest gjennom av et menneske ett for ett, så feil i Wikidata kan slippe gjennom.</p></div></section>`};
 
-/* ---------- Dykkerduell på samme enhet ---------- */
-V.duell=()=>{
-  const big=IDX.filter(b=>b.n>=300).sort((a,b)=>b.n-a.n),p=P();
-  app.innerHTML=`<section class="sec"><div class="wrap" style="max-width:860px"><h1>Dykkerduell</h1>
-  <p>To dykkere bytter på å svare på samme spørsmål. Hver tur har maks 10 sekunder, og klokka starter på nytt for hver tur. Ubrukt tid følger ikke med. Feil svar og svar som er brukt, stopper ikke klokka. Den som går tom for tid, taper.</p>
-  <label for="dq" class="small">Spørsmål</label><select id="dq" class="f">${big.map(b=>`<option value="${b.id}">${esc(b.q)} (${fmt(b.n)} svar)</option>`).join('')}</select>
-  <div class="steps" style="margin-top:16px"><div class="card"><h3>Over nett</h3><p class="small">Send en lenke eller kode til motstanderen. Hver spiller bruker sin egen enhet.</p><button class="btn cta" id="dn">Lag duell</button><p class="msg" id="dm"></p></div>
-   <div class="card"><h3>På samme enhet</h3><div class="steps"><div><label for="pa" class="small">Spiller 1</label><input id="pa" class="f" type="text" maxlength="18" value="${esc(p.name||'Spiller 1')}"></div><div><label for="pb" class="small">Spiller 2</label><input id="pb" class="f" type="text" maxlength="18" value="Spiller 2"></div></div><button class="btn teal" id="ds" style="margin-top:12px">Start duellen</button></div></div>
-  <form class="card aform" id="dj" style="margin-top:14px"><h3>Har du fått en kode?</h3><label for="dk" class="small">Duellkode</label><input id="dk" class="f code" inputmode="numeric" maxlength="6" placeholder="123456" required><button class="btn">Bli med</button></form></div></section>`;
-  $('#ds').onclick=async()=>{const id=$('#dq').value,names=[$('#pa').value.trim()||'Spiller 1',$('#pb').value.trim()||'Spiller 2'];app.innerHTML='<p class="wrap sec">Henter svarbanken …</p>';
-    try{await loadBank(id)}catch{app.innerHTML='<p class="wrap sec">Svarbanken kunne ikke lastes.</p>';return}duel(id,names)};
-  $('#dn').onclick=()=>window.newDuel?window.newDuel($('#dq').value,$('#dm')):($('#dm').textContent='Duell over nett er ikke tilgjengelig her.');
-  $('#dj').onsubmit=e=>{e.preventDefault();location.hash='duell-'+$('#dk').value.trim()}};
-function duel(id,names){
-  const b=BANK[id],D={turn:0,pts:[0,0],used:new Set(),log:[],dl:0,over:false};
-  app.innerHTML=`<div class="duel"><section class="stage" id="st"></section><div class="wrap"><div class="qcard">
-   <div class="qtop"><span class="turn" id="who"></span><span class="score" id="sc"></span><div class="timer big"><svg viewBox="0 0 54 54"><circle cx="27" cy="27" r="23" fill="none" stroke="var(--line)" stroke-width="6"/><circle id="tr" cx="27" cy="27" r="23" fill="none" stroke="var(--turkis)" stroke-width="6" stroke-linecap="round" stroke-dasharray="144.5"/></svg><b id="tn">10</b></div></div>
-   <h2 class="qtext">${esc(b.q)}</h2><p class="small muted">${esc(b.def)}</p>
-   <form class="ansrow" id="f" autocomplete="off"><label class="sr" for="in">Svar</label><input id="in" enterkeyhint="send" autocapitalize="off" spellcheck="false"><button class="btn cta">Send</button></form>
-   <div class="msg" id="msg" aria-live="polite"></div><div class="used" id="used"></div></div></div></div>`;
-  const stg=$('#st');curMap=makeSea(stg,{figs:[['p0','gul',names[0]],['p1','korall',names[1]]],rope:false,max:6000,camK:.4});
-  const inp=$('#in');
-  const draw=()=>{$('#who').textContent=`${names[D.turn]} sin tur`;$('#who').className='turn s'+D.turn;
-    $('#sc').textContent=`${names[0]} ${fmt(D.pts[0])} m – ${fmt(D.pts[1])} m ${names[1]}`;
-    $('#used').innerHTML=D.log.map(l=>`<span class="pill s${l.p}">${esc(l.name)} · ${l.pts}</span>`).join('')};
-  const turn=()=>{D.dl=Date.now()+10000;draw();inp.value='';inp.focus();curMap.follow('p'+D.turn);snd('duell')};
-  $('#f').onsubmit=e=>{e.preventDefault();if(D.over)return;const v=inp.value.trim();if(!v)return;const j=judge(b,v);
-    if(!j?.a){$('#msg').innerHTML=`<span class="warn">${j?.amb?`«${esc(v)}» er uklart – skriv mer presist.`:`«${esc(v)}» er ikke godkjent.`}</span> Klokka går.`;curMap.pose('p'+D.turn,'d-puzzle',900);inp.select();return}
-    if(D.used.has(j.a.q)){$('#msg').innerHTML=`<span class="warn">${esc(j.a.name)} er allerede brukt.</span> Klokka går.`;inp.select();return}
-    const pts=TIER[j.a.tier].p;D.used.add(j.a.q);D.pts[D.turn]+=pts;D.log.push({p:D.turn,name:j.a.name,pts,tier:j.a.tier});
-    $('#msg').textContent=`${names[D.turn]}: ${j.a.name}${j.kind==='fuzzy'?' (rettet)':''} – ${TIER[j.a.tier].n}, ${pts} m.`;snd('ok');
-    curMap.move('p'+D.turn,D.pts[D.turn],{cam:false});D.turn=1-D.turn;turn()};
-  S.tick=setInterval(()=>{if(D.over)return;const left=Math.max(0,D.dl-Date.now());$('#tn').textContent=Math.ceil(left/1000);$('#tr').setAttribute('stroke-dashoffset',144.5*(1-left/10000));
-    $('#tr').setAttribute('stroke',left<3000?'var(--korall)':left<6000?'var(--gul)':'var(--turkis)');
-    if(left<=0){D.over=true;clearInterval(S.tick);const w=1-D.turn,rare=[...D.log].sort((a,b)=>b.pts-a.pts)[0];
-      const q=P();q.duels.unshift({d:today(),vs:names.join(' mot '),won:null,pts:D.pts});q.duels=q.duels.slice(0,50);saveP(q);
-      $('#f').remove();$('#msg').innerHTML=`<div class="win">${esc(names[w])} vinner!</div><p>${esc(names[D.turn])} gikk tom for tid. ${D.log.length} godkjente svar. Dybde: ${fmt(D.pts[0])} m – ${fmt(D.pts[1])} m.${rare?` Sjeldneste svar: <b>${esc(rare.name)}</b> (${esc(names[rare.p])}).`:''}</p><button class="btn cta" id="again">Omkamp</button> <a class="btn ghost" href="#duell">Nytt spørsmål</a>`;
-      curMap.follow('p'+w);curMap.flag('p'+w);snd('slutt');$('#again').onclick=()=>duel(id,names)}},100);
-  turn()}
-
+/* Dykkerduell: se js/duell.js */
 /* ---------- redaktør ---------- */
 V.redaktor=()=>{
   const p=P();
