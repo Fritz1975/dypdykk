@@ -110,6 +110,7 @@ nav.top a:hover{background:var(--card)}nav.top a.sister{margin-left:6px;box-shad
 .panel{position:fixed;inset:auto 0 0 0;z-index:50;max-height:88vh;overflow:auto;background:#0B2A48;border-radius:26px 26px 0 0;padding:22px max(16px,4vw) calc(30px + env(safe-area-inset-bottom));box-shadow:0 -20px 60px -20px #000;animation:up var(--t-dlg) var(--ease)}
 .panel .x{float:right;min-height:38px}
 @media(min-width:760px){.panel{inset:0 0 0 auto;width:min(540px,94vw);max-height:none;border-radius:26px 0 0 26px}}
+.panel.sheet{inset:auto 0 0 0;width:min(760px,100%);margin:0 auto;max-height:88vh;border-radius:26px 26px 0 0}
 @keyframes up{from{transform:translateY(24px);opacity:0}}
 .scrim{position:fixed;inset:0;z-index:49;background:rgba(2,8,23,.55);animation:fade var(--t-dlg)}@keyframes fade{from{opacity:0}}
 .phead{display:flex;gap:12px;align-items:center}.phead svg{width:56px;height:56px}
@@ -224,7 +225,9 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;p
 @media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--soft)}}
 .toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:60;background:var(--lys);color:var(--mork);padding:12px 18px;border-radius:14px;font-weight:700;max-width:92vw;animation:pagein .25s var(--ease)}
 footer{padding:30px 0 40px;border-top:1px solid var(--line);margin-top:30px}footer p{margin:.4em 0}
-footer .btn{min-height:36px}
+footer .btn{min-height:36px}.frow{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.more[open]{flex-basis:100%}
+.more summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;list-style:none;font-weight:700;color:var(--soft);padding:6px 10px;border-radius:10px;min-height:36px}
+.more summary::-webkit-details-marker{display:none}.more summary:hover{background:var(--card)}.more[open] summary{color:var(--ink)}.more[open]>p{animation:pagein .25s var(--ease)}
 .divein{position:fixed;inset:0;z-index:70;pointer-events:none;overflow:hidden}
 .divein .dwater{position:absolute;inset:0;background:linear-gradient(180deg,#2FC6C9 0,#0A5F92 45%,#08213B 100%);animation:fillup .9s cubic-bezier(.6,0,.2,1) both}
 .divein .dwater::before{content:"";position:absolute;left:-10%;right:-10%;top:-28px;height:56px;background:radial-gradient(40px 28px at 50% 100%,#2FC6C9 98%,transparent) 0 0/80px 56px repeat-x}
@@ -277,10 +280,12 @@ footer .btn{min-height:36px}
 </div></header>
 <main id="app"><p class="wrap sec">Gjør klar dykket …</p></main>
 <footer><div class="wrap small muted">
-  <p>Dypdykk bruker svarbanker hentet fra <a href="https://www.wikidata.org">Wikidata</a> (fri lisens, CC0). Svarene er kontrollert automatisk mot kriteriene i hvert spørsmål, ikke lest gjennom av et menneske hvert for seg. Sjeldenheten er et redaksjonelt anslag til det finnes nok spillerdata.</p>
   <p class="sisterline">Prøv også <a href="https://tidsdykk.no/"><b>Tidsdykk</b></a> – grav deg ned gjennom historien, ett jordlag om gangen.</p>
-  <p class="row"><a href="#regler">Regler</a> · <a href="#arkiv">Tidligere dykk</a> · <a href="#toppliste">Toppliste</a> · <a href="#duell">Dykkerduell</a> · <a href="#venner">Vennegrupper</a> · <a href="#redaktor">Redaktør</a></p>
-  <p class="row"><button class="btn ghost sm" id="sndf"></button><label class="chk" style="margin:0"><input type="checkbox" id="fx"> Skru av dekorative effekter</label></p>
+  <div class="frow"><button class="btn ghost sm" id="sndf"></button><label class="chk" style="margin:0"><input type="checkbox" id="fx"> Skru av dekorative effekter</label>
+   <details class="more"><summary aria-label="Vis mer informasjon og lenker"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v6M12 7.2v.1" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg> Mer</summary>
+    <p>Dypdykk bruker svarbanker hentet fra <a href="https://www.wikidata.org">Wikidata</a> (fri lisens, CC0). Svarene er kontrollert automatisk mot kriteriene i hvert spørsmål, ikke lest gjennom av et menneske hvert for seg. Sjeldenheten er et redaksjonelt anslag til det finnes nok spillerdata.</p>
+    <p class="row"><a href="#regler">Regler</a> · <a href="#arkiv">Tidligere dykk</a> · <a href="#toppliste">Toppliste</a> · <a href="#duell">Dykkerduell</a> · <a href="#venner">Vennegrupper</a> · <a href="#redaktor">Redaktør</a></p>
+   </details></div>
 </div></footer>
 <nav class="tabbar" aria-label="Snarveier">
   <a href="#hjem" data-nav="hjem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Hjem</a>
@@ -290,13 +295,13 @@ footer .btn{min-height:36px}
   <a href="#journal" data-nav="journal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="9" r="5"/><rect x="8" y="6.5" width="8" height="5" rx="2"/><path d="M4 21c1.4-3.6 4.4-5.5 8-5.5s6.6 1.9 8 5.5"/></svg>Profil</a>
 </nav>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.js"></script>
-<script src="norm.js?v=6"></script>
-<script src="js/art.js?v=6"></script>
+<script src="norm.js?v=7"></script>
+<script src="js/art.js?v=7"></script>
 <script>
 document.getElementById('lg').innerHTML=LOGO;
 document.head.insertAdjacentHTML('beforeend',`<link rel="icon" href="${FAVICON}"><link rel="apple-touch-icon" href="${FAVICON}">`);
 </script>
-<script src="js/app.js?v=6"></script>
-<script src="js/online.js?v=6"></script>
+<script src="js/app.js?v=7"></script>
+<script src="js/online.js?v=7"></script>
 </body>
 </html>

@@ -92,6 +92,20 @@ async function boardBox(el,day,max){if(!el)return;if(!NET.ok){el.innerHTML=OFF;r
     el.querySelectorAll('[data-acct]').forEach(b=>b.onclick=()=>acct('ny'))}
   catch(e){el.innerHTML=`<p class="warn">Topplisten kunne ikke hentes nå.</p>`}}
 
+// Kategoritopplister: beste øvingsdykk med tidspress per spiller, i dag og denne uka (mandag–søndag)
+function submitCat(r){if(!NET.ok||r.kind!=='tema'||r.notime)return Promise.resolve();const[c,l]=r.key.split('-');
+  return ensureUser().then(()=>rpc('submit_cat',{p_cat:c,p_lvl:+l,p_day:today(),p_pts:r.pts})).catch(e=>console.warn('Kategoriresultatet ble ikke lagret',e))}
+const weekStart=()=>addDays(today(),-((new Date().getDay()+6)%7));
+async function catBoardBox(el,cat,lvl,per){if(!el)return;if(!NET.ok){el.innerHTML='<p class="small muted">Topplister vises når spillet har kontakt med spillserveren.</p>';return}
+  per=per||el.dataset.per||'dag';el.dataset.per=per;const nv=['Blandet','Lett','Middels','Vanskelig'][lvl];
+  el.innerHTML=`<div class="hrow"><h3 style="margin:0">Toppliste · ${esc(CATS[cat]?.n||cat)} · ${nv}</h3></div>
+    <div class="lvls" style="grid-template-columns:repeat(2,minmax(0,1fr));margin:10px 0"><button data-per="dag" aria-pressed="${per==='dag'}">I dag</button><button data-per="uke" aria-pressed="${per==='uke'}">Denne uka</button></div><div class="cbl"><p class="small muted">Henter …</p></div>`;
+  el.querySelectorAll('[data-per]').forEach(b=>b.onclick=()=>catBoardBox(el,cat,lvl,b.dataset.per));
+  try{const rows=await rpc('cat_board',{p_cat:cat,p_lvl:lvl,p_from:per==='dag'?today():weekStart(),p_to:today()});const box=el.querySelector('.cbl');if(!box)return;
+    box.innerHTML=rows.length?`<p class="small muted">${fmt(rows[0].n)} ${rows[0].n===1?'dykker':'dykkere'} ${per==='dag'?'i dag':'denne uka'}. Hver dykkers beste dykk teller.</p><ol class="board">${boardRows(rows,10)}</ol>${rows.find(x=>x.me)&&rows.findIndex(x=>x.me)>=10?`<ol class="board">${boardRows([rows.find(x=>x.me)])}</ol>`:''}`
+      :`<p class="small muted">Ingen på listen ${per==='dag'?'i dag':'denne uka'} ennå. ${isAcct()?'Bli den første!':'Opprett konto for å komme på listen.'}</p>`}
+  catch{const box=el.querySelector('.cbl');box&&(box.innerHTML='<p class="warn small">Topplisten kunne ikke hentes nå.</p>')}}
+
 V.toppliste=()=>{const p=P();let day=today();
   app.innerHTML=`<section class="sec"><div class="wrap" style="max-width:820px"><h1>Dagens dypeste dykk</h1>
   <div class="lvls" style="grid-template-columns:repeat(2,minmax(0,1fr))"><button data-day="${today()}" aria-pressed="true">I dag</button><button data-day="${addDays(today(),-1)}" aria-pressed="false">I går</button></div>

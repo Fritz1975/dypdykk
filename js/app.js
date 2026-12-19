@@ -264,8 +264,10 @@ function catPanel(c){
   const{close}=dialog(`<div class="phead">${icon(c)}<h2 style="margin:0">${CATS[c].n}</h2></div><p class="muted">${esc(CATS[c].d)}</p>
   <p class="small" style="margin:14px 0 0;font-weight:700">Velg nivå</p>
   <div class="lvls" style="grid-template-columns:repeat(${lvls.length+1},minmax(0,1fr))"><button data-l="0" aria-pressed="true">Blandet</button>${lvls.map(l=>`<button data-l="${l}" aria-pressed="false">${['Lett','Middels','Vanskelig'][l-1]}</button>`).join('')}</div>
-  <label class="chk"><input type="checkbox" id="nt"> Uten tidspress (øving)</label><button class="btn cta" id="sb" style="width:100%">Dykk ned</button>`,CATS[c].n);
-  document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{lvl=+b.dataset.l;document.querySelectorAll('[data-l]').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+  <label class="chk"><input type="checkbox" id="nt"> Uten tidspress (øving – teller ikke på topplisten)</label><button class="btn cta" id="sb" style="width:100%">Dykk ned</button>
+  <div id="cb" style="margin-top:22px"></div>`,CATS[c].n);
+  $('.panel').classList.add('sheet');const board=()=>window.catBoardBox?.($('#cb'),c,lvl);
+  document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{lvl=+b.dataset.l;document.querySelectorAll('[data-l]').forEach(x=>x.setAttribute('aria-pressed',x===b));board()});board();
   $('#sb').onclick=()=>{const nt=$('#nt').checked;close();start('tema',c+'-'+lvl,themeIds(c,lvl),CATS[c].n+' · '+(['Blandet','Lett','Middels','Vanskelig'][lvl]),{notime:nt})};$('#sb').focus()}
 V.kategorier=()=>{
   app.innerHTML=`<section class="sec"><div class="wrap"><h1>Kategorier</h1><p class="muted">Velg en kategori og et nivå for et øvingsdykk. Spørsmålene får du se når du er under vann. Øvingsdykk teller ikke i streak eller på topplisten.</p>
@@ -338,7 +340,7 @@ function finish(){
   for(const[i,a]of r.ans.entries()){const m=meta(r.ids[i]);p.cats[m.cat]=(p.cats[m.cat]||0)+1;
     if(a.a&&(a.tier==='sjelden'||a.tier==='gull')&&!p.coll.some(c=>c.q===a.a.q))p.coll.unshift({q:a.a.q,name:a.a.name,why:a.a.why,tier:a.tier,cat:m.cat,ques:m.q,d:today()})}
   r.newRew=unlock(p).map(x=>x.id);saveP(p);saveRun();
-  S.sub=window.submitDaily?.(r)}
+  S.sub=r.kind==='tema'?window.submitCat?.(r):window.submitDaily?.(r)}
 
 /* ---------- resultat: dykkesekvensen og resultatkortet ---------- */
 V.resultat=()=>{
@@ -374,6 +376,7 @@ function drawCard(r){
    <div class="kpi"><div><span class="small muted">Streak</span><b>${st} ${bubbles(st)}</b></div><div><span class="small muted">Dykkerrekord</span><b>${fmt(rec)} m</b></div><div><span class="small muted">Sjeldneste svar</span><b class="kt">${rare?esc(rare.a.name):'—'}</b></div><div><span class="small muted">Neste milepæl</span><b>${next?next+' dager':'—'}</b></div></div>
    ${(r.newRew||[]).length?`<h2>Nytt i samlingen</h2><div class="cab">${r.newRew.map(id=>{const w=REW.find(x=>x.id===id);return `<div class="trophy new">${item(w.k,w.m)}<b>${w.n}</b><span class="small muted">${w.d}</span></div>`}).join('')}</div>`:''}
    ${!r.practice&&r.kind==='daily'?'<h2>Dagens dypeste dykk</h2><div id="bd"><p class="muted">Henter plasseringen …</p></div>':''}
+   ${r.kind==='tema'&&!r.notime?`<h2>Toppliste: ${esc(r.label)}</h2><div id="cbr"><p class="muted">Henter plasseringen …</p></div>`:''}
    <h2>Dine svar</h2><div class="qlist" id="ql"></div>
    ${fact?`<div class="card fact"><h3>Et funn fra dybden</h3><p><b>${esc(rare.a.name)}</b> – ${esc(fact)}.</p><p class="small muted">Beskrivelse fra Wikidata. <a href="https://www.wikidata.org/wiki/${esc(rare.a.q)}">Les mer</a></p></div>`:''}
    <div class="row" style="margin-top:22px"><button class="btn cta" id="share">Del resultat</button><button class="btn ghost" id="copy">Kopier resultat</button><a class="btn ghost" href="#kategorier">Velg kategori</a><a class="btn ghost" href="#gruppedykk">Dykk med venner</a></div>
@@ -393,7 +396,8 @@ function drawCard(r){
   const al=()=>{const b=BANK[$('#as').value],t=norm($('#aq').value),hits=(t?b.a.filter(x=>x.keys.some(k=>k.includes(t))):b.a.slice(0,30)).slice(0,60);
     $('#al').innerHTML=hits.map(x=>`<li><b>${esc(x.name)}</b> <span class="badge t-${x.tier}">${TIER[x.tier].p} m</span><br><span class="small muted">${esc(x.why)}</span></li>`).join('')+`<li class="small muted">${fmt(b.n)} svar i banken${t?'':' – viser de 30 mest kjente'}.</li>`};
   $('#aq').oninput=al;$('#as').onchange=al;al();
-  if($('#bd'))Promise.resolve(S.sub).then(()=>window.boardBox?.($('#bd'),r.key,10))}
+  if($('#bd'))Promise.resolve(S.sub).then(()=>window.boardBox?.($('#bd'),r.key,10));
+  if($('#cbr')){const[c,l]=r.key.split('-');Promise.resolve(S.sub).then(()=>window.catBoardBox?.($('#cbr'),c,+l))}}
 const TS={vanlig:'●',mindre:'◆',sjelden:'★',gull:'✦',ingen:'○'};
 function shareText(r){const p=P(),st=streak(p);return `Dypdykk ${r.kind==='daily'?dshort(r.key):r.label}\n${fmt(r.pts)} meter · ${zoneOf(r.pts)[0]}\n${r.ans.map(a=>TS[a.tier]).join(' ')}${st&&!r.practice?`\n${st} ${st===1?'dag':'dager'} på rad`:''}`}
 async function shareCard(r){
