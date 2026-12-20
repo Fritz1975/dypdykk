@@ -47,7 +47,10 @@ body.navhid header{transform:translateY(-100%);margin-bottom:calc(-1 * var(--hh,
 body.noanim header,body.noanim .navtog svg,body.noanim .hero{transition:none!important}
 @media(prefers-reduced-motion:reduce){header,.navtog svg,.hero{transition:none!important}}
 /* under quiz: ingen menyer, bare spillet */
-body:has(#app :is(#in,.play,.duel.live,.gd.live)) :is(header,.tabbar){display:none!important}body:has(#app :is(#in,.play,.duel.live,.gd.live)){padding-bottom:0!important}
+body:has(#app :is(#in,.play,.duel.live,.gd.live)) .tabbar{display:none!important}
+/* Under quiz: bare logoen øverst til venstre, som vei tilbake til forsiden */
+body:has(#app :is(#in,.play,.duel.live,.gd.live)) header{position:absolute!important;left:0;right:0;top:0;transform:none!important;margin-bottom:0!important;background:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border:0!important;pointer-events:none}body:has(#app :is(#in,.play,.duel.live,.gd.live)) header .wrap>:not(.logo),body:has(#app :is(#in,.play,.duel.live,.gd.live)) .navtog{display:none!important}body:has(#app :is(#in,.play,.duel.live,.gd.live)) header .logo{pointer-events:auto}
+@media (max-width:860px){body:has(#app :is(#in,.play,.duel.live,.gd.live)) #app>:is(.play,.duel,.gd){padding-top:60px!important}body:has(#app :is(#in,.play,.duel.live,.gd.live)) header .wrap{min-height:56px}#app>.play .pfold{min-height:calc(100svh - 60px)}}body:has(#app :is(#in,.play,.duel.live,.gd.live)){padding-bottom:0!important}
 /* Quiz: toppdelen og havet fyller hele første skjerm, kriteriene kommer når man blar */
 .pfold{display:flex;flex-direction:column;min-height:calc(100svh - 14px)}.pfold>.stage{flex:1 0 auto;height:auto!important;min-height:220px}.pstat{display:none}
 /* Mobil: som Tidsdykk – scenen dekker hele skjermen, kortene ligger oppå, dykkeren ved overflaten nederst og en statuslinje i bunnen */
@@ -365,14 +368,14 @@ new ResizeObserver(hh).observe(h);addEventListener('scroll',()=>h.classList.togg
   <a href="#journal" data-nav="journal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="9" r="5"/><rect x="8" y="6.5" width="8" height="5" rx="2"/><path d="M4 21c1.4-3.6 4.4-5.5 8-5.5s6.6 1.9 8 5.5"/></svg>Profil</a>
 </nav>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.js"></script>
-<script src="norm.js?v=17"></script>
-<script src="js/art.js?v=17"></script>
+<script src="norm.js?v=18"></script>
+<script src="js/art.js?v=18"></script>
 <script>
 document.getElementById('lg').innerHTML=LOGO;
 document.head.insertAdjacentHTML('beforeend',`<link rel="icon" href="${FAVICON}"><link rel="apple-touch-icon" href="${FAVICON}">`);
 </script>
-<script src="js/app.js?v=17"></script>
-<script src="js/online.js?v=17"></script>
-<script src="js/duell.js?v=17"></script>
+<script src="js/app.js?v=18"></script>
+<script src="js/online.js?v=18"></script>
+<script src="js/duell.js?v=18"></script>
 </body>
 </html>
