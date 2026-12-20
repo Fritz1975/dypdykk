@@ -301,8 +301,8 @@ async function duelRoom(code){
         timeout:tick,next:tick,
         again:()=>rpc('duel_start',{p_code:code,p_ids:duelPick(mode(),D.r.ids)}).then(()=>{D.ids='';upd()}).catch(e=>toast(e.message)),
         record:()=>{if(D.logged)return;D.logged=true;const a=dsum(D.G,seat),b=dsum(D.G,1-seat),q=P();q.duels.unshift({d:today(),vs:nm(1-seat),won:a===b?null:a>b,pts:[a,b]});q.duels=q.duels.slice(0,50);const nu=unlock(q);saveP(q);nu.forEach(x=>toast('Nytt i samlingen: '+x.n))}})}
-    else{const was=D.G.turn+'|'+D.G.rnd;Object.assign(D.G,G0);if(was!==D.G.turn+'|'+D.G.rnd&&D.G.phase==='q'&&D.G.turn===seat)snd('duell');
-      if(D.G.last&&D.G.phase==='q')D.v.flash(`Tiden er ute! ${nm(D.G.turn)} får en siste tur.`)}
+    else{const was=D.G.turn+'|'+D.G.rnd,wasLast=D.G.last;Object.assign(D.G,G0);if(was!==D.G.turn+'|'+D.G.rnd&&D.G.phase==='q'&&D.G.turn===seat)snd('duell');
+      if(D.G.last&&!wasLast&&D.G.phase==='q')D.v.flash(`Tiden er ute! ${nm(D.G.turn)} får en siste tur.`)}
     D.v.upd()}
   await draw(st)}
 

@@ -43,7 +43,8 @@ function duelView(G,h){
   function turnUI(){const mine=h.mine(G),q=G.phase==='q';
     $('#who').textContent=G.phase==='read'?`${nm(G.turn)} starter`:q?(h.local?`${nm(G.turn)} sin tur`:mine?'Din tur':`${nm(G.turn)} svarer`):G.phase==='end'?'Ferdig':'Pause';$('#who').className='turn s'+G.turn;
     inp.disabled=!(q&&mine);inp.placeholder=q&&mine?(G.last?'Siste tur – skriv et svar':'Skriv svaret ditt'):G.phase==='read'?'Les spørsmålet …':`Venter på ${nm(G.turn)} …`;
-    if(q&&mine){inp.value='';inp.focus({preventScroll:true})}cam()}
+    // Tøm og fokuser bare når en ny tur begynner: nettduellen henter tilstanden hvert 2,5 sekund, og det skal ikke slette det du skriver
+    const tk=[G.rnd,G.turn,G.phase,G.used.length,G.last].join('|');if(q&&mine&&tk!==V.tk){inp.value='';inp.focus({preventScroll:true})}V.tk=tk;cam()}
   // Kameraet glir: begge dykkerne i bildet når de er nær hverandre, ellers den som har tur
   function cam(){const a=dsum(G,0),c=dsum(G,1),to=Math.abs(a-c)<260?(a+c)/2:dsum(G,G.turn);if(to!==V.cam){V.cam=to;curMap.pan(to,650)}}
   // Poengene vises ved dykkeren som svarte, og dykkeren svømmer ned til ny dybde
