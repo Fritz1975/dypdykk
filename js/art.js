@@ -143,9 +143,10 @@ function seaSVG(max,u){SEED=7;const H=yOf(max)+320,yy=yOf;
    <linearGradient id="ray${u}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2FAFF" stop-opacity=".55"/><stop offset="1" stop-color="#F2FAFF" stop-opacity="0"/></linearGradient>
    <linearGradient id="aur${u}" x1="0" x2="1"><stop offset="0" stop-color="#6FF0E0"/><stop offset=".5" stop-color="#9F8CFF"/><stop offset="1" stop-color="#FFD166"/></linearGradient>
    <linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#FFF3C4" stop-opacity=".55"/><stop offset="1" stop-color="#FFF3C4" stop-opacity="0"/></linearGradient>
+   <linearGradient id="sky${u}" gradientUnits="userSpaceOnUse" x1="0" y1="-900" x2="0" y2="${YT}"><stop offset="0" stop-color="#0B2545"/><stop offset=".6" stop-color="#2C7FB8"/><stop offset="1" stop-color="#BFF3FA"/></linearGradient>
    <radialGradient id="lampg"><stop offset="0" stop-color="#FFF3C4" stop-opacity=".9"/><stop offset="1" stop-color="#FFF3C4" stop-opacity="0"/></radialGradient></defs>
    <rect x="-2000" y="-400" width="5000" height="${H+800}" fill="url(#wat${u})"/>
-   <rect x="-2000" y="-400" width="5000" height="${YT+400}" fill="#BFF3FA"/>
+   <rect x="-2000" y="-4000" width="5000" height="${YT+4000}" fill="url(#sky${u})"/><rect class="sky0" x="-2000" y="-400" width="5000" height="${YT+400}" fill="#BFF3FA"/>
    <path d="M-2000 ${YT}h5000v-14c-40 10-60-10-100 0s-60-10-100 0z" fill="#BFF3FA"/>
    <g class="surf"><path d="M-200 ${YT}q50-16 100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0" fill="none" stroke="#F2FAFF" stroke-width="5" opacity=".8"/></g>
    <g class="rays">${rays}</g>

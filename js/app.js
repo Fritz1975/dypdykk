@@ -113,7 +113,7 @@ let SEAU=0;
 function makeSea(stage,o={}){
   const max=o.max||2500,u=++SEAU;stage.insertAdjacentHTML('beforeend',seaSVG(max,u));const svg=stage.lastElementChild;
   const dv=svg.querySelector('.divers'),fx=svg.querySelector('.fx'),line=svg.querySelector('.rope .line');
-  if(o.trail)svg.style.setProperty('--line-c',o.trail);if(o.rope===false)svg.querySelector('.rope').remove();
+  if(o.trail)svg.style.setProperty('--line-c',o.trail);if(o.rope===false)svg.querySelector('.rope').remove();if(o.sky)svg.querySelector('.sky0').remove();   // himmel over overflaten
   const figs=o.figs||[['me','gul']],n=figs.length,many=n>12;
   const lane=figs.map((f,i)=>n===1?(o.x??500):130+740*(i+.5)/n),sc=n<=2?1:n<=4?.75:n<=8?.55:n<=12?.45:.34;
   dv.innerHTML=figs.map((f,i)=>`<g class="slot" data-i="${i}">${diver(f[0],f[1],{name:many?String(i+1):f[2]?esc(f[2].slice(0,10)):''})}</g>`).join('');
@@ -121,7 +121,7 @@ function makeSea(stage,o={}){
   const st={},V={y:0,w:1000,h:700,tgt:o.camAt!=null?yOf(o.camAt):YT};let zoneNow='';
   const tag=o.zoneTag?Object.assign(document.createElement('div'),{className:'zonetag',ariaHidden:'true'}):null;if(tag)stage.append(tag);
   function size(){const W=stage.clientWidth||1,H=stage.clientHeight||1,s=Math.min(1.6,Math.max(W<700?.6:.8,W/1000));V.w=W/s;V.h=H/s;camY(V.tgt)}
-  function camY(y){V.tgt=y;V.y=Math.max(0,Math.min(yOf(max)+260-V.h,y-V.h*(o.camK??.45)));svg.setAttribute('viewBox',`${500-V.w/2} ${V.y} ${V.w} ${V.h}`);
+  function camY(y){V.tgt=y;V.y=Math.max(o.sky?-3000:0,Math.min(yOf(max)+260-V.h,y-V.h*(o.camK??.45)));svg.setAttribute('viewBox',`${500-V.w/2} ${V.y} ${V.w} ${V.h}`);
     if(tag){const z=zoneOf(Math.max(0,(V.y+V.h*.45-YT)/YK));if(z[0]!==zoneNow){zoneNow=z[0];tag.textContent=`${z[0]} · ${fmt(z[1])} m`;tag.classList.remove('show');void tag.offsetWidth;tag.classList.add('show')}}}
   const el=id=>dv.querySelector('#'+id),ix=id=>figs.findIndex(f=>f[0]===id);
   function place(id,m,ang){const f=el(id);if(!f)return;st[id]=m;f.setAttribute('transform',`translate(${lane[ix(id)]} ${yOf(m)})`);
@@ -306,12 +306,13 @@ V.spill=()=>{
     <div class="qcard"><div class="qtop"><div class="qmeta"><span class="pill soft">${icon(m.cat).replace('<svg','<svg width="20" height="20"')}${CATS[m.cat].n}</span></div>${r.notime?'<span class="pill soft">Uten tidspress</span>':`<div class="timer" id="tm"><svg viewBox="0 0 54 54"><circle cx="27" cy="27" r="23" fill="none" stroke="var(--line)" stroke-width="6"/><circle id="tr" cx="27" cy="27" r="23" fill="none" stroke="var(--turkis)" stroke-width="6" stroke-linecap="round" stroke-dasharray="144.5"/></svg><b id="tn">25</b></div>`}</div>
     <h2 class="qtext">${esc(b.q)}</h2><p class="small muted" style="margin:0">Svar med: ${esc(b.hint)}</p>
     <div id="body"></div><p class="sr" id="tlive" aria-live="polite"></p></div></div>
-    <section class="stage" id="st"></section></div>
+    <section class="stage" id="st"></section><div class="wrap pstat" aria-hidden="true"><div><span>Dybde</span><b id="pdep">${fmt(r.pts-(A?A.pts:0))} m</b></div><div><span>Sone</span><b id="pzone">${zoneOf(r.pts-(A?A.pts:0))[0]}</b></div><div><span>Spørsmål</span><b>${r.i+1}/${r.ids.length}</b></div></div></div>
     <div class="wrap"><aside class="side"><div class="card small"><b>Kriterier</b><br>${esc(b.def)}</div><div class="card small"><b>${esc(r.label)}</b><br>${r.practice?'Øvingsdykk: teller ikke i streak, rekord eller toppliste.':'Teller i streak, rekord og på topplisten.'} Sjeldne svar tar deg dypere: 50, 150, 300 eller 500 meter.</div></aside></div></div>`;
-  const stg=$('#st');curMap=makeSea(stg,{figs:[['me',coatOf(p)]],rope:false,camK:.42});
+  const stg=$('#st'),mob=matchMedia('(max-width:760px)').matches;curMap=makeSea(stg,{figs:[['me',coatOf(p)]],rope:false,camK:mob?.74:.42,sky:mob});
   // Dykkeren står på dybden før dette spørsmålet; et godkjent svar tar den ned med en gang
   curMap.place('me',r.pts-(A?A.pts:0));curMap.follow('me');
   A?feedback(false):ask()};
+const pstat=m=>{$('#pdep')&&($('#pdep').textContent=fmt(m)+' m',$('#pzone').textContent=zoneOf(m)[0])};
 function ask(){
   const r=S.run,b=BANK[r.ids[r.i]];
   if(!r.dl){r.dl=Date.now()+ROUNDT;r.miss=[];saveRun()}
@@ -339,7 +340,7 @@ function lock(a,input,corrected){
   const left=r.notime?0:Math.max(0,r.dl-Date.now()),tier=a?a.tier:'ingen',pts=TIER[tier].p;
   r.ans[r.i]={input,corrected,left,misses:r.miss||[],a:a&&{q:a.q,name:a.name,why:a.why,tier,rank:a.rank},pts,tier};r.pts+=pts;r.dl=null;saveRun();feedback(true)}
 async function feedback(fresh){
-  const r=S.run,A=r.ans[r.i],last=r.i===r.ids.length-1;$('#ptot')&&($('#ptot').textContent=fmt(r.pts)+' m');
+  const r=S.run,A=r.ans[r.i],last=r.i===r.ids.length-1;$('#ptot')&&($('#ptot').textContent=fmt(r.pts)+' m');pstat(r.pts);
   if($('#tn'))$('#tn').textContent='';$('#tr')?.setAttribute('stroke-dashoffset',144.5);
   $('#body').innerHTML=`<div class="fb" aria-live="polite">${A.a?`
     <p class="okline"><span class="okmark" aria-hidden="true">✓</span> Godkjent: <b>${esc(A.a.name)}</b> <span class="badge t-${A.tier}">${TIER[A.tier].n}</span> <span class="gain">+${A.pts} m</span></p>
@@ -347,7 +348,7 @@ async function feedback(fresh){
    :`<p class="okline"><span class="okmark no" aria-hidden="true">–</span> Tiden er ute <span class="gain zero">+0 m</span></p><p class="small muted" style="margin:0">Etter dykket kan du foreslå svar du mener burde vært godkjent.</p>`}
     <p class="depthnow">Dybde nå: <b>${fmt(r.pts)} m</b> · ${zoneOf(r.pts)[0]}</p>
     <div><button class="btn cta" id="next">${last?'Se hvor dypt du kom':'Neste spørsmål'}</button></div></div>`;
-  $('#undo')&&($('#undo').onclick=()=>{r.pts-=A.pts;r.dl=Date.now()+A.left;r.miss=A.misses;const inp=A.input;r.ans.length=r.i;saveRun();curMap.place('me',r.pts);$('#ptot').textContent=fmt(r.pts)+' m';curMap.follow('me');ask();$('#in').value=inp;$('#in').focus()});
+  $('#undo')&&($('#undo').onclick=()=>{r.pts-=A.pts;r.dl=Date.now()+A.left;r.miss=A.misses;const inp=A.input;r.ans.length=r.i;saveRun();curMap.place('me',r.pts);$('#ptot').textContent=fmt(r.pts)+' m';pstat(r.pts);curMap.follow('me');ask();$('#in').value=inp;$('#in').focus()});
   $('#next').onclick=()=>{if(last){r.phase='end';saveRun();finish();location.hash='resultat'}else{r.i++;saveRun();render()}};
   if(fresh){$('#next').focus();if(A.a){snd(A.tier==='gull'?'perle':'boble');if(A.tier==='gull')goldFx();curMap.label('me',`+${A.pts} m`);await curMap.move('me',r.pts);
     if(A.tier==='gull'||A.tier==='sjelden')curMap.burst('me',A.tier==='gull'?'#FFD166':'#18C9C2')}}
