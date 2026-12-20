@@ -2,13 +2,7 @@
    Alt er håndskrevet SVG i én tegnestil: myke former, lys ovenfra, mørkere skygge under. */
 
 /* ---------- logo: maske, bølge og pil nedover i én kompakt silhuett ---------- */
-const LOGO=`<svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#18C9C2"/><stop offset="1" stop-color="#087EAD"/></linearGradient></defs>
-<rect x="1" y="1" width="46" height="46" rx="14" fill="#08213B"/>
-<path d="M4 15c5-4 9-4 14 0s9 4 14 0 9-4 12-1" fill="none" stroke="#A4E9F5" stroke-width="3" stroke-linecap="round"/>
-<path d="M9 22c0-2.6 2-4.6 4.6-4.6h20.8c2.6 0 4.6 2 4.6 4.6v5.2c0 3-2.4 5.4-5.4 5.4h-4.4c-1.6 0-2.4-2.2-4.2-2.2s-2.6 2.2-4.2 2.2h-4.4C11.4 32.6 9 30.2 9 27.2z" fill="url(#lg-g)"/>
-<path d="M12.5 22.4c0-1.2 1-2.2 2.2-2.2h7.4v8.6h-4.6c-2.8 0-5-2.2-5-5zM25.9 20.2h7.4c1.2 0 2.2 1 2.2 2.2v1.4c0 2.8-2.2 5-5 5h-4.6z" fill="#A4E9F5"/>
-<path d="M14.6 21.6l3 0" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
-<path d="M24 34v9m-4.2-4.2L24 43l4.2-4.2" fill="none" stroke="#FFD166" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const LOGO=`<svg aria-hidden="true" viewBox="0 0 48 48"><defs><linearGradient id="lg-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#113A5C"/><stop offset="1" stop-color="#0A2036"/></linearGradient><linearGradient id="lg-ln" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C4FBF5"/><stop offset="1" stop-color="#2FC4C0"/></linearGradient><clipPath id="lg-c"><rect width="48" height="48" rx="12"/></clipPath></defs><g clip-path="url(#lg-c)"><rect width="48" height="48" fill="url(#lg-bg)"/><path d="M0 34.5C8 30.5 15 38 24 35.5S39 30 48 33.5V48H0z" fill="#136F86"/><path d="M0 39C9 36 16 42.5 25.5 40S41 36.5 48 39V48H0z" fill="#2ED2C1"/><path d="M0 43.5C9 41.5 17 46 26 44S41 41.5 48 43.5V48H0z" fill="#1AA9A6"/></g><path d="M20.5 14.2h7v3.6h-7z" fill="#4FE3D6"/><rect x="6.5" y="11.5" width="15" height="14" rx="5" fill="url(#lg-ln)" stroke="#4FE3D6" stroke-width="3"/><rect x="26.5" y="11.5" width="15" height="14" rx="5" fill="url(#lg-ln)" stroke="#4FE3D6" stroke-width="3"/><path d="M10 15.5l3-1.6M30 15.5l3-1.6" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity=".85"/><path d="M21.6 29.4l2.4 2 2.4-2" fill="none" stroke="#FFC94D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const FAVICON='data:image/svg+xml,'+encodeURIComponent(LOGO.replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" '));
 
 /* ---------- dykkeren ----------
