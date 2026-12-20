@@ -151,8 +151,9 @@ const B = {
     def: 'Dataspill med Nintendo som utgiver.', where: `?i wdt:P31/wdt:P279* wd:Q7889; wdt:P123 wd:Q8093.` },
   brettspill: { cat: 'spill', lvl: 1, q: 'Nevn et brettspill', hint: 'Spillets navn', min: 3, cap: 1200, why: 'Brettspill',
     def: 'Brettspill fra hele verden og alle tider.', where: C('Q131436') },
-  dataspill: { cat: 'spill', lvl: 1, q: 'Nevn et dataspill', hint: 'Spillets tittel', min: 30, cap: 1500, why: 'Dataspill', y: 'P577', yl: 'utgitt',
-    def: 'Data- og videospill med artikkel på minst 30 Wikipedia-språk.', where: `?i wdt:P31/wdt:P279* wd:Q7889.` },
+  dataspill: { cat: 'spill', lvl: 1, q: 'Nevn et dataspill', hint: 'Spillets tittel', min: 12, short: 1,
+    also: `?i wdt:P31/wdt:P279* wd:Q7889; rdfs:label ?l. FILTER(LANG(?l) = "en" && STRSTARTS(LCASE(STR(?l)), "lego"))`, cap: 1500, why: 'Dataspill', y: 'P577', yl: 'utgitt',
+    def: 'Data- og videospill med artikkel på minst 12 Wikipedia-språk, og alle LEGO-spill.', where: `?i wdt:P31/wdt:P279* wd:Q7889.` },
   // ---- Kultur og kunst
   museum: { cat: 'kultur', lvl: 2, q: 'Nevn et kunstmuseum', hint: 'Museets navn', min: 10, cap: 1200, why: 'Kunstmuseum',
     def: 'Kunstmuseer og gallerier fra hele verden med artikkel på minst 10 Wikipedia-språk.', where: `?i wdt:P31/wdt:P279* wd:Q207694.` },
@@ -210,9 +211,11 @@ async function sparql(q) {
 }
 
 const ROMAN = { i: 1, ii: 2, iii: 3, iv: 4, v: 5, vi: 6, vii: 7, viii: 8, ix: 9, x: 10, xi: 11, xii: 12, xiii: 13, xiv: 14, xv: 15, xvi: 16 };
-function variants(s, person, surname) {
+function variants(s, person, surname, short) {
   const out = new Set(), add = x => { const n = norm(x); if (n.length >= 2 && !/^\d+$/.test(n)) out.add(n) };
   const base = s.replace(/\s*\(.*?\)\s*/g, ' ').trim(); add(base);
+  // Tittel uten undertittel («Lego Star Wars» for «Lego Star Wars: The Video Game»); deles den av flere, blir den uklar
+  if (short) { const m = base.split(/\s*[:–—]\s+/)[0]; if (m !== base && m.length >= 4) add(m) }
   for (const v of [...out]) { const t = v.split(' '), r = ROMAN[t.at(-1)]; if (person && r && t.length > 1) out.add([...t.slice(0, -1), r].join(' ')) }
   // Etternavn alene («Ibsen»); deles det av flere i banken, blir det uklart og spillet ber om mer
   if (person && surname) { const t = norm(base).split(' '); if (t.length >= 2 && t.at(-1).length >= 4 && !ROMAN[t.at(-1)]) out.add(t.at(-1)) }
@@ -226,6 +229,9 @@ async function build(id) {
   const where = (b.add ? `{ ${b.where} } UNION { VALUES ?i { ${b.add.map(x => 'wd:' + x).join(' ')} } }` : b.where) + (b.drop ? ` FILTER(?i NOT IN (${b.drop.map(x => 'wd:' + x).join(',')}))` : '');
   const q = `SELECT ?i (MAX(?sl) AS ?s) WHERE { ${where} ${nbf} ?i wikibase:sitelinks ?sl. FILTER(?sl >= ${b.min}) } GROUP BY ?i ORDER BY DESC(?s) LIMIT ${b.cap}`;
   const rows = (await sparql(q)).results.bindings.map(r => ({ q: r.i.value.split('/').pop(), s: +r.s.value }));
+  // Tillegg uten krav om mange Wikipedia-språk (f.eks. hele LEGO-spillserien)
+  if (b.also) { const seen = new Set(rows.map(r => r.q));
+    for (const r of (await sparql(`SELECT ?i (MAX(?sl) AS ?s) WHERE { ${b.also} ?i wikibase:sitelinks ?sl. } GROUP BY ?i`)).results.bindings) { const qq = r.i.value.split('/').pop(); if (!seen.has(qq)) { seen.add(qq); rows.push({ q: qq, s: +r.s.value }) } } }
   console.log(id, rows.length, 'treff');
   const ent = {};
   for (let k = 0; k < rows.length; k += 200) {
@@ -247,22 +253,28 @@ async function build(id) {
     const e = ent[r.q]; if (!e) continue;
     const name = e.L.nb || e.L.nn || e.L.en || e.L.da || e.L.sv || e.L.de; if (!name || /^Q\d+$/.test(name)) continue;
     const keys = new Set();
-    for (const l of LANGS) if (e.L[l]) variants(e.L[l], b.person, ['nb', 'en'].includes(l)).forEach(k => keys.add(k));
-    for (const l of ALANGS) for (const a of e.A[l] || []) if (a.length <= 60) variants(a, b.person).forEach(k => keys.add(k));
+    for (const l of LANGS) if (e.L[l]) variants(e.L[l], b.person, ['nb', 'en'].includes(l), b.short).forEach(k => keys.add(k));
+    for (const l of ALANGS) for (const a of e.A[l] || []) if (a.length <= 60) variants(a, b.person, false, b.short).forEach(k => keys.add(k));
     for (const t of e.t) variants(t).forEach(k => keys.add(k));
+    // Nøkler som bare finnes som tittel uten undertittel
+    const full = new Set();if (b.short) { for (const l of LANGS) if (e.L[l]) variants(e.L[l], b.person, ['nb', 'en'].includes(l)).forEach(k => full.add(k));
+      for (const l of ALANGS) for (const a of e.A[l] || []) if (a.length <= 60) variants(a, b.person).forEach(k => full.add(k)); for (const t of e.t) variants(t).forEach(k => full.add(k)) }
     // Ett-tegns og to-tegns forkortelser («Au», «UK») er for tvetydige som svar, unntatt hele navn som «Ra»
     for (const k of [...keys]) if (k.length < 3 && k !== norm(name)) keys.delete(k);
     const desc = e.D.nb || e.D.nn || b.why;
     const yr = e.y == null ? '' : e.y <= 0 ? `${1 - e.y} f.Kr.` : String(e.y);
     const cap = s => s[0].toUpperCase() + s.slice(1);
-    A.push({ q: r.q, name: cap(name.replace(/\s*\(.*?\)\s*$/, '')), keys: [...keys], why: cap([desc, yr && `${b.yl} ${yr}`].filter(Boolean).join(', ')), s: r.s });
+    A.push({ q: r.q, name: cap(name.replace(/\s*\(.*?\)\s*$/, '')), keys: [...keys], sk: new Set(b.short ? [...keys].filter(k => !full.has(k)) : []), why: cap([desc, yr && `${b.yl} ${yr}`].filter(Boolean).join(', ')), s: r.s });
   }
   // Uklare navn: én nøkkel for flere svar. Er ett svar minst 2,5 ganger så kjent, er det det spillere mener.
   const owners = new Map();
   for (const a of A) for (const k of a.keys) (owners.get(k) || owners.set(k, []).get(k)).push(a);
   const amb = {};
   for (const [k, os] of owners) { if (os.length < 2) continue; os.sort((x, y) => y.s - x.s);
-    const keep = os[0].s >= 2.5 * Math.max(os[1].s, 1) ? os[0] : null;
+    // Kort serienavn («Lego Star Wars») som ingen har som full tittel: det mest kjente spillet i serien
+    // Har bare ett av dem navnet som full tittel eller alias, er det det som menes
+    const fullO = os.filter(a => !a.sk.has(k));
+    const keep = os[0].s >= 2.5 * Math.max(os[1].s, 1) || !fullO.length ? os[0] : b.short && fullO.length === 1 ? fullO[0] : null;
     for (const a of os) if (a !== keep) a.keys = a.keys.filter(x => x !== k);
     if (!keep) amb[k] = [...new Set(os.map(a => a.name))].slice(0, 6) }
   const ok = A.filter(a => a.keys.length);

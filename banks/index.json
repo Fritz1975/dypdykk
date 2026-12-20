@@ -55,7 +55,7 @@
 {"id":"barnebok","cat":"bok","lvl":3,"q":"Nevn en barnebokforfatter","hint":"Navnet på forfatteren","def":"Forfattere med barnebokforfatter som yrke i Wikidata.","n":1304,"made":"2026-12-19","since":"2026-12-18"},
 {"id":"nintendo","cat":"spill","lvl":2,"q":"Nevn et spill utgitt av Nintendo","hint":"Spillets tittel","def":"Dataspill med Nintendo som utgiver.","n":868,"made":"2026-12-19","since":"2026-12-18"},
 {"id":"brettspill","cat":"spill","lvl":1,"q":"Nevn et brettspill","hint":"Spillets navn","def":"Brettspill fra hele verden og alle tider.","n":722,"made":"2026-12-19","since":"2026-12-18"},
-{"id":"dataspill","cat":"spill","lvl":1,"q":"Nevn et dataspill","hint":"Spillets tittel","def":"Data- og videospill med artikkel på minst 30 Wikipedia-språk.","n":476,"made":"2026-12-19","since":"2026-12-18"},
+{"id":"dataspill","cat":"spill","lvl":1,"q":"Nevn et dataspill","hint":"Spillets tittel","def":"Data- og videospill med artikkel på minst 12 Wikipedia-språk, og alle LEGO-spill.","n":1354,"made":"2026-12-20","since":"2026-12-18"},
 {"id":"museum","cat":"kultur","lvl":2,"q":"Nevn et kunstmuseum","hint":"Museets navn","def":"Kunstmuseer og gallerier fra hele verden med artikkel på minst 10 Wikipedia-språk.","n":955,"made":"2026-12-19","since":"2026-12-18"},
 {"id":"billedkunstner","cat":"kultur","lvl":2,"q":"Nevn en norsk billedkunstner","hint":"Navnet på kunstneren","def":"Personer med norsk statsborgerskap og yrke som maler, billedhugger, grafiker eller billedkunstner.","n":1135,"made":"2026-12-19","since":"2026-12-18"},
 {"id":"kunstretning","cat":"kultur","lvl":3,"q":"Nevn en kunstretning","hint":"Navnet på retningen","def":"Kunstretninger og stilarter med norsk navn i Wikidata.","n":332,"made":"2026-12-19","since":"2026-12-18"},

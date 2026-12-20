@@ -190,7 +190,19 @@ const trailOf=p=>(COS.find(c=>c.t==='trail'&&c.id===p.trail)||COS[6]).v;
 /* ---------- runder ---------- */
 // Dagens dykk: fem spørsmål fra fem ulike kategorier, likt for alle ut fra datoen. Bare brede banker (minst 100 svar)
 // som fantes før dagen, så runden er lik hele dagen. Frøet er uendret fra Tankespor, så tidligere runder er de samme.
-function dailyIds(d){const r=rng('tankespor:'+d),ok=IDX.filter(b=>b.n>=100&&(b.since||'')<d),cats=[...new Set(ok.map(b=>b.cat))];
+// Fra DAILY2: bankene som har ventet lengst velges først (ingen gjentas så lenge det finnes ubrukte), og ingen kategori
+// fra gårsdagens dykk så lenge det går. Dagene før DAILY2 er uendret.
+const DAILY2='2026-12-21',DMEMO={};
+function dailyIds(d){if(d<DAILY2)return dailyV1(d);if(DMEMO[d])return DMEMO[d];
+  const back=n=>{const t=new Date(d+'T12:00:00');t.setDate(t.getDate()-n);return dstr(t)};
+  const age={},yCats=new Set();for(let n=40;n>=1;n--)for(const x of dailyIds(back(n)))age[x]=n;   // dager siden sist brukt
+  for(const x of dailyIds(back(1)))yCats.add(meta(x).cat);
+  const r=rng('tankespor:'+d),ok=IDX.filter(b=>b.n>=100&&(b.since||'')<d).map(b=>({b,a:age[b.id]??99,j:r()}));
+  const best=c=>ok.filter(o=>o.b.cat===c).sort((x,y)=>y.a-x.a||x.j-y.j)[0];
+  const cats=[...new Set(ok.map(o=>o.b.cat))].map(c=>({c,o:best(c),j:r()})).sort((x,y)=>yCats.has(x.c)-yCats.has(y.c)||y.o.a-x.o.a||x.j-y.j);
+  const out=cats.slice(0,5).map(x=>x.o.b.id);
+  for(const o of ok.sort((x,y)=>y.a-x.a||x.j-y.j))if(out.length<5&&!out.includes(o.b.id))out.push(o.b.id);return DMEMO[d]=out}
+function dailyV1(d){const r=rng('tankespor:'+d),ok=IDX.filter(b=>b.n>=100&&(b.since||'')<d),cats=[...new Set(ok.map(b=>b.cat))];
   for(let i=cats.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[cats[i],cats[j]]=[cats[j],cats[i]]}
   const out=cats.slice(0,5).map(c=>{const bs=ok.filter(b=>b.cat===c);return bs[Math.floor(r()*bs.length)].id});
   for(const b of ok)if(out.length<5&&!out.includes(b.id))out.push(b.id);return out}
