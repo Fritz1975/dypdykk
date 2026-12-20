@@ -1,14 +1,21 @@
 /* Dypdykk – spillserveren (Supabase): konto, toppliste, antall dykkere i dag, vennegrupper, Gruppedykk og Dykkerduell over nett.
    Funksjoner som app.js bruker, er vanlige funksjonsdeklarasjoner, så de finnes på window. */
-const SB_URL='https://chbfoaagrysvxvtggzjg.supabase.co',SB_KEY='sb_publishable_epLryqz69y3fZBzL-8qQLg_E-wrKAb3';
+// Felles konto med Tidsdykk: samme Supabase-prosjekt. Dypdykks egne tabeller ligger i skjemaet dyp; navn og synlighet deles i public.profiles.
+const SB_URL='https://kmenfavmejuyeconfhmm.supabase.co',SB_KEY='sb_publishable_JI6EmxGC6q4NwyXDgMhPUA_PUCMp-xE',SISTER='https://tidsdykk.no';
 // I Claude-forhåndsvisningen blokkeres eksterne servere. Da blir NET.ok false, og spillet sier ærlig at nettfunksjonene ikke virker der.
 var NET={ok:false,off:0};let sb=null,me=null;
 async function netInit(){
   if(!window.supabase)return;
-  try{sb=supabase.createClient(SB_URL,SB_KEY,{auth:{persistSession:true,detectSessionInUrl:true}});
+  try{sb=supabase.createClient(SB_URL,SB_KEY,{auth:{persistSession:true,detectSessionInUrl:true},db:{schema:'dyp'}});
     const t0=Date.now(),{data,error}=await sb.rpc('server_now');if(error)throw error;NET.off=new Date(data)-(t0+Date.now())/2;NET.ok=true}
   catch(e){console.warn('Spillserveren svarer ikke',e);NET.ok=false;drawAcct();return}
-  me=(await sb.auth.getSession()).data.session?.user||null;
+  // Søsterlenken fra Tidsdykk har med en engangsnøkkel (#sso=nøkkel.bruker-id) som logger inn samme konto her
+  const sso=location.hash.match(/sso=(\w+)\.([\w-]+)/);if(sso)history.replaceState(null,'',location.pathname+location.search);
+  let s=(await sb.auth.getSession()).data.session;
+  // Logget ut i ett av spillene = logget ut overalt: en økt som ikke finnes på serveren lenger, glemmes her også
+  if(s){const e=(await sb.auth.getUser()).error;if(e&&e.status>=400&&e.status<500){await sb.auth.signOut({scope:'local'});s=null}}
+  if(sso&&s?.user?.id!==sso[2]){const{data,error}=await sb.auth.verifyOtp({token_hash:sso[1],type:'magiclink'});if(error)console.warn('Engangsnøkkelen virket ikke',error);else s=data.session}
+  me=s?.user||null;
   sb.auth.onAuthStateChange((ev,s)=>{const was=me?.id;me=s?.user||null;
     if(ev==='PASSWORD_RECOVERY')setTimeout(()=>acct('nytt'),0);
     if(me&&me.id!==was&&!me.is_anonymous)setTimeout(()=>syncProg().catch(console.warn),0);drawAcct()});
@@ -23,15 +30,30 @@ const uniq=(a,k)=>{const s=new Set;return a.filter(x=>{const v=k(x);return s.has
 
 // Fremgang følger kontoen: lokal og lagret fremgang slås sammen, ingenting overskrives
 async function syncProg(){
-  if(!isAcct())return;const p=P(),{data}=await sb.from('profiles').select('name,progress').eq('id',me.id).maybeSingle(),s=data?.progress||{};
-  const cats={...(s.cats||{})};for(const[k,v]of Object.entries(p.cats))cats[k]=Math.max(cats[k]||0,v);
-  const m={...s,...p,name:p.name||data?.name||'',cats,done:{...(s.done||{}),...p.done},rew:{...(s.rew||{}),...p.rew},recs:Math.max(s.recs||0,p.recs||0),
-    hist:uniq([...p.hist,...(s.hist||[])],h=>[h.d,h.kind,h.key,h.label,h.pts].join('|')).sort((a,b)=>b.d.localeCompare(a.d)).slice(0,300),
-    coll:uniq([...p.coll,...(s.coll||[])],c=>c.q),duels:uniq([...(p.duels||[]),...(s.duels||[])],d=>JSON.stringify(d)).slice(0,50),groups:uniq([...(p.groups||[]),...(s.groups||[])],g=>JSON.stringify(g)).slice(0,50)};
+  if(!isAcct())return;
+  const[{data},{data:pp}]=await Promise.all([sb.from('profiles').select('name,progress').eq('id',me.id).maybeSingle(),pub().select('name').eq('id',me.id).maybeSingle()]);
+  const m=mergeProg(P(),data?.progress||{});m.name=pp?.name||m.name||data?.name||'';
   sv('prof',m);await pushProg();
+  // Kontoen er ny her (opprettet i Dypdykk): det delte navnet lagres så Tidsdykk ser det også
+  if(!pp)await pub().upsert({id:me.id,name:shName(m.name)}).then(r=>r.error&&console.warn(r.error));
   // Dagens dykk spilt før innlogging kommer med på topplisten
   if(m.done[today()])await rpc('submit_daily',{p_day:today(),p_pts:m.done[today()].pts,p_answers:[]}).catch(()=>{});
-  if(['hjem','journal','profil','toppliste','venner'].includes(location.hash.slice(1)||'hjem'))render()}
+  if(['hjem','journal','profil','toppliste','venner'].includes(location.hash.slice(1)||'hjem'))render();
+  legacyAsk()}
+const pub=()=>sb.schema('public').from('profiles'),shName=n=>((n||'').trim().length>=2?n.trim():'Dykker').slice(0,24);
+function mergeProg(p,s){
+  const cats={...(s.cats||{})};for(const[k,v]of Object.entries(p.cats))cats[k]=Math.max(cats[k]||0,v);
+  const m={...s,...p,name:p.name||s.name||'',cats,done:{...(s.done||{}),...p.done},rew:{...(s.rew||{}),...p.rew},recs:Math.max(s.recs||0,p.recs||0),
+    hist:uniq([...p.hist,...(s.hist||[])],h=>[h.d,h.kind,h.key,h.label,h.pts].join('|')).sort((a,b)=>b.d.localeCompare(a.d)).slice(0,300),
+    coll:uniq([...p.coll,...(s.coll||[])],c=>c.q),duels:uniq([...(p.duels||[]),...(s.duels||[])],d=>JSON.stringify(d)).slice(0,50),groups:uniq([...(p.groups||[]),...(s.groups||[])],g=>JSON.stringify(g)).slice(0,50)};
+  return m}
+// En eldre Dypdykk-konto (fra før kontoene ble felles) med samme bekreftede e-post flyttes bare når brukeren selv sier ja
+async function legacyAsk(){if(!isAcct()||sessionStorage.getItem('ts-legacy-nei'))return;const n=await rpc('legacy_check').catch(()=>0);if(!n)return;
+  const{close}=dialog(`<h2>Eldre Dypdykk-konto funnet</h2><p>Det finnes en eldre Dypdykk-konto med samme e-postadresse som du er logget inn med. Den har ${n} lagrede resultater.</p><p>Vil du slå den sammen med denne kontoen? Resultatene, dykkerjournalen og streaken flyttes hit. Ingenting flyttes uten at du sier ja.</p><p class="row"><button class="btn cta" id="lg-ja">Ja, slå sammen</button><button class="btn ghost" id="lg-nei">Ikke nå</button></p><p class="msg" id="lg-msg" aria-live="polite"></p>`,'Slå sammen kontoer');
+  $('#lg-nei').onclick=()=>{sessionStorage.setItem('ts-legacy-nei',1);close()};
+  $('#lg-ja').onclick=async e=>{e.target.disabled=true;
+    try{const r=await rpc('legacy_claim');sv('prof',mergeProg(P(),r?.progress||{}));await pushProg();close();toast(`Kontoene er slått sammen. ${r?.n||0} resultater er flyttet.`);render()}
+    catch(err){$('#lg-msg').textContent=aerr(err);e.target.disabled=false}}}
 let pushT=null;
 async function pushProg(){if(!isAcct())return;const p=P();const{error}=await sb.from('profiles').upsert({id:me.id,name:(p.name||'Dykker').slice(0,24),progress:p,updated_at:new Date().toISOString()});if(error)console.warn(error)}
 function pushSoon(){if(!isAcct())return;clearTimeout(pushT);pushT=setTimeout(()=>pushProg().catch(console.warn),800)}
@@ -49,18 +71,19 @@ function acct(mode=isAcct()?'meg':'inn'){
     pw=nw=>`<label for="ap" class="small">Passord${nw?' (minst 6 tegn)':''}</label><div class="pwrow"><input id="ap" class="f" type="password" autocomplete="${nw?'new-password':'current-password'}" minlength="6" required><button type="button" class="btn ghost sm" id="eye" aria-pressed="false">Vis</button></div>`;
   const body={
     inn:`<h2>Logg inn</h2><form id="af" class="aform">${em}${pw(0)}<button class="btn cta">Logg inn</button></form><p class="small"><button class="lnk" data-m="glemt">Glemt passord?</button></p><p>Ny her? <button class="lnk" data-m="ny">Opprett konto</button></p>`,
-    ny:`<h2>Opprett konto</h2><p class="small muted">Med konto følger dykkerjournalen, streaken og samlingen deg mellom enheter, du får ditt eget navn på topplisten, og du kan bli med i vennegrupper.</p><form id="af" class="aform"><label for="an2" class="small">Brukernavn</label><input id="an2" class="f" type="text" maxlength="24" required value="${esc(p.name)}" autocomplete="nickname">${em}${pw(1)}<button class="btn cta">Opprett konto</button></form><p>Har du konto? <button class="lnk" data-m="inn">Logg inn</button></p>`,
+    ny:`<h2>Opprett konto</h2><p class="small muted">Med konto følger dykkerjournalen, streaken og samlingen deg mellom enheter, du får ditt eget navn på topplisten, og du kan bli med i vennegrupper.</p><form id="af" class="aform"><label for="an2" class="small">Brukernavn</label><input id="an2" class="f" type="text" minlength="2" maxlength="24" required value="${esc(p.name)}" autocomplete="nickname">${em}${pw(1)}<button class="btn cta">Opprett konto</button></form><p>Har du konto? <button class="lnk" data-m="inn">Logg inn</button></p>`,
     glemt:`<h2>Glemt passord</h2><p class="small muted">Du får en e-post med en lenke for å velge nytt passord.</p><form id="af" class="aform">${em}<button class="btn cta">Send lenke</button></form><p><button class="lnk" data-m="inn">Tilbake</button></p>`,
     nytt:`<h2>Velg nytt passord</h2><form id="af" class="aform">${pw(1)}<button class="btn cta">Lagre passord</button></form>`,
     meg:`<div class="who">${avatar(coatOf(p),56)}<div><h2 style="margin:0">${esc(p.name||'Min konto')}</h2><p class="small muted" style="margin:0">Innlogget som ${esc(me?.email||'')}</p></div></div>
       <p class="row"><a class="btn ghost sm" href="#journal">Dykkerjournal</a><a class="btn ghost sm" href="#venner">Vennegrupper</a><a class="btn ghost sm" href="#toppliste">Toppliste</a></p>
-      <form id="af" class="aform"><label for="an2" class="small">Brukernavn</label><input id="an2" class="f" type="text" maxlength="24" required value="${esc(p.name)}"><label class="chk"><input type="checkbox" id="apub"> Vis meg på den offentlige topplisten</label><button class="btn">Lagre</button></form><p><button class="btn ghost" id="out">Logg ut</button></p>`}[mode];
+      <form id="af" class="aform"><label for="an2" class="small">Brukernavn</label><input id="an2" class="f" type="text" minlength="2" maxlength="24" required value="${esc(p.name)}"><label class="chk"><input type="checkbox" id="apub"> Vis meg på de offentlige topplistene</label><p class="small muted" style="margin:0">Navnet og synligheten gjelder både Dypdykk og Tidsdykk.</p><button class="btn">Lagre</button></form><p><button class="btn ghost" id="out">Logg ut</button></p>`}[mode];
   const{el,close}=dialog(body+'<p class="msg" id="amsg" aria-live="polite"></p>',{inn:'Logg inn',ny:'Opprett konto',glemt:'Glemt passord',nytt:'Nytt passord',meg:'Min konto'}[mode]);
   el.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>acct(b.dataset.m));el.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));
   $('#eye')&&($('#eye').onclick=e=>{const i=$('#ap'),show=i.type==='password';i.type=show?'text':'password';e.target.textContent=show?'Skjul':'Vis';e.target.setAttribute('aria-pressed',show)});
   const msg=t=>$('#amsg').textContent=t;
-  if(mode==='meg'){sb.from('profiles').select('public').eq('id',me.id).maybeSingle().then(({data})=>{$('#apub')&&($('#apub').checked=data?.public!==false)});
-    $('#out').onclick=async()=>{await sb.auth.signOut();close();toast('Du er logget ut. Journalen ligger fortsatt på denne enheten.');render()}}
+  if(mode==='meg'){pub().select('hidden').eq('id',me.id).maybeSingle().then(({data})=>{$('#apub')&&($('#apub').checked=!data?.hidden)});
+    // Som i Tidsdykk: utlogging gjelder begge spillene og alle enheter, og fremgangen ligger trygt på kontoen
+    $('#out').onclick=async()=>{const saved=await pushProg().then(()=>1,()=>0);await sb.auth.signOut();if(saved)localStorage.removeItem('ts-prof');close();toast('Du er logget ut av Dypdykk og Tidsdykk. Fremgangen er lagret på kontoen.');setTimeout(()=>{location.hash='#hjem';location.reload()},900)}}
   $('#af').onsubmit=async e=>{e.preventDefault();const btn=e.target.querySelector('button.cta,button.btn:last-child');btn.disabled=true;msg('');
     const v=i=>$(i)?.value.trim();
     try{if(mode==='inn'){const{error}=await sb.auth.signInWithPassword({email:v('#ae'),password:$('#ap').value});if(error)throw error;close();toast('Du er logget inn.')}
@@ -72,7 +95,9 @@ function acct(mode=isAcct()?'meg':'inn'){
         me=data.user;await syncProg();close();toast('Kontoen er opprettet. Dykkerjournalen din er lagret på den.')}
       else if(mode==='glemt'){const{error}=await sb.auth.resetPasswordForEmail(v('#ae'),{redirectTo:location.href.split('#')[0]});if(error)throw error;msg('Hvis det finnes en konto med den adressen, er lenken sendt nå.')}
       else if(mode==='nytt'){const{error}=await sb.auth.updateUser({password:$('#ap').value});if(error)throw error;close();toast('Passordet er endret.')}
-      else{const q=P();q.name=v('#an2').slice(0,24);sv('prof',q);await sb.from('profiles').upsert({id:me.id,name:q.name||'Dykker',public:$('#apub').checked,progress:q,updated_at:new Date().toISOString()});drawAcct();close();toast('Lagret.')}}
+      else{const q=P();q.name=shName(v('#an2'));sv('prof',q);const pubOn=$('#apub').checked;
+        const[a,b]=await Promise.all([sb.from('profiles').upsert({id:me.id,name:q.name,public:pubOn,progress:q,updated_at:new Date().toISOString()}),pub().upsert({id:me.id,name:q.name,hidden:!pubOn,updated_at:new Date().toISOString()})]);
+        if(a.error||b.error)throw a.error||b.error;drawAcct();close();toast('Lagret. Navnet gjelder også i Tidsdykk.')}}
     catch(err){msg(aerr(err))}btn.disabled=false}}
 
 /* dagsresultat, antall dykkere og toppliste */
@@ -136,8 +161,8 @@ async function joinGroupLink(code){if(!NET.ok||!isAcct()){location.hash='venner'
 /* rom: felles for Gruppedykk og Dykkerduell */
 function roomLink(kind,code){return location.href.split('#')[0]+'#'+kind+'-'+code}
 function watchRoom(code,cb){
-  const ch=sb.channel('rom-'+code).on('postgres_changes',{event:'*',schema:'public',table:'rooms',filter:'code=eq.'+code},cb)
-    .on('postgres_changes',{event:'*',schema:'public',table:'room_players',filter:'code=eq.'+code},cb).subscribe();
+  const ch=sb.channel('rom-'+code).on('postgres_changes',{event:'*',schema:'dyp',table:'rooms',filter:'code=eq.'+code},cb)
+    .on('postgres_changes',{event:'*',schema:'dyp',table:'room_players',filter:'code=eq.'+code},cb).subscribe();
   const iv=setInterval(cb,2500);S.off=()=>{clearInterval(iv);sb.removeChannel(ch)}}
 async function roomState(code){const[{data:r},{data:pl}]=await Promise.all([sb.from('rooms').select('*').eq('code',code).maybeSingle(),sb.from('room_players').select('user_id,name,seat,suit').eq('code',code).order('seat')]);return{r,pl:pl||[]}}
 function joinForm(code,kind,after){const p=P();let suit=coatOf(p);
@@ -280,3 +305,9 @@ async function duelRoom(code){
       if(D.G.last&&D.G.phase==='q')D.v.flash(`Tiden er ute! ${nm(D.G.turn)} får en siste tur.`)}
     D.v.upd()}
   await draw(st)}
+
+// Søsterlenken: en innlogget bruker får med seg en engangsnøkkel, så Tidsdykk åpner med samme konto. Gjester går rett videre.
+document.addEventListener('click',async e=>{const a=e.target.closest?.('a[href^="'+SISTER+'"]');
+  if(!a||!sb||!isAcct()||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();
+  try{const{data,error}=await sb.functions.invoke('sso',{method:'POST'});if(error||!data?.h)throw error||new Error('ingen nøkkel');
+    location.href=SISTER+'/#sso='+data.h+'.'+data.u}catch(err){console.warn('Engangsnøkkel mislyktes',err);location.href=a.href}});
