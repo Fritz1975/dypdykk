@@ -41,7 +41,7 @@ function duelView(G,h){
     $('#dh').innerHTML=[1,2,3].filter(r=>r<=G.rnd).map(r=>`<div class="dhr"><b>Runde ${r} · ${esc(BANK[G.ids[r-1]]?.q||'')}</b><div class="dhc">${[0,1].map(s=>`<div><span class="dnm s${s}">${esc(nm(s))}</span><ul>${G.used.filter(u=>u.r===r&&u.seat===s).map(u=>`<li>${esc(u.name)} <b>+${u.pts} m</b></li>`).join('')||'<li class="muted">Ingen svar ennå</li>'}</ul></div>`).join('')}</div></div>`).join('')}
   function ask(){const b=BANK[G.ids[G.rnd-1]];$('#dqt').textContent=b.q;$('#dqh').textContent='Svar med: '+b.hint}
   function turnUI(){const mine=h.mine(G),q=G.phase==='q';
-    $('#who').textContent=G.phase==='read'?`${nm(G.turn)} starter`:q?(h.local?`${nm(G.turn)} sin tur`:mine?'Din tur':`${nm(G.turn)} svarer`):G.phase==='end'?'Ferdig':'Pause';$('#who').className='turn s'+G.turn;
+    $('#who').textContent=G.phase==='read'?`${nm(G.turn)} starter`:q?(h.local&&!h.ai?`${nm(G.turn)} sin tur`:mine?'Din tur':`${nm(G.turn)} svarer`):G.phase==='end'?'Ferdig':'Pause';$('#who').className='turn s'+G.turn;
     inp.disabled=!(q&&mine);inp.placeholder=q&&mine?(G.last?'Siste tur – skriv et svar':'Skriv svaret ditt'):G.phase==='read'?'Les spørsmålet …':`Venter på ${nm(G.turn)} …`;
     // Tøm og fokuser bare når en ny tur begynner: nettduellen henter tilstanden hvert 2,5 sekund, og det skal ikke slette det du skriver
     const tk=[G.rnd,G.turn,G.phase,G.used.length,G.last].join('|');if(q&&mine&&tk!==V.tk){inp.value='';inp.focus({preventScroll:true})}V.tk=tk;cam()}
@@ -92,20 +92,34 @@ function duelView(G,h){
     hud();turnUI()}
   return{upd,flash:t=>{$('#msg').innerHTML=`<b>${esc(t)}</b>`;curMap.pose('p'+(1-G.turn),'d-puzzle',1000)},nm}}
 
-/* Samme enhet: reglene kjører i nettleseren */
-function duel(ids,names,mode){
+/* AI-motstander: tenketid (ms), sjanse for å gå tom for tid (øker for hvert svar i runden) og hvor sjeldne svar den finner */
+const AIL={lett:{n:'Lett',t:[5000,12000],miss:.18,grow:.09,w:{vanlig:.8,mindre:.18,sjelden:.02,gull:0}},
+  middels:{n:'Middels',t:[3500,9000],miss:.08,grow:.06,w:{vanlig:.45,mindre:.4,sjelden:.14,gull:.01}},
+  vanskelig:{n:'Vanskelig',t:[2000,6000],miss:.03,grow:.04,w:{vanlig:.15,mindre:.42,sjelden:.4,gull:.03}}};
+// Et tilfeldig svar som ikke er brukt i runden, med nivåets fordeling av sjeldenhet
+function aiPick(b,used,lvl){const free=b.a.filter(a=>!used.has(a.q));if(!free.length)return null;
+  let x=Math.random(),tier='vanlig';for(const[t,w]of Object.entries(AIL[lvl].w)){if((x-=w)<0){tier=t;break}}
+  const pool=free.filter(a=>a.tier===tier);return(pool.length?pool:free)[Math.floor(Math.random()*(pool.length?pool:free).length)]}
+
+/* Samme enhet: reglene kjører i nettleseren. ai: nivå når spiller 2 er AI */
+function duel(ids,names,mode,ai=null){
   const G={ids,names,rnd:0,s1:Math.random()<.5?0:1,starter:0,turn:0,last:false,used:[],phase:'read',dl:0};
-  const round=r=>{G.rnd=r;G.starter=r===1?G.s1:r===2?1-G.s1:(Math.random()<.5?0:1);G.turn=G.starter;G.last=false;G.phase='read';G.dl=Date.now()+DREAD;v.upd()};
-  const endRound=()=>{G.phase=G.rnd<DROUNDS?'pause':'end';v.upd()};
-  const v=duelView(G,{local:true,mine:()=>true,
-    go:()=>{G.phase='q';G.dl=Date.now()+DSECS;snd('duell');v.upd()},
+  let aiT=0;const think=()=>{clearTimeout(aiT);if(!ai||G.phase!=='q'||G.turn!==1)return;const L=AIL[ai],k=G.used.filter(u=>u.r===G.rnd&&u.seat===1).length;
+    if(Math.random()<L.miss+L.grow*k)return; // lar klokka gå ut, som en spiller som står fast
+    aiT=setTimeout(()=>{if(!$('#f')||G.phase!=='q'||G.turn!==1)return;const a=aiPick(BANK[G.ids[G.rnd-1]],new Set(G.used.filter(u=>u.r===G.rnd).map(u=>u.q)),ai);if(!a)return;
+      $('#msg').textContent=`${names[1]}: ${a.name} – ${TIER[a.tier].n}, +${TIER[a.tier].p} m.`;H.submit({a})},L.t[0]+Math.random()*(L.t[1]-L.t[0]))};
+  const round=r=>{clearTimeout(aiT);G.rnd=r;G.starter=r===1?G.s1:r===2?1-G.s1:(Math.random()<.5?0:1);G.turn=G.starter;G.last=false;G.phase='read';G.dl=Date.now()+DREAD;v.upd()};
+  const endRound=()=>{clearTimeout(aiT);G.phase=G.rnd<DROUNDS?'pause':'end';v.upd()};
+  const H={local:true,ai:!!ai,mine:ai?G=>G.turn===0:()=>true,
+    go:()=>{G.phase='q';G.dl=Date.now()+DSECS;snd('duell');v.upd();think()},
     submit:j=>{const pts=TIER[j.a.tier].p;G.used.push({seat:G.turn,q:j.a.q,name:j.a.name,tier:j.a.tier,pts,r:G.rnd});
-      if(G.last)return endRound();G.turn=1-G.turn;G.dl=Date.now()+DSECS;snd('duell');v.upd()},
-    timeout:()=>{if(G.turn===G.starter&&!G.last){G.last=true;G.turn=1-G.turn;G.dl=Date.now()+DSECS;v.flash(`Tiden er ute! ${v.nm(G.turn)} får en siste tur.`);v.upd()}
+      if(G.last)return endRound();G.turn=1-G.turn;G.dl=Date.now()+DSECS;snd('duell');v.upd();think()},
+    timeout:()=>{clearTimeout(aiT);if(G.turn===G.starter&&!G.last){G.last=true;G.turn=1-G.turn;G.dl=Date.now()+DSECS;v.flash(`Tiden er ute! ${v.nm(G.turn)} får en siste tur.`);v.upd();think()}
       else{v.flash('Tiden er ute');endRound()}},
     next:()=>{$('#dov').hidden=true;round(G.rnd+1)},
-    again:async()=>{const n=duelPick(mode,ids);try{await Promise.all(n.map(loadBank))}catch{toast('Svarbankene kunne ikke lastes.');return}duel(n,names,mode)},
-    record:()=>{const q=P();q.duels.unshift({d:today(),vs:names.join(' mot '),won:null,pts:[dsum(G,0),dsum(G,1)]});q.duels=q.duels.slice(0,50);saveP(q)}});
+    again:async()=>{const n=duelPick(mode,ids);try{await Promise.all(n.map(loadBank))}catch{toast('Svarbankene kunne ikke lastes.');return}duel(n,names,mode,ai)},
+    record:()=>{const q=P(),a=dsum(G,0),b=dsum(G,1);q.duels.unshift(ai?{d:today(),vs:names[1],won:a===b?null:a>b,pts:[a,b]}:{d:today(),vs:names.join(' mot '),won:null,pts:[a,b]});q.duels=q.duels.slice(0,50);saveP(q)}};
+  const v=duelView(G,H);
   round(1)}
 
 V.duell=()=>{
@@ -114,9 +128,15 @@ V.duell=()=>{
   <p>Tre runder, tre ulike spørsmål. ${DRULE}</p>
   <label for="dq" class="small">Spørsmål</label><select id="dq" class="f"><option value="blandet">Blandet – tre spørsmål fra ulike kategorier</option>${cats.map(c=>`<option value="${c}">Bare ${esc(CATS[c].n.toLowerCase())}</option>`).join('')}</select>
   <div class="steps" style="margin-top:16px"><div class="card"><h3>Over nett</h3><p class="small">Send en lenke eller kode til motstanderen. Hver spiller bruker sin egen enhet.</p><button class="btn cta" id="dn">Lag duell</button><p class="msg" id="dm"></p></div>
-   <div class="card"><h3>På samme enhet</h3><div class="steps"><div><label for="pa" class="small">Spiller 1</label><input id="pa" class="f" type="text" maxlength="18" value="${esc(p.name||'Spiller 1')}"></div><div><label for="pb" class="small">Spiller 2</label><input id="pb" class="f" type="text" maxlength="18" value="Spiller 2"></div></div><button class="btn teal" id="ds" style="margin-top:12px">Start duellen</button></div></div>
+   <div class="card"><h3>På samme enhet</h3><div class="steps"><div><label for="pa" class="small">Spiller 1</label><input id="pa" class="f" type="text" maxlength="18" value="${esc(p.name||'Spiller 1')}"></div><div><label for="pb" class="small">Spiller 2</label><input id="pb" class="f" type="text" maxlength="18" value="Spiller 2"></div></div><button class="btn teal" id="ds" style="margin-top:12px">Start duellen</button></div>
+   <div class="card"><h3>Mot AI</h3><p class="small">Spill alene mot en datamotstander. Den følger de samme reglene og klokka som deg.</p>
+    <div class="ailvl" role="radiogroup" aria-label="Nivå">${Object.entries(AIL).map(([k,l],i)=>`<label><input type="radio" name="ail" value="${k}"${k===(sessionStorage.getItem('ts-ail')||'middels')?' checked':''}><span>${l.n}</span></label>`).join('')}</div>
+    <button class="btn cta" id="dai" style="margin-top:12px">Spill mot AI</button></div></div>
   <form class="card aform" id="dj" style="margin-top:14px"><h3>Har du fått en kode?</h3><label for="dk" class="small">Duellkode</label><input id="dk" class="f code" inputmode="numeric" maxlength="6" placeholder="123456" required><button class="btn">Bli med</button></form></div></section>`;
   $('#ds').onclick=async()=>{const mode=$('#dq').value,ids=duelPick(mode),names=[$('#pa').value.trim()||'Spiller 1',$('#pb').value.trim()||'Spiller 2'];app.innerHTML='<p class="wrap sec">Henter svarbankene …</p>';
     try{await Promise.all(ids.map(loadBank))}catch{app.innerHTML='<p class="wrap sec">Svarbankene kunne ikke lastes.</p>';return}duel(ids,names,mode)};
+  $('#dai').onclick=async()=>{const mode=$('#dq').value,ids=duelPick(mode),lvl=document.querySelector('[name=ail]:checked').value;sessionStorage.setItem('ts-ail',lvl);
+    const names=[p.name||'Deg','AI · '+AIL[lvl].n];app.innerHTML='<p class="wrap sec">Henter svarbankene …</p>';
+    try{await Promise.all(ids.map(loadBank))}catch{app.innerHTML='<p class="wrap sec">Svarbankene kunne ikke lastes.</p>';return}duel(ids,names,mode,lvl)};
   $('#dn').onclick=()=>window.newDuel?window.newDuel($('#dq').value,$('#dm')):($('#dm').textContent='Duell over nett er ikke tilgjengelig her.');
   $('#dj').onsubmit=e=>{e.preventDefault();location.hash='duell-'+$('#dk').value.trim()}};
