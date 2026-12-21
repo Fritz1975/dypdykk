@@ -82,9 +82,9 @@ const B = {
     def: 'Filmer med Norge som opprinnelsesland i Wikidata.', where: `?i wdt:P31/wdt:P279* wd:Q11424; wdt:P495 wd:Q20.` },
   bond: { cat: 'film', lvl: 3, q: 'Nevn en skuespiller som har spilt i en James Bond-film', hint: 'Navnet på skuespilleren', person: 1, min: 1, cap: 800, why: 'Skuespiller i James Bond-film',
     def: 'Skuespillere oppført som medvirkende i en film i den offisielle James Bond-serien fra Eon Productions.', where: `?f wdt:P179 wd:Q2484680; wdt:P161 ?i.` },
-  tvserie: { cat: 'film', lvl: 1, q: 'Nevn en TV-serie', hint: 'Seriens tittel', min: 12, cap: 2500, why: 'TV-serie',
+  tvserie: { cat: 'film', lvl: 1, q: 'Nevn en TV-serie', hint: 'Seriens tittel', min: 12, cap: 2500, why: 'TV-serie', alias: { Q109645361: ['klassen'] },
     def: 'TV-serier fra hele verden med artikkel på minst 12 Wikipedia-språk, og alle norske, svenske og danske TV-serier og norske TV-programmer i Wikidata.', where: `?i wdt:P31/wdt:P279* wd:Q5398426.`,
-    also: `{ ?i wdt:P31/wdt:P279* wd:Q5398426; wdt:P495 ?c. VALUES ?c { wd:Q20 wd:Q34 wd:Q35 } } UNION { ?i wdt:P31/wdt:P279* wd:Q15416; wdt:P495 wd:Q20 }` },
+    also: `{ ?i wdt:P31/wdt:P279* wd:Q5398426; wdt:P495 ?c. VALUES ?c { wd:Q20 wd:Q34 wd:Q35 } } UNION { ?i wdt:P31/wdt:P279* wd:Q15416; wdt:P495 wd:Q20 } ?i rdfs:label ?sl0. FILTER(LANG(?sl0) IN ('nb','nn','sv','da')) ?i wikibase:sitelinks ?n0. FILTER(?n0 >= 1)` },
   skuespiller: { cat: 'film', lvl: 2, q: 'Nevn en norsk skuespiller', hint: 'Navnet på skuespilleren', person: 1, min: 2, cap: 1500, why: 'Norsk skuespiller',
     def: 'Personer med norsk statsborgerskap og skuespiller som yrke.', where: H(['Q33999', 'Q10800557', 'Q10798782', 'Q2405480'], NO) },
   // ---- Musikk
@@ -238,8 +238,8 @@ async function build(id) {
     if (miss.length) for (const r of (await sparql(`SELECT ?i (MAX(?sl) AS ?s) WHERE { VALUES ?i { ${miss.map(q => 'wd:' + q).join(' ')} } ?i wikibase:sitelinks ?sl. } GROUP BY ?i`)).results.bindings) rows.push({ q: r.i.value.split('/').pop(), s: +r.s.value }) }
   console.log(id, rows.length, 'treff');
   const ent = {};
-  for (let k = 0; k < rows.length; k += 200) {
-    const vals = rows.slice(k, k + 200).map(r => 'wd:' + r.q).join(' ');
+  for (let k = 0; k < rows.length; k += 100) {
+    const vals = rows.slice(k, k + 100).map(r => 'wd:' + r.q).join(' ');
     const yq = b.y ? ` UNION { ?i wdt:${b.y} ?v. BIND("y" AS ?p) }` : '';
     const tq = b.taxon ? ` UNION { ?i <http://www.wikidata.org/prop/direct/P225> ?v. BIND("t" AS ?p) }` : '';
     const j = await wdqs(`SELECT ?i ?p ?v WHERE { VALUES ?i { ${vals} } { VALUES ?p { rdfs:label skos:altLabel schema:description } ?i ?p ?v.
@@ -282,7 +282,7 @@ async function build(id) {
     const fullO = os.filter(a => !a.sk.has(k));
     // Et redaksjonelt alias eller det norske hovednavnet («Frisør», ikke barberer med dansk alias «frisør») vinner
     const byAlias = os.filter(a => a.ak.has(k)), byName = os.filter(a => norm(a.name) === k);
-    const keep = byAlias.length === 1 ? byAlias[0] : byName.length === 1 ? byName[0] : os[0].s >= 2.5 * Math.max(os[1].s, 1) || !fullO.length ? os[0] : b.short && fullO.length === 1 ? fullO[0] : null;
+    const keep = byAlias.length === 1 ? byAlias[0] : byName.length === 1 || (byName.length && byName.length === os.length) ? byName[0] : os[0].s >= 2.5 * Math.max(os[1].s, 1) || !fullO.length ? os[0] : b.short && fullO.length === 1 ? fullO[0] : null;
     for (const a of os) if (a !== keep) a.keys = a.keys.filter(x => x !== k);
     if (!keep) amb[k] = [...new Set(os.map(a => a.name))].slice(0, 6) }
   const ok = A.filter(a => a.keys.length);
