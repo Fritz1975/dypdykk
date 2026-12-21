@@ -61,13 +61,13 @@ const B = {
     def: 'Retter og matvarer fra hele verden med norsk navn, alt Wikidata regner som en slags «rett» (også brød, honning og iskrem).', where: C('Q746549') },
   italiensk: { cat: 'mat', lvl: 2, q: 'Nevn en rett fra det italienske kjøkkenet', hint: 'Navnet på en rett', min: 3, cap: 800, why: 'Italiensk rett',
     def: 'Retter med Italia som opprinnelsesland i Wikidata.', where: `{ ${C('Q746549', 'Q178')} } ?i wdt:P495 wd:Q38.` },
-  frukt: { cat: 'mat', lvl: 1, q: 'Nevn en frukt eller et bær', hint: 'Fruktnavn', nb: 1, min: 3, cap: 600, why: 'Frukt',
+  frukt: { cat: 'mat', lvl: 1, q: 'Nevn en frukt eller et bær', hint: 'Fruktnavn', nb: 1, min: 3, cap: 600, why: 'Frukt', alias: { Q12372598: ['plomme'], Q196: ['kirsebær'], Q93235: ['tyttebær'], Q160092: ['multe', 'molte'] },
     def: 'Frukt og bær som spises, med norsk navn i Wikidata.', where: C('Q3314483', 'Q13184') },
-  gronnsak: { cat: 'mat', lvl: 1, q: 'Nevn en grønnsak', hint: 'Navnet på en grønnsak', nb: 1, min: 3, cap: 600, why: 'Grønnsak',
+  gronnsak: { cat: 'mat', lvl: 1, q: 'Nevn en grønnsak', hint: 'Navnet på en grønnsak', nb: 1, min: 3, cap: 600, why: 'Grønnsak', alias: { Q11575: ['mais'], Q7537: ['blomkål'], Q25237: ['ert', 'erter', 'grønne erter'], Q379813: ['bønne', 'bønner'], Q42339: ['hagebønne'], Q7224565: ['reddik'], Q7533: ['squash'] },
     def: 'Grønnsaker med norsk navn i Wikidata, også rotfrukter og belgvekster.', where: C('Q11004') },
   ost: { cat: 'mat', lvl: 3, q: 'Nevn en ost', hint: 'Navnet på en ostesort', min: 3, cap: 800, why: 'Ost',
     def: 'Ostesorter fra hele verden.', where: C('Q10943') },
-  krydder: { cat: 'mat', lvl: 2, q: 'Nevn et krydder', hint: 'Navnet på krydderet', nb: 1, min: 3, cap: 500, why: 'Krydder',
+  krydder: { cat: 'mat', lvl: 2, q: 'Nevn et krydder', hint: 'Navnet på krydderet', nb: 1, min: 3, cap: 500, why: 'Krydder', alias: { Q15622897: ['nellik', 'kryddernellik'], Q2724976: ['muskat', 'muskatnøtt'], Q122679: ['rosmarin'], Q41611: ['koriander'] },
     def: 'Krydder med norsk navn i Wikidata.', where: C('Q42527') },
   cocktail: { cat: 'mat', lvl: 3, q: 'Nevn en cocktail eller blandingsdrink', hint: 'Navnet på drinken', min: 3, cap: 500, why: 'Cocktail',
     def: 'Navngitte cocktailer og blandingsdrinker.', where: C('Q134768') },
@@ -82,8 +82,9 @@ const B = {
     def: 'Filmer med Norge som opprinnelsesland i Wikidata.', where: `?i wdt:P31/wdt:P279* wd:Q11424; wdt:P495 wd:Q20.` },
   bond: { cat: 'film', lvl: 3, q: 'Nevn en skuespiller som har spilt i en James Bond-film', hint: 'Navnet på skuespilleren', person: 1, min: 1, cap: 800, why: 'Skuespiller i James Bond-film',
     def: 'Skuespillere oppført som medvirkende i en film i den offisielle James Bond-serien fra Eon Productions.', where: `?f wdt:P179 wd:Q2484680; wdt:P161 ?i.` },
-  tvserie: { cat: 'film', lvl: 1, q: 'Nevn en TV-serie', hint: 'Seriens tittel', min: 25, cap: 1500, why: 'TV-serie',
-    def: 'TV-serier fra hele verden med artikkel på minst 25 Wikipedia-språk.', where: `?i wdt:P31/wdt:P279* wd:Q5398426.` },
+  tvserie: { cat: 'film', lvl: 1, q: 'Nevn en TV-serie', hint: 'Seriens tittel', min: 12, cap: 2500, why: 'TV-serie',
+    def: 'TV-serier fra hele verden med artikkel på minst 12 Wikipedia-språk, og alle norske, svenske og danske TV-serier og norske TV-programmer i Wikidata.', where: `?i wdt:P31/wdt:P279* wd:Q5398426.`,
+    also: `{ ?i wdt:P31/wdt:P279* wd:Q5398426; wdt:P495 ?c. VALUES ?c { wd:Q20 wd:Q34 wd:Q35 } } UNION { ?i wdt:P31/wdt:P279* wd:Q15416; wdt:P495 wd:Q20 }` },
   skuespiller: { cat: 'film', lvl: 2, q: 'Nevn en norsk skuespiller', hint: 'Navnet på skuespilleren', person: 1, min: 2, cap: 1500, why: 'Norsk skuespiller',
     def: 'Personer med norsk statsborgerskap og skuespiller som yrke.', where: H(['Q33999', 'Q10800557', 'Q10798782', 'Q2405480'], NO) },
   // ---- Musikk
@@ -91,8 +92,8 @@ const B = {
     def: 'Musikkgrupper med Norge som opprinnelsesland.', where: `?i wdt:P31/wdt:P279* wd:Q215380. { ?i wdt:P495 wd:Q20 } UNION { ?i wdt:P17 wd:Q20 }` },
   instrument: { cat: 'musikk', lvl: 1, q: 'Nevn et musikkinstrument', hint: 'Navnet på instrumentet', nb: 1, min: 3, cap: 1000, why: 'Musikkinstrument',
     def: 'Musikkinstrumenter fra hele verden med norsk navn i Wikidata.', where: C('Q34379') },
-  sjanger: { cat: 'musikk', lvl: 2, q: 'Nevn en musikksjanger', hint: 'Navnet på sjangeren', nb: 1, min: 3, cap: 1000, why: 'Musikksjanger',
-    def: 'Musikksjangre med norsk navn i Wikidata.', where: `?i wdt:P31/wdt:P279* wd:Q188451.` },
+  sjanger: { cat: 'musikk', lvl: 2, q: 'Nevn en musikksjanger', hint: 'Navnet på sjangeren', nb: 1, min: 3, cap: 1000, why: 'Musikksjanger', alias: { Q11401: ['rap', 'rapmusikk'], Q9730: ['klassisk'] },
+    def: 'Musikksjangre med norsk navn i Wikidata.', where: C('Q188451') },
   artist: { cat: 'musikk', lvl: 1, q: 'Nevn en norsk artist eller musiker', hint: 'Navnet på artisten', person: 1, min: 3, cap: 1500, why: 'Norsk artist',
     def: 'Personer med norsk statsborgerskap og yrke som sanger, musiker, rapper eller låtskriver.', where: H(['Q177220', 'Q639669', 'Q2252262', 'Q753110', 'Q488205'], NO) },
   komponist: { cat: 'musikk', lvl: 3, q: 'Nevn en komponist', hint: 'Navnet på komponisten', person: 1, min: 20, cap: 1500, why: 'Komponist',
@@ -124,8 +125,8 @@ const B = {
     def: 'De 88 offisielle stjernebildene fastsatt av Den internasjonale astronomiske union.', where: `?i wdt:P31 wd:Q8928.` },
   forsker: { cat: 'vit', lvl: 2, q: 'Nevn en vitenskapsperson', hint: 'Navnet på forskeren', person: 1, min: 40, cap: 1500, why: 'Vitenskapsperson',
     def: 'Naturvitere, matematikere og andre forskere fra alle tider, med artikkel på minst 40 Wikipedia-språk.', where: `?i wdt:P31 wd:Q5; wdt:P106 ?o. ?o wdt:P279* wd:Q901.` },
-  sykdom: { cat: 'vit', lvl: 2, q: 'Nevn en sykdom', hint: 'Navnet på sykdommen', nb: 1, min: 10, cap: 1500, why: 'Sykdom',
-    def: 'Sykdommer og lidelser med norsk navn i Wikidata.', where: `?i wdt:P31/wdt:P279* wd:Q12136.` },
+  sykdom: { cat: 'vit', lvl: 2, q: 'Nevn en sykdom', hint: 'Navnet på sykdommen', nb: 1, min: 3, cap: 2000, why: 'Sykdom', alias: { Q84263196: ['korona', 'corona', 'koronasyk'], Q12199: ['hiv'] },
+    def: 'Sykdommer og lidelser med norsk navn i Wikidata, også typer av sykdommer som influensa og covid-19.', where: C('Q12136') },
   mineral: { cat: 'vit', lvl: 3, q: 'Nevn et mineral eller en edelsten', hint: 'Navnet på mineralet', nb: 1, min: 3, cap: 1000, why: 'Mineral',
     def: 'Mineraler og edelstener med norsk navn i Wikidata.', where: C('Q7946', 'Q83437') },
   // ---- Teknologi
@@ -160,11 +161,11 @@ const B = {
   billedkunstner: { cat: 'kultur', lvl: 2, q: 'Nevn en norsk billedkunstner', hint: 'Navnet på kunstneren', person: 1, min: 2, cap: 1500, why: 'Norsk billedkunstner',
     def: 'Personer med norsk statsborgerskap og yrke som maler, billedhugger, grafiker eller billedkunstner.', where: H(['Q1028181', 'Q1281618', 'Q1925963', 'Q483501'], NO) },
   kunstretning: { cat: 'kultur', lvl: 3, q: 'Nevn en kunstretning', hint: 'Navnet på retningen', nb: 1, min: 3, cap: 600, why: 'Kunstretning',
-    def: 'Kunstretninger og stilarter med norsk navn i Wikidata.', where: `?i wdt:P31/wdt:P279* wd:Q968159.` },
+    def: 'Kunstretninger og stilarter med norsk navn i Wikidata.', where: C('Q968159') },
   maleri: { cat: 'kultur', lvl: 2, q: 'Nevn et kjent maleri', hint: 'Maleriets tittel', min: 15, cap: 1200, why: 'Maleri',
     def: 'Malerier med artikkel på minst 15 Wikipedia-språk.', where: `?i wdt:P31 wd:Q3305213.` },
   // ---- Hverdagskunnskap
-  yrke: { cat: 'hverdag', lvl: 1, q: 'Nevn et yrke', hint: 'Navnet på yrket', nb: 1, min: 10, cap: 1500, why: 'Yrke',
+  yrke: { cat: 'hverdag', lvl: 1, q: 'Nevn et yrke', hint: 'Navnet på yrket', nb: 1, min: 10, cap: 1500, why: 'Yrke', alias: { Q384593: ['politi', 'politimann', 'politikvinne'], Q2095549: ['pilot', 'flypilot'] },
     def: 'Yrker og profesjoner med norsk navn i Wikidata.', where: `?i wdt:P31/wdt:P279* wd:Q28640.` },
   klaer: { cat: 'hverdag', lvl: 1, q: 'Nevn et klesplagg', hint: 'Navnet på plagget', nb: 1, min: 3, cap: 1000, why: 'Klesplagg',
     def: 'Klesplagg, sko og hodeplagg med norsk navn i Wikidata.', where: C('Q11460') },
@@ -190,7 +191,7 @@ const LANGS = ['nb', 'nn', 'da', 'sv', 'en', 'de', 'fr', 'es', 'it', 'pt'], ALAN
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function get(url, opt = {}) {
   for (let k = 0; k < 6; k++) {
-    try { const r = await fetch(url, { ...opt, headers: { 'User-Agent': UA, ...(opt.headers || {}) } }); if (r.ok) return r.json(); console.warn(r.status, url.slice(0, 60));
+    try { const r = await fetch(url, { ...opt, signal: AbortSignal.timeout(120000), headers: { 'User-Agent': UA, ...(opt.headers || {}) } }); if (r.ok) return r.json(); console.warn(r.status, url.slice(0, 60));
       // QLever har en tidskvote per time og sier hvor lenge vi må vente
       if (r.status === 429) { const m = (await r.text()).match(/retry in (\d+)s/); if (m) { await sleep((+m[1] + 5) * 1000); k--; continue } } }
     catch (e) { console.warn(e.message) }
@@ -205,8 +206,8 @@ const wdqs = q => get('https://query.wikidata.org/sparql', { method: 'POST', bod
 // Når QLevers timekvote er brukt opp, prøves Wikidatas egen tjeneste først (klarer de lettere spørringene innen 60 s)
 async function sparql(q) {
   const opt = { method: 'POST', body: new URLSearchParams({ query: PFX + q }), headers: { Accept: 'application/sparql-results+json', 'User-Agent': UA } };
-  try { const r = await fetch('https://qlever.dev/api/wikidata', opt); if (r.ok) return r.json(); console.warn('qlever', r.status) } catch (e) { console.warn(e.message) }
-  try { const r = await fetch('https://query.wikidata.org/sparql', { ...opt, body: new URLSearchParams({ query: PFX + q }) }); if (r.ok) return r.json(); console.warn('wdqs', r.status) } catch (e) { console.warn(e.message) }
+  try { const r = await fetch('https://qlever.dev/api/wikidata', { ...opt, signal: AbortSignal.timeout(120000) }); if (r.ok) return r.json(); console.warn('qlever', r.status) } catch (e) { console.warn(e.message) }
+  try { const r = await fetch('https://query.wikidata.org/sparql', { ...opt, signal: AbortSignal.timeout(120000), body: new URLSearchParams({ query: PFX + q }) }); if (r.ok) return r.json(); console.warn('wdqs', r.status) } catch (e) { console.warn(e.message) }
   return get('https://qlever.dev/api/wikidata', { method: 'POST', body: new URLSearchParams({ query: PFX + q }), headers: { Accept: 'application/sparql-results+json' } });
 }
 
@@ -232,6 +233,9 @@ async function build(id) {
   // Tillegg uten krav om mange Wikipedia-språk (f.eks. hele LEGO-spillserien)
   if (b.also) { const seen = new Set(rows.map(r => r.q));
     for (const r of (await sparql(`SELECT ?i (MAX(?sl) AS ?s) WHERE { ${b.also} ?i wikibase:sitelinks ?sl. } GROUP BY ?i`)).results.bindings) { const qq = r.i.value.split('/').pop(); if (!seen.has(qq)) { seen.add(qq); rows.push({ q: qq, s: +r.s.value }) } } }
+  // alias: kjente svar med vanlige norske navn som Wikidata mangler eller ikke har som etikett («nellik», «politi»). Tas med uansett terskel.
+  if (b.alias) { const seen = new Set(rows.map(r => r.q)), miss = Object.keys(b.alias).filter(q => !seen.has(q));
+    if (miss.length) for (const r of (await sparql(`SELECT ?i (MAX(?sl) AS ?s) WHERE { VALUES ?i { ${miss.map(q => 'wd:' + q).join(' ')} } ?i wikibase:sitelinks ?sl. } GROUP BY ?i`)).results.bindings) rows.push({ q: r.i.value.split('/').pop(), s: +r.s.value }) }
   console.log(id, rows.length, 'treff');
   const ent = {};
   for (let k = 0; k < rows.length; k += 200) {
@@ -251,11 +255,13 @@ async function build(id) {
   const A = [];
   for (const r of rows) {
     const e = ent[r.q]; if (!e) continue;
-    const name = e.L.nb || e.L.nn || e.L.en || e.L.da || e.L.sv || e.L.de; if (!name || /^Q\d+$/.test(name)) continue;
+    const al = b.alias?.[r.q] || [];
+    const name = (e.L.nb && !/^[A-Z][a-z]+ [a-z]+$/.test(e.L.nb) ? e.L.nb : al[0]) || e.L.nb || e.L.nn || e.L.en || e.L.da || e.L.sv || e.L.de; if (!name || /^Q\d+$/.test(name)) continue;
     const keys = new Set();
     for (const l of LANGS) if (e.L[l]) variants(e.L[l], b.person, ['nb', 'en'].includes(l), b.short).forEach(k => keys.add(k));
     for (const l of ALANGS) for (const a of e.A[l] || []) if (a.length <= 60) variants(a, b.person, false, b.short).forEach(k => keys.add(k));
     for (const t of e.t) variants(t).forEach(k => keys.add(k));
+    const ak = new Set(); for (const a of al) variants(a).forEach(k => { keys.add(k); ak.add(k) });
     // Nøkler som bare finnes som tittel uten undertittel
     const full = new Set();if (b.short) { for (const l of LANGS) if (e.L[l]) variants(e.L[l], b.person, ['nb', 'en'].includes(l)).forEach(k => full.add(k));
       for (const l of ALANGS) for (const a of e.A[l] || []) if (a.length <= 60) variants(a, b.person).forEach(k => full.add(k)); for (const t of e.t) variants(t).forEach(k => full.add(k)) }
@@ -264,7 +270,7 @@ async function build(id) {
     const desc = e.D.nb || e.D.nn || b.why;
     const yr = e.y == null ? '' : e.y <= 0 ? `${1 - e.y} f.Kr.` : String(e.y);
     const cap = s => s[0].toUpperCase() + s.slice(1);
-    A.push({ q: r.q, name: cap(name.replace(/\s*\(.*?\)\s*$/, '')), keys: [...keys], sk: new Set(b.short ? [...keys].filter(k => !full.has(k)) : []), why: cap([desc, yr && `${b.yl} ${yr}`].filter(Boolean).join(', ')), s: r.s });
+    A.push({ q: r.q, name: cap(name.replace(/\s*\(.*?\)\s*$/, '')), keys: [...keys], sk: new Set(b.short ? [...keys].filter(k => !full.has(k)) : []), ak, why: cap([desc, yr && `${b.yl} ${yr}`].filter(Boolean).join(', ')), s: r.s });
   }
   // Uklare navn: én nøkkel for flere svar. Er ett svar minst 2,5 ganger så kjent, er det det spillere mener.
   const owners = new Map();
@@ -274,7 +280,9 @@ async function build(id) {
     // Kort serienavn («Lego Star Wars») som ingen har som full tittel: det mest kjente spillet i serien
     // Har bare ett av dem navnet som full tittel eller alias, er det det som menes
     const fullO = os.filter(a => !a.sk.has(k));
-    const keep = os[0].s >= 2.5 * Math.max(os[1].s, 1) || !fullO.length ? os[0] : b.short && fullO.length === 1 ? fullO[0] : null;
+    // Et redaksjonelt alias eller det norske hovednavnet («Frisør», ikke barberer med dansk alias «frisør») vinner
+    const byAlias = os.filter(a => a.ak.has(k)), byName = os.filter(a => norm(a.name) === k);
+    const keep = byAlias.length === 1 ? byAlias[0] : byName.length === 1 ? byName[0] : os[0].s >= 2.5 * Math.max(os[1].s, 1) || !fullO.length ? os[0] : b.short && fullO.length === 1 ? fullO[0] : null;
     for (const a of os) if (a !== keep) a.keys = a.keys.filter(x => x !== k);
     if (!keep) amb[k] = [...new Set(os.map(a => a.name))].slice(0, 6) }
   const ok = A.filter(a => a.keys.length);
