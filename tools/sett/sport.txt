@@ -1,0 +1,4444 @@
+## trening|sport|aktivitet|trening|Nevn en treningsøvelse|Navnet på øvelsen|Øvelser for styrke, kondisjon og bevegelighet godkjennes, men ikke apparater alene eller hele idretter.
+Push-ups|pushups;push up;armhevinger;armheving
+Knebøy|squat;squats;beinbøy
+Sit-ups|situps;sit up
+Markløft|deadlift;deadlifts
+Benkpress|benk;bench press;bench;brystpress med stang
+Planken|planke;plank
+Pull-ups|pullups;pull up
+Burpees|burpee
+Utfall|lunges;lunge
+Bicepscurl|biceps curl;bicep curl;curls;curl;armcurl
+Løping|løpe;jogging;jogge
+Chins|chin-ups;chin up
+Dips|dip;benkdips
+Spensthopp|spenst;jump squats;knebøyhopp;squat jump
+Magerull|crunches;crunch;crunsj
+Skulderpress|shoulder press;militærpress;military press;overhead press
+Nedtrekk|lat pulldown;nedtrekk til bryst;pulldown
+Hoppetau|hoppe tau;tauhopping
+Roing|ro;romaskin
+Sykling|spinning;sykle
+Beinpress|leg press;benpress
+Tåhev|calf raises;calf raise;leggpress
+Hip thrust|hip thrusts;hoftehev;hoftestøt
+Stjernehopp|jumping jacks;sprellemann;jumping jack;sprellemenn
+Mountain climbers|mountain climber;fjellklatrer;fjellklatreren
+Rygghev|ryggheving;back extension
+Russian twist|russian twists;russisk vri
+Intervaller|intervalltrening;intervall;4x4;4 x 4
+Beinhev|leg raises;leg raise;benhev;hengende beinhev
+Sidehev|lateral raises;lateral raise
+Sideplanke|side plank;sideplanken
+Triceps pushdown|tricepspress;triceps nedpress;triceps extension;pushdown
+Leg extension|lårstrekk;leg extensions;kneekstensjon;beinspark
+Leg curl|lårcurl;hamstring curl;leg curls;lårbøy
+Flyes|fly;dumbbell flyes;brystflyes;chest fly;pec deck
+Brystpress|chest press
+Bulgarsk utfall|bulgarian split squat;bulgarske utfall;bulgarian split squats;split squat
+Sprint|spurt;sprinte
+Bakkeløp|bakkeintervaller;motbakkeløp
+Svømming|svømme
+Gåing|gå;gå tur;rask gange
+Høye kneløft|high knees;høye kneløp;kneløft
+Kettlebell swing|kettlebell swings;swing;kettlebellsving
+Frontbøy|front squat;knebøy med stang foran
+Rumensk markløft|romanian deadlift;rdl;strake markløft;stiff legged deadlift
+Hantelroing|dumbbell row;enarms roing
+Stangroing|barbell row;foroverbøyd roing;bent over row
+Sittende roing|seated row;kabelroing;sittende kabelroing
+Boksjump|box jump;box jumps;kassehopp;bokshopp
+Step-ups|step up;steg opp;oppsteg
+Trappeløp|løpe i trapper;trappeintervaller
+Rykk|snatch
+Støt|clean and jerk;jerk
+Frivending|clean;power clean;frivendinger
+Wall sit|sitte mot veggen;veggsitting;90 grader
+Bro|glute bridge;seteløft;hofteløft;bekkenhev
+Håndstående|handstand;stå på hendene
+Håndstående push-ups|handstand push-ups;handstand pushup
+Muscle-up|muscle ups;muscleup
+Face pull|face pulls;ansiktstrekk
+Frontløft|front raise;fronthev;front raises
+Shrugs|skuldertrekk;skulderhev;shrug
+Hammercurl|hammer curl;hammer curls
+Skråbenk|skråbenkpress;incline bench press;incline press;skrå benkpress
+Fransk press|french press;skullcrusher;skull crushers
+Pullover|pull over med hantel
+Kabelkryss|cable crossover;kabelflyes;cable fly
+Goblet squat|knebøy med kettlebell;goblet squats
+Sumomarkløft|sumo deadlift;sumo markløft
+Sumoknebøy|sumo squat;sumobøy
+Pistol squat|ettbeins knebøy;pistols;pistolbøy
+Hack squat|hacklift;hack squats
+Good morning|good mornings
+Arnoldpress|arnold press
+Diamant push-ups|diamond push-ups;diamantpushups;smale armhevinger
+Farmers walk|farmer's walk;bondegang;farmers carry
+Thruster|thrusters
+Wall ball|wall balls;veggball
+Battle ropes|battle rope;kamptau;tauslag
+Dødt insekt|dead bug;dead bugs
+Fuglehunden|bird dog;bird dogs;diagonalhev
+Superman|supermann;supermanns
+Hollow hold|hollow body;båten bakover
+Ab wheel|ab rollout;magehjul;ab rollouts
+Toes to bar|tær til stang
+Sykkelcrunch|bicycle crunch;sykkelen;bicycle crunches
+Flutter kicks|flutterkick;saksespark;scissor kicks
+Folding|v-ups;v-up;foldekniv;jackknife
+Bjørnegang|bear crawl;bear crawls
+Krabbegang|crab walk;gå som krabbe
+Tommelplukk|inchworm;larvegang;inchworms
+Froskehopp|frog jumps;frog jump
+Skøytehopp|skater jumps;skaters;sidehopp
+Lengdehopp uten tilløp|stille lengde;broad jump;broad jumps
+Hopp på ett bein|hinke;hinking
+Tøying|tøye;stretching;uttøying
+Nedadvendt hund|downward dog;hunden;nedovervendt hund
+Kobra|cobra;kobraen
+Barnets positur|child's pose;barnestilling
+Solhilsen|sun salutation;solhilsenen
+Krigeren|warrior;krigerstillingen
+Treet|treposisjon;tree pose
+Katt og ku|cat cow;katten;katt-ku
+Splitt|gå ned i splitt;spagat
+Balansebrett|stå på balansebrett;balanseøvelse
+Ettbeins markløft|single leg deadlift;ettbens markløft
+Nordic hamstring|nordic curl;nordic hamstrings;nordiske hamstrings
+Copenhagen plank|copenhagen;københavnplanken;copenhagenplanke
+Hofteabduksjon|abduktor;hip abduction;abduktormaskin
+Hofteadduksjon|adduktor;hip adduction;adduktormaskin
+Kickbacks|kickback;glute kickback;donkey kicks;eselspark
+Clamshell|clamshells;muslingen
+Monstergang|monster walk;sidegang med strikk;monster walks
+Pallof press|pallofpress
+Woodchopper|vedhogger;vedhoggeren;wood chop
+Turkish get-up|tyrkisk get up;tyrkisk reising;turkish getup
+Landmine press|landminepress
+T-bar roing|t-bar row;t bar row
+Invertert roing|inverted row;omvendt roing;australian pull-up;kroppsroing
+Reverse flyes|omvendte flyes;reverse fly;rear delt fly
+Preacher curl|scottcurl;preachercurl;scott curl
+Konsentrasjonscurl|concentration curl
+Håndleddscurl|wrist curl;underarmscurl
+Push press|støtpress
+Upright row|opptrekk til haken;stående roing
+Zottman curl|zottmancurl
+Floor press|gulvpress
+Ball slam|medisinball i gulvet;slam ball;ball slams
+Medisinballkast|kast med medisinball
+Sledepush|sled push;dytte slede;prowler
+Sledetrekk|sled pull;trekke slede
+Dekkvending|tire flip;velte dekk;dekkflipp
+Atlasstein|atlas stones;steinløft;løfte stein
+Tauklatring|klatre i tau;rope climb
+Dead hang|henge i stang;deadhang
+L-sit|l sit;l-sitt
+Front lever|frontvekt
+Back lever|bakvekt
+Human flag|menneskeflagg;flagget
+Dragon flag|drageflagg
+Ribbevegg|henge i ribbevegg
+Skyggeboksing|shadowboxing;skyggebokse
+Slå på sekk|bokse på sekk;sekketrening
+Step|steptrening;step aerobic
+Ellipsemaskin|elliptical;crosstrainer
+Tredemølle|løpe på mølle;mølleløp
+Staking|stake;stakemaskin;skierg
+Fartslek|fartlek
+Terskeløkt|terskeltrening;terskel
+Beep-test|beeptest;beep test;pip-test
+Suicides|frem og tilbake løp;linjeløp;suicide løp
+Stigningsløp|strideløp;strides
+Spark bak|butt kicks;hælspark;spark bak i rumpa
+Armsirkler|armsving;arm circles;armrotasjon
+Hofterotasjon|hoftesirkler;hoftesving
+Nakkerull|nakkerulling;rulle nakken
+Sidesteg|side shuffle;sidelengs løp
+Stigeøvelser|koordinasjonsstige;stigeløp;agility ladder
+Benkhopp|hopp over benk;sidehopp over benk
+Hekkehopp|hoppe over hekker;hurdle jumps
+Dypdehopp|depth jump;fallhopp
+Tibialis raise|tibialis hev;tåløft
+Sandbag lunges|utfall med sandsekk
+Bekkenbunnsøvelser|knipeøvelser;knip;kegel
+Stolhev|reise seg fra stolen;sit to stand
+
+## olympisk|sport|aktivitet|idrett|Nevn en idrett eller øvelse i OL|Idrett eller øvelse|Alt som er eller har vært på programmet i sommer- eller vinter-OL godkjennes, både idretter og enkeltøvelser.
+Langrenn|ski;cross country
+Skihopping|hopp;skihopp;hopprenn
+Skiskyting|biathlon
+Fotball|soccer
+Håndball|handball
+100 meter|100 m;sprint;hundremeter;100 meter sprint
+Svømming|svømme
+Friidrett|friidrettsøvelser
+Alpint|alpin;slalåm og utfor
+Turn|gymnastikk
+Curling
+Skøyter|hurtigløp på skøyter;hurtigløp
+Ishockey|hockey på is
+Kunstløp|figure skating
+Maraton|marathon;maratonløp
+Spydkast|spyd;kaste spyd
+Lengdehopp|lengde
+Høydehopp|høyde
+Sykling|landeveissykling;sykkel
+Volleyball
+Basketball|basket
+Tennis
+Snowboard|snøbrett
+Bob|bobsleigh;bobslede;firerbob
+Slalåm|slalom
+Sandvolleyball|beachvolleyball;beach volley
+Boksing|bokse
+Judo
+Bryting|wrestling
+Vektløfting|løfte vekter
+Roing|ro
+Utfor|styrtløp;downhill
+Storslalåm|storslalom;giant slalom
+Super-G|super g;superg
+Kombinert|nordisk kombinert
+Kulestøt|kule
+Diskoskast|diskos
+Sleggekast|slegge
+Stavsprang|stav;stavhopp
+Tresteg
+400 meter hekk|400 m hekk;400 hekk
+110 meter hekk|110 m hekk;hekkeløp;hekk
+100 meter hekk|100 m hekk
+200 meter|200 m
+400 meter|400 m
+800 meter|800 m
+1500 meter|1500 m
+5000 meter|5000 m
+10 000 meter|10000 m;10000 meter
+3000 meter hinder|hinderløp;hinder;3000 m hinder
+Stafett|4x100;4x100 meter;4x100 meter stafett
+4x400 meter stafett|4x400;4x400 meter;lang stafett
+Tikamp|dekatlon;10-kamp
+Sjukamp|syvkamp;heptatlon;7-kamp
+Triatlon|triathlon
+Stup|stuping;diving
+Seiling|seile
+Skyting|pistolskyting;rifleskyting
+Bueskyting|pil og bue
+Fekting|fekte
+Golf
+Ridning|hestesport;ri;hest
+Sprangridning|sprang;hestehopping
+Dressur|dressurridning
+Feltritt|eventing
+Bordtennis|ping pong
+Badminton
+Taekwondo
+Karate
+Skateboard|skating;skateboarding;skate
+Surfing|surfe
+Klatring|sportsklatring;buldring
+Breaking|breakdance;breakdans
+Skeleton
+Aking|luge;rodel
+Kortbaneløp|short track;kortbane på skøyter
+Freestyle|friski;freestyle ski
+Kulekjøring|kuler;moguls
+Skicross|ski cross
+Snowboardcross|snowboard cross
+Halfpipe|half pipe;halvpipe
+Slopestyle
+Big Air|bigair
+Hopp i freestyle|aerials;hopp freestyle
+Isdans|ice dance
+Parløp på skøyter|parløp;kunstløp par
+Lagtempo på skøyter|lagtempo;team pursuit
+Fellesstart
+Femmila|50 km;5-mila;femmil;50 kilometer
+Tremila|30 km;tremil
+Sprint på ski|skisprint;langrennssprint
+Lagsprint|sprintstafett
+Skiathlon|skiatlon
+Skirandonee|randonee;skimo;skialpinisme
+Normalbakke|liten bakke
+Storbakke|stor bakke
+Terrengsykling|mountainbike;mtb
+Banesykling|velodromsykling
+BMX|bmx racing;bmx freestyle
+Tempo|temporitt;tempo på sykkel
+Keirin
+Omnium
+Madison
+Vannpolo|water polo
+Kunstsvømming|synkronsvømming;artistisk svømming
+Brystsvømming|bryst;100 meter bryst
+Crawl|fri;fristil;100 meter fri
+Butterfly|100 meter butterfly
+Rygg|ryggsvømming;ryggcrawl
+Medley|individuell medley
+Åpent vann|openwater;maratonsvømming;10 km svømming
+Kajakk|padling;kajakkpadling;kano
+Elvepadling|padleslalåm;kanoslalåm
+Rugby|rugby sevens;7-er rugby
+Landhockey|hockey på gress
+Baseball
+Softball
+Trampoline|trampolinehopping
+Rytmisk gymnastikk|rytmisk sportsgymnastikk;rsg
+Bøylehest|pommel horse
+Skranke|barre;turnskranke
+Ringer|turnringer
+Svingstang|high bar
+Frittstående
+Bom|balansebom;turnbom
+Hopp over hest|hesthopp;hopp i turn;vault
+Moderne femkamp|femkamp
+Kappgang|20 km kappgang;50 km kappgang
+Leirdueskyting|skeet;leirdue;trap
+Luftpistol|10 meter luftpistol
+Luftrifle|10 meter luftrifle
+Gresk-romersk bryting|gresk-romersk
+Fribryting|fristil bryting
+Kårde|epee
+Florett|foil
+Sabel
+Windsurfing|brettseiling
+Kitesurfing|kite;formula kite
+Dobbeltsculler|double sculls
+Singlesculler|single sculls
+Åtter|roing åtter;eights
+Firer uten styrmann
+Synkronstup|synkroniserte stup
+3 meter svikt|sviktstup
+10 meter plattform|tårnstup;plattformstup
+3x3 basketball|3x3 basket
+Flaggfotball|flag football
+Lacrosse
+Cricket
+Squash
+Tautrekking|dra tau;tauvev
+Krokket|croquet
+Polo
+Pelota|baskisk pelota
+Jeu de paume
+Roque
+Rackets
+Stille lengde|lengde uten tilløp
+Stille høyde|høyde uten tilløp
+Femkamp i friidrett|pentatlon
+
+## treningssenter|sport|ting|treningsrom|Nevn noe du finner på et treningssenter|Én ting|Utstyr, rom, folk og andre ting som er vanlige på et treningssenter godkjennes, men ikke navn på øvelser.
+Vekter|vekt
+Tredemølle|mølle;løpebånd
+Manualer|hantler;hantel;dumbbells;manual
+Benk|benkpress;treningsbenk
+Romaskin|roapparat
+Speil
+Garderobe|skifterom;omkledningsrom
+Folk|mennesker;medlemmer
+Vektstang|stang;barbell
+Ellipsemaskin|crosstrainer;elliptical
+Spinningsykkel|spinning;ergometersykkel;treningssykkel;sykkel
+Matte|treningsmatte;yogamatte
+Kettlebell|kettlebells;girja
+Personlig trener|pt;instruktør;trener
+Dusj|dusjer
+Svette
+Vannflaske|drikkeflaske;flaske
+Skap|garderobeskap
+Håndkle|treningshåndkle
+Resepsjon|skranke
+Beinpress|benpressmaskin;leg press
+Vektskive|vektskiver;skiver
+Musikk
+Knebøystativ|squat rack;rack;stativ
+Pullupstang|pull-up stang;chinsstang;chins stang
+Nedtrekksapparat|nedtrekksmaskin;lat pulldown
+Trappemaskin|stairmaster
+Høyttaler|musikkanlegg
+Proteinpulver|protein;proteinshake;proteinshaker
+Proteinbar|proteinbarer
+Strikk|treningsstrikk;gummistrikk
+Medisinball|medisinballer
+Pilatesball|treningsball;yogaball;gymball
+Vannautomat|drikkefontene;vannpost;vanndispenser
+Brusautomat|automat;drikkeautomat
+Papir|tørkepapir;papirrull
+Sprayflaske|desinfeksjon;spray;desinfeksjonsmiddel;vaskespray
+TV|tv-skjerm;skjerm
+Badstue|sauna
+Do|toalett;wc
+Boksesekk|sandsekk;boksepute
+Hoppetau
+Adgangskort|medlemskort;kort;nøkkelkort
+Sluse|inngangssluse;port;sperreport
+Medlemskap|abonnement
+Vifte|vifter
+Klokke|veggklokke
+Kabelapparat|kabelmaskin;kabeltårn;trekkapparat
+Smithmaskin|smith machine;smith-maskin
+Lårmaskin|leg extension;leg curl
+Brystpressmaskin|brystpress
+Pec deck|flyesmaskin;butterflymaskin
+Skulderpressmaskin
+Magebenk|situpsbenk
+Ryggbenk|rygghevbenk
+Romerstol|captain's chair;kneløftstativ
+Dipsstativ|dipsstang
+Skumrulle|foam roller;massasjerulle;trigger rulle
+Stepkasse|step;stepbrett
+Hoppekasse|plyoboks;boks;plyo box
+Slyngetrener|trx;redcord;slynge
+Tau|battle ropes;kamptau
+Klatrevegg
+Ribbevegg
+Kalkbeholder|kalk;magnesium;liquid chalk
+Løftebelte|vektbelte;belte
+Løftestropper|straps;stropper
+Treningshansker|hansker
+Klips|låser;stanglås;klype
+Stativ til manualer|manualstativ;hantelstativ
+EZ-stang|z-stang;ez bar
+Gruppesal|gruppetreningssal;sal
+Gruppetime|gruppetimer;gruppetrening
+Styrkerom|styrkesal
+Barnepass|barnerom;miniklubb
+Kroppsvekt|badevekt;baderomsvekt
+Kroppsanalyse|inbody;inbody-maskin
+Hårføner|hårtørker;føner
+Såpe|såpedispenser
+Knagg|knagger
+Hengelås|lås
+Søppelbøtte|søppelkasse
+Gummigulv|gummimatter;gulvmatte;gulv
+Vinduer|vindu
+Lys|lamper;lysrør
+Ventilasjon|aircondition;klimaanlegg
+Overvåkningskamera|kamera
+Hjertestarter
+Førstehjelpsskrin|plaster;førstehjelpsutstyr
+Brannslukningsapparat
+Nødutgang
+Joggesko|sko;treningssko
+Treningstøy|treningsklær;tights
+Shorts|treningsshorts
+Tanktop|singlet;stringer
+Hodetelefoner|airpods;ørepropper;headset
+Mobil|telefon
+Mobilstativ|kamerastativ
+Pulsklokke|smartklokke;garmin
+Pulsbelte
+Treningsbag|bag;gymbag
+Shaker|shake;ristekopp
+Pre-workout|pwo;pre workout
+Kreatin
+Energidrikk
+Kaffe|kaffemaskin
+Sofa|sittegruppe
+Tidsskrift|blader
+Plakat|motivasjonsplakat;plakater;skilt
+Timeplan
+Solarium
+Svømmebasseng|basseng
+Boblebad|jacuzzi
+Massasjestol
+Behandlingsrom|fysioterapeut;fysio
+Renholder|vaskehjelp;vaskepersonale
+Vaskebøtte|mopp
+Skohorn
+Skohylle|skostativ
+Skotrekk|blå skotrekk
+Rampe|rullestolrampe
+Heis
+Trapp
+Balansebrett
+Bosu-ball|bosu
+Stakemaskin|skierg;ski-erg
+Airbike|assault bike;assaultbike;luftsykkel
+Slede|sled;prowler;vektslede
+Kunstgress|kunstgressbane
+Traktordekk|dekk
+Sandsekk til løfting|sandbag;bulgarian bag
+Slamball|slam ball
+Wall ball|veggball
+Ab wheel|magehjul
+Koordinasjonsstige|agility ladder
+Kjegler|kjegle
+Boksehansker
+Boksering
+Yogablokk|yogaklosser;yogakloss
+Pilatesreformer|reformer
+Vektvest
+Ankelvekter|håndleddsvekter
+Hip thrust-maskin|hip thrust maskin
+Hack squat-maskin|hack lift
+Tåhevmaskin|leggmaskin
+Abduktormaskin|adduktormaskin
+Trekanthåndtak|håndtak;v-grep
+Bodybuilder|kroppsbygger;muskelmann;gymbro;muskler
+Treningsprogram|treningsplan;treningslogg
+Stemplingsur|nedtellingsur;stoppeklokke;intervallklokke
+QR-kode
+Lukt|svettelukt
+
+## sportsutstyr|sport|ting|sportsutstyr|Nevn et stykke sportsutstyr|Én ting|Utstyr, klær og redskap som brukes i en idrett eller til trening godkjennes, men ikke selve idretten.
+Fotball|ball
+Ski|langrennsski
+Fotballsko|fotballstøvler;knottesko
+Håndball
+Tennisracket|racket;rekkert
+Hjelm|sykkelhjelm
+Staver|skistaver;stav
+Sykkel|racersykkel;landeveissykkel
+Basketball
+Skøyter
+Leggskinn|leggbeskyttere;leggbeskytter
+Joggesko|løpesko;sko
+Vekter|vekt
+Snowboard|snøbrett
+Golfkølle|kølle;golfkøller
+Hockeykølle|ishockeykølle;innebandykølle
+Volleyball
+Mål|fotballmål
+Skateboard|rullebrett
+Boksehansker|boksehanske
+Tennisball
+Slalåmski|alpinski;slalomski
+Svømmebriller|dykkerbriller
+Puck
+Keeperhansker|målvaktshansker
+Golfball
+Spyd
+Badmintonracket
+Hoppetau
+Fjærball|badmintonball
+Bordtennisracket|bordtennisrekkert
+Bordtennisball|pingpongball
+Bordtennisbord
+Basketkurv|kurv;basketballkurv
+Volleyballnett|nett;tennisnett
+Skistøvler|skisko;slalåmstøvler;alpinstøvler
+Skibriller|alpinbriller;goggles
+Badebukse|badedrakt;badetøy
+Badehette
+Manualer|hantler;hantel
+Vektstang|stang
+Treningsmatte|matte;yogamatte
+Drakt|fotballdrakt;trøye
+Shorts
+Kapteinsbind
+Fløyte|dommerfløyte
+Stoppeklokke
+Gult kort|rødt kort;dommerkort
+Hjørneflagg|cornerflagg
+Kjegler|kjegle
+Kettlebell
+Treningsstrikk|strikk
+Rulleski
+Rulleskøyter|inlines;rollerblades
+Sparkesykkel|trikkesykkel
+Knebeskyttere|knebeskytter
+Albuebeskyttere|albuebeskytter
+Håndleddsbeskyttere|håndleddsbeskytter
+Tannbeskytter|tannbeskyttelse
+Susp|skrittbeskytter
+Ryggskjold|ryggplate
+Skulderbeskyttere|skulderputer
+Bandasje|sportstape;tape;boksebandasje
+Drikkeflaske|vannflaske
+Pulsklokke|sportsklokke;gps-klokke
+Pulsbelte
+Diskos
+Slegge
+Kule|kulestøtkule
+Hekk|hekker
+Stafettpinne
+Startblokk|startblokker
+Piggsko|pigger;spikesko
+Stavsprangstav|stang til stavsprang
+Tjukkas|landingsmatte;turnmatte
+Bom|turnbom
+Bøylehest
+Skranke|turnskranke
+Ringer|romerske ringer
+Svingstang
+Trampoline|trampett
+Springbrett|satsbrett
+Bukk|turnbukk
+Turndrakt
+Rytmisk bånd|turnbånd
+Rockering
+Baseballkølle|balltre;baseballtre
+Baseballhanske
+Baseball
+Rugbyball
+Amerikansk fotball
+Cricketkølle|cricketbat
+Lacrossekølle
+Landhockeykølle
+Bandykølle
+Bandyball
+Innebandyball
+Squashracket
+Padelracket|padelrekkert
+Padelball
+Squashball
+Pickleballracket
+Ballbur|ballbag;ballnett
+Ballpumpe|pumpe
+Sykkelsko
+Sykkelbukse
+Sykkelhansker
+Svømmeføtter|finner
+Snorkel
+Våtdrakt
+Dykkermaske
+Oksygenflaske til dykking|dykkerflaske;pressluftflaske
+Svømmebrett|flytebrett
+Pull buoy|pullbuoy
+Surfebrett
+Bodyboard
+Vannski
+Wakeboard
+Kite|kitebrett
+Windsurfingbrett|seilbrett
+SUP-brett|padlebrett;sup
+Kajakk
+Kano
+Åre|padleåre
+Redningsvest|flytevest
+Seilbåt|jolle;seil
+Robåt|sculler
+Klatresele|sele
+Klatretau|tau
+Klatresko
+Karabiner|karabinkrok
+Kalkpose|kalk
+Isøks
+Stegjern
+Taubrems|grigri
+Bue|pil og bue
+Pil
+Blink|skyteskive
+Gevær|rifle;skiskyttergevær
+Pistol|luftpistol
+Leirdue
+Dartpil|dartpiler
+Dartskive|dartblink
+Bowlingkule
+Bowlingsko
+Kjegle til bowling|bowlingkjegle
+Biljardkø|kø
+Biljardbord
+Biljardkule
+Curlingstein
+Curlingkost
+Kårde|sabel;florett
+Fektemaske
+Judodrakt|gi;karatedrakt
+Belte|sort belte;karatebelte
+Bokseputer|mitts;spark- og slagputer
+Boksesekk
+Brytesko
+Sal|ridesal
+Ridehjelm
+Ridestøvler
+Tømmer|hodelag
+Hinder|hesthinder
+Hestesko
+Bobslede|bob
+Akebrett|rattkjelke;kjelke
+Skeletonslede|skeleton
+Spark
+Hoppski
+Hoppdress
+Skibinding|bindinger;snowboardbinding
+Skismøring|smurning;festesmøring;glider
+Felleski|smørefrie ski
+Truger
+Skidress|langrennsdress;kondomdress
+Skiskyterblink
+Skihansker|hansker
+Lue|pannebånd
+Svettebånd
+Caps|visir
+Sportsbriller|sykkelbriller
+Kompresjonsstrømper|fotballstrømper;strømper
+Tights
+Sports-BH|sportsbh
+Startnummer
+Kompass|orienteringskompass
+O-brikke|emit-brikke
+Kart|orienteringskart
+Frisbee|frisbeegolfdisk;disk
+Frisbeegolfkurv|diskgolfkurv
+Boccia-kule|petanquekule;boccia
+Krokketkølle
+Golfbag
+Golfhanske
+Golf-tee|tee;peg
+Driver
+Putter
+Romaskin
+Tredemølle
+Ergometersykkel|spinningsykkel
+Vektbelte|løftebelte
+Magnesium
+Pokal
+Medalje
+Seierspall|pall
+Tidtakerklokke
+Måltavle|resultattavle
+Dommerstol
+Innbytterbenk|benk
+Målnett
+Vester|treningsvest;overtrekksvest
+Taktikktavle
+Keeperhjelm|goaliemaske;målvaktsmaske
+Fallskjerm
+Paraglider
+Motorsykkelhjelm|crosshjelm
+Racerbil
+Gokart
+
+## sommeraktivitet|hverdag|aktivitet|fritid|Det er sommerferie og sol. Hva kan du gjøre?|Én aktivitet|Alt som er vanlig å gjøre om sommeren, ute eller på ferie, godkjennes, men ikke typiske vinteraktiviteter.
+Bade|svømme;ta et bad;bading
+Sole seg|soling;ligge i sola;sole
+Grille|grilling;ha grillfest
+Spise is|kjøpe is;is
+Dra på stranda|strand;strandtur
+Reise|dra på ferie;ferie;dra til syden;syden
+Spille fotball|fotball
+Fiske|fisketur;dra på fisketur
+Gå tur|tur;gå i skogen;skogstur
+Telttur|campe;ligge i telt;telte;camping
+Sykle|sykkeltur;sykling
+Gå fjelltur|fjelltur;gå på fjellet;gå i fjellet
+Båttur|kjøre båt;dra på båttur;båt
+Spille volleyball|sandvolleyball;volleyball;beachvolleyball
+Dra på hytta|hytta;hyttetur
+Padle kajakk|kajakk;padling;padle
+Padle SUP|sup;stå på padlebrett;padlebrett
+Hoppe på trampoline|trampoline
+Dra på festival|festival;musikkfestival
+Gå på konsert|utekonsert;konsert
+Stupe|stupe fra brygga;stuping;stupe i vannet
+Plukke blåbær|bærtur;plukke bær;blåbærtur
+Plukke jordbær|jordbærplukking;spise jordbær
+Jobbe|sommerjobb;ha sommerjobb
+Krabbefiske|fiske krabber;ta krabber
+Dra i badeland|badeland
+Dra til fornøyelsespark|fornøyelsespark;tusenfryd
+Dra i dyreparken|dyreparken;dyrehage
+Vannkrig|vannballongkrig;kaste vannballonger
+Leke med vannpistol|vannpistol
+Bygge sandslott|sandslott
+Piknik|ha piknik;dra på piknik
+Slappe av|ligge i hengekøye;hengekøye;chille
+Lese bok|lese;lese krim;lese i sola
+Klippe plenen|klippe gresset;plenklipping
+Hagearbeid|jobbe i hagen;stelle i hagen;luke ugress
+Løpe|jogge;joggetur;løpetur
+Spille tennis|tennis
+Spille golf|golf
+Minigolf|spille minigolf
+Spille frisbeegolf|frisbeegolf;diskgolf
+Kaste frisbee|frisbee
+Kubb|spille kubb
+Krokket|spille krokket
+Boccia|spille boccia;petanque
+Spille badminton|badminton
+Spille basket|basketball;basket
+Skate|stå på skateboard;skateboard
+Rulleskøyter|gå på rulleskøyter
+Rulleski|gå på rulleski
+Surfe|surfing;bølgesurfing
+Vannski|stå på vannski
+Wakeboard|stå på wakeboard
+Tube|kjøre tube;henge etter båt;tubing
+Kjøre vannscooter|vannscooter
+Seile|seiltur;seiling
+Snorkle|snorkling
+Dykke|dykking
+Rafting|rafte
+Klatre|klatring
+Dra i klatrepark|klatrepark;klatreparken
+Ri|ridetur;ridning
+Dra på roadtrip|roadtrip;biltur;bilferie
+Bobilferie|bobiltur;kjøre bobil;campingvogn
+Interrail|dra på interrail
+Dra på storbyferie|storbyferie;bytur
+Besøke besteforeldre|besøke mormor;besøke familie;besøke bestemor
+Være med venner|møte venner;henge med venner
+Sove lenge|sove
+Sove ute|sove under åpen himmel;ligge ute;hengekøyetur
+Sommerleir|dra på leir;leir
+Fotballcup|norway cup;dra på cup;dana cup
+Fotballskole|gå på fotballskole
+Feire sankthans|sankthans;st. hans;tenne sankthansbål
+Tenne bål|bål;bålkos
+Rebusløp|natursti
+Geocaching|geocache
+Drikke saft|lage saft
+Spise reker|rekefest;reker på brygga
+Spise vannmelon|vannmelon
+Spise ute|gå på uteservering;uteservering;sitte ute på kafé
+Sitte på terrassen|sitte ute;sitte på verandaen;være ute
+Male huset|male;male gjerdet;male hytta
+Vaske bilen|bilvask
+Vaske båten|pusse båten
+Løpe gjennom vannspreder|vannspreder
+Bade i basseng|oppblåsbart basseng;plaskebasseng;basseng
+Bade om natta|nattbad;kveldsbad
+Vassetur|vasse
+Kaste stein i vannet|fiskesprett;kaste flyndre;kaste fiskesprett;steinsprett
+Se på solnedgangen|solnedgang;se solnedgang
+Se midnattssola|midnattssol
+Se på stjerner|se på stjerneskudd;stjernekikking
+Gå i bryllup|bryllup;sommerbryllup
+Dra på kjøretur|kjøre motorsykkel;kjøre mc;mc-tur
+Kjøre moped|moped;scooter
+Dra på cruise|cruise;hurtigruten
+Gå på museum|museum
+Gå på marked|marked;loppemarked;bruktmarked
+Dra på gårdsbesøk|gårdsbesøk
+Plukke blomster|binde blomsterkrans;blomsterkrans
+Fange insekter|fange sommerfugler
+Fange krabber fra brygga|krabbefangst
+Samle skjell|plukke skjell;lete etter skjell
+Plante blomster|så frø;plante
+Dyrke grønnsaker|kjøkkenhage;dyrke tomater
+Spille stikkball|stikkball
+Brennball|spille brennball;slåball
+Leke gjemsel|gjemsel
+Leke sisten|sisten
+Hoppe paradis|hoppe tau;paradis
+Fly drage|drage
+Tegne med kritt|kritt;asfaltkritt
+Rope etter isbilen|isbilen
+Dra på campingplass|campingplass
+Trene ute|utetrening;trene
+Yoga ute|yoga
+Orientering|turorientering;stolpejakt
+Topptur|gå på topper;besseggen;gå besseggen
+Gå på preikestolen|preikestolen;trolltunga
+Brevandring|bretur
+Overnatte i lavvo|lavvo
+Hytte til hytte|gå fra hytte til hytte;fotturer
+Handle på uteloppis|loppis;garasjesalg
+Selge jordbær|jordbærselger;selge is;selge saft
+Lage is|lage ispinner;lage hjemmelaget is
+Se friidrett|se fotball-vm;se fotball
+Se Tour de France|tour de france
+Høre på musikk|høre musikk;lage spilleliste
+Ta bilder|fotografere
+Ta sommerkurs|sommerskole
+Ta lappen|kjøretimer;øvelseskjøre
+Strikkhopp|bungee;strikkhopping
+Paragliding
+Fallskjermhopp|hoppe i fallskjerm
+Zipline
+Gå tur med hunden|lufte hunden
+Drikke iskaffe|iskaffe
+Kjøle seg ned|sitte i skyggen;ligge i skyggen
+Smøre seg med solkrem|solkrem
+Male negler|pedikyr
+Pakke kofferten|pakke
+Plukke moreller|spise moreller;epleslang
+Plukke multer|multetur
+Plukke bringebær|spise bringebær
+Plukke kantareller|sopptur;plukke sopp
+Høste poteter|spise nypoteter
+Slå gresset med ljå|hesje;høyonn
+Sette garn|dra garn;garnfiske
+Teinefiske|sette teiner;fiske hummer
+Harpunfiske|undervannsjakt
+Fluefiske
+
+## vinteraktivitet|hverdag|aktivitet|fritid|Nevn noe man kan gjøre om vinteren|Én aktivitet|Alt som hører vinter, snø, kulde eller jul til godkjennes, men ikke typiske sommeraktiviteter.
+Gå på ski|ski;skitur;langrenn;skigåing
+Ake|aking;akebrett
+Lage snømann|bygge snømann;snømann
+Stå på slalåm|slalåm;alpint;stå på ski
+Snøballkrig|kaste snøball;snøballkasting
+Gå på skøyter|skøyter;skøyting
+Stå på snowboard|snowboard;snøbrett
+Måke snø|snømåking;snømåke
+Drikke kakao|kakao;varm sjokolade
+Lage snøengler|snøengel;engel i snøen
+Bygge snøhule|snøhule;grave snøhule
+Feire jul|jul;julefeiring
+Pynte juletreet|juletre;pynte til jul;julepynt
+Bake pepperkaker|pepperkakebaking;bake;pepperkaker
+Isfiske|pilke;isfisking;fiske på isen
+Hoppe på ski|skihopping;hopp;hoppe
+Spille ishockey|ishockey;hockey
+Isbading|isbade;bade i kaldt vann
+Bygge snøfort|snøborg;snøfestning;bygge fort
+Fyre i peisen|peiskos;tenne i peisen;peis
+Gå på tur|vintertur;gå tur
+Feire nyttår|nyttårsfeiring;nyttårsaften
+Sende opp raketter|fyrverkeri;raketter;skyte opp raketter
+Handle julegaver|julegaver;julehandel;kjøpe julegaver
+Se på film|film;filmkveld;se julefilm
+Kose seg inne|kose seg;sitte inne;ligge under teppet
+Dra på hytta|hytta;hyttetur;påsketur
+Dra til fjells|fjelltur;fjellet
+Kjøre snøscooter|snøscooter;scooterkjøring
+Hundekjøring|hundespann;kjøre hundespann
+Bygge iglo|iglo
+Spa|dra på spa;badstue;ta badstue
+Curling|spille curling
+Skiskyting
+Kjøre spark|spark;sparkstøtting
+Kanefart|sledetur med hest;kane
+Truger|gå på truger;trugetur
+Randonee|gå randonee;topptur på ski;topptur
+Telemarkkjøring|telemark;kjøre telemark
+Snowkite|kite på snø
+Isklatring|klatre i is
+Se på nordlys|nordlys;nordlystur;jakte på nordlys
+Strikke|strikking;strikke votter
+Lese|lese bok
+Spille brettspill|brettspill
+Se på skirenn|se vintersport;se på vintersport;se ski-vm
+Se Tre nøtter til Askepott|tre nøtter til askepott
+Gå julebukk|julebukk
+Gå rundt juletreet|juletrefest
+Besøke julemarked|julemarked
+Synge julesanger|julesanger;synge julesang
+Lage julekort|sende julekort;julekort
+Lage julegaver|hjemmelagde gaver
+Pakke inn gaver|pakke inn;innpakking
+Åpne julekalender|julekalender;adventskalender
+Se julekalender på TV|snøfall;jul i blåfjell
+Tenne adventslys|advent
+Gå i Lucia-tog|lucia;feire lucia
+Bake lussekatter|lussekatter
+Bake julekaker|syv slag;julebakst
+Lage pepperkakehus|pepperkakehus
+Lage marsipan|marsipan
+Spise ribbe|spise pinnekjøtt;julemat;pinnekjøtt
+Dra på julebord|julebord
+Gå på julekonsert|julekonsert
+Gå i kirken|julegudstjeneste
+Spise klementiner|klementiner
+Spise fastelavnsboller|fastelavnsboller;fastelavn
+Mate fugler|mate fuglene;henge opp julenek;fuglemating
+Se etter dyrespor|spor i snøen;dyrespor
+Lage snølykt|snølykt
+Lage skihopp|hoppkant;bygge skihopp
+Rulle snøball|rulle store snøballer
+Fange snøfnugg|spise snø;fange snøfnugg på tunga
+Knekke is på dammer|tråkke i isen;knuse is;tråkke på is
+Slikke på en istapp|istapp;samle istapper
+Skrape bilruta|skrape is;skrape bilen;skrape is av bilen
+Strø|strø sand;strø grus;strø salt
+Hugge ved|vedhogst;bære inn ved
+Skifte til vinterdekk|legge om dekk;vinterdekk
+Smøre ski|skismøring
+Dra på vinterferie|vinterferie;dra til syden;syden
+Dra i alpinanlegg|alpinanlegg;skisenter
+Dra til Hemsedal|hemsedal;trysil;hafjell
+Afterski|after ski
+Vinterleir|skileir
+Skiskole|gå på skiskole;skikurs
+Grille pølser i snøen|bål;tenne bål;bålkos
+Sove i snøhule|overnatte i snøhule;vintertelt;sove i telt om vinteren
+Rulle seg i snøen|bade i snøen
+Kle på seg varmt|ta på ullundertøy;pakke seg inn
+Ta et varmt bad|varmt bad;ligge i badekaret
+Trene inne|trene;treningssenter
+Svømme i svømmehall|svømmehall;badeland
+Spille innebandy|innebandy
+Spille håndball|håndball
+Bandy|spille bandy
+Kjøre freestyle|freestyle;kjøre i park;slopestyle
+Kjøre kuler|kulekjøring
+Kjøre offpist|offpist;kjøre løssnø;løssnø
+Kunstløp|skøytedans
+Skøytekrok|tur på islagt vann;turskøyter
+Birkebeinerrennet|birken;gå birken;gå skirenn;skirenn
+Aketur på Korketrekkeren|korketrekkeren;akebakke
+Ake på søppelsekk|søppelsekk;ake på pose
+Ake på rattkjelke|rattkjelke
+Tubing|snøtubing
+Bobkjøring|bob
+Fatbike|sykle på snø;vintersykling
+Gokart på is|iskjøring;rally på is
+Ta vinterbilder|fotografere snø
+Fuglekikking
+Rypejakt|jakt
+Se på stjerner|stjernekikking;stjernehimmel
+Lage snøskulptur|snøskulptur;isskulptur;lage kunst av snø
+Male på snøen|farge snøen
+Snøvolleyball|snøfotball;spille fotball i snø
+Skilek|leke i snøen;leke ute;leke
+Skiorientering
+Reinkjøring|kjøre rein;reinsledetur
+Isfestival|snøhotell;besøke snøhotell
+Sette nyttårsforsett|nyttårsforsett
+Se nyttårstalen|kongens nyttårstale
+Bytte julegaver|romjulssalg;januarsalg;romjulshandel
+Pusle puslespill|puslespill
+Lage varm suppe|spise suppe;suppe
+Lage vafler på hytta|vafler
+Drikke gløgg|gløgg
+Drikke te|te
+Spise Kvikk Lunsj på tur|kvikk lunsj
+Bygge snøpark|bygge akebakke;bygge snøtunnel;snøtunnel
+Hoppe fra brøytekanten|hoppe i snøen;hoppe i snøfonn
+Holde på varmen|tenne stearinlys;stearinlys
+Sove|sove lenge
+Gå på kino|kino
+Game|gaming;spille dataspill
+
+## ballspill|sport|aktivitet|ballspill|Nevn et ballspill|Navnet på spillet|Idretter, leker og spill der en ball eller kule er sentral godkjennes, også på bord, men ikke puck- og fjærballspill.
+Fotball|soccer
+Håndball
+Basketball|basket
+Volleyball
+Tennis
+Bordtennis|ping pong;pingpong
+Golf
+Kanonball|dodgeball
+Innebandy|floorball
+Stikkball
+Baseball
+Rugby
+Amerikansk fotball|american football;football;nfl
+Bandy
+Bowling
+Slåball|langball
+Brennball
+Biljard|pool;billiard
+Sandvolleyball|beachvolleyball;beach volley
+Padel|padeltennis
+Squash
+Landhockey
+Cricket
+Lacrosse
+Futsal|innendørsfotball
+Vannpolo|water polo
+Minigolf
+Boccia
+Petanque|boule;boules
+Krokket|croquet
+Softball
+Snooker
+Dødball
+Pickleball
+Slå på ring|ballen i ring;firkant;grisen i midten;gris i midten
+Beachhåndball|strandhåndball;sandhåndball
+Strandfotball|beach soccer;beachfotball
+Foosball|fotballspill;bordfotball
+Polo
+Racketball|racquetball
+Netball|nettball
+Korfball|korfbal
+Rundball|rounders
+King|four square;ruteball;ballrute;konge i ruta
+Fotballtennis|foottennis;footvolley;fotvolley
+Fotballgolf|footgolf
+Paintball
+Rullestolbasket|rullestolbasketball
+Rullestolrugby|murderball
+Goalball
+Tchoukball
+Hurling
+Camogie
+Gælisk fotball|gaelic football
+Australsk fotball|aussie rules;australian football
+Pelota|jai alai;baskisk pelota
+Rinkbandy
+Rullebandy|hockey på rulleskøyter;rullehockey
+Sepak takraw|takraw
+Spikeball|roundnet
+Teqball
+10 trekk|ti trekk;titrekk
+Hodeball|head
+Veggball|wallball;vegg
+Kaste på boks|kast på bokser;ballkast på boks
+Beerpong uten øl|vannpong;water pong
+Ballstafett|ballsisten
+Flipperspill|pinball;flipper
+Skeeball|skee-ball
+Klinkekuler|kuler;marbles;spille kuler
+Carambole|karambole
+Bandebiljard|bumper pool
+Lawn bowls|bowls;gressbowling
+Kjeglespill|kjegler;nine pins;kegling
+Crossboccia
+Tee-ball|teeball
+Kickball|fotbaseball
+Stickball
+Wiffle ball|wiffleball
+Quidditch|quadball
+Kinball|kin-ball
+Bossaball
+Slamball
+Streetball|3x3 basket;3x3;3 mot 3
+Syverfotball|7er fotball;sjuerfotball;femmerfotball
+Straffekonk|straffesparkkonkurranse
+World cup|verden rundt;rundt bordet;amerikansk bordtennis;rundt verden
+Trille ball|rulle ball
+Beach tennis|strandtennis;beachtennis
+Paddleball|matkot;strandtennis med racket
+Real tennis
+Rackets
+Fives
+Tetherball|snorball
+Volleyball i vann|vannvolleyball;vannball
+Shinty
+Bubble football|boblefotball;bumperball
+Medisinballkast|kaste medisinball
+Faustball|fistball;knyttneveball
+Kronum
+Pesäpallo|finsk baseball;pesapallo
+Oina
+Ulama|mesoamerikansk ballspill
+Canadisk fotball|canadian football
+Rugby league
+Sjuerrugby|rugby sevens;7-er rugby
+Touch rugby|touchrugby
+Flaggfotball|flag football
+Sykkelball|cycle ball
+Sykkelpolo
+Hestball|horseball
+Elefantpolo
+Kanopolo|kajakkpolo
+Undervannsrugby|uv-rugby
+Rocket League|bilfotball
+
+## hobby|hverdag|aktivitet|hobby|Nevn en hobby|Én hobby|Alt som er vanlig å drive med på fritiden for moro skyld godkjennes, men ikke plikter og lovstridige ting.
+Fotball|spille fotball
+Strikking|strikke
+Gaming|spille dataspill;game;spille spill;dataspill
+Lesing|lese;lese bøker
+Tegning|tegne
+Trening|trene;styrketrening;treningssenter
+Matlaging|lage mat;kokkelering
+Håndball
+Dans|danse;dansing
+Ski|langrenn;gå på ski
+Hekling|hekle
+Baking|bake
+Fiske|fisking
+Sang|synge;synging
+Maling|male
+Musikk|spille musikk;spille et instrument;spille instrument
+Frimerkesamling|samle frimerker;frimerker
+Gitar|spille gitar;gitarspilling
+Piano|spille piano
+Løping|løpe;jogging
+Sykling|sykle
+Svømming|svømme
+Ridning|ri;hest
+Sjakk|spille sjakk
+Fotografering|ta bilder;foto;fotografere
+Turgåing|gå tur;tur;fotturer
+Shopping|shoppe
+Sying|sy;søm
+Hagearbeid|hagestell;hage;gartning
+Samle på ting|samling;samle
+Jakt|jakte
+Skriving|skrive
+Film|se film;se på film;se serier
+Teater|skuespill;drama;spille teater
+Korps|skolekorps;spille i korps
+Speider|speideren;speiding
+Fjellturer|fjelltur;gå på fjellet;toppturer
+Klatring|klatre
+Buldring|buldre
+Slalåm|alpint;slalom
+Snowboard|snowboardkjøring;snøbrett
+Skateboard|skate;skating
+Golf|spille golf
+Tennis
+Padel
+Frisbeegolf|diskgolf;frisbeegolfing
+Basketball|basket
+Volleyball
+Innebandy
+Badminton
+Bordtennis
+Turn|gymnastikk
+Kampsport|karate;judo;taekwondo
+Boksing|bokse
+Yoga
+Pilates
+Meditasjon|meditere
+Dykking|dykke
+Surfing|surfe
+Seiling|seile
+Padling|padle;kajakk;kajakkpadling
+Båtliv|båt;båtkjøring
+Friluftsliv|være ute i naturen
+Camping|telttur;campe
+Orientering
+Triatlon
+Brettspill|spille brettspill
+Kortspill|spille kort;kort
+Puslespill|legge puslespill;pusle
+Lego|bygge lego
+Modellbygging|bygge modeller;modellfly;byggesett
+Modelltog|modelljernbane;togbane
+Radiostyrte biler|rc-bil;rc;radiostyrt bil
+Drone|flyge drone;dronefotografering
+Warhammer|male figurer;miniatyrmaling
+Rollespill|d&d;dungeons and dragons
+Laiv|larp
+Cosplay
+Magic|magic the gathering
+Pokémon|pokemonkort;samle pokemonkort;pokemon go
+Fotballkort|samle fotballkort
+Myntsamling|samle mynter;mynter
+Platesamling|samle vinyl;vinylplater
+Bridge|spille bridge
+Poker
+Trylling|trylle;magi
+Sjonglering|sjonglere
+Perling|perle
+Smykkelaging|lage smykker
+Brodering|brodere;broderi
+Korssting
+Veving|veve
+Toving|tove
+Quilting|lappeteknikk;quilte
+Makramé|makrame
+Keramikk|dreie;leire;pottemakeri
+Snekring|snekre;trearbeid;håndverk
+Treskjæring|spikke;spikking;treskjærerkunst
+Smiing|smi;knivsmed
+Oppussing|pusse opp;interiør
+Møbelrestaurering|pusse opp møbler;møbelsnekring
+Scrapbooking|scrapbook
+Kortlaging|lage kort
+Origami|brette papir;papirbretting
+Kalligrafi|håndskrift
+Bullet journal|journalføring;skrive dagbok;dagbok
+Sudoku
+Kryssord|løse kryssord
+Quiz|quizing;pubquiz
+Bilmekking|mekke bil;skru bil;mekke
+Bil|biler;råning;veteranbil
+Motorsykkel|kjøre mc;mc;kjøre motorsykkel
+Motocross|cross
+Gokart|kjøre gokart
+Mopedmekking|moped
+Programmering|kode;programmere;koding
+3D-printing|3d-print;3d printing
+Elektronikk|lodding;arduino;bygge pc
+Radioamatør|amatørradio
+Astronomi|stjernekikking;se på stjerner
+Fuglekikking|fuglekikker;fugler;fugletitting
+Geocaching|geocache
+Metallsøking|metalldetektor;lete med metalldetektor
+Steinsamling|samle steiner;geologi
+Fossiljakt|samle fossiler
+Slektsgranskning|slektsforskning;slekt
+Historie|lokalhistorie
+Språk|lære språk;språklæring
+Podkast|høre podkast;lage podkast
+Youtube|lage youtubevideoer;lage videoer;youtuber
+Tiktok|lage tiktok
+Blogging|blogge
+Filmredigering|videoredigering;lage film
+Digital tegning|digital kunst;illustrasjon
+Animasjon|lage animasjon
+Musikkproduksjon|lage musikk;produsere musikk
+DJ|dj-ing;dj'ing
+Rap|rappe
+Band|spille i band
+Trommer|spille trommer
+Fiolin|spille fiolin
+Bass|spille bass
+Ukulele|spille ukulele
+Trekkspill|spille trekkspill
+Trompet|spille trompet;saksofon
+Kor|synge i kor
+Karaoke
+Høre på musikk|musikklytting
+Konserter|gå på konsert;festivaler
+Ballett
+Hiphop-dans|hiphop;hip hop;breakdance
+Linedance|line dance
+Swing|swingdans;danse swing
+Folkedans|halling
+Drill|drilling;twirling
+Cheerleading|cheer
+Sminke|sminking;makeup
+Negler|neglestell;lage negler
+Hårstyling|hår;frisering;flette hår
+Mote|klær;klesdesign
+Thrifting|bruktshopping;loppemarked;bruktkjøp
+Hund|hundetrening;gå tur med hunden;hundesport
+Agility|agility med hund
+Akvarium|akvariefisk;fisker i akvarium
+Kaninhopping
+Birøkt|birøkter;bier
+Høner|hønsehold
+Terrarium|reptiler
+Potteplanter|planter;stueplanter
+Kjøkkenhage|dyrke grønnsaker;dyrke mat
+Blomsterdekorering|blomsterbinding
+Bonsai
+Soppplukking|sopptur;plukke sopp;sopp
+Bærplukking|plukke bær;bærtur
+Ølbrygging|brygge øl
+Vinlaging|vin;vinsmaking
+Kaffe|kaffebrygging
+Te
+Surdeig|bake surdeigsbrød
+Kakepynting|kakedekorering;pynte kaker
+Grilling|grille
+Sylting|sylte;fermentering
+Fluebinding|binde fluer
+Fluefiske
+Isbading|isbade;vinterbading
+Skøyter|gå på skøyter;kunstløp
+Ishockey|hockey
+Skihopping
+Curling
+Randonee
+Rulleskøyter|inlines
+BMX
+Terrengsykling|mountainbike;stisykling;downhill
+Parkour
+Trampoline
+Akrobatikk|sirkus
+Fallskjermhopping|fallskjerm;hoppe i fallskjerm
+Paragliding
+Seilflyging|fly småfly;flyging
+Kiting|kitesurfing;kite
+Windsurfing
+SUP|padlebrett
+Vannski|wakeboard
+Bowling
+Dart
+Biljard|pool
+Bueskyting|pil og bue
+Skyting|leirdueskyting;pistolskyting
+Fekting
+Minigolf
+Paintball|airsoft
+Escape room|rømningsrom
+Dykke etter skatter|magnetfiske
+Reising|reise
+Interrail
+Museumsbesøk|gå på museum;kunst;gå på galleri
+Politikk|ungdomspolitikk
+Frivillig arbeid|frivillighet;røde kors
+Debatt|debattere
+Dyr|kjæledyr
+Drageflyging|fly drage
+Vektløfting|kroppsbygging;bodybuilding;styrkeløft
+Crossfit
+Friidrett
+Rugby
+Cricket
+Amerikansk fotball
+Skiskyting
+Hundekjøring|hundespann
+Rubiks kube|speedcubing;rubiks kube-løsing
+Jojo|yoyo
+Klistremerker|samle klistremerker
+Actionfigurer|samle figurer;funko pop
+Lysstøping|lage stearinlys;lysstøpping
+Såpekoking|lage såpe
+Glassblåsing|glasskunst
+Diamond painting|diamantmaling
+Fargelegging|fargeleggingsbok;fargelegge
+Male etter tall|male med tall
+Akvarell|vannfarger
+Oljemaling
+Graffiti|gatekunst
+Tegneserier|manga;anime;lese tegneserier
+Stand-up|standup;komikk
+Poesi|skrive dikt;dikt
+Låtskriving|skrive sanger
+Trainspotting|togkikking;tog
+Flyspotting|flykikking
+Fantasy football|fantasy;fpl;fantasy premier league
+Se på fotball|se sport;fotballkamper
+E-sport|esport
+Simracing|sim racing
+Flysimulator
+Minecraft
+Sove|sove lenge;slappe av
+Henge med venner|være med venner;være sammen med venner
+
+## samle|hverdag|ting|samling|Nevn noe folk samler på|Én ting|Ting som noen faktisk har som samling godkjennes, også digitale ting og naturfunn, men ikke personer.
+Frimerker|frimerke
+Mynter|mynt;gamle mynter
+Fotballkort|samlekort;hockeykort
+Pokémonkort|pokemon;pokemon kort
+Klistremerker|glansbilder;stickers
+Steiner|stein;fine steiner
+Skjell|strandskjell
+Bøker|bok
+Tegneserier|blader;donald-blader;donald duck
+Penger|sedler;pengesedler
+Vinylplater|lp;plater;lp-plater;vinyl
+Lego|legosett
+Servietter
+Biler|bil;veteranbiler
+Klokker|armbåndsur
+Bamser|kosedyr;teddybjørner
+Smykker
+Sko|joggesko;sneakers
+Kunst|malerier;bilder
+Flasker|tomflasker;pant;pantelapper
+Dukker|barbie;barbiedukker
+Figurer|actionfigurer;samlefigurer;funko pop
+CD-er|cd;cd-plater
+Filmer|dvd;dvd-er;blu-ray
+Postkort
+Korker|flaskekorker;ølkorker;kapsler
+Lekebiler|modellbiler;småbiler;matchbox
+Fotballdrakter|drakter;fotballtrøyer
+Kopper|krus;kaffekopper;mummikopper
+Autografer|signaturer
+Kjøleskapsmagneter|magneter
+Medaljer
+Pins|pinser;buttons;jakkemerker
+Nøkkelringer
+Labubu|labubuer
+Glassfigurer|porselensfigurer;pyntefigurer
+Modelltog|modelljernbane
+Spill|dataspill;gamle spill;konsoller
+Antikviteter|antikk;gamle ting
+Våpen|gamle våpen;gevær
+Kniver|kniv
+Vin|vinflasker
+Whisky|whiskyflasker
+Ølbokser|brusbokser;bokser
+Colaflasker|cola-ting;coca-cola-ting
+Perler
+Fossiler|fossil
+Sommerfugler|insekter;biller
+Fingerbøl
+Snøkuler|snøglober
+Fyrstikkesker|fyrstikkeske
+Telefonkort
+Kart|gamle kart
+Teskjeer|sølvskjeer;skjeer
+Porselen|tallerkener;servise
+Platter|juleplatter;veggplatter
+Aviser|gamle aviser;avisutklipp
+Magic-kort|magic
+Yu-Gi-Oh-kort|yugioh;yu-gi-oh
+Kapsler med leker|kinderegg-figurer;kinderegg-leker;kinderegg
+Tamagotchi
+Beyblades|beyblade
+Klinkekuler|kuler
+Viskelær|viskelær i figurer
+Blyanter|penner
+Fyllepenner|pennesett
+Billetter|konsertbilletter;kinobilletter
+Plakater|filmplakater
+Skilt|emaljeskilt;bilskilt
+Trafikkskilt|bilskilt fra utlandet
+Vesker|veske;håndvesker
+Capser|caps;luer
+Hatter|hatt
+Skjerf|supporterskjerf;fotballskjerf
+Slips
+Knapper
+Stoff|stoffrester
+Garn|garnnøster
+Parfyme|parfymeflasker
+Sminke|neglelakk
+Krystaller|mineraler;edelsteiner
+Sand|sand fra strender
+Kongler|blader fra trær;pressede blomster
+Fjær|fuglefjær
+Bein|hodeskaller;dyreskaller;kranier
+Hai-tenner|haitenner
+Gevir|elggevir;trofeer
+Planter|stueplanter;kaktuser
+Lommelykter
+Lamper|parafinlamper
+Lysestaker
+Vaser|glass;kunstglass
+Julepynt|julekuler;nisser;julenisser
+Påskeegg|påskepynt;fabergé-egg
+Ugler|uglefigurer;elefantfigurer
+Engler|englefigurer
+Frosker|froskefigurer
+Mummifigurer|mummiting
+Star Wars-figurer|star wars
+Harry Potter-ting|harry potter
+Disney-ting|disney;disney-figurer
+Manga|mangabøker
+Warhammer-figurer|tinnsoldater;miniatyrer
+Playmobil
+My Little Pony
+Squishmallows|squishmallow
+Sylvanian Families|sylvanian
+Littlest Pet Shop|petshop
+Jellycat|jellycat-bamser
+Hot Wheels
+Modellfly|modellbåter
+Traktorer|gamle traktorer
+Motorsykler|mopeder;gamle mopeder
+Sykler|gamle sykler
+Kamera|gamle kameraer
+Radioer|gamle radioer;radio
+Mobiltelefoner|gamle mobiler;telefoner
+Datamaskiner|gamle datamaskiner
+Skrivemaskiner
+Symaskiner
+Kassetter|kassett;vhs;vhs-kassetter
+Gitarer|instrumenter
+Plektre|plekter
+Bokmerker
+Førsteutgaver|gamle bøker;signerte bøker
+Bibler|bibel
+Oppskrifter|kokebøker
+Sitater|ord;dikt
+Gamle fotografier|fotografier;fotoalbum
+Brev|gamle brev
+Konvolutter|førstedagsbrev
+Stempler
+Visittkort
+Etiketter|vinetiketter
+Sukkerposer|sukkerbiter
+Teposer|teesker
+Tyggispapir|godteripapir
+Godteribokser|kakebokser;blikkbokser
+Lunsjbokser|matbokser
+Melkekartonger|melkekorker
+Kaffeposer|kaffebokser
+Shotglass|ølglass;ølkrus
+Ølbrikker
+Flaskeåpnere|korketrekkere
+Lightere|lighter;tennere
+Askebegre
+Piper|pipe
+Sigarbånd|sigarmagebelter
+Kortstokker|kort;spillkort
+Terninger
+Sjetonger|pokersjetonger
+Sjakkbrett|sjakkbrikker
+Puslespill
+Brettspill
+Rubiks kuber|kuber
+Jojoer|yoyo
+Badeender|gummiender;badeand
+Dørhåndtak
+Nøkler|gamle nøkler;hengelåser
+Hestesko
+Kubjeller|bjeller
+Verktøy|gammelt verktøy
+Høvler
+Økser
+Sverd|samuraisverd
+Militæreffekter|uniformer;militærutstyr;ordener
+Hjelmer
+Flagg|vimpler
+Bunadsølv|sølje;søljer
+Sølvtøy|sølv;gull
+Gullbarrer|sølvbarrer
+Aksjebrev|gamle aksjebrev
+Kvitteringer
+Poeng|bonuspoeng;trumf;flybonuspoeng
+Oblater
+Tyggegummikort|bobletyggiskort
+Pogs|caps-brikker;pog
+Festivalarmbånd|armbånd
+Startnummer|løpsmedaljer
+Fotballprogrammer|kampprogrammer
+Golfballer
+Fiskesluker|sluker;fluer
+Land man har besøkt|land;fjelltopper;topper
+Skins|skins i spill;fortnite-skins
+Meteoritter|meteoritt
+Romfartsting|nasa-ting
+Kongehus-ting|kongelige kopper;kongelige ting
+Titanic-ting|titanic
+Doruller|dopapir
+Tenner|melketenner
+
+## kampsport|sport|begrep|kampsport|Nevn en kampsport eller et kampsportuttrykk|Kampsport eller uttrykk|Navn på kampsporter, teknikker, utstyr, grader og ord som brukes i kampsport godkjennes, men ikke navn på utøvere.
+Karate
+Judo
+Taekwondo|tae kwon do;teakwondo
+Boksing|bokse
+Bryting|wrestling
+MMA|mixed martial arts
+Kung fu|kungfu;wushu
+Kickboksing|kickboxing
+Thaiboksing|muay thai
+Jiu-jitsu|jujitsu;ju jitsu;jujutsu
+Brasiliansk jiu-jitsu|bjj;brazilian jiu jitsu
+Sumobryting|sumo
+Fekting
+Aikido
+Svart belte|sort belte;black belt
+Knockout|ko;k.o.
+Capoeira
+Krav maga
+Belte|grønt belte;gult belte;blått belte
+Hvitt belte
+Slag|slå
+Spark|sparke
+UFC
+Ninjutsu|ninja;ninjitsu
+Kendo
+Roundhouse kick|rundspark;roundhouse;sirkelspark
+Uppercut
+Jab
+Hook|krok;venstre hook
+Dojo
+Sensei|mester;trener
+Boksehansker|hansker
+Ring|boksering
+Runde|runder
+Kast|kaste
+Sparring|sparre
+Kata
+Gi|drakt;judodrakt;karatedrakt
+Gresk-romersk bryting|gresk-romersk
+Fribryting|fristil
+Blokkering|blokk;parering;blokkere
+Oss|osu
+Kamp|fight
+Dommer|kampleder
+Selvforsvar
+K-1|k1
+Sambo
+Tai chi|taiji
+Wing chun|wing tsun
+Savate|fransk boksing
+Kyokushin|kyokushin karate;fullkontakt karate
+Shotokan
+Hapkido
+Tang soo do
+Glima
+Kali|escrima;arnis;eskrima
+Jeet kune do
+Taekkyon
+Lethwei|burmesisk boksing
+Sanda|sanshou
+Pankration|pankrasjon
+Catch wrestling|catch
+Submission wrestling|grappling;sw;submission
+Glory
+Kjevespark|high kick;høyspark
+Lavspark|low kick;lårspark
+Frontspark|front kick;teep;mae geri
+Sidespark|side kick
+Bakspark|back kick
+Spinnspark|spinning back kick;hook kick
+Øksespark|axe kick
+Flygende spark|hoppspark;flying kick
+Kne|knespark;kneing
+Albue|albueslag;elbow
+Kvelning|chokehold;choke;halsgrep;strupetak
+Rear naked choke|bakfra-kvelning
+Guillotine|giljotin
+Triangel|triangle choke;trekantkvelning
+Armbar|armlås;juji gatame
+Kimura
+Americana|ude garami
+Beinlås|leg lock;heel hook;benlås
+Omoplata
+Guard|garde;gard
+Mount|full mount
+Half guard|halvguard
+Side control|sidekontroll
+Nedtaging|takedown;double leg;single leg;nedtak
+Tapping|tap out;tappe ut;gi seg
+Clinch|klinsj
+Cross|rett høyre;krysslag;straight
+Overhånd|overhand
+Spinning backfist|backfist
+Kombinasjon|jab-cross;en-to
+Dukke|slippe;unnvike;slip;bob and weave
+Feint|finte
+Teknisk knockout|tko;teknisk ko
+Poengseier|poengavgjørelse;enstemmig avgjørelse
+Ippon
+Waza-ari|wazaari
+Yuko
+Koka
+Shido
+Hajime
+Matte|mate;tatami;brytematte;tatamimatte
+Ringgulv|kanvas
+Oktagon|octagon;buret;bur
+Ringhjørne|hjørne
+Hjørnemann|cutman;sekundant
+Gong|bjelle;ringeklokke
+Nedtelling|telling;telle til ti;åtte sekunder
+Hansker med åpne fingre|mma-hansker
+Tannbeskytter
+Hodebeskytter|hjelm
+Leggbeskytter|leggskinn
+Susp|skrittbeskytter
+Boksesekk|sandsekk
+Bokseputer|mitts;slagputer;pads
+Bandasje|håndbandasje
+Vektklasse|vektklasser
+Tungvekt|heavyweight
+Lettvekt|lightweight
+Fjærvekt|featherweight
+Weltervekt|welterweight
+Mellomvekt|middleweight
+Bantamvekt|bantamweight
+Fluevekt|flyweight
+Tittelkamp|tittel;vm-kamp
+Mesterskapsbelte|tittelbelte
+Dan|dan-grad;1. dan
+Kyu
+Gradering|beltegradering
+Bukking|bukke;hilse
+Kiai|kamprop;kampskrik
+Dobok
+Dojang
+Poomsae
+Kyorugi
+Kumite
+Kihon|grunnteknikk
+Gyaku zuki|gyaku tsuki
+Oi zuki|oi tsuki
+Mawashi geri
+Randori
+Ukemi|fallteknikk;falle riktig
+Rei
+Obi
+Kimono
+Hakama
+Bokken|tresverd
+Shinai|bambussverd
+Katana|samuraisverd
+Nunchaku|nunchucks
+Bo|bostav;stav
+Sai
+Kastestjerne|shuriken;ninjastjerne
+O soto gari|osoto gari
+Ippon seoi nage|seoi nage;skulderkast
+Hoftekast|o goshi
+Uchi mata
+Tomoe nage|offerkast
+Brolegging|bro;bridge
+Suplex|souplesse
+Rulle|koldbøtte
+Fall|skulderseier;pin
+Brytedrakt|singlet
+Brytesko
+Mawashi|sumobelte
+Yokozuna
+Dohyo
+Kårde|epee
+Florett
+Sabel
+Touché|touche;treff
+En garde
+Riposte
+Aikikai|aikijutsu
+Iaido
+Naginata
+Kyudo
+Karatehugg|karate chop;karateslag;shuto
+Knuse planker|brekke planker;knuse murstein;tameshiwari
+Skyggeboksing|shadowboxing
+Hoppetau
+Samurai
+Muay boran
+Pradal serey|kun khmer
+Silat|pencak silat
+Kalaripayattu
+Vovinam
+Kempo|kenpo
+Systema
+Shaolin|shaolin kung fu
+Drunken master|drunken boxing;fullemannsstil
+Trane|tranen;tranespark
+Tigerstil|tiger
+Mantis|knelerstil
+Bare knuckle|bareknuckle
+Diskvalifikasjon|ulovlig slag;slag under beltestedet
+
+## friluft|sport|ting|tur|Du skal på telttur. Hva tar du med?|Én ting|Utstyr, klær og mat som er naturlig å ha med på overnattingstur i naturen godkjennes, men ikke folk og store møbler.
+Telt
+Sovepose
+Liggeunderlag|underlag
+Mat|niste;matpakke
+Fyrstikker|fyrstikk
+Vann|vannflaske;drikkeflaske
+Lommelykt|lykt
+Hodelykt
+Kniv|tollekniv;lommekniv;turkniv
+Pølser|grillpølser;pølse
+Sekk|ryggsekk;tursekk
+Primus|stormkjøkken;kokeapparat;trangia
+Klær|skift;ekstra klær;klesskift
+Fiskestang
+Marshmallows|marshmallow
+Kart|turkart
+Kompass
+Lighter|tenner
+Regnjakke|regntøy;regnklær
+Dopapir|toalettpapir
+Myggspray|myggmiddel;myggolje
+Fjellstøvler|tursko;sko;støvler;turstøvler
+Pute|reisepute
+Sjokolade|kvikk lunsj
+Ved
+Øks
+Hengekøye
+Ullundertøy|ullklær;superundertøy
+Lue
+Votter|hansker
+Sokker|ullsokker
+Mobil|telefon
+Kopp|kåsa;kåse;turkopp;guksi
+Termos
+Kakao|varm sjokolade;solbærtoddy
+Kaffe|kokekaffe;pulverkaffe
+Real turmat|frysetørket mat;turmat;real
+Kjele|gryte;turkjele;kjelesett
+Stekepanne|panne;takke
+Bestikk|spork;skje;gaffel;turbestikk
+Tallerken|turtallerken
+Førstehjelpsskrin|førstehjelpsutstyr;førstehjelp
+Plaster|gnagsårplaster;compeed
+Tannbørste
+Tannkrem
+Solkrem
+Presenning|tarp
+Sitteunderlag|sitteplate
+Powerbank|nødlader;lader
+Teltplugger|plugger;teltplugg
+Teltstenger|teltstang
+Tau|snor;paracord
+Gass|gassboks;gassflaske
+Rødsprit
+Opptenningsbriketter|tennbriketter;tennvæske
+Bark|never
+Tennstål
+Brød|brødskiver
+Lomper|pølselompe
+Pølsebrød
+Ketchup|sennep
+Pinnebrøddeig|pinnebrød
+Grillspyd|pølsepinne;grillpinne
+Grill|engangsgrill
+Kikkert
+Fjellduk|vindsekk;jervenduk;nødduk
+Genser|ullgenser;fleecejakke;fleece
+Dunjakke|boblejakke
+Vindjakke|skalljakke;jakke
+Turbukse|bukse
+Regnbukse
+Undertøy|truse;boxer
+Buff|hals;skjerf
+Gummistøvler
+Crocs|sandaler;leirsko;slippers
+Badetøy|badebukse;badedrakt
+Håndkle|turhåndkle
+Såpe|grønnsåpe
+Våtservietter
+Håndsprit|antibac
+Søppelpose|avfallspose;pose
+Lanterne|teltlampe;teltlykt;campinglykt
+Batterier|ekstra batterier
+Stearinlys|telys
+Kortstokk|kort;kortspill
+Terninger|yatzy
+Bok|lesestoff
+Gitar|ukulele
+Høyttaler
+Kamera
+Fløyte
+GPS|håndholdt gps
+Nødpeilesender|satellittsender
+Myggnett|myggnetting
+Innerpose|lakenpose
+Pumpe|luftpumpe
+Luftmadrass|oppblåsbart liggeunderlag;madrass
+Campingstol|turstol;stol
+Teppe|pledd;ullteppe
+Gaffateip|teip;gaffa;tape
+Reparasjonssett|lappesaker
+Sysaker|nål og tråd;sikkerhetsnål
+Multiverktøy|leatherman;multitool
+Spade|dospade;hagespade
+Sag|bålsag;tursag
+Vannrenser|vannfilter;vannrensetabletter
+Vannkanne|vanndunk;vannpose
+Fiskesnøre|sluk;fiskeutstyr
+Hund|bikkje
+Hundefôr|hundemat
+Kløv
+Kano|kajakk
+Turstaver|gåstaver;staver;vandrestaver
+Truger
+Kjeks|bixit
+Nøtter|nøtteblanding;trail mix
+Rosiner|tørket frukt
+Banan|frukt;eple;appelsin
+Havregryn|havregrøt;grøt;müsli
+Nudler|mr. lee
+Pasta
+Pannekakerøre|pannekaker
+Bacon
+Egg
+Tomatsuppe|suppe;posesuppe
+Makrell i tomat|stabburet makrell;hermetikk
+Knekkebrød
+Brunost|ost
+Salami|spekepølse;spekemat
+Smør|smøreost;ost på tube;kaviar
+Boller|kanelboller
+Godteri|smågodt;sukkertøy;drops
+Chips|potetgull
+Brus
+Saft
+Tepose|te
+Salt|krydder
+Matolje
+Boksåpner|flaskeåpner
+Skjærebrett
+Oppvaskbørste|oppvaskmiddel;oppvaskkost;skrubb
+Aluminiumsfolie|folie
+Bålpanne|bålrist;grillrist
+Vedhansker|grytekluter;grillvott
+Medisiner|paracet;ibux
+Flåttplukker|flåttfjerner
+Solbriller
+Caps|solhatt
+Myggstift|afterbite;kløestillende;myggbalsam
+Sovemaske|øremaske
+Ørepropper
+Penger|bankkort
+Notatbok|dagbok;turbok
+Bærspann|bærplukker
+Pakkpose|vanntett pose;tørrpose;drybag
+Regntrekk|regntrekk til sekken
+Refleks
+Turkart på mobilen|kartapp;ut.no
+Nøkler|bilnøkler
+Frisbee
+Fotball|ball
+Teltduk til gulv|footprint;teltunderlag
+Varmepose|varmeputer;håndvarmere
+Lavvo
+
+## fiske|sport|ting|tur|Du skal på fisketur. Hva trenger du?|Én ting|Utstyr, agn, klær, mat og det du ellers trenger på fisketur godkjennes, også isfiske og fiske fra båt.
+Fiskestang|stang
+Mark|meitemark;makk;metemark
+Krok|fiskekrok;angel
+Sluk
+Snøre|fiskesnøre;sene;fiskeline
+Båt|robåt
+Agn
+Fiskekort
+Dupp
+Håv|fiskehåv
+Kniv|fiskekniv;filetkniv
+Bøtte|bøtta
+Flue|fluer
+Redningsvest|flytevest
+Tålmodighet|flaks
+Snelle|fiskesnelle;hjul
+Mat|niste;matpakke
+Søkke|lodd;blylodd
+Garn|fiskegarn
+Vann|sjø;elv;innsjø
+Fisk
+Reker|reke
+Spinner|spinnere
+Wobbler|woblere
+Pilk
+Fluestang
+Vadere|vadebukse
+Støvler|gummistøvler;sjøstøvler
+Fiskeboks|slukboks;utstyrsboks;redskapsboks
+Regntøy|regnjakke;regnklær
+Varme klær|klær;ullgenser
+Isbor|isborr
+Pilkestikke|pilkestang;isfiskestang
+Kasteslukstang|slukstang;haspelstang
+Teleskopstang
+Haspelsnelle
+Fluesnelle
+Multiplikatorsnelle|multisnelle
+Harpe|makrellhekle;hekle;makrellharpe
+Håndsnøre|juksa;dorg;dorgesnøre
+Teine|krabbeteine;hummerteine
+Ruse|åleruse
+Line|fiskelina
+Harpun|lyster
+Klepp|fiskeklepp
+Åre|årer
+Motor|påhengsmotor;båtmotor
+Bensin
+Anker|dregg
+Tau
+Øsekar|øse
+Ekkolodd
+Kart|sjøkart;turkart
+GPS|kartplotter
+Kaffe|kaffekjele
+Termos
+Drikke|vannflaske;drikkeflaske
+Sjokolade|kvikk lunsj
+Pølser
+Sekk|ryggsekk
+Sitteunderlag|sitteplate
+Campingstol|fiskestol;stol
+Telt
+Primus|stormkjøkken
+Stekepanne|panne
+Smør
+Salt
+Folie|aluminiumsfolie
+Fyrstikker|lighter
+Ved|bål
+Myggmiddel|myggspray;myggolje
+Myggnett|myggnetthatt
+Solbriller|polariserte briller;polaroidbriller
+Caps|hatt;fiskehatt
+Lue
+Votter|hansker
+Solkrem
+Flytedress|flytedrakt
+Fiskevest
+Tang|kroktang;kroksløser;krokløser
+Saks
+Nebbtang
+Fiskekølle|avliver;fiskebanker;prest
+Vekt|fiskevekt
+Målebånd|målestokk;linjal
+Fiskestativ|stangholder;stativ
+Fiskepose|plastpose;pose
+Kjølebag|kjøleboks;fiskekasse
+Is|isposer
+Svivel|leksvivel;hempe
+Fortom|fluorkarbon;wirefortom;stålfortom
+Jigg|jigghode;jigger
+Gummifisk|shad;softbait;gummimakk
+Skjesluk|skje
+Skjell|blåskjell;albueskjell
+Maiskorn|mais
+Brød|brødagn;loff
+Maggot|maggots;larver;fluelarver
+Makrellbit|sildebit;sild;fiskebit
+Leirkrok|edderkopp;reketackle
+Tørrflue
+Våtflue
+Nymfe
+Streamer
+Tube|tubeflue
+Laksflue|lakseflue
+Fluefett|fluedope;fluespray
+Fluebindingssett|fluebindingsutstyr;fluestikke
+Kasteline|flueline;fluesnøre
+Backing
+Flåte|flytering;belly boat
+Kano|kajakk
+Vadestav|vadestokk
+Vadesko|vadestøvler
+Hodelykt|lommelykt
+Mobil|telefon
+Kamera
+Dagslys|godt vær
+Bil
+Førstehjelpsskrin|plaster
+Reservekroker|ekstra kroker;trippelkrok;trekrok
+Knute|fiskeknute
+Dobbeltkrok|enkeltkrok
+Kobling|perler
+Isfiskestol|krakk
+Reinskinn|skinn
+Øse til is|iskule;hullsleiv
+Ispigger
+Pulk|akebrett
+Refleks|lanterne
+Røykovn|røykeovn;røykeboks
+Skjærebrett|fjøl
+Tørkepapir|håndkle;fille
+Brygge|kai;svaberg
+Statlig fiskeavgift|fiskeravgift;fiskeavgift
+Skift|tørre sokker;ekstra klær
+Kompass
+Fiskebok|fiskeguide
+Tidevannstabell|værmelding;yr
+Fiskekamerat|venner;kompis;fiskevenn
+
+## alpinanlegg|sport|sted|skisted|Nevn et norsk skisted eller alpinanlegg|Navnet på stedet|Norske alpinanlegg, skisentre, skihaller og kjente fjell- og skisteder godkjennes, også nedlagte, men ikke steder i utlandet.
+Trysil|trysilfjellet;skistar trysil
+Hemsedal|hemsedal skisenter;skistar hemsedal
+Geilo|geilo skisenter
+Hafjell
+Kvitfjell
+Voss|voss resort;voss skisenter
+Tryvann|oslo vinterpark;skimore oslo;tryvann vinterpark;wyller;wyllerløypa
+Beitostølen|beito
+Oppdal|oppdal skisenter
+Norefjell
+Holmenkollen
+Hovden|hovden alpinsenter;hovden skisenter
+Sjusjøen
+Lillehammer|nordseter
+Narvik|narvikfjellet
+Gaustablikk|gausta skisenter;gaustatoppen
+Rauland|rauland skisenter
+Myrkdalen|myrkdalen fjellandsby
+Skeikampen|skei
+Stryn|stryn sommerski;stryn sommarski;strynefjellet
+Sogndal|sogndal skisenter;hodlekve;sogn skisenter
+Røldal|røldal skisenter
+Sirdal|sirdal skisenter;tjørhom;ålsheia
+Drammen|drammen skisenter;aronsløypa
+Kongsberg|kongsberg skisenter;funkelia
+Varingskollen|varingskollen alpinsenter
+Kirkerudbakken|bærum skisenter
+Vassfjellet|vassfjellet skisenter
+SNØ|snø oslo;snøhallen;snøhallen på lørenskog;sno lørenskog
+Bjorli|bjorli skisenter
+Gautefall|gautefall skisenter
+Vrådal|vrådal panorama
+Lifjell|lifjell skisenter
+Ål|ål skisenter
+Gol|gol skisenter;golsfjellet;storefjell
+Nesbyen|nesbyen alpinsenter
+Ustaoset
+Finse
+Haukelifjell|haukeli;haukelifjell skisenter;vågsli
+Bjørnfjell
+Målselv|målselv fjellandsby;myrefjell
+Tromsø|tromsø alpinpark;kroken;tromsø skisenter
+Bodø|bestemorenga
+Mosjøen|kjemsåsen
+Mo i Rana|skillevollen
+Korgenfjellet
+Lyngen|lyngsalpene
+Alta|sarves;sarves alpinsenter
+Stranda|strandafjellet;strandafjellet skisenter
+Ørsta|ørsta skisenter;bondalseidet
+Volda
+Ålesund|ålesund skisenter
+Fjellsætra|sykkylven
+Sunndal|sunndal skisenter
+Molde|tusten;tusten skisenter
+Harpefossen|harpefossen skisenter
+Jølster|jølster skisenter
+Sauda|sauda skisenter;svandalen
+Eikedalen|eikedalen skisenter;kvamskogen
+Furedalen|furedalen alpin
+Fjellhaugen|fjellhaugen skisenter;kvinnherad skisenter
+Folgefonna|fonna glacier ski resort;folgefonna sommarskisenter
+Galdhøpiggen|galdhøpiggen sommerskisenter;juvass
+Lom|lom skisenter
+Lemonsjøen
+Vaset|valdres alpinsenter;valdres
+Fagernes
+Aurdal|valdres alpin;aurdal i valdres
+Tisleidalen
+Synnfjell|spåtind
+Gålå|gålå alpinsenter;wadahl
+Fefor
+Venabu|venabygdsfjellet;ringebu
+Øyer|øyerfjellet
+Dombås|dombås skisenter
+Raudalen|beitostølen raudalen
+Høvringen
+Rondane|mysusæter;otta
+Grong|grong skisenter
+Meråker|meråker alpinsenter
+Gråkallen|skistua;vintersenteret
+Røros
+Hummelfjellet|hummelfjell alpinsenter
+Ålen|ålen skisenter
+Tynset|savalen
+Vegglifjell|vegglifjell skisenter;veggli
+Blefjell
+Uvdal|uvdal alpinsenter
+Rødberg
+Rjukan|vemork
+Tuddal
+Kvitåvatn
+Kyrkjebygdheia|treungen
+Bortelid|bortelid skisenter
+Ljosland|åseral
+Eikerapen
+Knaben|knaben skisenter
+Brokke|brokke alpinsenter
+Setesdal|bykle
+Budor|budor skitrekk;budor skianlegg
+Hurdal|hurdal skisenter
+Grefsenkleiva|grefsen;grefsenkollen;trollvann
+Solfonn|solfonn skisenter;seljestad
+Skrim
+Ringkollen
+Vestlia
+Turufjell|flå
+Høgevarde
+Vikerfjell|tosseviken
+Kongsvinger|liermoen;kongsvinger skisenter
+Furutangen|rena
+Engerdal|drevsjø
+Femund|femunden
+Teveltunet
+Spidsbergseter
+Lillomarka|linderudkollen;linderudkollen skianlegg
+Marikollen|marikollen skisenter
+Ingierkollen|ingierkollen slalåmsenter
+Skien|skien fritidspark
+Lygna|lygna skisenter
+Hønefoss
+Hammerfest
+Harstad|harstad skisenter
+Sortland|ånstadblåheia
+Svolvær|lofoten;kongstind;lofoten alpinsenter
+Gilja|gilja alpin
+Stavtjørn|stavtjørn alpin
+Fidjeland|sinnes;fidjeland skitrekk
+Hallingdal
+Hardangervidda
+Filefjell|tyin;tyin-filefjell;tyin filefjell
+Hemsedalsfjellet
+Jotunheimen
+Romsdalen|åndalsnes;skorgedalen
+Surnadal|sæterlia;sæterlia skisenter
+Nerskogen|trollheimen
+Steinkjer
+Namsos
+Rindal|rindal skisenter
+Dagali|dagali fjellpark
+Overøye|stordal;arena overøye
+Vikersund|vikersundbakken
+Granåsen
+Natrudstilen
+Sognefjellet|turtagrø
+
+## fotballord|sport|ord|fotball|Nevn et ord som har med fotball å gjøre|Ett ord eller uttrykk|Regler, roller, utstyr, teknikk, turneringer og uttrykk fra fotballen godkjennes, men ikke navn på spillere og klubber.
+Mål|målet
+Ball|fotball;lær;lærkule
+Keeper|målvakt;målmann
+Offside
+Corner|hjørnespark
+Straffe|straffespark
+Dommer|hoveddommer
+Gult kort|gult
+Rødt kort|rødt;utvisning
+Frispark
+Spiss|angriper
+Forsvar|forsvarer;forsvarsspiller
+Midtbane|midtbanespiller
+Bane|fotballbane
+Fotballsko|knottesko;knotter
+VAR|videodømming
+Innkast
+Lag|fotballag
+Heading|heade;nikk;nikke
+Pasning|sentring;passe
+Tackling|takling;takle
+Trener|manager
+Scoring|score;skåre
+Hattrick|hat trick;hat-trick
+VM|fotball-vm;verdensmesterskapet
+Omgang|første omgang;andre omgang
+Pause|halvtid
+Drakt|trøye;fotballdrakt
+Leggskinn|leggbeskyttere
+Champions League|mesterligaen
+Premier League
+Kamp|fotballkamp
+Skudd|skyte
+Midtstopper|stopper
+Back|sideback;høyreback;venstreback
+Ving|kantspiller;ytterving;kant;wing
+Kaptein|kapteinsbind
+Innbytter|benkesliter
+Bytte|spillerbytte
+Tilskuer|publikum;tilskuere
+Supporter|fan;tifo;supportere
+Stadion|arena
+Tribune|ståtribune
+Gress|kunstgress;gressmatte
+Målstang|stang;stolpe
+Tverrligger|tverrliggerskudd;tverliggeren
+Nett|nettet;målnett
+Sekstenmeter|16-meter;straffefelt;boksen;feltet
+Femmeter|5-meter;målgård;målfelt
+Dribling|drible;finte
+Tunnel|mellom beina
+Assist|målgivende;målgivende pasning
+Selvmål
+Avspark|kickoff
+Utspark|målspark
+Fløyte|dommerfløyte
+Eliteserien|tippeligaen
+Toppserien
+OBOS-ligaen|1. divisjon;første divisjon
+Cup|cupfinale;nm-cup;norgesmesterskapet
+EM|fotball-em
+La Liga
+Serie A
+Bundesliga
+Ligue 1
+Europaligaen|europa league
+Conference League|conferenceligaen
+Nations League|nasjonsligaen
+Landslag|landslaget;a-landslag
+Landskamp
+Privatkamp|treningskamp;vennskapskamp
+Finale|semifinale;kvartfinale
+Ekstraomganger|ekstraomgang
+Straffesparkkonkurranse|straffekonk;straffekonkurranse
+Tilleggstid|overtid;stopptid
+Uavgjort|remis;poengdeling
+Seier|vinne
+Tap|tape
+Tabell|serietabell
+Opprykk
+Nedrykk
+Kvalik|kvalifisering;kvalkamp
+Seriemester|seriegull;gull
+Pokal|trofé
+Derby|lokaloppgjør
+El Clásico|el clasico
+Overgang|spillerovergang;overgangsvindu
+Kontrakt
+Agent
+Akademi|fotballakademi
+Linjedommer|assistentdommer
+Fjerdedommer
+Flagg|linjeflagg;hjørneflagg;cornerflagg
+Fordel|fordelsregel
+Hands|hånd;handsball
+Filming|filme;stupe
+Mur
+Innlegg|innleggspasning;kryss
+Stikker|gjennombruddspasning;stikkpasning
+Veggpasning|veggspill;veggpasning
+Langpasning|langball;crosspasning
+Tilbakespill|støttepasning
+Brassespark|saksespark
+Volley|halvvolley;volleyskudd
+Lobb|chip;chippe
+Panenka
+Skrudd ball|skru;skrudd skudd
+Knuckleball
+Langskudd|distanseskudd
+Tåfis|tåspark
+Hælspark|hæl;hælflikk
+Rabona
+Overstegsfinte|stepover;oversteg
+Zidane-finte|marseille turn;roulette
+Cruyff-finte|cruyff turn
+Elastico
+Triksing|trikse;sjonglering
+Mottak|første touch;touch;førstetouch
+Kontring|kontre;kontra;overgangsspill
+Press|høyt press;gjenvinningspress;gegenpress
+Ballbesittelse|ballinnehav
+Tiki-taka|tikitaka
+4-3-3|formasjon;4-4-2;4-5-1
+Taktikk|spillestil
+Offsidefelle
+Soneforsvar|sone
+Mannsmarkering|markering
+Libero|sweeper
+Wingback|vingback
+Sekser|anker;6-er;defensiv midtbane
+Åtter|box-to-box;8-er
+Tier|playmaker;10-er;offensiv midtbane
+Falsk nier|falsk 9-er;nier;niende
+Sidelinje
+Dødlinje|mållinje
+Midtsirkel|midtsirkelen;midtstrek;midtlinje
+Straffemerke|straffemerket;ellevemeter;ellevemetersmerket
+Målteknologi|mållinjeteknologi
+Redning|keeperredning
+Clean sheet|nullen;holde nullen
+Utboksing|bokse ut ballen
+Keeperhansker|hansker
+Garderobe
+Innbytterbenk|benken;benk
+Oppvarming|varme opp
+Trening|fotballtrening
+Skade|korsbånd;korsbåndsskade
+Karantene
+Advarsel
+Feltstuss|felling;ulovlig takling
+Lagoppstilling|startoppstilling;startellever;førsteellever
+Ellever|11-er;syver;7-er;9-er;femmer
+Bortelag|bortekamp;bortebane
+Hjemmelag|hjemmekamp;hjemmebane
+Bortedrakt|hjemmedrakt;tredjedrakt
+Bortemålsregelen|bortemål
+Toppscorer|gullstøvel;gullstøvelen
+Ballon d'Or|gullballen
+Banens beste|spillerbørs
+Kommentator
+Fotballfest|fotballøkt;løkkefotball;løkke
+Norway Cup
+FIFA
+UEFA
+NFF|norges fotballforbund
+Fantasy|fantasy football;fpl
+Tippekupong|tipping;tippe
+Fotballkort
+Vuvuzela
+Supportersang|heiarop;sang
+Skjerf|supporterskjerf
+Banner
+Bluss|pyro
+Banestorming
+Målfeiring|feiring;jubel;skli på knærne
+Ro-feiring|robot-feiring;rofeiring
+Sesongkort
+Kiosk|kioskvakt;pølse i pausen;kampkiosk
+Banemester|gressklipper
+Ballgutt|balljente;ballhenter
+Scout|talentspeider;speider
+Fysio|fysioterapeut
+Drikkepause|kjølepause
+Dødball
+Direkte frispark|indirekte frispark
+Myntkast|kaste mynt
+Dropp|dropball
+Målforskjell|målforhold
+Gruppespill|sluttspill;utslagsrunde
+Åttedelsfinale|sekstendelsfinale
+Futsal
+Fotballgolf
+Expected goals|xg
+Gult kort for tidstrøstring|uthaling;drøye tid
+Fair play
+Lagfoto|lagbilde
+
+## svommehall|hverdag|ting|badeland|Du er i en svømmehall eller et badeland. Hva finner du der?|Én ting|Utstyr, rom, attraksjoner, folk og ting som hører til i svømmehall og badeland godkjennes, men ikke ting fra stranda og havet.
+Vann
+Basseng|svømmebasseng
+Sklie|vannsklie;rutsjebane;vannrutsjebane
+Stupebrett|stupetårn;springbrett
+Badevakt|livredder
+Garderobe
+Dusj|dusjer
+Boblebad|jacuzzi;boblebasseng;spabad
+Klor
+Badstue|sauna
+Badebukse|badeshorts
+Badedrakt|bikini;badetøy
+Håndkle
+Svømmebriller|dykkerbriller
+Folk|badegjester;mennesker
+Barn|unger
+Badering|baderinger
+Badehette
+Stige|bassengstige
+Flytebrett|svømmebrett;brett;svømmeplate
+Barnebasseng|plaskebasseng;småbarnsbasseng;babybasseng
+Bølgebasseng|bølger;bølgemaskin
+Skap|garderobeskap
+Kiosk|kafé;kafeteria
+Armringer|vinger;oppblåsbare armringer
+Ball|badeball
+Såpe|dusjsåpe;shampo;sjampo
+Billettluke|resepsjon;kasse
+Hårføner|føner;hårtørker
+Do|toalett
+Fliser|flis;våte fliser
+Nøkkel|skapnøkkel;nøkkelbånd;armbånd
+Varmtvannsbasseng|terapibasseng;varmebasseng
+Flytevest|redningsvest
+Livbøye|redningsbøye
+Redningsstang|redningskrok;båtshake;livreddertsang
+Fløyte
+Klokke|svømmeklokke;tempoklokke
+Elv|strømelv;strømkanal;bølgeelv;lazy river
+Foss|fontene;vannfontene;vannspreder
+Kulp|kaldkulp;kaldtvannskulp
+Klatrevegg|klatrevegg over vannet
+Femmeter|femmeter;femmeteren;5-meter
+Tier|timeter;timeteren;10-meter
+Treer|tremeter;3-meter
+Traktsklie|trakt;berg- og dalbane
+Slengtau|tarzantau;tau
+Pølse|flytepølse;pool noodle;skumpølse;svømmepølse
+Flytematte|flåte;oppblåsbar matte;tube
+Dykkepinner|dykkeringer;dykkeklosser
+Dykkedukke|livredningsdukke
+Svømmeføtter|finner
+Snorkel
+Vannpistol|vannkanon;vannbøtte;tippebøtte
+Badeand
+Baneline|banedeler;banetau;baner
+Startpall|startblokk
+Rekkverk|gelender
+Trapp
+Tribune
+Benk
+Solseng|fluktstol;liggestol
+Speil
+Knagg|knagger
+Vannaerobic|vanngymnastikk
+Svømmekurs|svømmetrening;svømmeskole
+Svømmelærer|instruktør;svømmetrener
+Svømmer|svømmere
+Skoleklasse|skoleelever;elever
+Babysvømming|babyer
+Badebleie|svømmebleie;bleie
+Badetøfler|slippers;badesko;crocs
+Skotrekk|skostativ;skohylle
+Skilt|forbudsskilt;plakat
+Løping forbudt|badevettregler;regler
+Hjertestarter|førstehjelpsskrin
+Plaster
+Høyttaler|musikk
+Lys|bassenglys;lamper
+Vinduer|vindu
+Palme|plastpalmer;palmer;planter
+Is|iskrem
+Pommes frites|pølse i brød
+Slush
+Brusautomat|godteriautomat;automat
+Vannautomat|drikkefontene
+Bursdagsselskap|bursdagsrom
+Dampbad|dampbadstue;steam
+Spa|massasje
+Solarium
+Treningsrom|treningssenter
+Barnevogn|stellebord;stellerom
+Rullestolheis|bassengheis;hc-heis
+Sluk
+Rør|dyser;massasjedyser
+Pumpe|renseanlegg;filter
+Termometer|temperaturskilt
+Kø|skliekø
+Trafikklys|lys på sklia
+Vannpolomål|vannpolo;vannball
+Basketkurv
+Hoppeputer i vann|vannhinderløype;hinderløype
+Grotte|hule
+Piratskip|skip;båt
+Vaskemopp|nal;vaskebøtte;gulvnal
+Plaststol|stol
+Badetøyssentrifuge|sentrifuge
+Plastpose|våtpose
+Badebag|bag
+Hoppkant|bassengkant
+Bunn|bassengbunn;grunna
+Dypbasseng|dypdel;dypen
+50-metersbasseng|50-meter;25-metersbasseng;25-meter
+Rynkete fingre|rosinfingre
+Hår|hårstrikk;hårball
+Undervannsvindu
+Utebasseng|utendørsbasseng
+
+## lekeplass|hverdag|ting|lekeplass|Nevn noe du finner på en lekeplass|Én ting|Lekeapparater, utstyr, leker, folk og natur som er vanlig på en lekeplass godkjennes, men ikke navn på leker man leker.
+Huske|husker;disse;dissa
+Sklie|rutsjebane;sklia
+Sandkasse
+Klatrestativ
+Vippehuske|dumphuske;vippe;dumpe;vippedisse
+Barn|unger
+Karusell|snurrekarusell
+Foreldre|mamma;pappa;voksne
+Sand
+Benk
+Spade|sandspade
+Bøtte
+Klatrevegg
+Trampoline|nedgravd trampoline
+Lekehus|hytte;dukkehus
+Fugleredehuske|kurvhuske;reirhuske;redehuske
+Taubane|zipline;løpestreng
+Fotballmål|fotballbane;ballbinge
+Ball
+Basketkurv|basketstativ
+Klatretau|tau
+Klatrenett|nett;edderkoppnett
+Balansebom|balansestokk;stokker;balanselek
+Armgang|monkey bars;armgangsstige
+Turnstang|stang;turnstativ
+Fjærdyr|vippedyr;gyngedyr;gyngehest;fjærhest
+Gjerde
+Gress|gressplen;plen
+Trær|tre;klatretre
+Søppelkasse|søppelbøtte;søppeldunk
+Barnevogn
+Tårn|klatretårn
+Hinderløype
+Stige
+Bro|hengebro
+Tunnel|rør;krypetunnel
+Gummidekke|gummiasfalt;gummimatte
+Dekk|bildekk;dekkhuske
+Bark|flis;barkflis
+Grus|stein;småstein
+Port|grind
+Skilt|lekeplasskilt
+Bord|piknikbord;bord med benker
+Lekebil|gravemaskin;lekegravemaskin
+Sandformer|sandform;kakeformer
+Rake|rive
+Sil|sikt
+Trehjulssykkel|sykkel
+Sparkesykkel
+Skatepark|skateramp;rampe
+Asfalt
+Kritt|gatekritt;asfaltkritt
+Paradis|paradisrute;hopperuter
+Hoppetau
+Husketau|slengtau;tauhuske
+Babyhuske|babydisse
+Bordtennisbord
+Båt|lekebåt;piratskip;skip
+Tog|leketog;lokomotiv
+Lekebutikk|lekebutikkdisk;butikkbod
+Pumpetrack|pumptrack;sykkelbane
+Akebakke|haug;bakke
+Vannpost|vannpumpe;drikkefontene;vannlek
+Sølepytt|vannpytt;gjørme;søle
+Bålplass|bålplass;grillplass;grill
+Gapahuk|lavvo
+Busker|hekk
+Blomster|løvetann
+Maur|insekter;biller
+Pinner|pinne;kvister
+Kongler
+Fugler|due;skjære;måke
+Katt
+Hund
+Hundebæsj|kattebæsj
+Lyktestolpe|lys;lampe
+Sykkelstativ
+Barnehagebarn|barnehage
+Barnehageansatt|barnehagelærer;pedagog
+Reflekser|refleksvest
+Glemt vott|votter;gjenglemte klær;lue
+Smokk
+Tyggis|tyggegummi
+Snop|godteripapir;søppel
+Matpakke|niste
+Vannflaske
+Klatrestein|buldrestein
+Klatrepyramide|taupyramide;pyramide
+Trinser|stubber;trestubber;tråkkesteiner
+Pratetrakt|talerør;telefonrør;snakkerør
+Musikkinstrument|xylofon;lekexylofon;klokkespill
+Tavle|krittavle;tresjakk
+Labyrint
+Ratt|styrhjul
+Håndtak
+Disseramme|huskestativ
+Spinner|snurretopp;snurrestang;snurrepinne
+Kiosk
+Toalett|do
+Parkering
+
+## skolegard|hverdag|aktivitet|barnelek|Nevn en lek man kan leke i skolegården|Navnet på leken|Leker, ballspill og andre aktiviteter fra friminuttene godkjennes, men ikke dataspill og skolefag.
+Sisten|ha'n;tikken;har'n;ta'n
+Gjemsel|gjemme;gjemmeleken
+Fotball|spille fotball
+Kanonball
+Hoppe tau|hoppetau
+Hoppe paradis|paradis
+Boksen går|spark på boksen;sparke boksen;boksen
+Stikkball
+Slåball
+Politi og røver|politi og tyv;røver og politi
+Rødt lys|rødt lys grønt lys;rødt lys, stopp;1-2-3 rødt lys
+Frysleken|stivheks;frys;stiv heks;troll og heks
+Basket|basketball
+Alle mine kyllinger|alle mine kyllinger kom hjem;kyllinger kom hjem
+Haien kommer|haisisten
+Kongen befaler|simon sier
+Hoppe strikk|strikk;hoppestrikk
+Huske|disse
+Brennball
+Ballbinge|ballen;løkkefotball
+Snøballkrig|snøball
+Hauk og due|haukelek;hauk
+Capture the flag|flagget;ta flagget;stjele flagget
+Lava|gulvet er lava;bakken er lava
+King|konge i ruta;firkant;ruteball;four square
+Klatre|klatre i klatrestativ
+Skli|skli på sklia
+Kiss, klapp og klem|kyss klapp og klem;kyss, klapp eller klem;kiss klapp klem
+Jentene mot guttene|guttene mot jentene;jentene mot gutta
+Mor og far|familie;mamma, pappa, barn;far mor og barn
+Grisen i midten|gris i midten;apekatt i midten
+Kaste ball|ball;kaste på vegg
+Gjemmeboksen|boksgjemsel
+Bro bro brille
+Hermegåsa|herme
+Tauleken|tautrekking;dra tau;drakamp
+Kongen på haugen|konge på haugen
+Klinkekuler|spille kuler;kuler
+Bytte kort|pokémonkort;fotballkort;pokemonkort
+Hinke|hinkestein
+Hesteleken|leke hest;hest
+Kappløp|løpe om kapp;løpe
+Stafett
+Tresjakk|bondesjakk
+Stein, saks, papir|stein saks papir
+Håndbak|bryte håndbak
+Armgang
+Slå på ringen|slå på ring;ringen
+Tampen brenner
+Sjakk
+Katt og mus|katta og musa
+Reven og gjessene|rev og gås;reven og kyllingene
+Ta den ring|ta den ring og la den vandre;ringen vandrer
+Skattejakt
+Bygge hytte|hytte
+Bygge snømann|snømann;snøborg
+Ake|aking
+Kjedesisten|kjedetikken;lenkesisten;kjedetikken;lenketikken
+Skyggesisten|skyggetikken
+Høysisten|høytikken
+Parsisten|partikken
+Klemsisten|klemmetikken;klemmesisten
+Toalettsisten|dosisten;dotikken
+Sykdomssisten|sykehussisten;plastersisten
+Zombie|zombiesisten;infeksjon
+Varulv
+Mafia
+Klappeleker|klappelek;klapping;klappe
+Slå hjul|turne;stå på hendene
+Ti meter skog|10 meter skog;hundre meter skog
+Hvem tok kakene|hvem stjal kakene
+Bjørnen sover
+Ring rundt en rosenbusk|så går vi rundt en enebærbusk;enebærbusk
+Halen på grisen|ta halen;halesisten;haletikken
+Blindebukk
+Hviskeleken
+Sannhet eller konsekvens|nødt eller sannhet;sannhet eller nødt
+Navneleken|gjett hvem jeg er
+10 trekk|titrekk;ti trekk
+Volleyball
+Innebandy|landhockey
+Håndball
+Bordtennis|rundt bordet
+Tennis|badminton
+Skateboard|skate;sparkesykkel;sykle
+Frisbee
+Kubb
+Boccia
+Kaste pil på vegg|kaste mynt på vegg;kaste på stikka;stikka;kaste på stikken
+Vippe pinne
+Danseleken|danse;stoppdans;tiktokdans
+Rockering
+Stylter|gå på stylter
+Kritt|tegne med kritt
+Hoppe i sølepytter
+Superhelter|superheltleken;leke superhelter
+Ninja
+Krig|soldater;leke krig
+Leke butikk|butikk
+Skole|leke skole
+Trollet på broa|bukkene bruse
+Alle fugler fly
+Kaste bønneposer|erteposer
+Skli på isen|isskli
+Første mann til mølla|første mann til
+Nappe hale|halejakt;halejakt
+Alle fiskene|alle fisker i havet;fisken i det røde hav
+Hvor mange skritt får jeg|mor hvor mange skritt;hvor mange skritt
+Hvilken farge|farga er;hvilken farge har dere
+Gjemme nøkkel|gjemme ting
+Erobre land|landleken;stjele land
+Spioner|spionlek
+
+## bursdag|hverdag|aktivitet|feiring|Du er i bursdag. Hva gjør dere?|Én aktivitet|Alt som er vanlig å gjøre i bursdag for barn, ungdom eller voksne godkjennes, også forberedelser og opprydding.
+Spise kake|kake;spise bursdagskake;kakespising
+Synge bursdagssang|synge;hurra for deg som fyller ditt år;synge hurra for deg;bursdagssang
+Åpne gaver|få gaver;pakke opp gaver;gaver;gaveåpning
+Blåse ut lys|blåse ut lysene;lys på kaka
+Leke|leker
+Danse|dans;ha diskotek;disko
+Spise pizza|pizza
+Spise pølser|pølser;grille pølser
+Fiskedam
+Gi gaver|gi gave;ta med gave
+Stoleleken|stolleken
+Spise godteri|godteri;spise snop
+Drikke brus|brus
+Flasketuten peker på|flasketuten
+Gjemsel|leke gjemsel
+Piñata|pinata;slå i stykker pinjata
+Sette halen på grisen|halen på grisen;sett halen på grisen
+Skattejakt|rebus;rebusløp
+Spise is|is
+Feste|fest;ha fest
+Spise gelé|gele
+Bowling|dra på bowling
+Dra på lekeland|lekeland;leos lekeland;lekeklubb
+Kino|dra på kino
+Blåse opp ballonger|ballonger;leke med ballonger
+Pynte|henge opp pynt;henge opp flagg
+Se film|film;filmkveld
+Spise boller|boller;muffins;spise muffins
+Høre på musikk|musikk;høre musikk
+Spille spill|spill;brettspill;game
+Stikkball|kanonball
+Prate|snakke;skravle;mingle
+Hoppe på trampoline|trampolinepark;trampoline;rush
+Badeland|dra i badeland;bade;svømme
+Overnatting|sove over;overnatte;overnattingsbesøk
+Få frokost på senga|frokost på senga;frokost på sengen
+Invitere venner|invitere;sende invitasjoner;lage invitasjoner
+Bake kake|bake;pynte kake;lage kake
+Kle seg ut|utkledning;kostymefest;kostyme
+Ha på bursdagshatt|bursdagshatt;festhatt;bursdagskrone
+Ta bilder|ta selfie;fotografere
+Dele ut godteposer|godtepose;godtepose med hjem;godteposer
+Konkurranser|konkurranse
+Quiz|ha quiz;kahoot
+Karaoke|synge karaoke;singstar
+Laserdome|laser tag;lasertag
+Paintball|airsoft
+Escape room|rømningsrom
+Gokart|kjøre gokart
+Klatring|klatre;klatrehall
+Minigolf|spille minigolf
+Spille fotball|fotball;fotballbursdag
+Potetløp
+Sekkeløp
+Eggeløp
+Hviskeleken
+Stiv heks|frysleken;frysdans;stoppdans
+Kongen befaler
+Limbo|danse limbo
+Twister|spille twister
+Mimeleken|mime;charades
+Sannhet eller konsekvens|nødt eller sannhet
+Kims lek|kims lek med ting
+Gjettelek|gjett hvem;hvem er jeg
+Hesteskokasting|kaste på boks;kaste på blink
+Ballongdart|stikke hull på ballonger;sprekke ballonger
+Spise uten hender|spise bolle på snor;bolle på snor;henge boller på snor
+Spise sjokolade med hansker|sjokoladeleken;lue, votter og sjokolade;spise sjokolade med kniv og gaffel
+Trylleshow|tryllekunstner;trylling
+Klovn|klovneshow
+Ansiktsmaling|male ansiktet
+Hoppeslott|hoppe i hoppeslott
+Såpebobler|blåse såpebobler
+Perle|lage armbånd;lage smykker;lage perlearmbånd
+Lage slim|slim
+Male|tegne;keramikk;male keramikk
+Lage egen pizza|lage pizza;bake pizza
+Spise taco|taco;tacofest
+Grille|grillfest;hamburger;spise hamburger
+Spise sushi|sushi
+Popcorn|spise popcorn
+Spise chips|potetgull;chips
+Drikke saft|saft
+Drikke kaffe|kaffe;drikke kaffe og prate
+Skåle|skål;si skål
+Holde tale|tale;taler
+Gå på restaurant|restaurant;spise ute;ut og spise
+Spa|spadag;ansiktsmaske
+Sminke|sminke seg;male negler
+Kaste bursdagsbarnet i lufta|løfte bursdagsbarnet;gullstol;bære i gullstol
+Rope hurra|hurra;tre hurrarop;rope hurra tre ganger
+Gratulere|si gratulerer;gratulere med dagen
+Si takk|takke for gaven;takke
+Gi klem|klemme;klem
+Gi overraskelse|overraskelsesfest;surprise party
+Ønske seg noe|ha et ønske;lage ønskeliste;ønske
+Lese kort|lese bursdagskort;skrive kort;bursdagskort
+Flagge|heise flagget
+Dekke bord|dekke på
+Rydde|rydde opp;vaske opp
+Gå hjem|bli hentet
+Natursti
+Fyrverkeri|stjerneskudd;tenne stjerneskudd;bordbombe
+Spille Mario Kart|mario kart;nintendo;playstation
+Just Dance
+Pakke inn gave|pakke inn
+Få besøk av familien|familieselskap;besøk av besteforeldre;familiebesøk
+Få penger|gi penger;gavekort
+Dra på fornøyelsespark|tusenfryd;fornøyelsespark
+Dra i dyreparken|gårdsbesøk;hesteridning;ri
+Piknik|piknik i parken
+Dansekonkurranse|danseshow
+Loddtrekning|lotteri
+Vannkrig|vannballonger
+Ake|gå på skøyter;aking
+Leke politi og røver|politi og røver
+Bryte håndbak|håndbak
+Mimre|se gamle bilder;fortelle historier
+Krangle|gråte
+Synge Happy birthday|happy birthday
+
+## innedag|hverdag|aktivitet|fritid|Det regner hele dagen. Hva kan du gjøre inne eller ute?|Én aktivitet|Alt som passer på en regnværsdag godkjennes, både hjemme, på tur ut og i regnet, men ikke ting som krever sol.
+Se film|film;filmkveld;filmmaraton
+Lese bok|lese;bok;lesing
+Game|spille dataspill;gaming;playstation;spille ps5;spille spill;fortnite
+Se på serie|se serie;netflix;serie;se netflix
+Spille brettspill|brettspill
+Sove|sove lenge;ta en lur;lur
+Bake|bake kake;baking;bake boller
+Tegne|tegning
+Se på TV|tv;se tv
+Være på mobilen|mobilen;tiktok;scrolle;scrolle på mobilen
+Spille kort|kortspill;kort
+Lage mat|matlaging;lage middag
+Hoppe i sølepytter|sølepytter;sølepytt;hoppe i vannpytter
+Pusle puslespill|puslespill;legge puslespill;pusle
+Bygge Lego|lego
+Rydde|rydde rommet;rydding
+Strikke|strikking
+Høre på musikk|høre musikk;musikk
+Trene|trene inne;treningssenter
+Kino|gå på kino;dra på kino
+Slappe av|ligge på sofaen;chille;ligge i senga
+Vaske huset|vaske;vasking;støvsuge
+Gå tur i regnet|gå tur;tur;gå på tur
+Shopping|dra på kjøpesenter;kjøpesenter;shoppe
+Male|maling
+Lekser|gjøre lekser;studere;jobbe med skolearbeid
+Bade i svømmehall|svømmehall;badeland;bade
+Gå på museum|museum
+Hekle|hekling
+Skrive|skrive historie;skrive dagbok;dagbok
+Drikke kakao|kakao;varm sjokolade
+Drikke te|te;kaffe;drikke kaffe
+Fyre i peisen|peis;kose seg foran peisen;peiskos
+Ligge under et teppe|kose seg;ligge under dyna;pledd
+Bygge hytte av puter|putefort;bygge fort;putehytte;teppehytte
+Leke gjemsel|gjemsel
+Leke
+Danse|dans;danse i stua;danse i regnet
+Synge|karaoke;synge karaoke
+Spille piano|spille gitar;spille instrument;gitar
+Bowling|dra på bowling
+Klatre|klatrehall;buldre
+Ta et bad|varmt bad;badekar
+Sy|sying;brodere
+Perle|lage smykker;perling
+Lage slim|slim;trylledeig;lage trylledeig
+Lage vafler|vafler;steke vafler
+Lage pannekaker|pannekaker
+Spise|spise godteri;spise snacks
+Lage popcorn|popcorn
+Besøke venner|være med venner;besøk;invitere venner
+Ringe noen|ringe en venn;ringe bestemor;facetime
+Dra på biblioteket|bibliotek;biblioteket
+Dra på kafé|kafé;kafe;dra på kafe
+Dra på lekeland|lekeland;trampolinepark
+Dra på akvarium|akvariet;akvarium
+Løse kryssord|kryssord
+Sudoku|løse sudoku
+Quiz|ha quiz
+Spille Dypdykk|dypdykk;wordle
+Høre på podkast|podkast;podcast
+Høre lydbok|lydbok
+Yoga|gjøre yoga;tøye
+Meditere|meditasjon
+Pusse opp|male et rom;ommøblere;omrokkere;møblere om
+Sortere klær|rydde i klesskapet;rydde i skapet
+Vaske klær|klesvask;brette klær
+Se på gamle bilder|fotoalbum;se i fotoalbum
+Lage video|lage film;filme
+Lage musikk
+Leke med dukker|barbie;dukker
+Leke med biler|bilbane;togbane
+Teater|lage teater;dukketeater
+Trylle|øve på tryllekunster
+Brette papirfly|papirfly;origami
+Fargelegge|fargeleggingsbok
+Male negler|neglelakk;negler
+Ansiktsmaske|hudpleie;spa;hjemmespa
+Styre med håret|flette hår;klippe håret
+Leke med kjæledyr|kose med katten;kose med hunden;kose med hund;kose med katt
+Lufte hunden|gå tur med hunden
+Fiske|fisketur
+Løpe i regnet|jogge;løpe;løpetur
+Kjøretur|kjøre bil;biltur
+Spille fotball i regnet|fotball;spille fotball
+Plukke sopp|sopptur
+Lete etter snegler|se på snegler;meitemark;plukke meitemark
+Seile barkebåt|barkebåt;lage barkebåt;bygge demning;demning
+Se på regnet|høre på regnet;se ut av vinduet;regnet
+Kjede seg|gjøre ingenting
+Dagdrømme|tenke
+Planlegge ferie|planlegge
+Nettshopping|handle på nett
+Selge ting på Finn|finn;rydde i boden;rydde boden;rydde garasjen
+Lære noe nytt|lære språk;duolingo;kurs
+Programmere|kode;koding
+Slektsforskning
+Betale regninger|papirarbeid
+Skrive brev|skrive kort;postkort
+Sy om klær|stoppe sokker
+Vanne planter|stelle planter;plante om
+Snekre|snekring
+Skru på sykkelen|mekke;mekke bil
+Bordtennis|spille bordtennis
+Biljard|spille biljard;dart
+Padel|spille padel
+Innebandy|håndball;spille innebandy
+Gokart
+Escape room|rømningsrom
+Spa på hotell|badstue
+Gå på konsert|konsert
+Teaterbesøk|gå på teater
+Kunstutstilling|kunstmuseum;galleri
+Vitensenter|dra på vitensenter
+Fotballkamp på TV|se fotball;se sport;se fotballkamp
+Sette seg på vaskemaskinen|sette på en vaskemaskin
+Tampen brenner|gjemme ting
+Gå med paraply|paraply
+Kle seg ut|utkledning;prøve klær;moteshow
+Lage eksperimenter|eksperiment
+Lage armbånd|vennskapsarmbånd
+Lage pizza|bake pizza;bake brød
+Lage suppe|suppe
+Skrelle poteter|storkoke;mealprep
+Putekrig
+Spille sjakk|sjakk;ludo;yatzy;monopol
+VR|vr-briller
+Krangle|krangle med søsken
+
+## idrettsuttrykk|sport|ord|idrettsprat|Nevn noe dommeren eller treneren kan rope|Ett ord eller uttrykk|Vanlige rop, beskjeder og avgjørelser fra dommere og trenere i alle idretter godkjennes, men ikke banning og skjellsord.
+Offside
+Frispark
+Kom igjen|kom igjen da;kom an;come on
+Løp|spring;løpe
+Straffe|straffespark
+Bytte|bytt;innbytte
+Pasning|pass;sentre;pass ballen;pass den
+Skyt|skudd
+Heia|heia heia;heia
+Stopp|stans
+Bra|bra jobba;godt jobba;bra jobbet
+Gult kort|gult
+Rødt kort|rødt;ut av banen
+Mål
+Fortere|raskere;kjappere
+Klar, ferdig, gå|på plassene, klar, ferdig, gå;klar ferdig gå;ferdig gå
+Hands|hands ball
+Innkast|innspark
+Corner|hjørnespark
+Spill ballen|spill;spille;spill den
+Skjerp deg|skjerp dere;våkn opp
+Pause|halvtid
+Forsvar|forsvar dere;forsvar!
+Press|press dem;press høyere
+Hjem|kom hjem;løp hjem;tilbake
+Opp|opp med dere;opp, opp, opp
+Følg med|konsentrer dere;konsentrasjon;fokus;fokuser
+Timeout|time-out;ta time out
+Ro|rolig;ta det rolig;ro ned
+Gi alt|gi alt du har;alt du har;full gass;gønn på
+Slapp av
+Samle dere|samling;kom hit;kom sammen
+Fri|du er fri;du har tid;tid
+Rygg|i ryggen;mann i ryggen;mann på;pass ryggen
+Utvisning|to minutter;2 minutter
+Skritt|skrittfeil;walking;steg
+Syvmeter|7-meter;sjumeter
+Dobbeldribling|dobbel;double dribble;dobbel dribling
+Ut|ute;out
+Inne|in
+Tilbakespill
+Fordel|spill videre;fortsett
+Keeper|keeper ut;ut, keeper
+Bruk vingene|bruk kantene;bruk bredden;ut på kanten
+Hold ballen|hold på ballen;behold ballen
+Se opp|løft blikket;opp med blikket
+Snakk sammen|prat sammen;kommuniser;snakk
+Finn din mann|marker;finn mann;markering;markér
+Varm opp|oppvarming;varm dere opp
+En runde til|ti runder rundt banen;en til;to til
+Siste|siste innsats;siste runde;siste sprint
+Kjør|kjør på;kjør hardt
+Hopp
+Ikke gi opp|ikke gi deg;stå på;hold ut
+Bra innsats|god innsats
+God kamp|takk for kampen
+Fin pasning|fin ball;nydelig
+Bra forsøk|godt forsøk;uheldig
+Glem det|neste ball;videre;ny ball
+Still opp|still dere opp;på linje;posisjon;posisjoner
+Avspark
+Start
+Målspark|utspark
+Tyvstart|feilstart
+Filming|filmer du
+Farlig spill
+Passivt spill|passivt
+Stormfeil|angrepsfeil
+Overtråkk
+Kom deg opp|reis deg;opp og stå
+Takling|takle;gå i duellen
+Klarér|bort;få den bort;klarer
+Heading|heade;nikk
+Vend|snu;snu deg;vend spillet
+Over|over på andre siden
+Først på ballen|vinn ballen;ta ballen;hent ballen
+Trekk ut|trekk opp;opp i banen
+Hold linja|linja;hold linjen
+Fall av|fall ned;sentrer dere
+Høyre
+Venstre
+Fram|frem;framover;gå framover
+Bak|bak deg
+På tå|på tærne
+Knebøy|tjue armhevinger;ti armhevinger;push-ups
+Bøy i knærne|knærne;ned med rumpa;lav
+Pust|pust med magen;husk å puste
+Drikkepause|drikk vann;vannpause
+Ha det gøy|kos dere
+Tro på det|vi klarer dette;dette klarer du;du klarer det
+Mer|mer trykk;mer fart;mer tempo
+Tempo|øk tempoet;opp med farta;opp med tempoet
+Dra til|dra på;slå hardere
+Håndhils|hils på hverandre
+Hvem har skylda|hva driver du med;hva gjør du
+Dommer|dommer da
+Er du blind, dommer|er du blind;kjøp briller
+VAR|sjekk var;var-sjekk
+Advarsel|siste advarsel
+Diskvalifisert|disk;diskvalifisering
+Feil|foul;feil side
+Dødball|død ball
+Dropp|dommerkast;dropball
+Ti sekunder igjen|ett minutt igjen;et minutt igjen;ti sekunder
+Tida er ute|slutt;ferdig;over og ut;full tid
+Tilleggstid|overtid
+Ny runde|neste runde;box
+Break
+Ippon
+Hajime
+En garde|allez
+Touché
+Uavgjort
+Game, set, match|game;set;matchball
+Deuce
+Ace
+Let|nettball;omserv
+Rotér|roter;rotasjon
+Serve
+Strike
+Ball|play ball
+Home run|homerun
+Fore
+Icing
+To minutter for hooking|hooking;tripping
+Høy kølle
+Straffekast
+Avkast
+Frikast
+Sperring
+Tre sekunder
+Personlig feil
+Slipp ballen
+Ta den med deg|vend opp;gå selv
+Tikk-takk|en touch;ett touch;to touch
+Stol på hverandre|sammen;som et lag
+Hele laget|alle mann;alle
+Leggskinn på|på med leggskinn
+Smykker av|ta av smykker
+Heis opp strømpene|trøya i buksa
+Rydd opp ballene|samle inn ballene;rydd utstyret
+I dusjen|rett i dusjen
+Sweep|hurry;hurry hard;kost
+Hold høyden|hopprop;hopp nå
+Bra ski|god glid;hold teknikken
+Tuck|hockey;hold hockey
+Stå|hold ut landinga;stikk landinga
+
+## idrettsnorge|sport|merke|idrettslag|Nevn et norsk idrettslag eller en klubb|Navnet på klubben|Norske klubber og idrettslag i alle idretter godkjennes, også nedlagte og små, men ikke landslag og forbund.
+Rosenborg|rbk;rosenborg bk
+Brann|sk brann
+Vålerenga|vif;vålerenga fotball;vålerenga hockey
+Bodø/Glimt|glimt;bodø glimt;bodøglimt
+Viking|viking fk;viking stavanger
+Molde|molde fk;mfk
+Lillestrøm|lsk;lillestrøm sk
+Lyn|lyn oslo;fk lyn
+Tromsø|til;tromsø il
+Fredrikstad|ffk;fredrikstad fk
+Stabæk
+Odd|odds ballklubb;odds bk
+Start|ik start
+Aalesund|aafk;aalesunds fk;ålesund
+Strømsgodset|godset;sif
+Haugesund|fk haugesund;fkh
+Sandefjord|sandefjord fotball
+Sarpsborg 08|sarpsborg
+KFUM|kfum oslo;kfum-kameratene
+HamKam|ham-kam
+Vipers|vipers kristiansand
+Larvik|larvik hk;larvik håndballklubb
+Kolstad|kolstad håndball
+Elverum|elverum håndball
+Storhamar
+Skeid
+Kjelsås
+Bryne|bryne fk
+Sogndal|sogndal fotball
+Mjøndalen|mjøndalen if;mif
+Moss|moss fk
+Raufoss|raufoss fotball
+Kongsvinger|kil;kongsvinger il
+Ranheim
+Kristiansund|kbk;kristiansund bk
+Åsane|åsane fotball
+Hødd|il hødd
+Jerv|fk jerv
+Sandnes Ulf
+Egersund|egersunds ik;eik
+Stavanger Oilers|oilers
+Frisk Asker
+Sparta|sparta warriors;sparta sarpsborg
+Stjernen|stjernen hockey
+Lillehammer Hockey|lillehammer ishockeyklubb;lillehammer ik
+Manglerud Star|manglerud
+Lørenskog|lørenskog hockey
+Asker|asker fotball
+Bærum|bærum sk
+Drammen|drammen hk;drammenshallen hk
+Runar|runar sandefjord
+Nærbø
+Haslum
+Bækkelaget
+Oppsal
+Nordstrand
+Follo|follo hk
+Tertnes
+Fana|fana il
+Byåsen
+Molde Elite|molde håndball
+Sola|sola hk
+Fjellhammer
+Halden|halden topphåndball
+ØIF Arendal|øif
+Fyllingen|fyllingsdalen;fyllingen bergen
+Gjøvik HK|gjøvik håndball;gjøvik
+Romerike Ravens|ravens
+Njård
+Heming|il heming
+Røa|røa il
+BUL|bul oslo
+Grorud
+Grei
+Ullern
+Frigg|frigg oslo
+Ready|ready bandy
+Mercantile
+Tjalve|il tjalve
+Vidar|sk vidar
+Gular|il gular
+Norna-Salhus
+Sandnes IL
+Koll|il koll
+Rustad
+Lambertseter
+Årvoll
+Furuset
+Hasle-Løren|hasle løren
+Holmlia
+Klemetsrud
+Oslo Skøiteklubb|osk
+Oslo Turn|oslo turnforening
+Gjelleråsen
+Skedsmo
+Strømmen|strømmen if
+Ullensaker/Kisa|ull/kisa;ullkisa;ull kisa
+Eidsvold Turn|eidsvold;eidsvold tf
+Sørumsand
+Fet|fet il
+Aurskog-Høland
+Ski IL|ski il langrenn
+Kolbotn|kolbotn il
+Oppegård
+Ås IL
+Vestby
+Kråkerøy
+Kvik Halden
+Sprint-Jeløy
+Tønsberg|eik-tønsberg;eik tønsberg;fk tønsberg
+Notodden|notodden fk
+Pors|pors grenland;pors fotball
+Fram Larvik|fram
+Ørn Horten|ørn-horten;ørn
+Arendal|arendal fotball
+Vindbjart
+Fløy|flekkerøy il;fløy flekkerøy
+Donn|if donn
+Vard Haugesund|vard
+Djerv 1919|djerv
+Klepp|klepp il
+Avaldsnes
+Vidar Stavanger|fk vidar
+Ålgård
+Madla|madla il
+Randaberg
+Hinna
+Arna-Bjørnar
+Løv-Ham|løv ham
+Nest-Sotra
+Sotra SK|sotra
+Stord|stord il
+Førde IL|førde
+Florø|florø sk
+Volda TI|volda
+Træff|sk træff
+Spjelkavik
+Clausenengen
+Rindals-Troll|rindal
+Trondheims-Ørn|trondheims ørn
+Strindheim
+Nardo
+Tiller|tiller il
+Freidig|sk freidig
+NTNUI
+Nidelv
+Charlottenlund
+Levanger|levanger fk
+Steinkjer|steinkjer fk
+Verdal
+Stjørdals-Blink|blink;stjørdals blink
+Kvik|trondheim kvik
+Mosjøen IL|mosjøen
+Mo IL|rana fk;mo i rana
+Grand Bodø|ik grand
+Junkeren
+Mjølner|narvik;narvik mjølner
+Harstad IL|harstad
+Medkila
+Tromsdalen|tromsdalen uil;tuil
+Alta|alta if
+Bossekop
+Hammerfest FK|hammerfest
+Kirkenes IF|kirkenes
+Finnsnes
+Fløya|if fløya
+Skarp
+Tverlandet
+Innstranden
+Sandnessjøen
+Brønnøysund|brønnøysund il
+Lillehammer FK
+Brumunddal
+Moelven
+Ottestad
+Nybygda
+Hamar IL
+Gjøvik-Lyn
+Vind
+Lom IL
+Otta IL
+Trysilgutten
+Vingrom
+Lillehammer Skiklub
+Byåsen Skiklubb
+Gjesdal
+Varegg
+Dombås IL
+Geilo IL
+Gol IL
+Beitostølen IL
+Kongsberg IF|kongsberg
+Skrim
+Simostranda
+Dønski
+Solberg SK|solberg
+Øvrevoll Hosle|øvrevoll/hosle
+Jar|jar il
+Lommedalen|lommedalens il
+Hosle|hosle il
+Snarøya|snarøya sportsklubb
+Heggedal
+Konnerud|konnerud il
+Skiold
+Drafn
+Birkebeineren IF
+Åssiden
+Gimsøy|gimsøy turnforening
+Gjerpen|gjerpen håndball
+Herkules
+Urædd|if urædd
+Storm|storm bk
+Langesund
+Stathelle
+Bærums Verk Hauger
+Oslo Vikings|vikings
+Eidsvoll 1814s|1814s
+Vålerenga Trolls|trolls
+Bærum Basket
+Bærums Verk Jets|jets
+Ulriken Eagles|ulriken
+Gimle|gimle basket
+Asker Aliens|aliens
+Centrum Tigers|tigers
+Kongsberg Miners|miners
+Nidaros Jets|nidaros
+Nidaros Hockey
+Ringerike Panthers|ringerike;panthers
+Comet Halden|comet
+Narvik Hockey|arctic eagles;narvik ik
+Bergen Hockey
+Grüner|grüner hockey
+Jutul|jutul hockey
+Oslo Idrettslag|oi
+Bærumsvømmerne
+Bergenssvømmerne
+Sandefjord Håndball
+Falk|if falk
+Koppang
+Uno-X|uno-x mobility
+CK Victoria
+Oslo Pistolklubb
+Lierbyen|lier il
+Haugar|sk haugar
+Kopervik|kopervik il
+Skudeneshavn
+Åkra|åkra il
+Bjarg|il bjarg
+Bergen Nord
+Gneist|il gneist
+Sædalen
+Trane|sk trane
+Baune
+TIF Viking|turnforeningen viking
+Ny-Krohnborg
+Loddefjord
+Voss Skiklubb|voss il;voss
+Os Turnforening|os tf
+Askøy|askøy fk
+Austevoll|austevoll ik
+Bømlo|bremnes
+Flint|flint tønsberg
+Nøtterøy|nøtterøy håndball
+Teie
+Halsen
+Sagene|sagene if
+Korsvoll
+Nordberg
+
+## kjentutover|sport|person|utover|Nevn en kjent idrettsutøver|Navn på utøveren|Kjente utøvere fra alle idretter, land og tider godkjennes, både aktive og pensjonerte, men ikke trenere som aldri har konkurrert.
+Erling Braut Haaland|haaland;erling haaland;håland
+Lionel Messi|messi;leo messi
+Cristiano Ronaldo|ronaldo;cr7
+Martin Ødegaard|ødegaard;ødegård
+Petter Northug|northug
+Therese Johaug|johaug
+Johannes Høsflot Klæbo|klæbo;johannes klæbo
+Marit Bjørgen|bjørgen
+Jakob Ingebrigtsen|ingebrigtsen
+Karsten Warholm|warholm
+Magnus Carlsen|carlsen
+Aksel Lund Svindal|svindal
+Usain Bolt|bolt
+Neymar|neymar jr
+Kylian Mbappé|mbappe
+Johannes Thingnes Bø|johannes bø
+Ole Einar Bjørndalen|bjørndalen
+Ada Hegerberg|hegerberg
+Casper Ruud|ruud
+LeBron James|lebron
+Michael Jordan|jordan
+Viktor Hovland|hovland
+Alexander Sørloth|sørloth
+Nora Mørk|mørk
+Tiger Woods|woods
+Roger Federer|federer
+Serena Williams
+Muhammad Ali|cassius clay
+Mike Tyson|tyson
+Bjørn Dæhlie|dæhlie;bjørn dæli;dæli
+Ole Gunnar Solskjær|solskjær
+Kjetil André Aamodt|aamodt
+Lewis Hamilton|hamilton
+Max Verstappen|verstappen
+Rafael Nadal|nadal
+Novak Djokovic|djokovic
+Zlatan Ibrahimović|zlatan;ibrahimovic
+Pelé|pele
+Diego Maradona|maradona
+David Beckham|beckham
+Tarjei Bø
+Tiril Eckhoff|eckhoff
+Marte Olsbu Røiseland|røiseland;marte olsbu
+Heidi Weng|weng
+Henrik Kristoffersen
+Aleksander Aamodt Kilde|kilde
+Lucas Braathen|lucas pinheiro braathen;braathen
+Ragnhild Mowinckel|mowinckel
+Lasse Kjus|kjus
+Stephen Curry|curry;steph curry
+Kobe Bryant|kobe
+Shaquille O'Neal|shaq
+Michael Phelps|phelps
+Simone Biles|biles
+Michael Schumacher|schumacher
+Lando Norris|norris
+Charles Leclerc|leclerc
+Mohamed Salah|salah;mo salah
+Kevin De Bruyne|de bruyne
+Vinícius Júnior|vinicius;vini jr
+Lamine Yamal|yamal
+Jude Bellingham|bellingham
+Harry Kane|kane
+Wayne Rooney|rooney
+Robert Lewandowski|lewandowski
+Luka Modrić|modric
+Andrés Iniesta|iniesta
+Xavi
+Zinedine Zidane|zidane
+Ronaldinho
+Ronaldo Nazário|ronaldo nazario;brasilianske ronaldo;r9
+Thierry Henry|henry
+Steven Gerrard|gerrard
+John Arne Riise|riise
+John Carew|carew
+Tore André Flo|flo
+Jostein Flo
+Kjetil Rekdal|rekdal
+Rune Bratseth|bratseth
+Erik Thorstvedt|thorstvedt
+Joshua King|josh king
+Kristoffer Ajer|ajer
+Sander Berge|berge
+Antonio Nusa|nusa
+Oscar Bobb|bobb
+Jørgen Strand Larsen|strand larsen
+Patrick Berg
+Ørjan Nyland|nyland
+Leo Østigård|østigård
+Julian Ryerson|ryerson
+Fredrik Aursnes|aursnes
+Andreas Schjelderup|schjelderup
+Mohamed Elyounoussi|elyounoussi
+Tarik Elyounoussi
+Morten Gamst Pedersen|gamst
+Steffen Iversen
+Brede Hangeland|hangeland
+Caroline Graham Hansen|graham hansen
+Guro Reiten|reiten
+Maren Mjelde|mjelde
+Frida Maanum|maanum
+Hege Riise
+Solveig Gulbrandsen
+Lise Klaveness|klaveness
+Stine Bredal Oftedal|oftedal;stine oftedal
+Hanna Bredal Oftedal
+Katrine Lunde|lunde
+Henny Reistad|reistad
+Camilla Herrem|herrem
+Heidi Løke|løke
+Gro Hammerseng-Edin|hammerseng;gro hammerseng
+Kari Aalvik Grimsbø|grimsbø
+Kristine Breistøl|breistøl
+Marit Malm Frafjord|frafjord
+Sander Sagosen|sagosen
+Magnus Rød
+Torbjørn Bergerud|bergerud
+Kristian Bjørnsen
+Mikkel Hansen
+Nikola Karabatić|karabatic
+Ingrid Kristiansen
+Grete Waitz|waitz
+Vebjørn Rodal|rodal
+Andreas Thorkildsen|thorkildsen
+Trine Hattestad|hattestad
+Hanne Haugland
+Filip Ingebrigtsen
+Henrik Ingebrigtsen
+Narve Gilje Nordås|nordås
+Markus Rooth|rooth
+Sondre Guttormsen|guttormsen
+Karoline Bjerkeli Grøvdal|grøvdal
+Amalie Iuel|iuel
+Armand Duplantis|mondo duplantis;duplantis
+Carl Lewis
+Jesse Owens|owens
+Florence Griffith-Joyner|flo-jo
+Eliud Kipchoge|kipchoge
+Noah Lyles|lyles
+Sha'Carri Richardson
+Sydney McLaughlin-Levrone|sydney mclaughlin
+Femke Bol
+Shelly-Ann Fraser-Pryce
+Allyson Felix
+Jelena Isinbajeva|isinbajeva;isinbayeva
+Haile Gebrselassie|gebrselassie
+Mo Farah|farah
+Paavo Nurmi|nurmi
+Kristian Blummenfelt|blummenfelt
+Gustav Iden|iden
+Casper Stornes|stornes
+Thor Hushovd|hushovd
+Alexander Kristoff|kristoff
+Edvald Boasson Hagen|boasson hagen
+Tobias Halland Johannessen
+Jonas Abrahamsen
+Tadej Pogačar|pogacar
+Jonas Vingegaard|vingegaard
+Lance Armstrong|armstrong
+Chris Froome|froome
+Eddy Merckx|merckx
+Mathieu van der Poel|van der poel
+Gunn-Rita Dahle Flesjå|gunn-rita dahle;gunn rita dahle
+Vegard Ulvang|ulvang
+Thomas Alsgaard|alsgaard
+Oddvar Brå|brå
+Bente Skari
+Kristin Størmer Steira|steira
+Astrid Uhrenholdt Jacobsen
+Ingvild Flugstad Østberg|østberg
+Maiken Caspersen Falla|maiken falla;falla
+Martin Johnsrud Sundby|sundby
+Simen Hegstad Krüger|krüger
+Sjur Røthe|røthe
+Hans Christer Holund|holund
+Emil Iversen
+Pål Golberg|golberg
+Harald Østberg Amundsen
+Martin Løwstrøm Nyenget|nyenget
+Even Northug
+Finn Hågen Krogh
+Ola Vigen Hattestad
+Tomas Northug
+Charlotte Kalla|kalla
+Frida Karlsson
+Ebba Andersson
+Jessie Diggins|diggins
+Justyna Kowalczyk|kowalczyk
+Aleksandr Bolsjunov|bolsjunov
+Dario Cologna|cologna
+Gunde Svan
+Emil Hegle Svendsen|hegle svendsen
+Halvard Hanevold
+Tora Berger
+Liv Grete Skjelbreid|liv grete poirée
+Sturla Holm Lægreid|lægreid
+Vetle Sjåstad Christiansen
+Johannes Dale-Skjevdal|johannes dale
+Ingrid Landmark Tandrevold|tandrevold
+Martin Fourcade|fourcade
+Quentin Fillon Maillet
+Jarl Magnus Riiber|riiber
+Jørgen Graabak|graabak
+Gyda Westvold Hansen
+Ida Marie Hagen
+Jens Lurås Oftebro
+Halvor Egner Granerud|granerud
+Marius Lindvik|lindvik
+Johann André Forfang|forfang
+Daniel-André Tande|tande
+Robert Johansson
+Maren Lundby|lundby
+Silje Opseth
+Eirin Maria Kvandal
+Anders Bardal
+Bjørn Wirkola|wirkola
+Lars Bystøl
+Tommy Ingebrigtsen
+Espen Bredesen
+Matti Nykänen|nykänen
+Ryōyū Kobayashi|ryoyu kobayashi
+Kamil Stoch|stoch
+Sverre Lunde Pedersen
+Håvard Holmefjord Lorentzen
+Ragne Wiklund|wiklund
+Johann Olav Koss|koss
+Ådne Søndrål|søndrål
+Hjalmar Andersen|hjallis
+Sven Kramer
+Eric Heiden
+Sander Eitrem|eitrem
+Sonja Henie|henie
+Mikaela Shiffrin|shiffrin
+Lindsey Vonn|vonn
+Marcel Hirscher|hirscher
+Marco Odermatt|odermatt
+Ingemar Stenmark|stenmark
+Alberto Tomba|tomba
+Hermann Maier|maier
+Kjetil Jansrud|jansrud
+Atle Skårdal
+Ole Kristian Furuseth
+Atle Lie McGrath|mcgrath
+Timon Haugan|haugan
+Sebastian Foss Solevåg|foss solevåg
+Leif Kristian Nestvold-Haugen
+Nina Haver-Løseth
+Thea Louise Stjernesund
+Kajsa Vickhoff Lie
+Stian Sivertzen
+Birk Ruud
+Marcus Kleveland|kleveland
+Mons Røisland
+Ståle Sandbech|sandbech
+Terje Håkonsen
+Silje Norendal
+Øystein Bråten
+Kari Traa|traa
+Johanne Killi|killi
+Shaun White
+Eileen Gu
+Chloe Kim
+Mats Zuccarello|zuccarello
+Patrick Thoresen
+Ole-Kristian Tollefsen
+Wayne Gretzky|gretzky
+Alexander Ovechkin|ovechkin
+Sidney Crosby|crosby
+Connor McDavid
+Thomas Ulsrud
+Pål Trulsen
+Suzann Pettersen|tutta pettersen
+Rory McIlroy|mcilroy
+Kristoffer Ventura
+Ulrikke Eikeri
+Venus Williams
+Björn Borg|borg
+Andy Murray|murray
+Carlos Alcaraz|alcaraz
+Jannik Sinner|sinner
+Naomi Osaka
+Maria Sjarapova|sharapova
+Steffi Graf|graf
+Iga Świątek|swiatek
+Coco Gauff|gauff
+Aryna Sabalenka
+Andre Agassi|agassi
+John McEnroe|mcenroe
+Anders Mol
+Christian Sørum
+Cecilia Brækhus|brækhus
+Conor McGregor|mcgregor
+Khabib Nurmagomedov|khabib
+Jon Jones
+Ronda Rousey
+Floyd Mayweather|mayweather
+Manny Pacquiao|pacquiao
+Tyson Fury
+Oleksandr Usyk|usyk
+Canelo Álvarez|canelo
+Joe Frazier
+George Foreman|foreman
+Steffen Tangstad
+Ole Klemetsen|lukkøye
+Hulk Hogan
+John Cena
+Dwayne Johnson|the rock
+Giannis Antetokounmpo|giannis
+Nikola Jokić|jokic
+Luka Dončić|doncic
+Kevin Durant|durant
+Magic Johnson
+Larry Bird
+Kareem Abdul-Jabbar
+Dennis Rodman|rodman
+Victor Wembanyama|wembanyama
+Caitlin Clark
+Tom Brady|brady
+Patrick Mahomes|mahomes
+Travis Kelce|kelce
+Babe Ruth
+Shohei Ohtani|ohtani
+Alexander Dale Oen|dale oen
+Henrik Christiansen
+Katie Ledecky|ledecky
+Mark Spitz
+Léon Marchand|marchand
+Ian Thorpe
+Sarah Sjöström|sjöström
+Nadia Comăneci|comaneci
+Olaf Tufte|tufte
+Kjetil Borch
+Eirik Verås Larsen
+Knut Holmann
+Siren Sundby
+Jonas Warrer
+Ruth Kasirye
+Solfrid Koanda|koanda
+Jon Rønningen
+Bente Moe
+Magnus Midtbø
+Adam Ondra
+Alex Honnold
+Janja Garnbret
+Petter Solberg|hollywood solberg
+Oliver Solberg
+Henning Solberg
+Andreas Mikkelsen
+Sébastien Loeb|loeb
+Ayrton Senna|senna
+Fernando Alonso|alonso
+Sebastian Vettel|vettel
+Kimi Räikkönen|räikkönen
+Oscar Piastri|piastri
+Dennis Hauger
+Valentino Rossi|rossi
+Tony Hawk|hawk
+Kelly Slater
+Simen Agdestein|agdestein
+Garri Kasparov|kasparov
+Bobby Fischer
+Aryan Tari
+Hikaru Nakamura
+Therese Alshammar
+Johan Cruyff|cruyff
+Franz Beckenbauer|beckenbauer
+George Best
+Eric Cantona|cantona
+Gianluigi Buffon|buffon
+Manuel Neuer|neuer
+Virgil van Dijk|van dijk
+Son Heung-min|son
+Bukayo Saka|saka
+Phil Foden|foden
+Cole Palmer
+Bruno Fernandes
+Declan Rice
+Marcus Rashford|rashford
+Karim Benzema|benzema
+Sergio Ramos|ramos
+Luis Suárez|suarez
+Antoine Griezmann|griezmann
+Peter Schmeichel|schmeichel
+Christian Eriksen
+Alan Shearer|shearer
+Didier Drogba|drogba
+Sadio Mané|mane
+Alexia Putellas|putellas
+Aitana Bonmatí|bonmati
+Megan Rapinoe|rapinoe
+Marta
+Sigurd Rushfeldt|rushfeldt
+Harald Brattbakk
+Thorstein Helstad
+Roar Strand
+Erik Mykland|myggen
+Lars Bohinen
+Henning Berg
+Ronny Johnsen
+Øyvind Leonhardsen
+Kjetil Osvold
+Jens Petter Hauge
+Kasper Høgh
+Birger Ruud
+Thorleif Haug
+Oscar Mathisen
+Birgit Skarstein|skarstein
+
+## ski|sport|ting|skitur|Du skal ut på skitur. Hva trenger du?|Én ting|Utstyr, klær, mat og forhold man trenger eller vanligvis har med på langrenns- eller fjellskitur godkjennes, også alpint utstyr.
+Ski|langrennsski;skipar
+Staver|skistaver;stav
+Snø
+Skisko|skistøvler;støvler
+Votter|hansker;skihansker
+Lue
+Smøring|skismøring;smurning
+Sekk|ryggsekk;tursekk
+Kvikk Lunsj|sjokolade
+Appelsin|appelsiner
+Skiløype|løype;skispor;spor
+Skibriller|briller;goggles;slalåmbriller
+Kakao|solbærtoddy;varm drikke
+Hjelm|skihjelm
+Ullundertøy|ull;superundertøy;ullklær
+Skidress|langrennsdress;kondomdress
+Binding|skibinding;bindinger
+Jakke|skijakke;vindjakke;anorakk
+Bukse|skibukse;vindbukse
+Termos
+Mat|niste;matpakke
+Vann|drikkeflaske;vannflaske
+Buff|hals;skjerf
+Solbriller
+Solkrem
+Pannebånd
+Sokker|ullsokker;skisokker
+Fjellski
+Glider|gli;fluor
+Klister
+Festevoks|festesmøring;blå swix;swix;blå extra;voks
+Feller|korte feller;skifeller
+Felleski|smørefrie ski;smørefrie
+Kork|smørekork
+Skrape|siklinge
+Hodelykt|lys
+Kart|skikart
+Kompass
+Spade|snøspade
+Vindsekk|fjellduk;jervenduk;bivuakksekk
+Sitteunderlag|sitteplate
+Dunjakke|boblejakke
+Genser|ullgenser;fleece;mariusgenser;mariusgenser
+Gamasjer
+Balaklava|finlandshette;ansiktsmaske
+Mobil|telefon
+Skiposse|skipose;skibag;skitrekk
+Strikk til ski|skistropper;skiholder;skistrikk
+Takboks|skistativ;skiboks
+Bil
+Heiskort|skipass;skikort
+Skiheis|heis;t-krok;skitrekk i bakken;stolheis
+Slalåmski|alpinski
+Slalåmstøvler|alpinstøvler
+Ryggskjold|ryggplate
+Snowboard
+Rosiner
+Boller|kanelboller
+Pølser|pølse
+Banan|frukt;eple
+Energibar|energigel;sportsdrikk;sportsbar
+Kaffe
+Suppe|tomatsuppe
+Skift|tørt skift;ekstra klær;tørre klær
+Plaster|gnagsårplaster;compeed
+Førstehjelpsskrin|førstehjelpsutstyr
+Leppepomade|leppepomade med solfaktor;kuldekrem;kuldesalve
+Pulk|barnepulk
+Hund
+Trekksele|hundesele;strikkline
+Skredsøker|sender/mottaker;skredutstyr;s/m
+Søkestang
+Skredsekk|ballongsekk
+Stegjern|skarejern
+Isøks
+GPS
+Fyrstikker|lighter
+Primus|stormkjøkken
+Telt
+Sovepose
+Liggeunderlag
+Reservetrinse|trinse;ekstra trinse
+Reservestav
+Tape|teip;gaffateip;reparasjonssett
+Kniv|tollekniv
+Klokke|pulsklokke
+Hodetelefoner|musikk;airpods
+Refleks
+Varmeposer|varmeputer;håndvarmere
+Skihytte|hytte;serveringshytte
+Godt vær|sol;fint vær
+Kuldegrader|kulde;minusgrader;vinter
+Balanse|teknikk
+Humør|godt humør;motivasjon
+Kondisjon|form;god form
+Turfølge|venner;familie
+Smørebukk|smørebenk;smørestativ
+Smørejern|strykejern;voksjern
+Zeroski|rubb;sandpapir
+Skifinner|skifinner.no;skisporet;skisporet.no
+Værmelding|yr
+Caps
+Papir|dopapir;toalettpapir
+Penger|bankkort;vipps
+Truger
+Kikkert
+Kamera
+Nøkler|bilnøkler
+Svettebånd
+Startnummer
+Bakke|skibakke
+Tights|løpetights;vindtett boxer;vindtruse
+Vest|skivest
+Reinskinn
+Presenning|tarp
+Nødpeilesender
+Nøtter|nøtteblanding
+
+## medalje|sport|aktivitet|konkurranse|Nevn noe man kan konkurrere i som ikke er en vanlig idrett|Én konkurranse|Kunnskap, håndverk, moro, mat, dyr og rare konkurranser godkjennes, men ikke etablerte idretter som fotball og ski.
+Sjakk
+Spise pølser|pølsespising;hotdogspising;spisekonkurranse;spise mest;hurtigspising
+Gaming|e-sport;esport;dataspill;counter-strike;fortnite
+Sang|synge;melodi grand prix;mgp;eurovision
+Dans|danse;skal vi danse
+Matlaging|lage mat;kokkekonkurranse;bocuse d'or;masterchef
+Quiz|kunnskap;allmennkunnskap
+Håndbak|bryte håndbak;håndbakbryting
+Baking|bake;kakebaking;hele norge baker
+Dart|pilkast
+Kortspill|kort;spille kort
+Stirrekonkurranse|stirre;ikke blunke
+Poker
+Tautrekking|dra tau
+Matematikk|matte;abelkonkurransen;matteolympiade
+Stein, saks, papir|stein saks papir
+Rubiks kube|løse rubiks kube;speedcubing
+Skjønnhetskonkurranse|miss universe;skjønnhet;frøken norge
+Holde pusten|holde pusten lengst
+Drikke fort|drikke brus fort;styrte brus
+Strikking|strikke
+Quidditch|rumpeldunk
+Brettspill
+Tegning|tegne;tegnekonkurranse
+Skriving|skrive;novellekonkurranse
+Fotografering|foto;fotokonkurranse
+Staving|spelling bee;stave;stavekonkurranse
+Debatt|debattere
+Sekkeløp
+Potetløp
+Eggeløp
+Støvelkast|støvelkasting;kaste støvel
+Hundeutstilling|hund;hundeshow
+Agility|hundeagility
+Hesteveddeløp|travløp;trav;galopp
+Kaninhopping
+Fiske|fiskekonkurranse;fiskefestival
+Vedhogging|vedkløyving;hogge ved;tømmerhogst;timbersports
+Pløying|pløyekonkurranse;nm i pløying
+Traktorpulling|tractor pulling;traktorkjøring
+Sterkeste mann|strongman;norges sterkeste mann
+Kroppsbygging|bodybuilding;fitness
+Bilstereo
+Drifting|dragrace
+Scrabble|wordfeud
+Bridge
+Ludo
+Yatzy
+Monopol|matador
+Tetris
+FIFA|ea fc;ea sports fc
+Mario Kart
+League of Legends|lol
+Backgammon
+Dam
+Go
+Othello|reversi
+Sudoku
+Kryssord|kryssordløsing
+Puslespill|legge puslespill;pusle
+Papirfly|kaste papirfly
+Fly drage|drageflyging
+Kubb|vm i kubb
+Boccia|petanque
+Minigolf
+Bowling
+Hoppetau|hoppe tau
+Rockering|hula hoop
+Jojo|yoyo
+Sjonglering|sjonglere
+Trylling|trylle;magi
+Stand-up|standup;fortelle vitser;vitser
+Luftgitar|air guitar;spille luftgitar
+Karaoke
+Rap|rapbattle;rappe;freestyle rap
+Korpsspilling|korps;nm i korps;janitsjar
+Korsang|kor
+Hardingfele|landskappleiken;fele;spelemannskonkurranse
+Klassisk musikk|piano;pianokonkurranse;fiolin
+Breakdance|breaking
+Halling|hallingkast;folkedans
+Diktlesing|poesi;poetry slam;dikt
+Film|filmfestival;lage film
+Hoppe i sølepytter
+Dødsing|dødsing;døds
+Magaplask|mageplask;bombe
+Konekasting|kjerringbæring;koneløp;bære kone;konebæring
+Osterulling|rulle ost;osteløp
+Tomatkasting|tomatkrig;kaste tomater
+Fiskekasting|kaste fisk;torskekasting
+Sumpfotball|myrfotball;gjørmefotball
+Snegleveddeløp|snegleløp
+Hesteskokasting|kaste hestesko
+Steinkasting|fiskesprett;kaste stein;steinsprett
+Morellsteinspytting|spytte kirsebærstein;spytte morellsteiner
+Spyttekonkurranse|spytte lengst
+Rapekonkurranse|rape;rape høyest
+Skrikekonkurranse|rope høyest;skrike;roping
+Hyling|måkeskrik;måkehyling
+Skjegg|skjeggkonkurranse;bart;barte-vm
+Lengste negler|lange negler
+Hår|frisørkonkurranse;hårfrisyre
+Sminke|sminking;makeup
+Kostyme|cosplay;utkledning;kostymekonkurranse
+Største gresskar|gresskar;dyrke gresskar;største grønnsak
+Hage|fineste hage;blomster;blomsterdekorering
+Pepperkakehus|bygge pepperkakehus
+Snømannbygging|snøskulptur;bygge snømann;isskulptur
+Sandslott|bygge sandslott;sandskulptur
+Lego|bygge lego;lego masters;first lego league
+Robotikk|robotkonkurranse;robot;robotkrig
+Programmering|koding;hackathon;kodekonkurranse
+Hacking|ctf
+Vitenskap|unge forskere;forskerkonkurranse
+Fysikk|fysikkolympiade;kjemi;kjemiolympiade
+Gründerskap|ungdomsbedrift;elevbedrift
+Yrkesfag|yrkes-nm;world skills;snekring;sveising
+Hårklipping|saueklipping;klippe sau
+Kaffe|barista;latte art;baristakonkurranse
+Ølbrygging|brygge øl
+Vinsmaking|vin;sommelier
+Ostelaging|ost;oste-vm
+Grilling|grille;grill-nm
+Pizzabaking|lage pizza;pizza
+Chilispising|spise chili;sterk mat;hot wings
+Vannmelonspising|spise vannmelon;spise pai;paispising
+Isspising|spise is
+Lutefiskspising|spise lutefisk
+Smalahovespising|spise smalahove;rakfiskspising
+Søvn|sove lengst;sove
+Våken lengst|holde seg våken
+Tie stille|være stille lengst;stillekonkurranse;stilleleken
+Ikke le|le ikke;latterkonkurranse
+Kile|kilekonkurranse
+Tommelkrig|tommelbryting
+Fingerkrok|dra krok;fingertrekk
+Putekrig
+Snøballkrig|yukigassen;snøballkasting
+Vannkrig
+Gjemsel|vm i gjemsel
+Sisten|tag;world chase tag;tikken
+Kanonball|dodgeball
+Stylteløp|gå på stylter
+Trillebårløp|trillebår
+Badekarpadling|badekarrace;badekarløp
+Såpekasseløp|olabil;olabilløp;soapbox race
+Gressklipperløp|gressklipper;gressklipperrace
+Kelnerløp|servitørløp
+Løp i høye hæler|høye hæler
+Pannekakeløp
+Oksetyrridning|rodeo;ri på okse
+Brevduer|duekappflyging;brevduekappløp
+Hanegaling|hane
+Kuutstilling|ku;fineste ku
+Saueutstilling|sau;værutstilling
+Katteutstilling|katt
+Kamelveddeløp|kamelløp
+Strutseløp
+Hundekjøring|sledehund
+Hurtigskriving|skrive fort på tastatur;touch;tastatur
+Hoderegning|regne fort
+Huskekonkurranse|hukommelse;memory
+Balansere ting|balanse
+Eplespising|eplebiting
+Hoppe høyest i trampoline|trampoline
+Klatre i stolpe|stolpeklatring
+Sms-skriving|sms
+Kjøre bil|bilkjøring;parkering;lukeparkering
+Gravemaskin|gravemaskinkjøring;nm i gravemaskin
+Brannmann|brannmannskonkurranse;toughest firefighter alive
+Ordspill|dypdykk;wordle
+Tre på rad|tresjakk;bondesjakk;fire på rad
+Sjakkboksing
+Ekstremstryking|stryke klær
+Tåbryting|tåkrig
+Airsoft|paintball
+Triksing|trikse;ballsjonglering
+Flippe flaske|bottle flip;flaskevending
+Kunst|male;maling
+Arkitektur|arkitektkonkurranse
+Motedesign|mote;sy klær;symesterskap
+Revy|revykonkurranse
+Teatersport|skuespill;teater
+Bingo
+
+## helg|hverdag|aktivitet|fritid|Nevn noe man gjør i helgen|Én aktivitet|Alt som er vanlig å gjøre fra fredag kveld til søndag kveld godkjennes, også husarbeid, trening og sosiale ting.
+Sove lenge|sove;sove ut
+Slappe av|chille;hvile
+Se film|film;filmkveld
+Spise taco|taco;fredagstaco;lage taco
+Være med venner|møte venner;henge med venner;venner
+Gå tur|tur;gå på tur;søndagstur
+Feste|fest;dra på fest;gå på fest
+Spise godteri|lørdagsgodt;godteri;kjøpe smågodt;spise lørdagsgodt
+Dra på hytta|hytta;hyttetur
+Vaske huset|vaske;rydde og vaske;husvask
+Trene|trening;styrketrening
+Game|gaming;spille;spille dataspill
+Handle|handle mat;storhandel;helgehandel
+Spise pizza|pizza;grandiosa;lage pizza
+Kose seg|helgekos;fredagskos
+Gå på kino|kino
+Shopping|shoppe;dra på kjøpesenter
+Se på TV|tv;se tv;se gullrekka;gullrekka
+Rydde|rydde rommet;rydde huset
+Gå på ski|ski;skitur
+Besøke familie|besøke besteforeldre;familiebesøk;besøke bestemor
+Se fotball|fotball på tv;se fotballkamp
+Spille fotball|fotball;spille kamp
+Gå på fotballkamp|dra på kamp;fotballkamp
+Bake|bake kake;baking;bake boller
+Lese|lese bok;lese avisa
+Jobbe|jobb;ha helgejobb;helgejobb
+Gjøre lekser|lekser;studere
+Se serie|serie;netflix;se netflix
+Lage mat|lage god middag;matlaging
+Spise frokost|lang frokost;god frokost;helgefrokost
+Spise brunsj|brunsj;brunch
+Spise rundstykker|rundstykker;kjøpe rundstykker;ferske rundstykker
+Lage pannekaker|pannekaker;vafler;lage vafler
+Spise egg og bacon|egg og bacon;bacon
+Spise is|is
+Spise chips|chips;potetgull
+Drikke brus|brus
+Drikke kaffe|kaffe;kaffe på senga
+Gå på kafé|kafé;kafe;gå på kafe
+Gå på restaurant|restaurant;spise ute
+Bestille takeaway|takeaway;foodora;bestille mat;wolt
+Spise grøt|risgrøt;lørdagsgrøt;grøt
+Spise søndagsmiddag|søndagsmiddag;søndagsstek;steik
+Ha besøk|få besøk;invitere noen på middag;middagsselskap
+Overnatting|sove over;overnatte;overnattingsbesøk
+Gå på byen|gå ut;dra på byen;nattklubb;dra ut
+Danse
+Karaoke
+Gå på konsert|konsert
+Gå på teater|teater;revy
+Gå på museum|museum
+Gå i kirken|kirke;gudstjeneste
+Spille brettspill|brettspill;spillkveld
+Spille kort|kortspill
+Quiz|gå på quiz;lørdagsquiz;pubquiz
+Gå i bursdag|bursdag;bursdagsselskap
+Gå i bryllup|bryllup
+Gå i konfirmasjon|konfirmasjon;barnedåp
+Spille turnering|turnering;cup;dra på cup
+Heie på barna|se på barnas kamp;se barna spille kamp
+Kiosksalg|dugnad;gå på dugnad;stå i kiosken
+Selge dopapir|loddsalg
+Klippe plenen|klippe gresset
+Hagearbeid|jobbe i hagen;rake løv;luke
+Måke snø|snømåking
+Vaske bilen|bilvask
+Vaske klær|klesvask;brette klær
+Pusse opp|oppussing;male
+Dra på IKEA|ikea;dra på biltema;biltema
+Kaste søppel|kjøre til gjenvinningsstasjonen;kjøre søppel;gjenvinning
+Gå på loppemarked|loppemarked;loppis;bruktmarked
+Handle i Sverige|svenskehandel;harrytur;dra til sverige;strømstad
+Weekendtur|reise;helgetur;storbytur;weekendreise
+Hotellopphold|sove på hotell;hotell
+Spa|badstue;dra på spa
+Bade|svømme;svømmehall;badeland
+Dra på stranda|strand;sole seg
+Grille|grilling
+Båttur|båt
+Fiske|fisketur
+Jakt|gå på jakt
+Telttur|sove ute;campe
+Plukke sopp|sopptur;bærtur;plukke bær
+Fjelltur|topptur;gå på fjellet
+Sykle|sykkeltur
+Løpe|langtur;joggetur;jogge
+Ake|aking
+Gå på skøyter|skøyter
+Slalåm|stå på slalåm;stå på ski;snowboard
+Klatre|buldre
+Padel|spille padel;tennis
+Golf|spille golf
+Bowling
+Ri|ridning
+Gå i dyreparken|dyreparken;fornøyelsespark
+Lekeland|dra på lekeland;leke med barna;leke
+Lekeplass|gå på lekeplass
+Gå tur med hunden|lufte hunden
+Kose med katten|kose med kjæledyr
+Strikke|hekle
+Tegne
+Bygge Lego|lego
+Pusle|puslespill
+Snekre|mekke;mekke bil;skru på bilen
+Øve på instrument|spille gitar;spille piano;bandøving;bandøving
+Høre på musikk|musikk
+Høre på podkast|podkast
+Høre på radio|radio
+Løse kryssord|helgekryssord;kryssord
+Lese VG Helg|magasinet;helgeavis;a-magasinet
+Spille Lotto|lotto;se lottotrekningen
+Tippe|tippekupong
+Se Skal vi danse|skal vi danse;stjernekamp;the voice
+Se Nytt på nytt|nytt på nytt
+Se Lindmo|lindmo
+Se skirenn|vintersport;se vintersport;skiskyting
+Se Formel 1|formel 1;f1
+Se barne-TV|barne-tv;lørdagsbarne-tv
+Date|gå på date;være med kjæresten;kjæreste
+Ta et bad|badekar;lang dusj;dusje
+Hudpleie|ansiktsmaske;male negler
+Klippe seg|gå til frisøren;frisør
+Ringe mamma|ringe hjem;ringe foreldrene
+Ligge på sofaen|sofa;ligge i senga;ligge
+Være på mobilen|mobilen;tiktok;scrolle
+Gjøre ingenting|kjede seg
+Grue seg til mandag|søndagsangst
+Planlegge uka|lage ukemeny;planlegge neste uke
+Meal prep|mealprep;lage matpakker
+Skifte på senga|skifte sengetøy;bytte sengetøy
+Støvsuge|støvsuging
+Vanne planter|stelle planter
+Dra på gården|gårdsarbeid;hugge ved
+Kjøre motorsykkel|mc-tur;kjøretur;søndagstur med bil
+Øvelseskjøre|kjøretimer
+Råne|kjøre bil
+Speidertur|speider
+Korpsøving|korps;korpsseminar
+Frivillig arbeid|natteravn;røde kors
+Besøke grav|gå på kirkegården;kirkegård
+Gå på marked|bondens marked
+Barnevakt|sitte barnevakt
+Dra til pappa|dra til mamma;pappahelg
+
+## barndomslek|hverdag|aktivitet|barnelek|Nevn noe du gjorde som barn|Én ting du gjorde|Leker, vaner, påfunn og opplevelser fra barndommen godkjennes, men ikke ting bare voksne gjør.
+Leke|lekte;leke ute
+Leke gjemsel|gjemsel
+Leke med Lego|lego;bygge lego
+Leke sisten|sisten;tikken
+Leke med dukker|barbie;leke med barbie;dukker
+Hoppe på trampoline|trampoline
+Klatre i trær|klatre
+Leke i sandkassa|sandkasse;sandkassa
+Leke med biler|lekebiler;biler
+Spille fotball|fotball
+Tegne|fargelegge
+Se på barne-TV|barne-tv;tegnefilm;se tegnefilm
+Gråte|grine
+Huske|disse
+Hoppe paradis|paradis
+Hoppe tau|hoppetau
+Bygge hytte|hytte i skogen;trehytte;bygge trehytte
+Leke politi og røver|politi og røver
+Ake|aking
+Lage snømann|snømann
+Spise godteri|lørdagsgodt;godteri
+Hoppe i sølepytter|sølepytter
+Gå i barnehagen|barnehage;barnehagen
+Sykle|lære å sykle
+Mor og far|leke mor og far;mor, far og barn;familie
+Leke doktor|doktor
+Leke butikk|butikk
+Kle seg ut|prinsesse;utkledning;kle seg ut som superhelt
+Tro på julenissen|julenissen
+Leke med Pokémonkort|pokemon;bytte pokémonkort;pokemonkort
+Perle|perleplater;perlebrett
+Bade|plaske;bade i plaskebasseng
+Snøballkrig|kaste snøball
+Lage snøengler|snøengel
+Spise snø|spise istapper;istapper
+Spise sand|spise jord
+Spise busemenn|pille nese
+Suge på tommelen|tommelen
+Bruke smokk|smokk
+Sove med kosedyr|bamse;kosedyr;leke med bamser
+Miste tenner|tannfe;melketenner;legge tann i glass
+Tisse på seg|tisse i senga
+Boksen går|spark på boksen
+Kanonball
+Stikkball
+Slåball|brennball
+Rødt lys
+Spille data|spille nintendo;nintendo;gameboy;spille gameboy
+Club Penguin
+Moviestarplanet|msp
+Spille Minecraft|minecraft
+Tamagotchi|passe tamagotchi
+Lese Donald|donald duck;donald;lese tegneserier
+Høre eventyr|bli lest for;godnatthistorie;eventyr
+Synge|synge barnesanger;synge bæ bæ lille lam
+Samle klistremerker|glansbilder;bytte glansbilder;samle glansbilder
+Klinkekuler|spille klinkekuler
+Playmobil|leke med playmobil
+Togbane|brio;leke med togbane
+Bilbane
+Leke med plastelina|plastelina;modellkitt;trylledeig;trolldeig
+Fingermaling|male
+Bygge putehytte|putehytte;putefort;hytte under bordet
+Gulvet er lava|lava
+Rulle ned bakken|rulle ned en bakke
+Snurre rundt|snurre til man ble svimmel
+Såpebobler|blåse såpebobler
+Tegne med kritt|kritt;asfaltkritt
+Bygge sandslott|sandslott
+Bygge demning|demning;leke i bekken;bekken
+Barkebåt|lage barkebåt
+Plukke blomster|binde løvetannkrans;løvetann;plukke hvitveis
+Blåse på løvetann|blåse løvetann
+Fange rumpetroll|rumpetroll;fange frosker
+Fange insekter|samle på maur;meitemark;samle meitemark;marihøner
+Samle steiner|steiner
+Samle kongler|kongledyr;lage kongledyr;kongleku
+Fiske krabber|krabbefiske
+Selge kaker|selge saft;saftbod;selge blomster
+Ringe på og løpe|ringe på dører;ringe på og stikke av;niks
+Tulleringe|telefonterror;ringe tullesamtaler
+Epleslang|gå på epleslang
+Gå knask eller knep|halloween;knask eller knep
+Gå julebukk|julebukk
+Gå i barnetog|barnetog;17. mai-tog
+Bake pepperkaker|slikke bollen;slikke kakebollen
+Slåss med søsken|krangle med søsken;slåss;krangle
+Erte søsken|erte;plage storesøster
+Tisse ute
+Leke hest|kjepphest;ri på kjepphest;hest
+Leke hund|leke dyr;leke katt;leke at man er et dyr
+Leke skole|skole
+Leke cowboy|cowboy og indianer;cowboy
+Leke krig|soldat;krig
+Leke pirat|pirat;ridder;leke ridder
+Leke superhelt|superhelt;spiderman
+Leke restaurant|lage gjørmekaker;gjørmekaker;lage sandkaker;leke kjøkken
+Ha fantasivenn|fantasivenn;usynlig venn
+Danse|lage dans;danseoppvisning
+Lage teater|sirkus;lage sirkus;dukketeater
+Hoppe i senga|hoppe i sofaen;hoppe i sofa
+Skli på gulvet med sokker|skli på sokkene
+Skli på rumpa ned trappa|trappa;skli ned gelenderet
+Hoppestrikk|hoppe strikk
+Stylter|gå på stylter
+Rockering
+Rulleskøyter|gå på rulleskøyter
+Sparkesykkel|kjøre sparkesykkel;trehjulssykkel
+Olabil|kjøre olabil
+Jojo|yoyo
+Beyblade|beyblades
+Furby
+Diddl|samle diddl;diddl-ark
+Vennebok|minnebok;skrive i minnebok
+Vennskapsarmbånd|lage armbånd;strikkebånd;loombånd
+Finne spå|spå;lage spå;brette spå
+Lage papirfly|papirfly
+Spille kort|gris;svarteper;vri åtter
+Spille Ludo|ludo;stigespill;brettspill
+Yatzy
+Tresjakk
+Bade i badekar|badekar;leke med badeand
+Spise med hendene|søle med maten;søle
+Nekte å spise grønnsaker|grønnsaker;gjemme grønnsaker
+Dyppe finger i syltetøyet|stjele kjeks;stjele kaker;snike godteri
+Klippe håret selv|klippe håret;klippe luggen
+Sminke seg med mammas sminke|mammas sminke;gå i mammas sko
+Tegne på veggen|tegne på vegger
+Bli redd for mørket|monster under senga;mørkeredd
+Bli med i korps|korps
+Speider|speideren
+Gå på svømmekurs|svømmekurs;lære å svømme
+Gå på turn|turn;ballett;gå på ballett
+Fotballskole|fotballtrening
+Fløyte|spille blokkfløyte;blokkfløyte
+Skrape opp knærne|falle;slå seg;skrubbsår
+Kjøre traktor med bestefar|traktor;sitte på traktor
+Besøke bestemor|besteforeldre;være hos bestemor
+Overnatte hos venner|sove over;overnatting
+Gå i bursdag|bursdag;bursdagsselskap
+Fiskedam
+Slikke på en metallstang|slikke på jern;slikke på lyktestolpe
+Ta med pinner hjem|pinner;samle pinner
+Knappe jakka feil|knytte sko;lære å knytte sko
+Lære å plystre|plystre
+Holde pusten i tunnel|holde pusten i tunneler
+Ikke tråkke på strekene|ikke trå på strek;ikke tråkke på strek
+Mase|mase om is;er vi framme snart
+Sladre
+Lyve
+Stille tusen spørsmål|spørre hvorfor;hvorfor
+Snike seg opp etter leggetid|lese under dyna;lommelykt under dyna
+Legge seg tidlig|sove;sove midt på dagen;dupp
+Skrive ønskeliste|ønskeliste
+Krabbe
+Bruke bleie|bleie
+Telle sekunder mellom lyn og torden|telle lyn
+Hermeleken|herme
+Kongen befaler
+Hviskeleken
+Blindebukk

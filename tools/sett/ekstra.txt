@@ -1,0 +1,144 @@
+# Svar uavhengige testere og spillere savnet. id: Navn|alias;alias, Navn … Finnes navnet fra før, legges bare skrivemåtene til.
+norsksang: Bjørnen sover, Tenke sjæl, I natt, Sommer på jorda, Pepperkakebakesangen|pepperkakesangen, Lyse netter, Få meg på|fa meg pa, Jenter, Romeo og Julie, Svake mennesker
+hoytid: Nyttår|nyttårsdag;første nyttårsdag, Ramadan, Id|eid;id al-fitr, Fastelavn, Lucia|luciadagen, Pi-dagen, Midtsommer|midsommar;sankthans, Første mai|1 mai;arbeidernes dag, Syttende mai|17 mai;grunnlovsdagen, Jul|julaften;julen, Påske|påsken, Halloween, Valentinsdagen|valentines day, Morsdag, Farsdag, Nyttårsaften, Pinse, Kvinnedagen|8 mars, Black Friday, Skjærtorsdag, Langfredag, Thanksgiving, Samefolkets dag
+etternavn: Hansen, Johansen, Olsen, Larsen, Andersen, Pedersen, Nilsen, Kristiansen, Jensen, Karlsen, Johnsen, Pettersen, Eriksen, Berg, Haugen, Hagen, Johannessen, Andreassen, Jacobsen, Dahl, Jørgensen, Henriksen, Lund, Halvorsen, Sørensen, Jakobsen, Moen, Gundersen, Iversen, Strand, Solberg, Svendsen, Eide, Knutsen, Martinsen, Paulsen, Bakken, Kristoffersen, Mathisen, Lie, Amundsen, Nguyen, Rasmussen, Ali, Lunde, Solheim, Berge, Moe, Nygård, Bakke, Ahmed, Smith
+skyskraper: Eiffeltårnet, Empire State Building, Burj Khalifa, Operahuset i Oslo|operahuset, Sagrada Família, Det skjeve tårn i Pisa|det skjeve tårnet i pisa, Flatiron Building, Nidarosdomen, Deichman Bjørvika|deichman, Slottet|det kongelige slott, Barcode, Stortinget, Oslo Plaza|postgirobygget;plaza, Colosseum, Taj Mahal, Big Ben, Munchmuseet, Det hvite hus, World Trade Center|tvillingtårnene, One World Trade Center, Chrysler Building, Notre-Dame, Pentagon, Rådhuset i Oslo|rådhuset, Galdhøpiggen
+filmfantasy: Harry Potter, Ringenes herre|lord of the rings, Avatar, Shrek, Frost|frozen, Chihiro og heksene, Askeladden i Dovregubbens hall, Hobbiten, Narnia, Star Wars, Twilight
+filmeventyr: Harry Potter, Indiana Jones, Tre nøtter til Askepott, Reisen til julestjernen, Askeladden i Dovregubbens hall, Ringenes herre, Pirates of the Caribbean, Jumanji, Jurassic Park, Flåklypa Grand Prix, Narnia
+godis: Skumsopper|smågodtskum;skum, Bringebærskum|bringebærskumbåter, Polly, Melkesjokolade, Sure remser|sure belter, Geleormer|gelemark;ormer
+mobler: Lampe, Teppe, Gardiner|gardin, Speil, Pute
+podkast: Papaya, Tut og mediekjør, Loud og Clear|loud & clear, Dax18, Big 5
+medalje: Bake kake|kakebaking;baking, Synging|sang, Kjerringbæring|wife carrying, Pannekakespising, Tømmerhogging
+spillsport: PGA Tour, Fight Night, WWE 2K|wwe, Wii Fit
+quizprogram: Spillet, Hvem kan slå Ylvis, Alt for Norge, Kjendisfarmen|farmen kjendis
+brus: Bris, Oskar Sylte, Eplemozell|eplemozella, Jallasprite|jalla sprite
+julemat: Sju slag|sju sorter;syv slag, Julebrus, Svor, Julekake|julekake med brunost
+turmat: Brødskive|brødskiver med brunost;brødskiver, Solbærsaft|solbærtoddy, Bålpizza, Kanelsnurr|kanelsnurrer
+kjeks: Smørbukk, Pepperkaker|pepperkake, Fårepølsekjeks, Havrekjeks|utvalgte havrekjeks
+ordtak: Å gå på en smell|gå på en smell, I nøden spiser fanden fluer, Det er helt Texas|helt texas, Å snakke rett fra levra|snakke rett fra leveren
+unnskyldning: Glemte klokka|glemte å se på klokka;glemte tiden, Gikk feil|gikk meg vill;kjørte feil, Glemte mobilen|glemte mobilen hjemme;måtte snu, Barna|barna ville ikke kle på seg;barna var trege
+oyverden: Svalbard, Korsika, Tasmania
+seriekomi: Side om side, Mot i brøstet, Parterapi, Venner for livet|friends, Seinfeld, Modern Family, Vikingane, Lilyhammer, Mr. Bean
+sitcom: Parterapi, Lilyhammer, Kongen av Gulset
+norskserie: Kongen av Gulset
+nintendo: The Legend of Zelda|zelda, Ocarina of Time, Kirby
+italiensk: Spaghetti bolognese|spaghetti;pasta bolognese, Pasta, Pesto, Pizza, Lasagne, Tiramisu, Risotto, Carbonara|pasta carbonara, Ravioli, Gnocchi, Bruschetta, Focaccia, Gelato, Calzone, Cannelloni, Tortellini, Panna cotta, Minestrone, Caprese, Parmaskinke|prosciutto
+norskkjendis: Anne Lindmo, Fredrik Skavlan|skavlan, Petter Schjerven
+filmting: Mørke|mørket, Gardiner|sceneteppe, Bråkete folk|folk som bråker;folk som snakker
+dyrt: Flybilletter|flybillett, Leilighet|leilighet i oslo, Øl på byen|øl
+klissete: Brus|brus på gulvet;sølt brus, Kjærlighet på pinne|lollipop, Kanelbolle|kanelboller;bolle
+post: Blad|blader;magasin, Dørskilt, Kosmetikk|sminke
+youtuber: Amalie Olsen, Ninja, Herman Dahl
+emoji: Latterfjes|gråtlatterfjes;le emoji;lattertårer, Bedende hender|foldede hender;takk
+garasje: Søppel|søppelkasser, Kasse|kasser;esker, Motorolje|bilolje;olje
+klasserom: Stol|stoler, Vindu|vinduer, Tyggis|tyggis under pulten
+energidrikk: YT, Red Bull Tropical|tropical red bull;red bull tropisk, X-Ray|xray
+mobilabonnement: Fjordkraft|fjordkraft mobil, Nortel, Hudya
+dialektord: Mæ|me, Åffer|åffør, Dæ
+lekeplass: Fotball|ball, Dissestativ|huskestativ, Ringer|turnringer
+barndomslek: Bygge snømann|bygde snømann;lage snømann;laget snømann, Mor far og barn|lekte mor far og barn;mor far barn, Ake|akte;aking
+sang: Wannabe, Running Up That Hill
+sekk: Råtten banan|gammel banan, Kvittering|kvitteringer
+godteri: Smil, Djeveldekk
+idrettno: Suzann Pettersen, Sonja Henie
+dataspillxbox: FIFA|ea fc;fifa 23, Starfield
+mobil: Samsung Galaxy Tab|galaxy tab, Samsung Galaxy Note 7|galaxy note 7
+barnetv: Labyrint, Julius|sjimpansen julius
+irriterende: Gnagsår, Passord man har glemt|glemt passord;glemme passord
+mobilting: Sette alarm|sette på alarm;vekke deg, Sende e-post|sende mail
+soverom: Pysjamas|pysj, Kondom|kondomer
+stue: Pute|puter;sofapute, Plante|planter;potteplante
+barnerom: Dukke|dukker, Bamse|bamser
+vaskerom: Hylle|hyller, Sokk uten make|enslig sokk;sokker
+hage: Hagemøbler, Snegle|snegler;brunsnegle
+forstehjelp: Engangshansker|sterile hansker;hansker, Brannteppe
+iskrem: Sorbet|sitronsorbet, Vanilje|gammeldags vaniljeis;vaniljeis
+grillmat: Ribbe|spareribs, Baconpølse|baconsurrede pølser
+bursdagsmat: Twist, Pølser|wienerpølser;pølse
+middag: Laks|laks med ris, Biff|biff med pommes frites
+varmdrikke: Varm rips|ripstoddy, Eplesider|varm eplesider
+barnesang: Tommelfinger, Lille katt
+slang: Baller, Gira
+engelskord: Lowkey, Fair enough
+rimhus: Fyllerus, Blåmus
+rimsol: Statt, Hatt
+navndyr: Passopp, Sokker
+katterase: Sfinks|sfinx;sphynx, Russisk blå|russian blue
+idrettsuttrykk: Hjem|hjem i forsvar, Knockout
+helg: Drikke vin|vin;ta et glass vin
+film: Trollveggen
+klaer: Longs|stillongs
+kiosk: Plaster|hansaplast
+guttenavn: Balder
+bynorden: Lofoten
+bilmodell: Toyota Hiace|hiace
+animasjon: Wallace og Gromit, Toy Story, Løvenes konge|the lion king, Shrek
+nettsted: GeoGuessr
+dessert: Cupcake|cupcakes;muffins
+filmfigur: Terje Tomteluring
+spillracing: BeamNG|beamng drive
+dataspillps: SingStar
+dataspillpc: Football Manager
+bakverk: Pepperkake|pepperkaker
+stadion: Wimbledon|centre court
+anime: Black Clover
+filmscifi: WALL-E
+magisk: Dødstalismaner|dødstalismanene
+dokumentar: Monsen på tur|lars monsen;monsen
+utsette: Bacheloroppgave|bacheloroppgaven;masteroppgave
+kjokken: Kopp|kopper
+gult: Taxi|taxi i new york;gul taxi
+glede: Snø|snø på julaften
+bibliotek: Forfatterbesøk|forfatterkveld
+lego: Star Wars|millennium falcon;lego star wars
+spillting: Helsepakke|medkit;førstehjelpsskrin
+kjoleskap: Grønnsaker|grønnsak, Frukt
+gang: Veske|vesker
+sjokolade: Kinderegg|kinder;kindersjokolade
+saus: Rømme|lettrømme
+frokostblanding: Solsikkefrø|solfrø
+kake: Dronning Maud-kake|dronning maud kake;dronning maud
+burger: Biff|burgerkjøtt;hamburger;kjøtt
+frokost: Frokostblanding|kornblanding;cornflakes
+klesmerke: Moods of Norway
+parfyme: Creed|creed aventus;aventus
+kjopesenter: City Lade
+fotballspiller: Ole Selnæs|ole selnes
+band: Oslo Ess, D.D.E.|dde
+vinter: Johannes Høsflot Klæbo|klebo;klæbo, Marit Bjørgen|bjorgen
+land: Storbritannia|england;uk;skottland;wales
+emoji: Dødningehode|hodeskalle, Abakus|kuleramme, Brannslukkingsapparat
+kjokken: Kaffekjele, Mandolin, Eplekjerneutstikker
+norsksang: Tresko, Firestone|kygo firestone, Alt for Norge, Idas sommervise|du må ikke tro at sommeren kommer, Vi har ei tulle|vi har ei tulle med øyne blå, Har en drøm
+middag: Pølse i brød|pølser;pølse med brød, Spaghetti og kjøttdeig|spagetti og kjøttdeig;kjøttdeig og spaghetti
+frokost: Nugatti|brødskive med nugatti, Egg og bacon|bacon og egg, Brunost|brødskive med brunost
+tung: Slagskip
+slang: Lowkey, Tøff i trynet, Baosj
+folelse: Stresset|stressa;stress
+saus: Sjysaus|sky;skysaus
+fotballord: Linjemann|assistentdommer;linjedommer, Tippekampen, Catenaccio
+skog: Skispor|skiløype, Tjæremile
+nyttar: Nachspiel, Rakettoppskyting|fyrverkeri;raketter;rakett, Times Square|ballslipp på times square, Spå i tinn|støpe tinn
+dokumentar: Livet på jorden|life on earth, For Sama
+tilpc: Ekstra skjerm|skjerm;monitor
+kake: Cookies|cookie;småkaker, Pepperkaker|pepperkake
+veske: Kamferdrops, Parfymeprøve
+fiske: Snacks, Øl, Kaffe|kaffe på termos;termos, Markboks|boks med mark
+drikke: Mate|yerba mate, Absint
+gruppe: Tame Impala, Vazelina Bilopphøggers|vazelina, Cocteau Twins
+filmyrke: Best boy
+godis: Sjokolinser|sjokolinse, Bringebær og bjørnebær|bringebær;bjørnebær
+superkraft: Helbrede|helbrede folk;helbredelse, Formskifting|skifte form;hamskifte
+klasserom: Pennal|penal
+mateuropa: Kebab|döner kebab;doner
+medalje: Ølstafett, Vedhogst|vedhogging;hogge ved, Mobilkasting|kast med mobiltelefon
+lager: Theremin, Didgeridoo
+leke: Kaleidoskop
+podkast: Verdibørsen|p2 verdibørsen
+bursdagsmat: Kringle
+meme: Kattevideo|kattevideoer
+sang: Hallelujah, ...Baby One More Time|baby one more time;hit me baby one more time, My Way, White Christmas, Gloomy Sunday, Blue Monday
+magisk: Malacrux|horkruks;malacruxer;horcrux, Polyksir|polyjuice eliksir;polyjuice;polyksireliksir, Glasskule|krystallkule, Alkahest
+filmkomedie: Flåklypa Grand Prix, Naken pistol|den nakne pistol;naked gun
+dyrepark: Kapybara|flodsvin, Binturong|bjørnekatt
+barnetv: Kosekroken, Den magiske karusellen

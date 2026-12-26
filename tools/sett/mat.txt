@@ -1,0 +1,4991 @@
+## brus|mat|merke|drikkemerke|Nevn en brus.|Navnet på brusen|Alle brusmerker og varianter godkjennes, også mineralvann med kullsyre, men ikke energidrikk eller alkohol.
+Coca-Cola|cola;coke;kokakola;coca cola classic
+Pepsi Max|pepsimax
+Solo
+Fanta|fanta orange;fanta appelsin
+Sprite
+Coca-Cola Zero|cola zero;coke zero;coca-cola uten sukker;cola uten sukker
+Pepsi
+7Up|seven up;7-up
+Villa
+Mozell|mozell drue og eple
+Urge
+Julebrus
+Cola Light|coca-cola light;diet coke;coke light
+Solo Super|solo sukkerfri;solo uten sukker
+Dr Pepper|doctor pepper
+Fanta Exotic|fanta eksotisk
+Sprite Zero|sprite uten sukker
+Fanta Zero|fanta uten sukker;fanta orange zero
+Farris|farris naturell
+Pepsi Max Lime
+Pepsi Max Cherry|pepsi max kirsebær
+Cherry Coke|coca-cola cherry;cola cherry;kirsebærcola
+Schweppes
+Tonic|tonic water;tonicvann
+Ginger ale|ingefærøl
+Ginger beer|ingefærbrus
+Pepsi Max Mango|pepsi mango
+Bringebærbrus|rød brus
+Pærebrus
+Eplebrus
+Sitronbrus
+Appelsinbrus
+Ananasbrus
+Rød julebrus|rød jule brus
+Brun julebrus
+Hansa julebrus
+Aass julebrus
+Ringnes julebrus
+Grans julebrus
+Berentsens julebrus
+Mack julebrus
+CB julebrus
+Dahls julebrus
+E.C. Dahls Pærebrus|dahls pærebrus
+Fanta Lemon|fanta sitron
+Fanta Grape|fanta drue
+Fanta Strawberry|fanta jordbær
+Fanta Pineapple|fanta ananas
+Fanta Shokata|shokata
+Fanta Mango
+Fanta Peach|fanta fersken
+Fanta What the Fanta
+Coca-Cola Vanilla|vanilla coke;vaniljecola;cola vanilje
+Coca-Cola Zero Cherry|cherry coke zero
+Coca-Cola Zero Vanilla|vanilla coke zero
+Coca-Cola Zero Lemon|cola zero sitron
+Coca-Cola Zero uten koffein|koffeinfri cola zero
+Coca-Cola uten koffein|koffeinfri cola
+Coca-Cola Lemon|cola lemon;cola med sitron
+Coca-Cola Life|cola life
+Coca-Cola Lime|cola lime
+Coca-Cola Cherry Vanilla
+Coca-Cola Orange Vanilla
+Coca-Cola Oreo
+Pepsi Max Ginger
+Pepsi Max Raspberry|pepsi max bringebær
+Pepsi Max uten koffein|koffeinfri pepsi max
+Pepsi Max Lemon|pepsi max sitron
+Pepsi Max Creaming Soda
+Pepsi Max Electric
+Pepsi Light|diet pepsi
+Pepsi Twist
+Pepsi Blue
+Pepsi Crystal|crystal pepsi
+Pepsi Wild Cherry
+Mountain Dew
+7Up Free|7up zero
+7Up Mojito
+Sprite Cranberry
+Sprite Lymonade
+Schweppes Tonic|schweppes indian tonic
+Schweppes Bitter Lemon|bitter lemon
+Schweppes Ginger Ale
+Schweppes Russchian|russchian;russian
+Schweppes Lemon
+Schweppes Orange
+Fever-Tree|fever tree tonic
+Fever-Tree Ginger Beer
+Fentimans
+San Pellegrino|sanpellegrino
+Sanpellegrino Aranciata|aranciata
+Sanpellegrino Limonata|limonata
+Sanpellegrino Aranciata Rossa|aranciata rossa
+Orangina
+Asina
+Mozell Light|mozell uten sukker
+Farris Lime
+Farris Sitron
+Farris Bris
+Farris Bringebær
+Imsdal med kullsyre
+Bonaqua|bon aqua
+Bonaqua Sitron
+Ramlösa
+Loka
+Olden med kullsyre
+Isklar med kullsyre
+Grans appelsinbrus
+Grans Cola
+Grans Bringebær
+First Price Cola
+Jolly Cola
+Royal Crown Cola|rc cola
+Faxe Kondi|faxekondi
+Squash|tuborg squash
+Tuborg Citron
+Trocadero
+Champis
+Zingo
+Pommac
+Julmust|svensk julebrus
+Påskmust
+Cuba Cola
+Loranga
+Sockerdricka|sukkerbrus
+Hallonsoda
+Portello
+Apotekarnes
+Jaffa
+Hyldeblomstbrus|hylleblomstbrus
+Rabarbrabrus
+Plommebrus
+Jordbærbrus
+Druebrus
+Kirsebærbrus
+Solbærbrus
+Lakrisbrus
+Kremsoda|cream soda
+Root beer|rotøl
+A&W Root Beer|a&w
+Mug Root Beer
+Barq's
+Canada Dry
+Crush|orange crush
+Sunkist
+Big Red
+Sierra Mist
+Starry
+Fresca
+Tab
+Moxie
+Jarritos
+Inca Kola|inka cola
+Guaraná Antarctica|guarana
+Irn-Bru|irn bru
+Vimto
+Ting
+Lilt
+R. White's Lemonade
+Tango
+Tizer
+Rubicon
+Mirinda
+Mezzo Mix|spezi
+Fritz-Kola|fritz cola
+Afri-Cola
+Club-Mate|club mate
+Almdudler
+Rivella
+Chinotto
+Kofola
+Kvass
+Mecca Cola
+Thums Up
+Ramune
+Calpis
+Chupa Chups brus
+Olipop
+Poppi
+Jones Soda
+Mr. Pibb|pibb xtra
+Surge
+Bundaberg
+Oskar Sylte Bringebær|sylte bringebær
+Oskar Sylte Ananas
+Oskar Sylte Pære|sylte pære
+Oskar Sylte Appelsin
+Tøyen Cola|tøyencola
+Eventyrbrus
+Roots of Norway
+
+## energidrikk|mat|merke|drikkemerke|Nevn en energidrikk eller sportsdrikk.|Navnet på drikken|Merker og smaksvarianter av energidrikker, sportsdrikker, vitamindrikker og koffeindrikker godkjennes, men ikke vanlig brus eller kaffe.
+Red Bull|redbull
+Monster|monster energy
+Battery
+Burn
+Powerade
+Gatorade
+Prime|prime hydration
+Nocco
+Celsius
+Urge Energy|urge intense
+Monster Ultra|monster white;hvit monster;monster zero ultra
+Prime Energy
+Red Bull Sugarfree|red bull sukkerfri;red bull uten sukker
+Rockstar
+Maxim
+Cult|cult energy
+Mad Croc
+Lucozade
+XL Energy|xl
+Clean Drink|clean
+Vitamin Well
+Isostar
+Pocari Sweat
+Reign
+Ghost|ghost energy
+Bang|bang energy
+C4|c4 energy
+G Fuel|gfuel
+Alani Nu|alani
+Lucozade Sport
+Aquarius
+Isotonisk drikk|isotonic
+Sportsdrikk
+PWO|pre-workout;preworkout
+Monster Mango Loco|mango loco
+Monster Pipeline Punch|pipeline punch
+Monster Ultra Paradise|ultra paradise
+Monster Ultra Red|ultra red
+Monster Ultra Blue|ultra blue
+Monster Ultra Violet|ultra violet
+Monster Ultra Fiesta|ultra fiesta;fiesta mango
+Monster Ultra Watermelon|ultra watermelon
+Monster Ultra Rosa|ultra rosa
+Monster Ultra Gold|ultra gold
+Monster Ultra Sunrise|ultra sunrise
+Monster Ultra Black|ultra black
+Monster Ultra Peachy Keen|peachy keen
+Monster Ultra Strawberry Dreams|strawberry dreams
+Monster Juiced
+Monster Pacific Punch|pacific punch
+Monster Aussie Lemonade|aussie lemonade
+Monster Khaotic|khaotic
+Monster Monarch|monarch
+Monster Ripper|ripper
+Monster Assault|assault
+Monster Lewis Hamilton|lewis hamilton
+Monster The Doctor|the doctor;valentino rossi monster
+Monster Absolutely Zero|absolutely zero
+Monster Lo-Carb|lo-carb
+Monster Nitro
+Monster Rehab|rehab
+Java Monster
+Monster Energy Zero Sugar|monster green zero
+Red Bull Zero
+Red Bull Red Edition|red bull vannmelon
+Red Bull Yellow Edition|red bull tropical
+Red Bull Blue Edition|red bull blåbær
+Red Bull White Edition|red bull kokos
+Red Bull Summer Edition
+Red Bull Winter Edition
+Red Bull Green Edition|red bull kaktus
+Red Bull Apricot Edition|red bull aprikos
+Red Bull Purple Edition
+Red Bull Peach Edition
+Red Bull Ruby Edition
+Battery No Calories|battery uten sukker
+Battery Fresh
+Battery Juiced
+Nocco Caribbean|nocco karibien
+Nocco Miami
+Nocco Tropical
+Nocco Limon|nocco limon del sol
+Nocco Blood Orange|nocco blodappelsin
+Nocco Mango del Sol
+Nocco Ramonade
+Nocco Pear|nocco pære
+Nocco Juicy Breeze
+Nocco Juicy Melba
+Nocco Focus
+Nocco Apple
+Powerade Mountain Blast|blå powerade
+Powerade Cherry
+Powerade Zero
+Gatorade Cool Blue
+Gatorade Zero
+Prime Ice Pop
+Prime Blue Raspberry
+Prime Lemon Lime
+Prime Tropical Punch
+Prime Strawberry Watermelon
+Prime Meta Moon
+Burn Zero
+Rockstar Punched
+Rockstar Juiced
+Relentless
+Mother
+V|v energy
+Full Throttle
+NOS
+Amp|amp energy
+5-hour Energy|five hour energy
+Emerge
+Euro Shopper Energy|euroshopper
+First Price Energidrikk
+Hell|hell energy
+Tiger Energy
+Black Energy
+Effect
+Rhino's|rhinos
+Shark
+Booster
+Dynamite
+Krating Daeng
+Lipovitan
+Guru
+Bodyarmor|body armor
+Electrolit
+Liquid I.V.|liquid iv
+Zoa
+Joyride
+Raze
+Sneak
+Mountain Dew Kickstart|kickstart
+Mountain Dew Game Fuel|game fuel
+Coca-Cola Energy|cola energy
+Bucked Up
+Accelerator
+SiS|science in sport
+High5|high 5
+Maurten
+Enervit
+Tailwind
+Nuun
+Squeezy
+PowerBar drikk
+Umara
+Resorb|resorb sport
+Skratch|skratch labs
+Precision Hydration
+Gamersupps
+Vitamin Well Upgrade
+Vitamin Well Reload
+Vitamin Well Awake
+Njie
+Restitusjonsdrikk|recovery drink
+
+## sjokolade|mat|merke|sjokolademerke|Nevn en sjokolade.|Navnet på sjokoladen|Norske og utenlandske sjokolader, sjokoladeposer, konfekt og sjokolademerker godkjennes, men ikke rent sukkergodteri.
+Melkesjokolade|freia melkesjokolade;freia
+Kvikk Lunsj|kvikklunsj;kvikk-lunsj
+Stratos
+Firkløver
+Smash|smash!
+Snickers
+Twix
+Mars
+Kit Kat|kitkat
+Daim|dajm
+Toblerone
+Troika
+Japp
+Bounty
+M&M's|m&m;mms;m og m
+Kinder Bueno|bueno
+Kinderegg|kinder egg;kinder surprise;kinder overraskelse
+Lohengrin
+Hobby
+Smil
+Walters Mandler|walter mandler
+Non Stop|nonstop
+Melkerull|melkerullen
+New Energy
+Milka
+Lindt
+Marabou
+Dumle
+Milky Way
+Maltesers
+Ferrero Rocher|rocher;ferrero
+Twist
+Mørk sjokolade
+Hvit sjokolade
+Kokosboller|kokosbolle
+Kremtopper
+Sfinx
+Dronningsjokolade|dronning
+Rett i Lomma
+Nidar
+Minde Sjokolade|minde
+Helnøtt
+Crispo
+Melkesjokolade med Oreo|freia oreo
+Melkesjokolade med Daim|freia daim
+Melkesjokolade med Smil|freia smil
+Melkesjokolade med Salt karamell|freia salt karamell
+Melkesjokolade med hasselnøtter|hasselnøttsjokolade
+Melkesjokolade med Kvikk Lunsj
+Melkesjokolade med Salt lakris
+Freia Premium|freia mørk sjokolade
+Freia Selskapssjokolade|selskapssjokolade
+Kvikk Lunsj Hvit
+Kvikk Lunsj Mørk
+Kvikk Lunsj Appelsin
+Kvikk Lunsj Xtra
+Kong Haakon|kong haakon konfekt
+Nidar Julemarsipan|marsipan med sjokolade;julemarsipan
+Marsipanpølse
+Nidar Favoritter|favoritter
+Stratos Hvit
+Gullbrød
+Geisha|fazer geisha
+Fazer
+Fazer Blå|fazer blå sjokolade
+Tupla
+Kexchoklad|cloetta kexchoklad;kex sjokolade
+Center
+Plopp
+Sportlunch|sport lunch
+Polly
+Marabou Melkesjokolade|mjölkchoklad
+Marabou Helnøtt
+Marabou Daim
+Marabou Apelsinkrokant|appelsinkrokan
+Marabou Oreo
+Marabou Schweizernöt|schweizernøt;schweizernøtt
+Marabou Digestive
+Aladdin
+Paradis
+Ritter Sport
+Ritter Sport Marsipan
+Ritter Sport Nougat
+Merci
+After Eight
+Celebrations
+Quality Street
+Roses|cadbury roses
+Heroes|cadbury heroes
+Lion|lion bar
+Rolo
+Smarties
+Milka Oreo
+Milka Daim
+Milka Alpemelk
+Kinder Sjokolade|kinder chocolate;kinder maxi
+Kinder Country
+Kinder Joy
+Kinder Bueno Hvit|kinder bueno white
+Kinder Schoko-Bons|schokobons;schoko-bons
+Kinder Happy Hippo|happy hippo
+Kinder Cards
+Kinder Delice
+Kinder Pingui
+Kinder Melkeskive|kinder milk slice
+Duplo
+Hanuta
+Raffaello
+Mon Chéri|mon cheri
+Nutella B-ready|b-ready
+Snickers Hvit|white snickers
+Snickers Crisper
+Snickers Peanut Butter
+Twix Hvit|twix white
+Twix Salted Caramel
+Mars Hvit
+Milky Way Magic Stars|magic stars
+Milky Way Crispy Rolls
+Bounty Mørk|bounty dark
+M&M's Peanut|gule m&m
+M&M's Crispy|blå m&m
+M&M's Peanut Butter
+M&M's Pretzel
+M&M's Minis
+Galaxy
+Dove
+Topic
+Balisto
+Kit Kat Chunky|kitkat chunky
+Kit Kat Hvit
+Kit Kat Matcha
+Nestlé Crunch|crunch
+Nestlé
+Aero
+Cadbury|cadbury dairy milk;dairy milk
+Cadbury Creme Egg|creme egg
+Crunchie
+Flake
+Wispa
+Twirl
+Double Decker
+Curly Wurly
+Boost
+Picnic
+Caramello
+Freddo
+Fudge|cadbury fudge
+Buttons|cadbury buttons
+Fry's Turkish Delight|turkish delight
+Terry's Chocolate Orange|sjokoladeappelsin;chocolate orange
+Yorkie
+Toffee Crisp
+Toffifee
+Hershey's|hersheys
+Hershey's Kisses|kisses
+Hershey's Cookies 'n' Creme|cookies and cream
+Reese's|reese's peanut butter cups;reeses
+Reese's Pieces
+Reese's Nutrageous
+Reese's Sticks
+Butterfinger
+Baby Ruth
+3 Musketeers|three musketeers
+Almond Joy
+Mounds
+100 Grand
+PayDay
+Mr. Goodbar
+Heath
+York Peppermint Pattie
+Whatchamacallit
+Milk Duds
+Whoppers
+Junior Mints
+Ghirardelli
+Godiva
+Feastables|mrbeast sjokolade;mr beast bar
+Dubai-sjokolade|dubaisjokolade
+Tony's Chocolonely|tonys;tony chocolonely
+Lindt Lindor|lindor
+Lindt Excellence
+Lindt Gullhare|gullhare;sjokoladehare
+Lindt Hello
+Lindt Swiss Thins
+Neuhaus
+Leonidas
+Guylian|belgiske skjell;sjokoladeskjell
+Läderach
+Cailler
+Frey
+Ragusa
+Milka Tuc
+Milka Choco Wafer
+Galler
+Valrhona
+Callebaut
+Anthon Berg
+Toms
+Toms Skildpadder|skilpadder;skildpadde
+Guld Barre
+Yankie Bar|yankie
+Holly Bar
+Summerbird
+Valor
+Lacta
+Wedel
+Prince Polo
+Meiji
+Pocky
+Montezuma's
+Green & Black's
+Hotel Chocolat
+Moser Roth
+Choceur
+Dumle Snacks
+Sjokoladenisse|sjokoladejulenisse
+Sjokoladeegg|påskeegg i sjokolade
+Sjokolademynter|gullmynter;gullpenger
+Kokesjokolade
+Rå sjokolade
+Rubinsjokolade|rosa sjokolade;ruby chocolate
+Lakrissjokolade
+Sjokoladerosiner|rosiner med sjokolade
+Sjokoladelinser
+Sjokolademandler|mandler med sjokolade
+Trøfler|sjokoladetrøffel;trøffel
+Konfekt
+Nougat
+Krokan
+Fjåk|fjåk sjokolade
+Hval Sjokolade|hval
+Sebastien Bruno
+Vigdis Rosenkilde
+Craig Alibone
+Sukkerfri sjokolade
+Vegansk sjokolade
+Barebells
+Cavalier
+
+## iskrem|mat|merke|is|Nevn en is.|En smak eller et navn|Issmaker, ispinner, iskremmerker, istyper og issorter i boks godkjennes.
+Sjokoladeis|sjokolade
+Vaniljeis|vanilje
+Jordbæris|jordbær
+Krone-is|kroneis
+Magnum
+Sandwich|sandwich-is;sandwichis
+Lollipop
+Softis|soft is
+Saftis|isbit på pinne
+Kuleis|kule is
+Pistasjis|pistasj
+Ben & Jerry's|ben and jerry's;ben og jerrys
+Cookie dough|cookie dough is
+Sorbet
+Krokanis|krokan
+Royal
+Pin-Up|pinup;pin up
+Gigant|giganten
+Båtis|båt-is
+Daimis|daim
+Smash-is|smash
+Oreo-is|oreo
+Diplom-Is
+Hennig-Olsen
+Kroneis Jordbær|jordbærkrone
+Kroneis Sjokolade
+Kroneis Smash
+Sitronis|sitron
+Mangois|mango
+Salt karamell|salted caramel;karamellis med salt
+Lakrisis|lakris
+Karamellis|karamell
+Bringebæris|bringebær
+Blåbæris|blåbær
+Mint chocolate chip|mint;mint og sjokolade;mintis;after eight-is
+Stracciatella
+Nøtteis|hasselnøtt;hasselnøttis
+Bananis|banan
+Kokosis|kokos
+Tiramisu
+Kaffeis|kaffe;mokka;mokkais
+Rom og rosin|rom rosin;rom-rosin
+Pasjonsfrukt
+Tutti frutti
+Yoghurtis|frozen yogurt;frozen yoghurt;frossen yoghurt
+Gelato|italiensk is
+Iste-is
+Solero
+Cornetto
+Häagen-Dazs|haagen dazs
+Isbjørn Is
+Mövenpick
+Isbåt|banana split;bananasplitt
+Milkshake
+Smørbukk-is
+Kvikk Lunsj-is
+Freia Melkesjokoladeis|melkesjokoladeis
+Stratos-is
+Troika-is
+Kokosbolle-is
+Tropisk|tropisk is
+Eskimonika
+Cola-is|cola
+Lollipop Cola
+Lollipop Jordbær
+Lollipop Appelsin
+Astronaut|astronautis
+Rakettis|rakett;rocket
+Twister
+Calippo
+Sjokoladepinne
+Nøttepinne
+Mandelpinne|pinne med mandler
+Magnum Classic
+Magnum Mandel|magnum almond
+Magnum Hvit|magnum white
+Magnum Double Caramel
+Magnum Ruby
+Magnum Mini
+Mars-is|mars
+Snickers-is|snickers
+Twix-is|twix
+Bounty-is|bounty
+M&M's-is
+Kinder Bueno-is|bueno
+Nutella-is|nutella
+Toblerone-is
+Ferrero-is|ferrero rocher
+Milka-is
+Lion-is
+Maltesers-is
+Viennetta|vienetta
+Iskake|is-kake
+Pavlova-is
+Fløteis
+Kremis
+Familieis
+Neapolitansk is|napolitana;trefarget is
+Jordbær- og vaniljeis
+Jordbær og fløte|jordbær cream
+Cookies and cream|cookies & cream
+Cookies|kjeksis
+Brownie|brownieis
+Chocolate Fudge Brownie
+Cherry Garcia
+Half Baked
+Phish Food|fish food
+Caramel Chew Chew
+Peanut Butter Cup
+Chunky Monkey
+Netflix & Chill'd
+Strawberry Cheesecake
+Baked Alaska
+Karamel Sutra
+The Tonight Dough
+Birthday Cake
+New York Super Fudge Chunk
+Peanøttsmør|peanut butter
+Peanøtt
+Valnøtt|lønn og valnøtt;maple walnut
+Pekannøtt|pecan;butter pecan
+Macadamia|macadamia nut brittle
+Mandel|mandelis
+Marsipanis|marsipan
+Nougatis|nougat
+Dulce de leche
+Lime|limeis
+Appelsin|appelsinis
+Blodappelsin
+Ananas|ananasis
+Vannmelon|vannmelonis
+Melon|melonis
+Fersken|ferskenis
+Aprikos
+Pære|pæreis
+Eple|epleis
+Kiwi
+Kirsebær|kirsebæris;amarena
+Solbær|solbæris
+Skogsbær|skogsbæris
+Multe|multeis;multekrem
+Tyttebær
+Tranebær
+Rabarbra|rabarbrais
+Hylleblomst
+Bjørnebær
+Granateple
+Grapefrukt
+Drue
+Lychee
+Guava
+Yuzu
+Fiken
+Plomme
+Ingefær
+Kanel|kanelis
+Kardemomme
+Lavendel
+Rose
+Basilikum
+Safran
+Honning|honningis
+Lønnesirup
+Sjokoladebiter|chocolate chip
+Hvit sjokolade|hvit sjokoladeis
+Mørk sjokolade|mørk sjokoladeis
+Dubai-sjokolade
+Bubblegum|tyggegummi;tyggegummiis
+Smurfeis|smurf;blå is
+Regnbueis|regnbue
+Enhjørningis|enhjørning
+Sukkerspinn
+Marshmallow|rocky road
+S'mores
+Popcorn|popcornis
+Pepperkakeis|pepperkake
+Riskrem
+Brunostis|brunost
+Rømmeis|rømme
+Ostekake|cheesecake;ostekakeis
+Mascarpone
+Ricotta
+Crème brûlée|creme brulee
+Panna cotta
+Speculoos|lotus;biscoff
+Eggnog
+Malaga
+Fior di latte
+Bacio
+Matcha|grønn te;matchais
+Sort sesam|sesam
+Ube
+Taro
+Mochi|mochi-is
+Kulfi
+Dondurma|tyrkisk is
+Rullet is|rullis;ice cream rolls;thai-is
+Dippin' Dots|dippin dots
+Friert is|frysetørket is
+Tartufo
+Affogato
+Semifreddo
+Parfait|isparfait
+Granita
+Slush|slushy
+Sundae|mcsundae
+McFlurry
+Vaffelis|is i vaffel;kjeksis i vaffel
+Beger-is|isbeger
+Softis med strøssel|strøssel-softis
+Softis med dipp|softis med sjokoladetrekk
+Proteinis|protein is
+Halo Top
+Lohilo
+Nick's|nicks
+Breyers
+Baskin-Robbins
+Dairy Queen|blizzard
+GB Glace
+Piggelin
+88:an
+Sia Glass
+Triumf Glass
+Premier Is
+Kjörís
+Oatly-is|havreis
+Vegansk is|soyais
+Laktosefri is
+Sukkerfri is
+
+## pizzatopping|mat|mat|matpaa|Nevn noe man har på pizza.|Én ting|Alt som brukes som topping, saus, ost eller krydder på pizza godkjennes, men ikke navn på ferdige pizzaer.
+Ost|revet ost;gulost;pizzaost
+Pepperoni
+Skinke|kokt skinke
+Ananas
+Tomatsaus|pizzasaus
+Sopp|sjampinjong;champignon
+Kjøttdeig
+Mozzarella
+Paprika
+Løk
+Bacon
+Oliven|olivener
+Kylling
+Mais
+Rødløk
+Tomat
+Jalapeño|jalapenos
+Biffstrimler|biff;biffkjøtt
+Salami
+Oregano
+Basilikum
+Spekeskinke
+Ruccola|rucola
+Chili
+Parmesan
+Kebabkjøtt|kebab
+Rømmedressing|rømme;pizzadressing;dressing
+Hvitløk
+Ansjos
+Spinat
+Parmaskinke|prosciutto
+Reker
+Cherrytomater|cherrytomat
+Tunfisk
+Taco-kjøtt|tacokjøtt
+Fetaost|feta
+Geitost|chèvre
+Blåmuggost|blåost;gorgonzola
+Skinkeost
+Purreløk|purre
+Pinjekjerner
+Artisjokk|artisjokkhjerter
+Kapers
+Soltørket tomat|soltørkede tomater
+Pesto
+Pulled pork
+Pølser|pølse
+Chorizo
+Nduja|'nduja
+Bresaola
+Mortadella
+Pancetta
+Salsiccia
+Cabanossi
+Scampi
+Egg
+Bearnaise|bearnaisesaus
+Barbecuesaus|bbq-saus;bbq;grillsaus
+Hvitløksdressing|hvitløkssaus
+Crème fraîche|creme fraiche
+Hvit saus|bianco
+Aioli
+Majones
+Ketchup
+Sriracha
+Salsa|tacosaus
+Karri
+Pizzakrydder
+Pepper|sort pepper
+Salt
+Chiliflak|chiliflakes
+Hvitløkspulver
+Paprikapulver
+Timian
+Rosmarin
+Trøffel|trøffelolje
+Olivenolje
+Balsamico
+Honning
+Chilihonning|hot honey
+Pære
+Fiken
+Eple
+Banan
+Fersken
+Valnøtter
+Cashewnøtter
+Pistasj
+Mandler
+Peanøtter
+Brie
+Cheddar
+Norvegia
+Jarlsberg
+Burrata
+Ricotta
+Mascarpone
+Provolone
+Pecorino
+Kremost|philadelphia
+Halloumi
+Manchego
+Vegansk ost
+Brunost
+Røkt ost|scamorza
+Squash|zucchini
+Aubergine
+Brokkoli
+Blomkål
+Asparges
+Potet|potetskiver
+Søtpotet
+Pommes frites
+Rødbet
+Grønnkål
+Avokado
+Vårløk
+Sjalottløk
+Karamellisert løk|stekt løk
+Sprøstekt løk|sprø løk
+Syltet rødløk
+Sylteagurk|pickles
+Kål
+Gulrot
+Bønner|sorte bønner
+Kikerter
+Erter
+Salat|issalat
+Persille
+Koriander
+Gressløk
+Pepperoncini
+Tabasco
+Steinsopp|porcini
+Kantarell
+Østerssopp
+Aromasopp
+Shiitake
+Røkelaks|laks
+Krabbe
+Blåskjell
+Blekksprut
+Kamskjell
+Muslinger
+Kaviar|løyrom
+And
+Kalkun
+Lammekjøtt|lam
+Reinsdyrkjøtt|reinskav
+Elgkjøtt
+Kjøttboller
+Fårepølse|spekepølse
+Roastbiff
+Indrefilet
+Svinekjøtt
+Falafel
+Tofu
+Vegetardeig|plantefarse;soyakjøtt
+Nutella|sjokolade
+Nachos|tortillachips
+Granateple
+Sesamfrø
+Tyttebær
+
+## taco|mat|mat|matpaa|Det er fredag og tacoen står på bordet. Hva er i skålene?|Én ting|Alt man vanligvis kan ha i eller på taco godkjennes, også lefser, skjell, krydder og tilbehør.
+Kjøttdeig|tacokjøtt;kjøtt
+Ost|revet ost
+Mais
+Rømme
+Agurk
+Salat|issalat;isbergsalat
+Tacosaus|salsa;taco salsa
+Tomat
+Guacamole
+Paprika
+Lefser|tortilla;tacolefse;tortillalefser
+Tacoskjell|skjell;taco shells
+Løk
+Nachos|tortillachips;nachochips
+Kylling
+Jalapeño|jalapenos
+Avokado
+Rødløk
+Bønner|kidneybønner
+Tacokrydder|krydder
+Ananas
+Mango
+Lime
+Koriander
+Fetaost|feta
+Refried beans|bønnemos
+Fisk|torsk
+Laks
+Reker|scampi
+Vårløk
+Oliven
+Syltet rødløk|syltet løk
+Pulled pork
+Biffstrimler|biff
+Svarte bønner|sorte bønner
+Crème fraîche|creme fraiche
+Ostesaus|ostedipp;queso
+Chili
+Mangosalsa
+Hvitløksdressing|hvitløkssaus
+Hvitløk
+Cherrytomater
+Rødkål
+Hvitkål|kål
+Coleslaw|kålsalat
+Ruccola
+Spinat
+Bacon
+Karbonadedeig
+Kyllingdeig
+Svinekjøtt
+Kebabkjøtt
+Vegetardeig|soyadeig;plantefarse;veggisdeig
+Quorn
+Tofu
+Linser
+Kikerter
+Tacotubs|taco tubs;tubs
+Tacobåter|taco boats
+Lomper|lompe
+Ris
+Pico de gallo
+Salsa verde
+Chipotle|chipotlesaus;chipotlemajones
+Sriracha
+Tabasco|hot sauce;chilisaus
+Majones|chilimajones
+Aioli
+Ketchup
+Dressing
+Yoghurt|gresk yoghurt
+Kesam|kvarg
+Cottage cheese
+Cheddar
+Norvegia
+Mozzarella
+Cotija
+Halloumi
+Kremost
+Reddiker|reddik
+Gulrot|revet gulrot
+Sukkererter
+Squash
+Sopp
+Purreløk
+Brokkoli
+Blomkål
+Søtpotet
+Potet
+Selleri|stangselleri
+Kålrabi
+Grønnkål
+Sylteagurk
+Syltet jalapeño
+Edamame
+Erter
+Granateple
+Eple
+Vannmelon
+Druer
+Appelsin
+Fersken
+Papaya
+Jordbær
+Sitron
+Persille
+Mynte
+Sesamfrø
+Sprøstekt løk
+Peanøtter
+Chorizo
+Barbacoa
+Carnitas
+Al pastor
+Birria
+Elgkjøtt|viltkjøtt
+Reinsdyrkjøtt
+Lammekjøtt
+Kalkun
+Fiskepinner
+Blekksprut
+Krabbe
+Egg
+Spisskummen
+Paprikapulver
+Salt
+Pepper
+Chilipulver
+Kaktus|nopales
+Jicama
+Mole
+
+## saus|mat|mat|tilbehor|Nevn en saus eller dipp.|Navnet på sausen|Varme og kalde sauser, dressinger, dipper, dessertsauser og sausmerker godkjennes.
+Ketchup
+Bearnaise|bearnaisesaus;bea
+Brun saus
+Majones|mayo;majo
+Sennep
+Aioli
+Tacosaus|salsa
+Tomatsaus
+Soyasaus|soya
+Hvit saus
+Pesto
+Barbecuesaus|bbq;bbq-saus;barbeque
+Guacamole
+Sjokoladesaus
+Rømmedressing
+Vaniljesaus
+Hvitløksdressing|hvitløkssaus
+Hollandaise|hollandaisesaus
+Tzatziki
+Sriracha
+Remulade
+Tabasco
+Sweet chili|sweet chili-saus;søt chilisaus
+Peppersaus
+Hummus
+Thousand Island
+Hamburgerdressing|burgerdressing
+Teriyaki|teriyakisaus
+Chilisaus|hot sauce
+Chilimajones|spicy mayo
+Soppsaus
+Karrisaus
+Rømmedipp
+Holiday Dip|holiday dipp
+Dipmix|dipp-mix;dippmix
+Ostesaus|ostedipp;nachosaus
+Karamellsaus
+Bolognese|bolognesesaus
+Carbonara
+Viltsaus
+Fløtesaus
+Kebabsaus|kebabdressing
+Sursøt saus|sursøt;sweet and sour
+Østerssaus
+Fiskesaus
+Hoisinsaus|hoisin
+Tahini|tahinisaus
+Worcestersaus|worcestershire
+Peanøttsaus|satay;sataysaus
+Alfredo|alfredosaus
+Pizzasaus
+Grillsaus
+Dijonsennep
+Honningsennep|honning-sennep
+Grov sennep
+Slottssennep|slotts sennep
+Idun Ketchup
+Heinz
+Rød pesto
+Grønn pesto
+Smørsaus|beurre blanc;sandefjordsmør
+Eggesmør
+Dillsaus
+Persillesaus
+Rekesaus
+Skysaus|sjy;sky
+Rødvinssaus
+Hvitvinssaus
+Tartarsaus
+Cæsardressing|caesardressing;caesar
+Ranch|ranchdressing;ranchdipp
+Blue cheese|blåmuggostdressing;blåmuggostdipp
+Vinaigrette
+Fransk dressing
+Italiensk dressing
+Cocktailsaus
+Rhode Island
+Sennepssaus|gravlakssaus
+Pepperrotsaus|pepperrotkrem
+Løksaus
+Currysaus|currydipp;currydressing
+Béchamel|bechamel
+Velouté
+Espagnole
+Demi-glace
+Mornay
+Robert-saus
+Bordelaise
+Choronsaus
+Arrabbiata
+Marinara
+Puttanesca
+Amatriciana
+Vodkasaus
+Pomodoro
+Ragù
+Romesco
+Salsa verde
+Chimichurri
+Pico de gallo
+Mole
+Enchiladasaus
+Chipotlesaus|chipotlemajones
+Buffalosaus|buffalo sauce
+Big Mac-saus|bigmacsaus
+Sambal oelek|sambal
+Gochujang
+Ponzu
+Wokesaus|woksaus
+Tonkatsusaus
+Yakitorisaus
+Unagisaus
+Kimchisaus
+Piri-piri|piri piri;peri peri
+Harissa
+Toum
+Baba ganoush
+Muhammara
+Raita
+Mango chutney|chutney
+Tikka masala|tikka masala-saus
+Korma
+Butter chicken-saus|smørkyllingsaus
+Tamarindsaus
+Mynteyoghurt
+Myntesaus|mint sauce
+HP-saus|hp sauce;brown sauce
+Eplemos|eplesaus
+Tyttebærsaus|tyttebærrømme
+Tranebærsaus|cranberry sauce
+Appelsinsaus
+Bringebærsaus|bringebærcoulis;coulis
+Jordbærsaus
+Rød saus
+Skogsbærsaus
+Crème anglaise
+Lønnesirup
+Nutella
+Romsaus
+Eddik|balsamico;eddiksaus
+Trøffelmajones|trøffelaioli
+Srirachamajones
+Limemajones
+Sitronmajones
+Japansk majones|kewpie
+Mills Majones|ekte majones
+Salsa roja
+Sour cream|sour cream and onion-dipp
+Dill- og gressløkdipp|gressløkdipp
+Tunfiskdipp
+Spinatdipp|spinat- og artisjokkdipp
+Artisjokkrem
+Tapenade|olivenpuré
+Fava|bønnedipp
+Bønnepuré
+Feta-dipp|fetakrem;fetaostkrem
+Yoghurtdressing|yoghurtsaus
+Kesamdressing
+Frank's RedHot|franks red hot
+Valentina
+Cholula
+Carolina Reaper-saus
+Sweet Baby Ray's|sweet baby rays
+Peppermajones
+Wasabimajones
+Currymajones|currymayo
+Andalouse
+Samuraisaus|samurai
+Marie Rose
+Nuoc cham
+XO-saus
+
+## frokostblanding|mat|merke|frokost|Nevn en frokostblanding eller noe man har på den.|Én ting|Frokostblandinger, musli, grøtaktige korn, merker og alt man vanligvis har i skåla godkjennes.
+Cornflakes|corn flakes
+Havregryn
+Melk
+Müsli|musli
+Granola
+Frosties
+Sukker
+Honni Korn|honnikorn
+Cheerios
+Coco Pops|cocopops
+Havrefras|havre fras
+Rice Krispies
+Yoghurt
+Nesquik
+Weetabix
+Banan
+Blåbær
+Jordbær
+Rosiner
+Syltetøy
+All-Bran|all bran
+Special K
+Kellogg's|kelloggs
+Froot Loops|fruit loops
+Lucky Charms
+Havregrøt
+Honning
+Chocos|crunchy chocos
+Honni Korn Sjokolade
+Havreputer|puter
+Bringebær
+Nøtter
+Kanel
+Kulturmelk
+Cinnamon Toast Crunch|cini minis;cinnamon crunch
+Axa|axa müsli
+4-korn|fire korn
+Honey Cheerios|honey nut cheerios
+Crispy Rice
+Puffet ris|puffet hvete
+Smacks|honey smacks
+Lion Cereals|lion
+Nesquik Duo
+Kellogg's Krave|krave;tresor
+Cookie Crisp
+Reese's Puffs
+Cap'n Crunch|captain crunch
+Trix
+Oreo O's|oreo frokostblanding
+Apple Jacks
+Fruity Pebbles
+Cocoa Puffs
+Kix
+Chex
+Raisin Bran
+Grape-Nuts
+Golden Grahams
+Golden Nuggets
+Shreddies
+Shredded Wheat
+Weetos
+Crunchy Nut
+Corn Pops
+Count Chocula
+Life
+Wheaties
+Fiber One
+Alpen
+Oatibix
+Start|axa start
+Bran flakes
+Fras|hvetefras;rugfras
+Kalaspuffar
+O'boy|oboy;kakaopulver
+Havremelk
+Soyamelk
+Mandelmelk
+Laktosefri melk
+Lettmelk
+Helmelk
+Skummet melk
+Sjokolademelk
+Biola
+Skyr
+Cultura
+Gresk yoghurt
+Kesam
+Cottage cheese
+Fløte
+Eple
+Tørket frukt
+Tranebær
+Aprikoser|tørkede aprikoser
+Dadler
+Svisker
+Fiken
+Mandler
+Hasselnøtter
+Valnøtter
+Cashewnøtter
+Pekannøtter
+Peanøtter
+Peanøttsmør
+Kokos|kokosflak
+Sjokolade|sjokoladebiter
+Kakaonibs
+Kakao
+Chiafrø
+Linfrø
+Solsikkefrø|solsikkekjerner
+Gresskarfrø|gresskarkjerner
+Hampfrø
+Kli|hvetekli;havrekli
+Hvetekim
+Rugflak
+Speltflak
+Quinoa
+Hirse
+Bokhvete
+Proteinpulver
+Lønnesirup
+Sirup
+Mango
+Kiwi
+Ananas
+Fersken
+Pære
+Druer
+Kirsebær
+Bjørnebær
+Rips
+Solbær
+Multer
+Skogsbær
+Pasjonsfrukt
+Granateple
+Goji-bær|gojibær
+Vaniljesukker
+Kardemomme
+Kefir
+Surmelk
+Tykkmelk
+Is
+Smør
+Eplejuice|juice
+Overnight oats
+Bircher-müsli|bircher
+Lavkarbogranola
+Usøtet müsli
+Fruktmüsli
+Sjokolademüsli
+
+## snacks|mat|mat|kosemat|Du skal se film i sofaen. Hva har du i skåla?|Noe å spise|Alt man vanligvis spiser som snacks eller kos foran TV-en godkjennes, også merker, men ikke drikke.
+Popcorn
+Potetgull|chips;potetchips
+Smågodt|godteri;godis;snop
+Sjokolade
+Ostepop|ostepops
+Nachos|tortillachips
+Peanøtter|peanøtt
+Is|iskrem
+Pizza
+Nøtter
+Kjeks
+Smash
+Sørlandschips
+Doritos
+Pringles
+Frukt
+M&M's
+Non Stop
+Kims|kims chips
+Maarud
+Melkesjokolade
+Cheez Doodles|cheese doodles
+Druer
+Saltstenger|salte stenger
+Seigmenn
+Salt kringle|saltkringler;pretzels
+Baconcrisp|bacon crisp
+Dip|dipp
+Lakris
+Karameller
+Tacochips
+Kvikk Lunsj
+Cashewnøtter
+Mandler
+Pistasjnøtter|pistasj
+Gulrøtter|gulrot
+Agurk
+Eplebiter|eple
+Jordbær
+Bringebær
+Blåbær
+Vannmelon|melon
+Mango
+Banan
+Ananas
+Klementiner|klementin
+Kirsebær|moreller
+Oliven
+Ost og kjeks|ostefat;ost
+Spekemat
+Rosiner
+Oreo
+Cookies
+Kake
+Boller
+Vafler
+Muffins
+Brownie
+Pepperkaker
+Sandwich
+Toast|ostesmørbrød
+Pommes frites
+Kyllingvinger|wings
+Nuggets
+Mozzarellasticks|mozzarella sticks
+Løkringer|løkringer chips
+Baguette
+Hvitløksbrød
+Sushi
+Taco
+Burger
+Pølse|pølse i brød
+Kebab
+Nudler
+Bugles
+Reketwist|reke twist;rekechips
+Potetskruer|potet skruer;skruer
+Polly Peanøtter|polly
+Chili peanøtter|chilinøtter
+Coated nuts|crispy nuts;sprø peanøtter
+Honningristede nøtter
+Salte mandler
+Smokehouse mandler
+Nøtteblanding|nøttemiks;trail mix
+Cruspies|cruspies peanøtter
+Hasselnøtter
+Valnøtter
+Macadamianøtter
+Paranøtter
+Pekannøtter
+Solsikkefrø
+Gresskarkjerner
+Wasabinøtter|wasabierter;wasabipeas
+Edamame
+Kikerter|ristede kikerter
+Linsechips
+Kikertchips
+Grønnsakschips|rotgrønnsakchips
+Grønnkålchips
+Søtpotetchips
+Bananchips
+Eplechips|epleringer
+Pitachips
+Riskaker
+Maiskaker
+Ristet mais|maisnøtter;corn nuts
+Mikropopcorn
+Karamellpopcorn|søtt popcorn
+Kinopopcorn
+Ostepopcorn
+Mikropølse
+Cheetos
+Lay's|lays
+Takis
+Ruffles
+Estrella
+Polarbrød
+Pombear|pom-bær;pom bear
+Potato Sticks|stick potet;potetsticks
+Sour cream & onion|sour cream and onion
+Paprikachips
+Salt og pepper-chips
+Tyrkisk pepper
+Laban|laban seigmenn
+Skumgodteri|marshmallows;skumbananer
+Vingummi
+Gelegodteri
+Surt godteri|sure greier;surgodt
+Hårde drops|drops
+Kjærlighet på pinne|slikkepinne
+Haribo
+Smil
+Twist
+Daim
+Kinder
+Snickers
+Twix
+Troika
+Stratos
+Kokosboller
+Marsipan
+Sukkerspinn
+Popcornchicken|popcorn chicken
+Tørket frukt
+Dadler
+Aprikoser
+Tranebær
+Tørket mango
+Beef jerky|biltong;tørket kjøtt
+Tørrfisk|tørrfisksnacks
+Proteinbar
+Müslibar
+Kornmo
+Tuc
+Ritz
+Ballerina
+Digestive
+Kex
+Selleri|selleristenger
+Paprika|paprikastrimler
+Sukkererter
+Cherrytomater
+Reddiker
+Blomkål
+Hummus
+Guacamole
+Salsa
+Rømmedipp
+Ostesaus
+Yoghurt
+Smoothiebowl
+Frokostblanding
+Knekkebrød
+Brødskive
+Fiskepinner
+Vårruller
+Scampi
+Reker
+Potetbåter
+Loaded fries
+Ostepinner
+Pigs in a blanket|pølsehorn
+Pizzasnurrer
+Mochi
+Churros
+Tang|tangchips;tangsnacks
+Fleskesvor|svor
+
+## dagligvare|mat|ting|matbutikk|Nevn noe du kan kjøpe i en matbutikk.|Én vare|Alle varer som vanligvis selges i norske matbutikker godkjennes, også ting som ikke er mat.
+Melk
+Brød
+Ost|gulost
+Egg
+Smør
+Banan
+Eple
+Pizza|frossenpizza;grandiosa
+Kjøttdeig
+Brus
+Dopapir|toalettpapir;do-papir
+Smågodt|godteri;snop
+Sjokolade
+Potetgull|chips
+Agurk
+Tomat
+Yoghurt
+Kjøtt
+Is|iskrem
+Mel|hvetemel
+Kylling
+Potet
+Juice|appelsinjuice
+Sukker
+Pasta
+Vann|flaskevann
+Fisk
+Grønnsaker
+Frukt
+Pølser
+Kaffe
+Bæreposer|pose;plastpose;bærepose
+Laks
+Ris
+Salt
+Gulrot
+Løk
+Brunost
+Appelsin
+Druer
+Rømme
+Fløte
+Skinke
+Ketchup
+Tannkrem
+Shampoo|sjampo
+Såpe|håndsåpe
+Øl
+Energidrikk
+Paprika
+Salat
+Bleier|bleie
+Tyggis|tyggegummi
+Knekkebrød
+Bacon
+Majones
+Oppvaskmiddel|zalo
+Tørkepapir|kjøkkenrull
+Havregryn
+Syltetøy
+Boller|bolle
+Taco|tacokit
+Leverpostei
+Makrell i tomat|makrell
+Sennep
+Nudler
+Kjeks
+Pepper
+Honning
+Avokado
+Sitron
+Jordbær
+Hvitløk
+Blåbær
+Snus
+Sigaretter|røyk
+Vaskemiddel|klesvaskemiddel
+Tannbørste
+Aviser|avis
+Blomster
+Batterier
+Lomper|lompe
+Lefse
+Kaviar
+Prim
+Nugatti
+Peanøttsmør
+Olje|matolje
+Olivenolje
+Soyasaus
+Tomatsaus
+Hermetiske tomater
+Mais
+Bønner
+Erter
+Gjær
+Bakepulver
+Vaniljesukker
+Kakao|kakaopulver
+Te
+Saft
+Iste
+Melis
+Natron
+Sirup
+Müsli
+Frokostblanding|cornflakes
+Rosiner
+Nøtter
+Peanøtter
+Popcorn
+Mandler
+Fiskepinner
+Fiskekaker
+Fiskeboller
+Kjøttkaker
+Karbonader|karbonadedeig
+Hamburger|burgere
+Hamburgerbrød
+Pølsebrød
+Ribbe
+Pinnekjøtt
+Reker
+Torsk
+Sei
+Røkelaks
+Tunfisk
+Sild
+Ansjos
+Krabbe|crabsticks
+Scampi
+Biff
+Entrecôte
+Koteletter
+Svinefilet
+Lammekjøtt
+Fårikålkjøtt
+Kalkun
+Kyllingfilet
+Kyllingvinger
+Grillet kylling
+Nuggets
+Spekeskinke
+Salami
+Fenalår
+Rekesalat
+Italiensk salat
+Kremost|philadelphia
+Smøreost
+Cottage cheese
+Kesam
+Skyr
+Crème fraîche
+Mozzarella
+Parmesan
+Fetaost
+Brie
+Blåmuggost
+Camembert
+Halloumi
+Havremelk
+Sjokolademelk
+Litago
+Kulturmelk
+Biola
+Iskaffe
+Margarin
+Brokkoli
+Blomkål
+Kål|hodekål
+Rødkål
+Kålrot
+Selleri
+Purreløk
+Rødløk
+Vårløk
+Squash
+Aubergine
+Asparges
+Spinat
+Ruccola
+Sopp
+Søtpotet
+Rødbeter
+Pastinakk
+Reddik
+Sukkererter
+Chili
+Ingefær
+Mango
+Ananas
+Kiwi
+Pære
+Vannmelon
+Melon
+Klementiner
+Lime
+Bringebær
+Plommer
+Fersken
+Nektarin
+Granateple
+Pasjonsfrukt
+Grapefrukt
+Kokosnøtt
+Dadler
+Basilikum
+Persille
+Koriander
+Dill
+Gressløk
+Kanel
+Karri
+Paprikapulver
+Oregano
+Grillkrydder
+Tacokrydder
+Tacosaus
+Tacoskjell
+Tortillalefser
+Nachos
+Pesto
+Hummus
+Guacamole
+Aioli
+Bearnaisesaus
+Brun saus|sauspulver
+Buljong|buljongterning
+Eddik
+Balsamico
+Kokosmelk
+Sweet chili
+Kikerter
+Linser
+Couscous
+Quinoa
+Bulgur
+Spagetti|spaghetti
+Lasagneplater|lasagne
+Makaroni
+Potetmos|potetmospulver
+Suppe|posesuppe
+Tomatsuppe
+Kakemiks|kakepulver
+Pannekakerøre|pannekakemiks
+Vaffelrøre|vaffelmiks
+Vafler
+Gelé|jello
+Vaniljesaus
+Sjokoladepudding|pudding
+Riskrem
+Risgrøt|grøt
+Grøtris
+Marsipan
+Kakepynt|strøssel
+Muffinsformer
+Bakepapir
+Aluminiumsfolie|folie;stanniol
+Plastfolie|gladpack
+Matpapir
+Brødposer
+Fryseposer
+Søppelposer|søppelsekker;avfallsposer
+Servietter
+Papptallerkener
+Plastkopper|engangskopper
+Sugerør
+Tannpirkere
+Grillkull|kull
+Engangsgrill
+Tennvæske
+Fyrstikker
+Lighter
+Stearinlys|lys
+Telys
+Ved
+Lyspærer|lyspære
+Oppvaskbørste
+Oppvasksvamp|svamp;skrubbsvamp
+Oppvasktabletter|oppvaskmaskintabletter
+Kjøkkenklut|vaskeklut;klut
+Vaskebøtte|bøtte
+Mopp
+Grønnsåpe
+Klorin|klor
+Salmiakk
+Vindusspray|vinduspuss
+Tøymykner|skyllemiddel
+Flekkfjerner
+Avløpsåpner|plumbo
+Toalettrens|do-rens
+Gummihansker
+Tape
+Lim
+Kulepenn|penn
+Skrivebok|notatbok
+Bursdagskort|kort
+Gavepapir
+Ballonger
+Kakelys|bursdagslys
+Blader|ukeblad
+Donald Duck-blad|donald duck
+Kryssord|kryssordblad
+Gavekort
+Bukett|roser
+Tulipaner
+Potteplante
+Julestjerne
+Kattemat
+Hundemat
+Kattesand
+Fuglemat|fuglefrø
+Hundeposer|bæsjeposer
+Balsam
+Dusjsåpe|dusjsjampo
+Deodorant
+Barberhøvel|høvel
+Barberskum
+Bind|sanitetsbind
+Tamponger
+Tanntråd
+Munnskyll|munnvann;flux
+Hudkrem|fuktighetskrem;håndkrem
+Solkrem
+Leppepomade
+Bomullspads|bomull
+Q-tips|bomullspinner
+Hårspray
+Hårstrikk
+Plaster
+Paracet|paracetamol
+Ibux
+Nesespray
+Halspastiller
+Hostesaft
+Vitaminer|vitamintabletter
+Tran
+Omega-3
+Våtservietter
+Barnemat|babymat;barnegrøt
+Morsmelkerstatning
+Smokk
+Lommetørkler|kleenex
+Sokker|strømper
+Strømpebukse
+Alkoholfritt øl
+Cider
+Farris
+Julebrus
+Proteinbar
+Proteinpulver
+Müslibar
+Smoothie
+Kvikk Lunsj
+Sjokoladepålegg
+Bringebærsyltetøy
+Peppermynter|pastiller
+Lakris
+Marshmallows
+Kaker|kake
+Rundstykker
+Baguette
+Croissant
+Skoleboller|skolebrød
+Kanelboller|kanelsnurr
+Wienerbrød
+Berliner
+Donut|smultring
+Loff
+Rugbrød
+Pitabrød
+Flatbrød
+Ciabatta
+Glutenfritt brød
+Pepperkaker
+Lutefisk
+Klippfisk
+Rakfisk
+Smalahove
+Blodpudding
+Kjøttpølse|servelat
+Sylte
+Falukorv
+Vossakorv
+Medisterkaker
+Kebab|kebabkjøtt
+Pulled pork
+Vårruller
+Pommes frites
+Frosne bær
+Fryste grønnsaker|wokblanding;frosne grønnsaker
+Pai|paideig
+Pizzabunn|pizzadeig
+Butterdeig
+Lapskaus
+Joika
+Sushi
+Ferdigsalat|salatbar
+Smørbrød
+Tofu
+Falafel
+Vegetarburger
+Oliven
+Kapers
+Sylteagurk
+Surkål
+Rødbeter på glass|syltede rødbeter
+Syltet løk
+Soltørket tomat
+Tomatpuré
+Maizena|maisenna
+Potetmel
+Sammalt hvete
+Rugmel
+Linfrø
+Chiafrø
+Kokos
+Hasselnøtter
+Kokesjokolade
+Kondensert melk
+Isbiter
+Isvafler|vaffelkjeks
+Parkeringsskive
+Paraply
+Mobillader|ladekabel
+Termometer|steketermometer
+Pantepose
+Handlenett|stoffpose
+Lodd|flax;flaxlodd
+Lottokupong|lotto
+Ladd|raggsokker
+Insektmiddel|myggspray
+Fluesmekker
+Lyspynt|julelys
+Juletre
+Gresskar
+Tyttebær
+Multer
+Rips
+
+## gronnsaker|mat|mat|gronnsak|Nevn en grønnsak.|Navnet på grønnsaken|Alt som regnes som grønnsak på kjøkkenet godkjennes, også rotfrukter, belgfrukter, sopp og grønnsaksfrukter som tomat.
+Gulrot|gulrøtter
+Agurk
+Brokkoli
+Tomat
+Paprika
+Salat|bladsalat
+Potet
+Løk|kepaløk;gul løk
+Blomkål
+Mais|søtmais
+Kål|hvitkål;hodekål
+Kålrot|kålrabi
+Squash|zucchini;courgette
+Aubergine|eggplante
+Spinat
+Asparges
+Selleri|sellerirot;knollselleri
+Hvitløk
+Rødbete|rødbeter;bete
+Purre|purreløk
+Reddik
+Avokado
+Erter|ert
+Rødløk
+Isbergsalat|issalat
+Sukkererter|sukkerert
+Søtpotet|batat
+Gresskar
+Rosenkål
+Grønnkål
+Pastinakk
+Rødkål
+Chili|chilipepper
+Ruccola|rucola
+Vårløk
+Bønner|bønne
+Sopp|sjampinjong;champignon
+Nepe
+Brekkbønner|haricots verts;aspargesbønner;grønne bønner
+Stangselleri|stilkselleri
+Kinakål
+Artisjokk
+Rabarbra
+Persillerot
+Fennikel
+Jordskokk
+Sjalottløk
+Cherrytomat
+Jalapeño
+Oliven
+Knutekål
+Hjertesalat
+Romanosalat|romainesalat;romano
+Ramsløk
+Romanesco
+Brokkolini|aspargesbrokkoli
+Pak choi|bok choy
+Mangold|sølvbete
+Savoykål
+Spisskål|hjertekål
+Vannkarse|brønnkarse
+Karse
+Butternut|butternutsquash;flaskegresskar
+Hokkaido-gresskar|hokkaido
+Spagettisquash|spaghettisquash
+Patisson
+Endive|endivie;sikori
+Radicchio|rosesalat
+Frisésalat|frisée;krusesalat
+Ekebladsalat|eikebladsalat
+Lollo rosso
+Batavia|bataviasalat
+Crispisalat|crispi
+Vårsalat|feldsalat;mâche
+Babyspinat
+Babyleaf
+Mizuna
+Tatsoi
+Sennepskål|sennepsblader
+Svartkål|palmekål;cavolo nero
+Collard greens
+Minimais|babymais
+Kidneybønner
+Hestebønner|bondebønner;favabønner
+Edamame|soyabønner
+Limabønner
+Svarte bønner|sorte bønner
+Hvite bønner
+Borlottibønner
+Pintobønner
+Mungbønner
+Kikerter
+Linser
+Gule erter
+Okra
+Kassava|maniok;yuca;cassava
+Yams
+Taro
+Pepperrot
+Ingefær
+Gurkemeie
+Wasabi
+Daikon|kinareddik
+Skorsonerrot|svartrot
+Havrerot
+Karsebete
+Gulbete|gule beter
+Polkabete|chioggia
+Lotusrot
+Bambusskudd
+Vannkastanje
+Bønnespirer
+Alfalfaspirer|alfalfa;spirer
+Brokkolispirer
+Kaktusblad|nopal
+Palmehjerte|palmehjerter
+Brennesle|nesle
+Løvetann
+Skvallerkål
+Strandkål
+Syre|engsyre
+Portulakk
+Salicornia|salturt;strandsalturt
+Meldestokk
+Kantarell
+Steinsopp
+Østerssopp
+Shiitake
+Portobello
+Aromasopp
+Enoki
+Morkel
+Trøffel
+Piggsopp
+Matriske
+Sylteagurk
+Slangeagurk
+Bitteragurk|bittermelon
+Chayote
+Luffa|svampagurk
+Jicama
+Tomatillo
+Habanero
+Spisspaprika
+Padrón-paprika|padron
+Pepperoncini
+Cayennepepper
+Bifftomat
+Plommetomat
+Klasetomat
+Mandelpotet
+Nypotet
+Løpstikke
+Sølvløk|perleløk
+Bananløk|bananasjalott
+Kruspersille|persille
+Gressløk
+Kapers
+Mikrogrønt
+Krøllsalat|kruset salat
+Flowersprouts|kalette
+Cardone|kardon
+Puntarelle
+Cima di rapa|rapini
+Choy sum
+Gai lan|kinesisk brokkoli
+Vannspinat|morning glory
+Tang|tare;nori
+Oca
+Yacon
+Vinblader
+
+## frukter|mat|mat|frukt|Nevn en frukt eller et bær.|Navnet på frukten|Alle spiselige frukter og bær godkjennes, også kjente eple- og pæresorter.
+Eple|grønt eple;rødt eple
+Banan
+Appelsin
+Jordbær
+Pære
+Blåbær
+Mango
+Druer|drue
+Ananas
+Kiwi
+Bringebær
+Vannmelon
+Klementin
+Sitron
+Fersken
+Plomme
+Melon
+Mandarin
+Lime
+Nektarin
+Kirsebær
+Granateple
+Pasjonsfrukt
+Dragefrukt|pitaya
+Aprikos
+Kokosnøtt
+Grapefrukt
+Morell
+Papaya
+Rips
+Solbær
+Tyttebær
+Multe|molte
+Bjørnebær
+Stikkelsbær
+Avokado
+Fiken
+Dadler|daddel
+Litchi|lychee
+Stjernefrukt|carambola
+Honningmelon
+Tomat
+Guava
+Sharon|kaki;sharonfrukt;persimmon
+Pomelo
+Durian
+Cantaloupe|kantalupp
+Galiamelon|galia
+Satsuma
+Blodappelsin
+Krekling|krøkebær
+Tranebær
+Svisker|sviske
+Rosiner|rosin
+Oliven
+Markjordbær|villjordbær
+Hyllebær|svarthyll
+Rognebær
+Nype|nyper
+Tindved
+Slåpe|slåpetorn
+Hegg|heggebær
+Blokkebær|skinntryte
+Teiebær
+Åkerbær
+Aronia|svartsurbær
+Kumquat
+Kvede
+Jackfrukt|jackfruit
+Brødfrukt
+Rambutan
+Mangostan|mangosteen
+Longan
+Salak|slangefrukt
+Tamarind
+Physalis|kapstikkelsbær;ananaskirsebær
+Tamarillo|tretomat
+Kaktusfiken|kaktusfrukt
+Cherimoya
+Soursop|graviola;guanábana
+Feijoa
+Açaí|acai;acaibær
+Gojibær|goji
+Morbær
+Boysenbær
+Loganbær
+Kokebanan|plantain
+Minibanan
+Tangerin
+Tangelo|ugli
+Bergamott
+Yuzu
+Sitronkaviar|fingerlime
+Calamansi
+Buddhas hånd
+Etrog
+Nashipære|asiatisk pære;nashi
+Granny Smith
+Pink Lady
+Gravenstein
+Aroma
+Summerred
+Discovery
+Rød Prins
+Royal Gala|gala
+Golden Delicious
+Red Delicious
+Jonagold
+Elstar
+Fuji
+Braeburn
+Honeycrisp
+Ingrid Marie
+Åkerø
+Torstein
+Karin Schneider
+Transparente Blanche
+Villeple|krabbeeple
+Conference
+Clara Frijs
+Moltke|grev moltke
+Philip|philippære
+Keiserinne|keiserinnepære
+Herzogin Elsa
+Anjoupære
+Victoriaplomme|victoria
+Opal
+Mirabell|mirabellplomme
+Reine Claude|reineclaude
+Kreke
+Donutfersken|paraguayo;flatfersken
+Pluot
+Surkirsebær
+Hvit rips|hvitrips
+Gul kiwi|gold kiwi
+Kiwibær|minikiwi
+Hvit jordbær|pineberry
+Blåhegg|søtmispel
+Blåleddved|haskap;honningbær
+Mispel
+Loquat|japansk mispel
+Jujube|kinesisk daddel
+Jabuticaba
+Acerola
+Cupuaçu
+Ackee
+Noni
+Baobab
+Pawpaw
+Sapodilla
+Sapote
+Rosepple|wax apple
+Langsat
+Santol
+Lulo
+Pepino
+Kiwano|hornmelon
+Einebær
+Mjølbær
+Berberis|berberiss
+Cashewfrukt|cashew-eple
+Piel de sapo
+Kakaofrukt
+Kaffebær
+Mirakelbær|miracle berry
+
+## kryddere|mat|mat|krydder|Nevn et krydder eller en urt.|Navnet på krydderet|Krydder, urter, frø, bark og krydderblandinger som brukes i mat godkjennes.
+Salt
+Pepper|sort pepper;svart pepper
+Kanel
+Oregano|bergmynte;kung
+Basilikum
+Paprika|paprikapulver
+Karri
+Chili|chilipulver
+Timian
+Hvitløk|hvitløkspulver
+Persille
+Koriander
+Rosmarin
+Dill
+Kardemomme
+Gressløk
+Ingefær
+Muskat|muskatnøtt
+Tacokrydder
+Grillkrydder
+Gurkemeie
+Nellik
+Vanilje
+Spisskummen|cumin
+Mynte
+Safran
+Laurbærblad|laurbær
+Cayennepepper|kajennepepper;cayenne
+Hvit pepper
+Karve
+Salvie
+Estragon
+Allehånde
+Stjerneanis
+Anis
+Pizzakrydder
+Piffi|piffikrydder;piffi allkrydder
+Garam masala
+Løkpulver
+Sitronpepper
+Aromat
+Einebær
+Merian
+Fennikelfrø|fennikel
+Sennepsfrø|sennep
+Kyllingkrydder
+Kjøttdeigkrydder
+Fiskekrydder
+Italiensk krydder|italiensk urteblanding
+Provençalske urter|herbes de provence
+Rosépepper|rosa pepper;rosepepper
+Sichuanpepper|szechuanpepper
+Chiliflak|chiliflakes
+Røkt paprika
+Havsalt|flaksalt;maldon;maldonsalt
+Hvitløkssalt
+Jozo|jozo salt
+Himalayasalt|rosa salt
+Urtesalt
+Sellerisalt
+Trøffelsalt
+Røkt salt
+Kryddersalt
+Pepperkakekrydder
+Sesamfrø
+Sitrongress
+Sitronmelisse
+Bukkehornkløver|fenugreek
+Sar
+Kjørvel
+Løpstikke
+Isop
+Lavendel
+Ramsløk
+Karse
+Pepperrot
+Wasabi
+Sumak
+Za'atar|zatar
+Ras el hanout
+Baharat
+Harissa
+Dukkah
+Tandoori|tandoorikrydder
+Tikka masala
+Curryblader|karriblad
+Limeblader|kaffirlime
+Galangarot|galanga
+Femkrydder|five spice;kinesisk fem krydder
+Shichimi togarashi|togarashi
+Furikake
+Kala namak|svart salt
+Asafoetida
+Amchur|mangopulver
+Tamarind
+Svartkarve|nigella
+Spansk kjørvel
+Langpepper
+Kubebepepper
+Grønn pepper
+Paradiskorn
+Ajowan
+Annatto|achiote
+Chipotle
+Ancho
+Habanero
+Jalapeño
+Piment d'Espelette|espelette
+Cajun|cajunkrydder
+Jerk|jerkkrydder
+Old Bay
+Montreal steak
+BBQ-krydder|barbecuerub;rub
+Chimichurri
+Chili con carne-krydder
+Fajitakrydder
+Gyroskrydder
+Kebabkrydder
+Shawarmakrydder
+Lammekrydder|fårikålpepper
+Pølsekrydder
+Pastakrydder
+Salatkrydder
+Popcornkrydder
+Tzatzikikrydder
+Everything bagel
+MSG|det tredje krydder;natriumglutamat
+Umami-krydder
+Lakrispulver|lakris;lakrisrot
+Tonkabønne
+Kvann
+Kruspersille
+Bladpersille
+Thaibasilikum
+Agurkurt
+Malurt
+Burot
+Ryllik
+Einer
+Kamille
+Hibiskus
+Shiso|perilla
+Vietnamesisk koriander
+Epazote
+Mastiks
+Mahleb
+Valmuefrø|birkes
+Linfrø
+Sellerifrø
+Dillfrø
+Muskatblomme|mace
+Kassia|cassiakanel
+Ceylonkanel
+Peppermynte
+Grønnmynte
+Hylleblomst
+Vaniljesukker
+Sukker
+Sitronskall
+Appelsinskall
+Steinsoppulver|soppulver
+Tomatpulver
+Granateplekjerner
+
+## desserter|mat|mat|dessert|Nevn en dessert.|Navnet på desserten|Alt som serveres som dessert godkjennes, også kaker, is og utenlandske desserter.
+Is|iskrem
+Sjokoladekake
+Karamellpudding
+Tiramisu
+Riskrem|ris a la malta;risalamande
+Panna cotta
+Gelé|jello
+Sjokoladefondant|fondant;lavakake
+Sjokolademousse|sjokolademus
+Ostekake|cheesecake
+Brownie
+Pannekaker|pannekake
+Vafler|vaffel
+Eplekake
+Pavlova
+Fruktsalat
+Crème brûlée|creme brulee
+Tilslørte bondepiker
+Sjokoladepudding
+Jordbær med fløte|jordbær;jordbær og krem
+Multekrem|multer;multer og krem
+Marengs
+Eplepai
+Bløtkake
+Vaniljeis
+Milkshake
+Banana split|bananasplitt
+Sorbet
+Donut|smultring
+Churros
+Trollkrem
+Is med sjokoladesaus
+Dronning Maud-dessert|dronning maud;haugesunddessert
+Karamellkake
+Suksesskake|suksessterte
+Rabarbragrøt
+Rød grøt|jordbærgrøt
+Semulegrynspudding|semulepudding;semulegrynspudding med rød saus
+Hvit dame|den hvite dame
+Vaniljepudding
+Vannbakkels
+Eplekrumble|smuldrepai;crumble;eplesmuldrepai
+Rabarbrapai|rabarbrasmuldrepai
+Blåbærpai
+Fruktkompott|aprikoskompott;sviskekompott;kompott
+Sviskegrøt
+Softis
+Iskake
+Crêpes|crepes
+Crêpe Suzette
+Belgiske vafler
+Makroner|macarons;makron
+Éclair|eclair
+Profiteroles
+Mille-feuille|napoleonskake
+Baklava
+Gulab jamun
+Kulfi
+Mochi
+Halva
+Lokum|turkish delight
+Knafeh|kunafa
+Basbousa
+Ris med mango|mango sticky rice;sticky rice
+Friterte bananer|fritert banan
+Fritert is
+Grillet banan med sjokolade|banan med sjokolade;bananbåt
+Bakte epler|bakt eple
+Belle Hélène|pære belle helene
+Pæreterte
+Sitronterte|sitronpai
+Key lime pie|limepai
+Gresskarpai|pumpkin pie
+Pecanpai|pecan pie
+Kirsebærpai
+Tarte tatin
+Clafoutis
+Sjokoladeterte
+Karamellterte
+Fruktterte
+Jordbærterte
+Banoffee|banoffee pie
+Trifli|trifle
+Eton mess
+Sticky toffee pudding|toffee pudding
+Bread pudding|brødpudding
+Christmas pudding|plumpudding
+Knickerbocker glory
+Sundae
+Affogato
+Gelato
+Semifreddo
+Parfait
+Cassata
+Cannoli
+Zabaglione|sabayonne
+Zuppa inglese
+Tartufo
+Panettone
+Flan
+Tres leches|tres leches-kake
+Dulce de leche
+Arroz con leche
+Crema catalana
+Pastel de nata|pasteis de nata
+Brigadeiro
+Sachertorte
+Apfelstrudel|eplestrudel
+Kaiserschmarrn
+Schwarzwaldkake|schwarzwälder
+Rote Grütze
+Æbleskiver
+Koldskål
+Kladdkaka
+Prinsessekake|prinsesstårta
+Kanelbolle
+Semla|fastelavnsbolle
+Gulrotkake
+Red velvet
+Kvæfjordkake|verdens beste
+Tropisk aroma
+Fyrstekake
+Kransekake
+Marsipankake
+Daimkake
+Oreokake|oreodessert
+Snickerskake
+Cookie dough
+Cookies
+Baked Alaska|omelette norvegienne;omelett surprise
+Mudcake|mississippi mud pie
+S'mores|smores
+Marshmallows
+Sjokoladefondue|fondue
+Chokladboll|havreboller;sjokoladeboller
+Rumkugler|rombolle
+Konfekt
+Sjokolade
+Ostefat|ost og kjeks
+Yoghurt med honning
+Yoghurt med bær
+Frozen yogurt
+Chiapudding
+Mangolassi
+Smoothiebowl|acaibowl
+Tapiokapudding
+Rispudding
+Risgrøt
+Rømmegrøt
+Eplemos med krem|eplegrøt
+Blåbærsuppe
+Krumkaker med krem|krumkake
+Lefse
+Goro
+Råkrem
+Ferskbær med vaniljesaus|bær med vaniljesaus
+Hermetiske ferskener|fersken med krem
+Hermetisk ananas
+Fruktspyd
+Vannmelon
+Appelsinfromasj
+Sitronfromasj|sitronmousse
+Rabarbrakompott
+Rabarbrakake
+Karamellfromasj
+Hvit sjokolademousse
+Jordbærmousse|bringebærmousse
+Marmorkake
+Bananbrød
+Muffins
+Cupcakes
+Dubai-sjokolade
+Bubble waffle
+Bingsu
+Dorayaki
+Taiyaki
+Che
+Cendol
+Halo-halo
+Lamingtons
+Rocky road
+
+## kake|mat|mat|kakebord|Nevn en kake.|Navnet på kaken|Alle kaker, terter og småkaker godkjennes, men ikke vanlig brød.
+Sjokoladekake
+Ostekake|cheesecake
+Bløtkake
+Marsipankake
+Gulrotkake
+Eplekake
+Brownie
+Kvæfjordkake|verdens beste;verdens beste kake
+Suksesskake|suksessterte
+Kransekake
+Fyrstekake
+Pepperkake
+Langpannekake|sjokoladekake i langpanne
+Red velvet|red velvet-kake
+Pavlova
+Marmorkake
+Bursdagskake
+Tropisk aroma
+Bananbrød|banankake
+Skuffkake
+Daimkake
+Bryllupskake
+Cupcake
+Muffins
+Sitronkake
+Formkake
+Sukkerbrød
+Pannekake
+Vaffel
+Mandelkake
+Napoleonskake
+Prinsessekake
+Tiramisukake|tiramisu
+Oreokake
+Kladdkake|kladdkaka
+Iskake
+Rullekake
+Sirupskake|sirupsnipper;sirupssnipp
+Krumkake
+Lefse
+Goro
+Berlinerkrans
+Sandkake
+Smultring
+Hjortetakk|hjorte takk;hjortebakkels
+Fattigmann
+Kakemann|kakemenn
+Serinakake|serinakaker
+Kokosmakron|kokosmakroner
+Delfiakake
+Havrekjeks|havreflarn
+Mor Monsen
+Toscakake|tosca
+Kringle
+Wienerkringle
+Napoleonsnitt
+Vannbakkels
+Skolebolle
+Mørk sjokoladekake
+Troikakake
+Snickerskake
+Smashkake
+Non Stop-kake
+Kinderkake|kinder bueno-kake
+Nutellakake
+Karamellkake
+Kokoskake
+Blåbærkake
+Blåbærpai
+Bringebærkake
+Jordbærkake
+Rabarbrakake
+Plommekake
+Pærekake
+Appelsinkake
+Limekake
+Ananaskake
+Eplepai
+Limepai|key lime pie
+Pecanpai
+Gresskarpai
+Banoffee pie
+Sitronterte|sitronpai
+Sjokoladeterte
+Fruktterte
+Linzertorte|linzer
+Sachertorte|sacherkake
+Schwarzwaldkake|schwarzwälder
+Mokkakake|kaffekake
+Honningkake
+Krydderkake
+Julekake
+Lussekatt
+Tekake|tekaker
+Marengskake
+Brent mandel|brent mandelkake
+Valnøttkake
+Hasselnøttkake
+Nøttekake
+Makronkake
+Macaron|macarons
+Kaffekrans
+Hvit dame|den hvite dame
+Aprikoskake
+Lagkake
+Eplepannekake
+Mudcake|mud cake
+Angel food cake
+Devil's food cake
+Pound cake
+Bundt cake
+Coffee cake
+Baumkuchen
+Bienenstich
+Stollen
+Panettone
+Pandoro
+Dobostorte|dobos
+Opera|operakake
+Bûche de Noël|julestubbe;julekubbe
+Tarte tatin
+Mille-feuille
+Paris-Brest
+Croquembouche
+Saint-Honoré
+Madeleine
+Financier
+Eclair
+Savarin
+Clafoutis
+Tres leches|melkekake
+Lamingtons
+Victoria sponge|victoriakake
+Battenberg
+Fruit cake|engelsk fruktkake;fruktkake
+Eccles cake
+Bakewell tart
+Mince pie
+Simnel cake
+Hummingbird cake
+Boston cream pie
+Lady Baltimore
+Baklava
+Medovik|russisk honningkake
+Kärleksmums
+Spettekaka
+Budapestkake|budapestrull
+Mazarin|mazarinkake
+Drømmekake|drømmekake fra brovst
+Brunsviger
+Othellokake|othello
+Kiksekage|kjekskake
+Hindbærsnitte
+Sønderjysk kage
+Vínarterta|vinarterta
+Runebergtårta|runebergkake
+Tjukklefse
+Møsbrømlefse
+Blondie|blondies
+Whoopie pie
+Cakepops|cake pops
+Rombolle|romkule
+Mandelflarn
+Smultbakkels
+Rosettbakkels
+Struva
+Spritsbakst|strull;strul
+Bordstabler
+Mandelstenger
+Brune pinner
+Kokostopper
+Pikekyss
+Sarah Bernhardt|sarah bernard
+Enhjørningkake
+Barbiekake
+Regnbuekake
+Togkake|godteritog
+Drip cake|dripcake
+Ombrekake
+Fondantkake
+Fotokake|bildekake
+Tallkake|number cake
+Basque cheesecake|san sebastian;baskisk ostekake
+Japansk ostekake
+Matchakake
+Mochi
+Mooncake|månekake
+Crêpekake|pannekakekake
+Gelékake|ostekake med gelé
+Yoghurtkake
+Polentakake
+Safrankake
+Squashkake
+Rødbetkake
+Søtpotetkake
+Smørbrødkake|smørgåstårta
+
+## julemat|mat|mat|hoytidsmat|Nevn noe man spiser i julen.|Én ting|Middager, tilbehør, kaker, godteri og annen mat som hører til advent, jul og romjul godkjennes.
+Ribbe|juleribbe;svineribbe
+Pinnekjøtt
+Pepperkaker|pepperkake
+Lutefisk
+Risgrøt|julegrøt;grøt
+Riskrem|ris a la malta;risalamande
+Klementiner|klementin;mandariner
+Kalkun
+Marsipan|marsipangris
+Medisterkaker
+Julepølse|julepølser
+Surkål
+Kålrabistappe|kålrotstappe;kålrabi
+Poteter
+Julekake|julebrød
+Lussekatter|lussekatt
+Smultringer
+Julekaker|småkaker
+Krumkaker
+Sjokolade
+Julegodt|godteri;julesnop
+Multekrem|multer
+Rødkål
+Rosenkål
+Brun saus
+Nøtter
+Tyttebær|tyttebærsyltetøy
+Goro
+Sandkaker
+Kransekake
+Juleskinke|skinke
+Lefse
+Rakfisk
+Torsk
+Sylte|julesylte
+Mandel i grøten|mandel
+Brente mandler
+Sild
+Røkelaks
+Serinakaker
+Berlinerkranser
+Sirupssnipper
+Kakemenn
+Fattigmann
+Hjortetakk|hjortebakkels
+Delfiakake
+Kokosmakroner
+Karamellpudding
+Dadler
+Fiken
+Appelsin
+Seigmenn|julemenn
+Sukkerstenger|candy cane;polkagris
+Smalahove
+And
+Gås
+Svinestek
+Fenalår
+Spekemat|spekeskinke
+Rull|lammerull;rullepølse
+Leverpostei
+Reinsdyrstek
+Elgstek
+Roastbiff
+Kalvestek
+Lammestek
+Persetorsk
+Kveite
+Hummer
+Reker
+Røykt ørret|ørret
+Gravlaks
+Ål|røykt ål
+Kaviar
+Eggerøre
+Rømme
+Waldorfsalat
+Rødbeter
+Sildesalat|rosa sildesalat
+Bacon
+Ertestuing|erter
+Lefser med smør og sukker
+Sirup
+Brunost|brun geitost
+Flatbrød
+Potetball|raspeball
+Sviskekompott|svisker
+Eple|epler
+Stekte epler
+Fløtesaus
+Viltsaus
+Skysaus|ribbefett;sjy
+Kjøttkaker
+Grisetær|syltelabber
+Vossakorv
+Kålrabi med gulrot
+Potetstappe|potetmos
+Mandelpoteter
+Gulrøtter
+Rotgrønnsaker
+Pastinakk
+Tranebærsaus|cranberry sauce
+Stuffing|kalkunfyll;fyll
+Hasselnøtter
+Valnøtter
+Paranøtter
+Mandler
+Gløgg med rosiner|rosiner
+Marsipanfigurer
+Gullbrød
+Pepperkakehus
+Pepperkakemann|pepperkakemenn
+Rosettbakkels
+Bordstabler
+Strull
+Havreflarn
+Mor Monsen
+Smultbakkels
+Brune pinner
+Kokostopper
+Marengs
+Lefsekling|kling
+Kvæfjordkake
+Tilslørte bondepiker
+Bløtkake
+Sjokoladekake
+Ostekake
+Fyrstekake
+Stollen
+Panettone
+Christmas pudding|plumpudding
+Mince pies
+Julestubbe|bûche de noël
+Æbleskiver
+Janssons fristelse|jansson
+Dopp i grytan|dopp i gryte
+Köttbullar|kjøttboller
+Prinskorv
+Sennep|julesennep
+Twist
+Kong Haakon
+Sjokolade fra julekalender|kalendersjokolade
+Juleskum
+Knekk|julekaramell;knäck
+Karameller
+Fudge
+Romkuler
+Konfekt
+After Eight
+Sprengt ribbe
+Sprengt torsk
+Kylling
+Taco
+Grandiosa|pizza
+Nøttestek
+Vegetarribbe
+Løvstek
+Ost
+Kjeks
+Druer
+Granateple
+Rekesalat
+Italiensk salat
+Hvitløksbrød
+Hjemmebakt brød
+Lapskaus
+Betasuppe
+Ribbesandwich|ribberester
+Pytt i panne
+Kabaret
+Aspik|gelékabaret
+Blodklubb
+Smørbrød
+
+## grillmat|mat|mat|grill|Grillen er varm. Hva legger du på den eller ved siden av?|Én ting|Kjøtt, fisk, grønnsaker, brød, desserter og tilbehør til grillmat godkjennes.
+Pølser|pølse;grillpølse
+Burger|hamburger
+Maiskolbe|mais
+Biff
+Kylling
+Koteletter|svinekotelett
+Grillspyd|spyd
+Laks
+Spareribs|ribs
+Potetsalat
+Pølsebrød
+Lompe
+Kyllingvinger|wings
+Entrecôte
+Paprika
+Flintstek
+Salat
+Squash
+Hamburgerbrød
+Bakt potet|potet;poteter;foliepoteter
+Asparges
+Løk
+Ketchup
+Sennep
+Hvitløksbrød
+Halloumi
+Scampi|gambas
+Bacon
+Sopp
+Grillskiver
+Lammekoteletter
+Svinefilet|svinekjøtt
+Kyllingspyd
+Kyllinglår
+Kyllingfilet|kyllingbryst
+Nakkekoteletter|svinenakke
+Ytrefilet
+Indrefilet
+Tomahawk
+T-bone
+Flankstek|flanksteak
+Mørbrad
+Culotte|picanha
+Bryst av okse|brisket
+Pulled pork
+Ost
+Baconpølse
+Ostepølse|ostegriller
+Chilipølse
+Chorizo
+Bratwurst
+Merguez
+Wienerpølse
+Vegetarpølse|veganpølse
+Vegetarburger|veggisburger
+Cevapcici
+Köfte|kebab;kofta
+Sis kebab|shish kebab
+Souvlaki
+Lammelår
+Lammecarré
+Lammespyd
+Koteletter av elg|elgbiff
+Reinsdyrfilet|reinsdyrkjøtt
+Hjortebiff
+Hvalbiff|hvalkjøtt
+Kalkun
+And
+Hel kylling|ølboks-kylling
+Fisk
+Makrell
+Ørret
+Torsk
+Breiflabb
+Tunfisk
+Kveite
+Steinbit
+Sjøkreps
+Hummer
+Krabbe
+Reker
+Kamskjell
+Blåskjell
+Blekksprut
+Østers
+Fiskespyd
+Rødløk
+Vårløk
+Purre
+Tomat|cherrytomater
+Aubergine
+Søtpotet
+Gulrot
+Brokkoli
+Blomkål
+Hjertesalat|grillet salat
+Spisskål|kål
+Fennikel
+Chili|jalapeño
+Hvitløk
+Portobello
+Artisjokk
+Grønnsakspyd
+Avokado
+Rosenkål
+Banan med sjokolade|banan;grillet banan
+Ananas
+Fersken
+Vannmelon
+Eple
+Pære
+Marshmallows|marshmallow
+S'mores
+Pinnebrød
+Pizza
+Tortilla|lefse
+Naan
+Baguette
+Brød
+Pita
+Quesadilla
+Focaccia
+Tofu
+Tempeh
+Fetaost|feta i folie
+Camembert
+Coleslaw
+Maissalat
+Pastasalat
+Gresk salat
+Tomatsalat
+Bønnesalat
+Couscoussalat
+Tabbouleh
+Agurksalat
+Potetgrateng
+Fløtegratinerte poteter
+Potetbåter
+Pommes frites
+Bearnaise
+Barbecuesaus|bbq-saus;grillsaus
+Hvitløksdressing|hvitløkssmør
+Kryddersmør
+Aioli
+Tzatziki
+Chimichurri
+Guacamole
+Salsa
+Majones
+Rømme|rømmedressing
+Peppersaus
+Remulade
+Sprøstekt løk|stekt løk
+Rå løk
+Sylteagurk
+Rekesalat
+Grillkrydder
+Marinade
+Hamburgerdressing
+Bønner i tomatsaus|baked beans
+Chips
+Is
+
+## burger|mat|mat|matpaa|Nevn noe man har på en burger.|Én ting|Alt som kan ligge i eller på en burger godkjennes, også brød, kjøtt, sauser og alternative burgerkaker.
+Ost|cheddar;hamburgerost;gulost
+Salat|isbergsalat;issalat
+Ketchup
+Tomat
+Løk
+Bacon
+Kjøtt|burgerkjøtt;hamburgerkjøtt;kjøttkake
+Sylteagurk|pickles;syltet agurk
+Dressing|burgerdressing;hamburgerdressing;burgersaus
+Hamburgerbrød|brød
+Agurk
+Rødløk
+Majones|mayo
+Sennep
+Egg|speilegg;stekt egg
+Jalapeño|jalapenos
+Sprøstekt løk|sprø løk
+Karamellisert løk|stekt løk
+Barbecuesaus|bbq;bbq-saus
+Aioli
+Bearnaise
+Avokado
+Paprika
+Ananas
+Løkringer
+Sopp
+Kylling|kyllingfilet
+Guacamole
+Syltet rødløk|syltet løk
+Chilimajones|spicy mayo
+Coleslaw
+Blåmuggost|blåost
+Trøffelmajones|trøffelaioli
+Hvitløksdressing
+Ruccola
+Mozzarella
+Brioche|briochebrød
+Løksyltetøy|løkmarmelade
+Baconsyltetøy|bacon jam
+Rødbete|rødbeter
+Fisk|fiskefilet
+Laks
+Halloumi
+Fetaost
+Geitost|chèvre
+Brie
+Parmesan
+Norvegia
+Jarlsberg
+Kremost
+Pepperjack
+Brunost
+Ostesaus
+Pulled pork
+Lammekjøtt
+Elgkjøtt|viltkjøtt
+Hvalkjøtt
+Kalkun
+Spekeskinke
+Skinke
+Chorizo
+Pepperoni
+Nachos
+Potetgull|chips
+Pommes frites
+Hash browns|potetkake;röstipotet
+Falafel
+Vegetarburger|bønneburger;soyaburger
+Portobello
+Tofu
+Reker|scampi
+Krabbe
+Fiskekake
+Remulade
+Rømme
+Tacosaus|salsa
+Sriracha
+Sweet chili
+Tabasco|hot sauce
+Pesto
+Hummus
+Tzatziki
+Teriyaki
+Peppersaus
+Thousand Island
+Ranch
+Dijonsennep
+Chipotlemajones
+Rekesalat
+Potetsalat
+Spinat
+Hjertesalat
+Romanosalat
+Spirer|alfalfaspirer
+Rødkål
+Hvitkål
+Kimchi
+Surkål
+Gulrot
+Squash
+Aubergine
+Artisjokk
+Soltørket tomat
+Cherrytomater
+Mais
+Vårløk
+Chili
+Hvitløk
+Koriander
+Basilikum
+Salt
+Pepper
+Grillkrydder
+Sesamfrø
+Peanøttsmør
+Fiken
+Pære
+Mango
+Eple
+Tyttebær|tyttebærsyltetøy
+Druer
+Honning
+Lønnesirup
+Tomatchutney|chutney
+Relish
+Oliven
+Kapers
+Asparges
+Karse
+Trøffel
+Smør
+Potetbrød|potato bun
+Lompe
+Foie gras
+
+## frokost|mat|mat|maaltid|Hva spiser folk til frokost?|Noe å spise eller drikke|Mat, pålegg og drikke som er vanlig til frokost i Norge eller andre land godkjennes.
+Brødskive|brød;brødskiver;skive
+Egg
+Frokostblanding|cornflakes
+Yoghurt
+Havregrøt|grøt
+Bacon
+Knekkebrød
+Pannekaker|amerikanske pannekaker
+Rundstykke|rundstykker
+Müsli
+Eggerøre
+Melk
+Juice|appelsinjuice
+Kaffe
+Speilegg
+Banan
+Ost|gulost;norvegia
+Brunost
+Syltetøy
+Leverpostei
+Smoothie
+Croissant
+Toast|ristet brød
+Omelett
+Eple
+Havregryn
+Granola
+Skinke
+Salami
+Kaviar
+Makrell i tomat
+Kokt egg
+Te
+Nugatti|nutella;sjokoladepålegg
+Peanøttsmør
+Prim
+Smør
+Vafler
+Røkelaks
+Frukt
+Baguette
+Bolle
+Avokadotoast|avokado
+Kakao
+Cottage cheese
+Skyr
+Overnight oats
+Pølser
+Bønner i tomatsaus|baked beans;bønner
+Posjert egg
+Eggs Benedict|egg benedict
+Arme riddere|french toast
+Bagel
+Lefse
+Lompe
+Polarbrød
+Kanelbolle
+Wienerbrød
+Muffins|frokostmuffins
+Scones
+Blåbær
+Bringebær
+Jordbær
+Druer
+Appelsin
+Kiwi
+Grapefrukt
+Melon
+Pære
+Mango
+Tomat
+Agurk
+Paprika
+Honning
+Smøreost
+Kremost|philadelphia
+Brie
+Servelat
+Spekeskinke
+Fårepølse
+Rekesalat
+Italiensk salat
+Majones
+Kalkun|kalkunpålegg
+Roastbiff
+Tunfisk|tunfisksalat
+Sild
+Sardiner
+Eggsalat
+Frokostsalat
+Reker
+Sirup
+Banos|bananpålegg;bananos
+Hapå
+Marmelade|appelsinmarmelade
+Chiapudding|chiagrøt
+Semulegrynsgrøt
+Risgrøt
+Byggrynsgrøt
+Proteinshake
+Proteinbar
+Müslibar|frokostbar
+Kulturmelk
+Biola
+Kefir
+Kesam
+Iskaffe
+Vann
+Tran
+Energidrikk
+Eplejuice
+Sjokolademelk
+Hash browns
+Stekte poteter
+Stekte tomater
+Stekt sopp
+Black pudding|blodpudding
+Shakshuka
+Menemen
+Oliven
+Fetaost
+Hummus
+Falafel
+Ful|ful medames
+Congee
+Misosuppe
+Natto
+Ris
+Pho
+Nudler
+Dosa
+Idli
+Paratha
+Churros
+Huevos rancheros
+Chilaquiles
+Frokostburrito|burrito
+Arepa
+Tamagoyaki
+Pain au chocolat|sjokoladecroissant
+Crêpes
+Brioche
+Marmite
+Vegemite
+Crumpets
+Engelsk muffins
+Porridge
+Kipper
+Donut
+Pizza|kald pizza
+Middagsrester
+Rosiner
+Nøtter
+Acaibowl|smoothiebowl
+Tykkmelk
+Bananpannekaker
+Eggemuffins
+Ostesmørbrød|toast med ost og skinke
+Rugbrød
+Loff
+Pitabrød
+Surdeigsbrød
+Flatbrød
+Kringle
+
+## turmat|mat|mat|tur|Dere har pakket sekken for en dag i skogen. Hva spiser dere?|Noe å spise eller drikke|Mat, snacks og drikke som er naturlig å ha med på tur godkjennes.
+Kvikk Lunsj
+Matpakke|brødskiver;brødskive;niste
+Pølser|pølse;bålpølse
+Appelsin
+Sjokolade
+Kakao|varm sjokolade
+Banan
+Eple
+Nøtter
+Rundstykker|rundstykke
+Pinnebrød
+Vann
+Real Turmat|turmat;drytech;tørrmat
+Kaffe|bålkaffe
+Lomper|lompe
+Kjeks
+Knekkebrød
+Boller|bolle
+Saft|solbærtoddy
+Marshmallows
+Rosiner
+Müslibar
+Melkesjokolade
+Studentfôr|turmiks;trail mix;nøtteblanding
+Egg|kokt egg
+Baguette
+Suppe
+Nudler|koppnudler
+Smågodt|godteri
+Pepperkaker
+Vafler
+Kanelboller
+Skoleboller
+Te
+Druer
+Gulrot
+Agurk
+Grillspyd
+Burger
+Fisk|stekefisk
+Ørret
+Blåbær
+Hermetikk
+Joika
+Spekemat|spekepølse;fårepølse
+Fenalår
+Flatbrød
+Lefse|lefseklining
+Brunost
+Ost
+Skinkeost
+Tubeost
+Wrap|wraps
+Pastasalat
+Salat
+Potetgull
+Popcorn|bålpopcorn
+Peanøtter
+Mandler
+Cashewnøtter
+Tørket frukt
+Aprikoser
+Dadler
+Svisker
+Tranebær
+Bananchips
+Drops
+Sukkerbiter
+Druesukker
+Proteinbar
+Energibar
+Energigel
+Tørrfisk
+Tørket kjøtt|beef jerky
+Bacon
+Speilegg
+Eggerøre
+Pannekaker
+Havregrøt
+Betasuppe
+Tomatsuppe|blåbandsuppe
+Kjøttsuppe
+Lapskaus
+Bålgryte|gryterett
+Chili con carne
+Pasta
+Pasta bolognese
+Spagetti
+Pytt i panne
+Bønner i tomatsaus|bønner
+Kjøttboller|kjøttboller på boks
+Fiskeboller
+Makrell i tomat
+Leverpostei
+Kaviar
+Sardiner
+Tunfisk
+Quesadilla
+Taco
+Pizza
+Calzone
+Pizzasnurrer|pizzaboller
+Pølsehorn
+Kylling|kyllingvinger
+Kjøttkaker
+Karbonader
+Kotelett
+Biff|elgbiff
+Reinskjøtt|reinskav
+Maiskolbe
+Bakt potet|poteter i bålet
+Paprika
+Cherrytomater
+Klementin
+Pære
+Mango
+Kiwi
+Jordbær
+Bringebær
+Multer
+Tyttebær
+Bål-banan|banan med sjokolade
+S'mores
+Solo
+Brus
+Juice
+Blåbærsuppe
+Sportsdrikk
+Smoothie
+Yoghurt
+Risgrøt
+Ostesmørbrød|toast
+Hjemmebakt brød
+Focaccia
+Scones
+Muffins
+Sjokoladekake
+Brownie
+Bananbrød
+Havrekjeks|havrekjeks med sjokolade
+Smash
+Troika
+Stratos
+Snickers
+Lakris
+Seigmenn
+Müsli
+Melkepulver
+Couscous
+Ris
+Suppe på termos|termosmat
+Bixit
+Marie-kjeks
+Kornmo
+Twix
+Kanelsnurr
+Sushi
+Pesto-pasta
+
+## bursdagsmat|mat|mat|hoytidsmat|Nevn noe som serveres i barnebursdag.|Noe å spise eller drikke|Mat, kaker, godteri og drikke som er vanlig i barnebursdag eller klassefest godkjennes.
+Kake|bursdagskake
+Pølser|pølse;pølse i brød
+Pizza
+Brus
+Is|iskrem
+Gelé|jello
+Sjokoladekake
+Boller|bolle
+Godteri|smågodt;snop;godteripose
+Saft
+Popcorn
+Muffins
+Potetgull|chips
+Cupcakes
+Marsipankake
+Bløtkake
+Ostepop
+Pannekaker
+Brownie
+Vafler
+Kransekake
+Frukt
+Lomper
+Pølsebrød
+Fruktspyd
+Vannmelon
+Ketchup
+Sjokolade
+Hamburger|burger;miniburger
+Taco
+Skolebrød|skoleboller
+Kjeks
+Pizzasnurrer
+Pølsehorn|pølse i deig
+Vaniljesaus
+Gelé med vaniljesaus
+Non Stop
+Smultringer
+Donuts
+Kanelboller
+Kanelsnurrer
+Juice
+Druer
+Jordbær
+Melon
+Softis
+Lollipop
+Kroneis
+Sandwich-is
+Nuggets|chicken nuggets
+Pommes frites
+Seigmenn
+Marshmallows
+Kjærlighet på pinne|slikkepinne
+Sukkerspinn
+Smash
+Skumgodteri|skumbananer
+Peanøtter
+Nachos
+Lasagne
+Pasta|spagetti
+Kjøttboller
+Kylling|kyllingvinger
+Grandiosa
+Hvitløksbrød
+Rundstykker|minirundstykker
+Horn|skinkehorn;pizzahorn
+Ostesmørbrød|toast
+Grøt|rømmegrøt
+Solo
+Cola
+Iste
+Slush
+Milkshake
+Smoothie
+Vann
+Kakao
+Sjokolademelk
+Bringebærbrus
+Rosiner
+Gulrotstaver|gulrot;grønnsaksstaver
+Agurk
+Banan
+Klementin
+Eple
+Ananas
+Bringebær
+Pepperkaker
+Langpannekake
+Gulrotkake
+Ostekake
+Iskake
+Pinjata-godteri|pinata;piñata
+Cakepops
+Makroner|macarons
+Marengs
+Kokosboller
+Kakemenn
+Kjekskake
+Togkake|godteritog
+Prinsessekake
+Fotballkake
+Barbiekake
+Enhjørningkake
+Rullekake
+Krumkake
+Havrekjeks
+Cookies
+Sjokoladeboller|havreboller
+Riskrispies-kaker|rice krispies
+Sjokoladefondue
+Sjokoladefontene
+Pinnebrød
+Grillspyd
+Maiskolbe
+Potetsalat
+Salat
+Fiskepinner
+Sushi
+Wraps
+Smørbrød
+Baguetter
+Sennep
+Rekesalat
+Majones
+Lefse
+Kransekaketopp
+Karameller
+Lakris
+Tyggis
+Hubba Bubba|bubblegum
+Saltstenger
+Dipp
+
+## kjeks|mat|merke|kjeks|Nevn en kjeks.|Navnet på kjeksen|Søte og salte kjeks, kjeksmerker, småkaker og kjekstyper godkjennes.
+Oreo
+Ballerina
+Maryland Cookies|maryland;maryland cookie
+Mariekjeks|marie;marie-kjeks
+Digestive
+Ritz
+Tuc
+Bixit
+Safari
+Pepperkake
+Kornmo
+Cookies|chocolate chip cookies;cookie
+Smørkjeks
+Kremkjeks|vaniljekjeks
+Hobnobs
+Havrekjeks
+Bokstavkjeks
+Cream crackers|cream cracker
+Sjokoladekjeks
+Kakemenn
+Gjende|gjendekjeks
+Singoalla
+Domino
+Ostekjeks
+Vaffelkjeks|wafers;wafer
+Havreflarn
+Fruktkjeks
+Cantuccini|cantucci;biscotti
+Lotus Biscoff|lotus;biscoff;speculoos;karamellkjeks
+Grahamkjeks|graham crackers
+Chips Ahoy|chips ahoy!
+Ballerina Kladdkaka
+Ballerina Mint
+Oreo Golden|golden oreo
+Oreo Double|double stuf oreo
+Oreo Thins
+Oreo Peanut Butter
+Bixit Sjokolade
+Digestive med sjokolade|chocolate digestives
+McVitie's|mcvities
+Jaffa Cakes|jaffa
+Shortbread
+Walkers
+Custard creams
+Bourbon|bourbon creams
+Jammie Dodgers|jammy dodgers
+Rich Tea
+Ginger nuts
+Party Rings
+Garibaldi
+Fig Rolls|fig newtons
+Penguin
+Tim Tam
+Anzac|anzac-kjeks
+Pocky
+Koala's March|koalakjeks
+Hello Panda
+Fortune cookie|lykkekake;spåkake
+Dyrekjeks|animal crackers
+Kinder Cards
+Nutella Biscuits|nutellakjeks;nutella-kjeks
+LU
+Prince|prinsen
+Petit Beurre
+Mikado
+Pim's
+Granola|granola lu
+Belvita
+Leibniz
+Prinzenrolle
+Choco Leibniz
+Hanuta
+Knoppers
+Manner|manner wafers
+Loacker
+Milka-kjeks|milka choco cookies
+Milka Choco Cow
+Merba
+Belgiske vaffelkjeks|stroopwafel;stroopwafels
+Bondekjeks|kapteinskjeks;båtkjeks
+Beskøyter|beskøyt;skipskjeks
+Havregrynskjeks
+Müslikjeks
+Fullkornskjeks
+Glutenfrie kjeks
+Riskjeks|riskaker
+Maiskjeks
+Saltkjeks|crackers;saltiner
+Sesamkjeks
+Rosmarinkjeks
+Osteflarn
+Parmesankjeks
+Breton
+Jacob's
+Carr's
+Goldfish
+Cheez-It
+Mini Ritz
+Sætre
+Café Bakeriet|cafe bakeriet
+Göteborgs
+Brago
+Utsøkt
+Hjemmebakte cookies
+Peanøttkjeks|peanut butter cookies
+Hvit sjokolade og macadamia-cookies|macadamia cookies
+Red velvet cookies
+Subway-cookies|subway cookie
+Snickerdoodle
+Sirupssnipper
+Serinakaker
+Berlinerkranser
+Sandkaker
+Goro
+Krumkaker
+Strull|spritskjeks
+Kringler
+Kokosmakroner
+Mandelkjeks|amaretti
+Brune pinner
+Sukkerkjeks
+Kanelkjeks
+Sitronkjeks
+Ingefærkjeks|ingefærnøtter
+Honningkjeks
+Rugkjeks
+Kardemommekjeks
+Babykjeks
+Iskjeks|iskremkjeks
+Finsk brød|finskbrød
+Ladyfingers|savoiardi;tiramisukjeks;fingerkjeks
+Langue de chat|kattetunger
+Florentiner
+Madeleine
+Linzerkjeks
+Vaniljekipferl|vaniljehorn
+Girl Scout cookies|thin mints
+Nutter Butter
+Nilla Wafers
+Famous Amos
+Mandelflarn
+
+## middag|mat|mat|maaltid|Hva blir det til middag i dag?|Navnet på middagen|Alle middagsretter godkjennes, norske og utenlandske, men ikke bare råvarer eller tilbehør.
+Taco
+Pizza|grandiosa;frossenpizza
+Pasta
+Kjøttkaker
+Fiskekaker
+Laks
+Lasagne
+Pølser|pølse med lompe
+Spagetti bolognese|spaghetti;pasta bolognese;spagetti;bolognese
+Hamburger|burger
+Kylling
+Fiskepinner
+Pannekaker
+Fårikål
+Wok
+Pølsegryte|pølsestroganoff
+Lapskaus
+Kjøttdeig og makaroni|makaroni;pasta og kjøttdeig
+Suppe
+Biff
+Tomatsuppe
+Grøt|risgrøt
+Komle|raspeball;raspeballer;klubb;kumle;potetball;kompe;ball
+Karbonader|karbonade
+Kyllinggryte
+Torsk
+Ribbe
+Fisk
+Kebab
+Sushi
+Pytt i panne
+Pinnekjøtt
+Fajitas
+Burrito
+Nudler
+Fiskegrateng
+Koteletter|svinekoteletter
+Fiskesuppe
+Kylling og ris|kylling med ris
+Fiskeboller|fiskeboller i hvit saus
+Omelett
+Carbonara|pasta carbonara
+Kjøttboller|kjøttboller i tomatsaus
+Kylling tikka masala|tikka masala
+Falukorv|kjøttpølse
+Salat|kyllingsalat
+Butter chicken|smørkylling
+Gryterett|gryte
+Biff Stroganoff|stroganoff
+Kjøttsuppe
+Pai|kjøttpai
+Elggryte|viltgryte
+Reinskav|finnbiff
+Chili con carne
+Sei|stekt sei;sei og løk
+Lutefisk
+Ovnsbakt laks
+Pasta med laks|laksepasta
+Kyllingpasta
+Pasta alfredo|alfredo
+Pastagrateng
+Pasta med pesto|pestopasta
+Pasta med skinke|pasta med ost og skinke
+Mac and cheese|makaroni og ost
+Makaronigrateng
+Tortellini
+Ravioli
+Gnocchi
+Cannelloni
+Pasta arrabbiata
+Pasta med scampi|scampipasta
+Enchiladas
+Quesadilla
+Nachos|nachos i ovn
+Wraps
+Tacograteng|tacoform
+Tacopai
+Tacosuppe
+Pitabrød|pita med fyll
+Fiskeburger
+Kyllingburger
+Fisketaco
+Laksetaco
+Kalkun
+And
+Helstekt kylling|grillet kylling
+Kyllingvinger
+Kyllinglår
+Kyllingnuggets|nuggets
+Kylling i karri|kylling karri
+Kylling i form
+Kylling i fløtesaus
+Cæsarsalat|caesarsalat
+Kylling med pesto
+Kyllingsuppe
+Kyllingspyd
+Pad thai
+Grønn curry|thaicurry
+Rød curry
+Massaman curry
+Vårruller
+Ramen
+Bibimbap
+Pho
+Poke bowl
+Stekt ris|fried rice
+Dumplings
+Bao|bao buns
+Biff med løk
+Biff med bearnaise|biff og bearnaise
+Entrecôte
+Indrefilet
+Helstekt indrefilet av svin|svinefilet
+Svinestek|skinkestek
+Flintstek
+Nakkekoteletter
+Roastbiff
+Oksestek|stek;grytestek
+Surstek
+Benløse fugler
+Lammestek|lammelår
+Lammegryte
+Frikassé|lammefrikassé;hønsefrikassé
+Høns i karri
+Lammekoteletter
+Elgkarbonader|elgkjøttkaker
+Elgstek
+Hjortegryte
+Reinsdyrstek
+Hvalbiff
+Kalvekjøtt|wienerschnitzel;schnitzel
+Medisterkaker
+Medisterpølse
+Hakkebiff
+Kålruletter
+Kål i form
+Kjøttpudding|farsbrød;forloren hare
+Blodpudding
+Blodklubb
+Lever|stekt lever
+Pølser og potetmos|potetmos med pølse
+Pølse i lompe
+Pølse i form
+Pølseform
+Blomkålgrateng
+Potetgrateng
+Potetsuppe
+Blomkålsuppe
+Brokkolisuppe
+Løksuppe
+Ertesuppe|ertersuppe
+Betasuppe
+Gulrotsuppe
+Gulasjsuppe|gulasj
+Minestrone
+Linsesuppe
+Soppsuppe
+Aspargessuppe
+Bergensk fiskesuppe
+Bacalao
+Klippfisk
+Boknafisk
+Persetorsk
+Prinsefisk
+Mølje|skreimølje;skrei
+Torsk med bacon
+Kokt torsk
+Torsk i folie
+Plukkfisk
+Steinbit
+Kveite
+Rødspette
+Uer
+Hyse|kolje
+Makrell|stekt makrell
+Sild|stekt sild
+Spekesild
+Ørret
+Rakfisk|rakørret
+Lyr
+Breiflabb
+Fish and chips
+Fiskegryte
+Fiskepudding
+Seikaker
+Laksekaker
+Laksewok
+Laks med agurksalat
+Laks teriyaki|teriyakilaks
+Blåskjell
+Reker
+Krabbe
+Kreps
+Scampi
+Paella
+Risotto
+Moussaka
+Souvlaki
+Gyros
+Shawarma
+Köfte
+Falafel
+Shakshuka
+Couscous
+Tagine
+Ratatouille
+Boeuf bourguignon
+Coq au vin
+Quiche|paifylt med ost og skinke;ostepai;quiche lorraine
+Osso buco
+Calzone
+Pizzasnurrer
+Pizzaboller
+Korma
+Vindaloo
+Biryani
+Dal|linsegryte;daal
+Palak paneer
+Tandoorikylling|tandoori
+Vegetarlasagne
+Vegetargryte
+Vegetarburger
+Bønnegryte
+Kikertgryte
+Søtpotetsuppe
+Fylt paprika
+Fylte squash
+Grønnsaksgrateng
+Bakt potet
+Søtpotet med fyll|fylt søtpotet
+Rømmegrøt
+Havregrøt
+Semulegrynsgrøt
+Byggrynsgrøt
+Spekemat
+Arme riddere
+Vafler
+Speilegg og bacon|egg og bacon
+Toast|ostesmørbrød
+Brødskiver
+Pastasalat
+Salatbowl|buddha bowl
+Pulled pork
+Spareribs
+Grillmat
+Meatloaf
+Sloppy joe
+Philly cheesesteak
+Jambalaya
+Smalahove
+Smørbrød
+Saltkjøtt|salt kjøtt;saltkjøtt med kålrabistappe
+Ertestuing
+Sodd|innherredssodd
+Brennsnut
+Pannebiff
+Slottsstek
+Dagens rester|rester;restemiddag
+Sprøstekt kylling|fritert kylling;fried chicken
+Kylling cordon bleu|cordon bleu
+Kylling i sursøt saus|sursøt kylling
+Svin i sursøt saus|sursøt svin
+Biff i østerssaus
+Chop suey
+Bulgogi
+Teriyakikylling
+Satay|kylling satay
+Tom kha gai|tom kha
+Tom yum
+
+## varmdrikke|mat|mat|drikke|Du kommer inn fra kulda. Hva varmt vil du drikke?|En varm drikk|Alle varme drikker godkjennes, også kaffe- og tevarianter, buljong og drikkbare supper.
+Kakao|varm sjokolade;varm kakao;hot chocolate
+Kaffe
+Te
+Gløgg|julegløgg
+Solbærtoddy|toddy;varm solbær
+Cappuccino
+Kaffe latte|caffè latte;latte
+Grønn te
+Espresso
+Kakao med krem
+Kakao med marshmallows
+Mokka|caffè mocha;mocha
+Varm saft|varm ripssaft
+Eplegløgg|varm eplejuice;varm eplesaft;eplemost
+Chai latte|chai;chai te
+Buljong
+Varm melk
+Peppermyntete|mynte te
+Kamillete
+Americano
+Svart te|sort te
+Pumpkin spice latte
+Matcha latte|matcha
+Ingefærte
+Sitronte|te med sitron
+Varm honningmelk|melk og honning
+Varmt vann|varmt vann med sitron
+Cortado
+Flat white
+Macchiato|espresso macchiato
+Latte macchiato
+Karamell-latte|caramel latte
+Vaniljelatte
+Havrelatte|havremelk-latte
+Earl Grey
+Rooibos|rødbuskte
+Hvit te
+Urtete
+Blåbærsuppe
+Suppe
+Tomatsuppe
+Filterkaffe
+Kokekaffe|bålkaffe
+Presskanne-kaffe
+Pulverkaffe|nescafé;nescafe
+Tyrkisk kaffe
+Gresk kaffe
+Dobbel espresso|doppio
+Ristretto
+Lungo
+Café au lait
+Cortadito
+Koffeinfri kaffe
+Kaffe med melk
+Wienerkaffe|wiener melange
+Irsk kaffe|irish coffee
+Varm hvit sjokolade|hvit sjokolade
+Varm sjokolade med chili
+Varm sjokolade med mint|mintkakao
+Pepperkakelatte|gingerbread latte
+Dirty chai
+Golden milk|gurkemeielatte;gullmelk
+Oolong
+Jasminte
+Sencha
+Genmaicha
+Hojicha
+Pu-erh|puerh
+Darjeeling
+Assam
+Ceylonte
+English Breakfast|english breakfast tea
+Lady Grey
+Fruktte
+Bringebærte
+Skogsbærte
+Eplete|tyrkisk eplete
+Nypete
+Hibiskuste
+Lindeblomstte
+Brennesle-te|brenneslete
+Salviete
+Fennikelte
+Lakriste|lakris te
+Løvetann-te
+Marokkansk myntete
+Te med melk
+Te med honning
+Yogi-te|yogi tea
+Melkete|varm bubble tea;boba
+Yerba mate|mate
+Masala chai|kryddet te
+Kruttete
+Lapsang souchong
+Bokhvete-te
+Byggte
+Ingefærshot|varm ingefær og sitron
+Varm sitronsaft|varm limonade
+Hylleblomsttoddy|varm hyllebærsaft
+Varm tyttebærsaft
+Varm bringebærsaft
+Varm appelsinjuice
+Beinkraft|bone broth
+Misosuppe
+Kjøttsuppe på kopp
+Kopp-suppe|cup a soup;rett i koppen
+O'boy|oboy
+Champurrado
+Atole
+Salep|sahlep
+Eggnog|eggedosis
+Butter tea|tibetansk smørte
+Babyccino
+Bulletproof-kaffe|smørkaffe
+Ovomaltine|ovaltine
+Horlicks
+
+## bakverker|mat|mat|bakeri|Nevn noe du får kjøpt hos bakeren.|Én ting|Brød, boller, kaker, smørbrød, drikke og annet som vanligvis selges i bakeri godkjennes.
+Brød
+Boller|bolle;hvetebolle
+Skolebolle|skolebrød;skoleboller
+Kanelbolle|kanelboller
+Rundstykke|rundstykker
+Kanelsnurr|kanelsnurrer
+Wienerbrød
+Croissant
+Kake
+Baguette
+Rosinbolle|rosinboller
+Smultring
+Berlinerbolle|berliner
+Donut
+Kaffe
+Sjokoladebolle|bolle med sjokolade
+Loff
+Kringle
+Napoleonskake
+Marsipankake
+Bløtkake
+Muffins
+Ostekake
+Gulrotkake
+Focaccia|foccacia
+Ciabatta
+Surdeigsbrød|surdeig
+Grovbrød
+Eplekake
+Cookies
+Pizzabolle|pizzasnurr
+Horn|ostehorn;skinkehorn
+Fastelavnsbolle|fastelavnsboller
+Sjokoladekake
+Brownie
+Kransekake
+Lefse
+Polarbrød
+Rugbrød
+Solbolle|solboller
+Kardemommebolle|kardemommesnurr
+Pain au chocolat|sjokoladecroissant
+Mandelcroissant
+Suksesskake
+Fyrstekake
+Vannbakkels
+Knekkebrød
+Pølsebrød
+Hamburgerbrød
+Smørbrød
+Påsmurt baguette
+Påsmurt rundstykke
+Lussekatt
+Julekake|julebrød
+Pepperkaker
+Kneippbrød|kneipp
+Speltbrød
+Kornbrød
+Fjellbrød
+Frokostbrød
+Havrebrød
+Glutenfritt brød
+Hvitløksbrød
+Landbrød
+Olivenbrød
+Valnøttbrød
+Rosinbrød
+Bananbrød
+Brioche
+Bagel
+Pretzel|brezel;saltkringle
+Pitabrød
+Naan
+Fougasse
+Toastbrød
+Potetbrød
+Maltbrød
+Pumpernikkel
+Eltefritt brød
+Grissini|brødpinner
+Lompe
+Flatbrød
+Tebrød
+Scones
+Birkes|frøsnapper;tebirkes
+Pekannøttstang|pecanstang;pecan-wienerbrød
+Wienerkringle|smørkringle
+Wienerstang|wienerlengde
+Krydderbolle
+Safransbolle
+Eplebolle
+Vaniljebolle
+Blåbærbolle|blåbærsnurr
+Pistasjbolle|pistasjcroissant
+Karamellsnurr|karamellbolle
+Bringebærsnitt|bringebærterte
+Eplesnurr|eplelomme;epleterte
+Rabarbrabolle
+Bolle med smør
+Kokosbolle
+Kokosmakron
+Mandelsnitt|mandelkake
+Mor Monsen
+Rullekake
+Marmorkake
+Kvæfjordkake
+Pavlova
+Sjokoladeterte
+Sitronterte
+Linse|vaniljelinse;linser
+Pastel de nata
+Éclair|eclair
+Makroner|macarons
+Tartelett|tarteletter
+Mazarin
+Rombolle|romkule
+Delfiakake
+Cupcakes
+Kakestykke
+Bryllupskake
+Konfirmasjonskake
+Bursdagskake
+Fruktterte
+Pai
+Quiche
+Pizzastykke|pizza;pizzaslice
+Calzone
+Pølse i deig|pølsehorn
+Toast
+Ostesmørbrød
+Ostestang|ostesnurr
+Spinathorn|spinatsnurr
+Bacon- og ostebolle
+Wraps
+Sandwich
+Salat
+Rekesmørbrød
+Karbonadesmørbrød
+Suppe
+Granola
+Syltetøy
+Smør
+Juice
+Brus
+Te
+Kakao
+Kaffe latte
+Cappuccino
+Iskaffe
+Cruffin
+Cronut
+Kouign-amann
+Morning bun
+Cinnamon roll|cinnabon
+Knuter|kardemommeknute
+Croissant med ost og skinke
+Smultbakkels
+Sandkaker
+Krumkaker
+Sirupssnipper
+Kakemenn
+Goro
+Serinakaker
+Havrekjeks
+Stollen
+Marengs
+Kjevle|kjevler
+Hveteknuter
+Sandwichbrød
+Tykklefse|tjukklefse
+Hveteflette|flettebrød;challah
+Surdeigsstarter|surdeig på glass
+Gjær
+
+## smorbrod|mat|mat|matpaa|Du lager salat. Hva har du i den?|Én ting|Grønnsaker, frukt, ost, kjøtt, fisk, nøtter, dressing og annet som kan ligge i en salat godkjennes.
+Agurk
+Tomat
+Salat|salatblader;grønn salat
+Paprika
+Mais
+Fetaost|feta
+Isbergsalat|issalat
+Kylling
+Rødløk
+Dressing|salatdressing
+Oliven
+Avokado
+Pasta
+Ruccola
+Cherrytomater|cherrytomat
+Gulrot
+Egg|kokt egg
+Løk
+Bacon
+Mozzarella
+Krutonger
+Spinat|babyspinat
+Skinke
+Reker
+Pinjekjerner
+Tunfisk
+Parmesan
+Sukkererter
+Brokkoli
+Druer
+Mango
+Vårløk
+Nøtter
+Laks|røkelaks
+Couscous
+Quinoa
+Bønner
+Kikerter
+Olivenolje
+Eple
+Granateple
+Kål
+Jordbær
+Vannmelon
+Rømme
+Halloumi
+Ost
+Rødbeter
+Ananas
+Hjertesalat
+Romanosalat|romano
+Reddik
+Asparges
+Sopp
+Soltørkede tomater
+Appelsin
+Edamame
+Bulgur
+Byggryn|perlebygg
+Ris
+Nudler
+Potet
+Søtpotet
+Blomkål
+Squash
+Rødkål
+Grønnkål
+Kinakål
+Selleri
+Fennikel
+Purreløk
+Sylteagurk
+Syltet rødløk
+Jalapeño
+Chili
+Brønnkarse|vannkarse
+Karse
+Spirer|alfalfaspirer
+Bønnespirer
+Erter
+Brekkbønner|grønne bønner
+Kidneybønner
+Svarte bønner
+Hvite bønner
+Linser
+Artisjokk
+Aubergine
+Rosenkål
+Mangold
+Radicchio
+Endive
+Frisésalat
+Lollo rosso
+Crispisalat
+Vårsalat
+Kapers
+Ansjos
+Sardiner
+Scampi
+Crabsticks|krabbe;surimi
+Hummer
+Blekksprut
+Ørret
+Sild
+Biff|biffstrimler
+Roastbiff
+Spekeskinke
+Salami
+Chorizo
+Kalkun
+And
+Pulled chicken
+Pølse
+Kjøttdeig
+Tofu
+Falafel
+Tempeh
+Geitost|chèvre
+Blåmuggost
+Brie
+Burrata
+Cottage cheese
+Manchego
+Pecorino
+Cheddar
+Norvegia
+Valnøtter
+Cashewnøtter
+Mandler
+Peanøtter
+Pekannøtter
+Hasselnøtter
+Pistasjnøtter
+Solsikkefrø|solsikkekjerner
+Gresskarkjerner
+Sesamfrø
+Chiafrø
+Hampfrø
+Linfrø
+Rosiner
+Tranebær
+Aprikoser
+Dadler
+Fiken
+Pære
+Fersken
+Nektarin
+Melon|honningmelon;cantaloupe
+Kiwi
+Blåbær
+Bringebær
+Grapefrukt
+Klementin
+Banan
+Papaya
+Plomme
+Pomelo
+Nachos|tortillachips
+Sprøstekt løk
+Baconterninger
+Basilikum
+Koriander
+Persille
+Mynte
+Dill
+Gressløk
+Ramsløk
+Oregano
+Salt
+Pepper
+Hvitløk
+Sitron|sitronsaft
+Lime|limesaft
+Balsamico
+Eddik
+Vinaigrette
+Cæsardressing
+Thousand Island
+Majones
+Aioli
+Pesto
+Yoghurt
+Crème fraîche
+Soyasaus
+Sennep
+Honning
+Hummus
+Guacamole
+Tahini
+Salsa
+Tzatziki
+Sriracha
+Ingefær
+Tang|wakame
+Spiselige blomster|blomkarse
+Løvetannblader|løvetann
+Pita|pitabrød
+Knutekål
+Kålrot|kålrabi
+Pastinakk
+Jordskokk
+Palmehjerter
+Vaktelegg
+
+## godis|mat|mat|godteri|Du står foran smågodthylla. Hva havner i posen?|Én ting|Typer og merker av smågodt og godteri som kan ligge i en smågodtpose godkjennes.
+Seigmenn|seigmann;laban
+Colaflasker|colaflaske
+Lakris
+Sjokolade
+Skumbananer|skumbanan;bananskum
+Surt|sure greier;surgodt
+Bamsemums
+Karameller|karamell
+Marshmallows|skum
+Geléhjerter|hjerter;ferskenhjerter
+Nonstop|non stop
+Jordbærskum|skumjordbær;kremjordbær
+Smørbukk
+Gelebamser|bamser;vingummibamser;gummibjørn
+Sure colaflasker
+Salt lakris|saltlakris
+Lakrisbåter
+Hockeypulver
+Kjærlighet på pinne|slikkepinne
+Sure sild|surt sild;sursild
+Tyrkisk pepper|tyrkisk peber;turkinpippuri
+Skumsopper|skumsopp
+Djevelhoder|djevler
+Vingummi
+Haier|hai
+Sommerfugler|sommerfugl
+Smultringer|geleringer
+Ferskenringer|fersken
+Smurfer|smurf
+Krokodiller|krokodille
+Delfiner|delfin
+Froskegodteri|frosker
+Orm|sure ormer;ormer;larver
+Sukkerbiter
+Tutti frutti
+Engelsk konfekt|lakriskonfekt
+Dumle
+Daim
+Twist
+Smash
+Smil
+M&M's
+Sure tunger|tunger;surtunger
+Sure bånd|belter;surt belte;regnbuebelter
+Sure føtter|føtter
+Sur jordbær|sure jordbær
+Sure bringebær
+Bringebær|geleébringebær;bringebærdrops
+Bjørnebær
+Bringebær- og lakrisbåter|bringebærbåter
+Lakrispiper|lakrispipe
+Lakrislisser|lisser;lakrissnøre
+Lakrisstenger|lakrisstang
+Lakrissnurr|lakrishjul;lakrisruller
+Lakriskatter|katter
+Lakrismynter|mynter
+Lakrispastiller
+Fylt lakris
+Lakris med chili|chililakris
+Salte sild|salt sild;lakrissild
+Heksehyl|hexehyl
+Salmiakk|salmiakkbiter
+Hodeskaller|hodeskalle;skaller
+Spøkelser
+Dundersalt
+Djungelvrål|jungelvrål
+Kick
+Zoo|zoo-dyr
+Juleskum|skumnisse;nisseskum
+Skumbiler|biler
+Ahlgrens bilar
+Skumrotter|rotter;sjokoladerotter
+Mus|skummus
+Kokosskum
+Kokosbiter
+Sukkertøy
+Skumkantareller|kantareller
+Skumis
+Skumegg|egg;speilegg
+Skumhjerter
+Skumpinner
+Banansjokolade|sjokoladebanan;banana skids;skids
+Sjokoladelinser
+Sjokoladeknapper
+Sjokoladekuler|knasende kuler
+Sjokoladerosiner|rosiner
+Sjokoladepeanøtter
+Sjokolademandler
+Polkagris
+Mintpuffer|mintkyss
+Fudge
+Toffee
+Karamell med lakris|lakriskaramell
+Riesen
+Werther's|werther's original
+Sjokoladekaramell
+Center
+Trøfler|konfekt
+Marsipan
+Nougatbiter|nougat
+Krokanbiter
+Kremkaramell
+Mandler
+Drops
+Kamferdrops|kamfer
+Kongen av Danmark
+Eukalyptus
+Mentos
+Tic Tac
+Skittles
+Fruittella
+Mamba
+Starburst
+Hubba Bubba
+Tyggis|tyggegummi;tyggiskuler
+Jawbreaker|gobstopper;hard kule
+Fizzers
+Chupa Chups
+Geisha
+Haribo
+Haribo Gullbjørner|gullbamser;goldbears
+Haribo Stjernemiks|stjernemix;starmix
+Haribo Matador Mix|matador mix
+Haribo Click Mix|click mix
+Bubs
+Bubs Hodeskaller
+BonBon
+Malaco
+Gott & Blandat|gott og blandat
+Lakrisal
+Läkerol
+Ga-Jol|gajol
+Fisherman's Friend
+Pingvin|pingvin lakris
+Pingvinstang
+Spunk
+Piratos
+Labre Larver
+Matador
+Skipperlakris|skipper's pipe;skippers pipes
+Sure Skruer
+Vannmelon|vannmelonbiter;sure vannmeloner
+Eple|sure epler;epleringer
+Appelsinbiter|appelsinbåter
+Sitronbiter|sitronbåter;sitron
+Kirsebær|geleekirsebær;tvillingkirsebær
+Ananas|ananasringer
+Pære|pærer
+Druer
+Tuttier|smokker;smokk;gelesmokk;napper
+Nøkler
+Dinosaurer|dinoer;dinosaur
+Fisk|fisker;fiskegodteri
+Swedish fish
+Enhjørninger|enhjørning
+Flaggermus
+Edderkopper
+Skilpadder
+Sjøstjerner|stjerner
+Baller|fotballer
+Tenner|gebiss;vampyrtenner
+Lepper|surlepper;geleelepper
+Sur tyggis
+Surt pulver|brusepulver;suretopper
+Sure pinner|sure stenger;sure sugerør;sugerør
+Sure sjokk|shock;toxic waste
+Sour Patch Kids|sour patch
+Warheads
+Nerds
+Nerds Gummy Clusters|gummy clusters
+Jelly Beans|jelly belly;gelebønner;gelebønner
+Gelekuler
+Geletopper|gelétopper
+Pastiller
+Bringebærlisser|jordbærlisser
+Popping candy|sprutsukker;sprettsukker
+Sukkerspinn
+Allsorts|bassett's
+Gummiburgere|minihamburger;hamburger
+Pizzagodteri
+Sukkerperler|sukkerhalsbånd;godterihalsbånd
+UFO|flyvende tallerkener;flying saucers

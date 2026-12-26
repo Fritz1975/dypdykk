@@ -1,0 +1,3 @@
+// Viser planen til gjennomlesing: node tools/vis.mjs <fra> <dager>
+import fs from 'node:fs'; const R = new URL('..', import.meta.url).pathname, P = new Function(fs.readFileSync(R + 'js/plan.js', 'utf8') + ';return PLAN')(), q = new Map(JSON.parse(fs.readFileSync(R + 'banks/index.json')).map(b => [b.id, b]));
+const n0 = Math.round((Date.parse(process.argv[2]) - Date.parse(P.start)) / 864e5); for (let n = n0; n < n0 + +(process.argv[3] || 14); n++) { const d = new Date(Date.parse(P.start) + n * 864e5).toISOString().slice(0, 10); console.log(d + '  ' + P.ids[n].map(i => q.get(i).q.replace(/^Nevn (en|et|noe|ei) /, '') + ' [' + i + ' ' + q.get(i).k + ']').join(' · ')) }

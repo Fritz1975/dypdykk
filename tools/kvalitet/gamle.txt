@@ -1,0 +1,21 @@
+# Redaksjonell vurdering, 1–10 (0 = 10). Rekkefølge: Forstå, Raskt svar, Kjenner mange, Relaterbart, Morsomt å diskutere, Kreativt potensial, Tydelig hva som godkjennes, Rettferdig, Norsk relevans
+# Dette er redaktørens anslag, ikke brukerdata. Dekning og ulikhet regnes ut av tools/kvalitet.mjs. Spørsmål på samme linje er vurdert likt.
+009099989 yrke dyr land film tvserie rett sang fotballklubb skuespiller klaer sekk kiosk
+009099999 bilmerke dataspill app guttenavn jentenavn
+009099898 pattedyr fisk frukt gronnsak idrett drikke byverden fotballspiller mobilspill figur leke butikk merkevare tegneserie
+009099889 kjendisno artist bad skuff glemt palegg godteri kjoretoy
+009089989 fugl instrument sprak hovedstad farge brettspill hunderase bynorden
+998998889 insekt plante sykdom bilmodell animasjon nettsted redskap elektronikk husholdning hodeplagg bygning restaurant sanger band program festival fornoyelse
+998898889 etternavn blomst tre filmkomedie filmskrekk filmaction serieanimert spillfigur barnebokbred verktoy selskap dessert drikker reality tvprogram brod
+998888889 ost cocktail alkohol mobler kortspill spillserie pokemon marvel byeuropa kommune mateuropa kjottrett suppe filmfigur tvfigur bok gud fag vaer hoytid tegneseriefigur
+988888889 politikerno idrettno norskfilm vinter fotballno komiker seriedrama seriekrim spillsport spillskyte spillracing dataspillps dataspillpc spillswitch dataspillxbox
+988887888 byusa bakverk krydder mobil avis blad valuta religion motedesigner dans diktverk slott klubbengland stadion skyskraper oyverden politiker spillaction
+988787888 anime dc starwars serieus seriekomi rockeband popartist sang10 sang20 sang00 filmdisney filmeventyr filmromantisk filmfantasy filmscifi flyselskap konsoll nintendo hesterase opera italiensk brusmerke matasia museumno
+977787877 enhet medisin mytologi bibel primat rovdyr vannfugl smafugl tolkien rapper musiker sjanger sang80 sang90 filmkrig filmkrim filmthriller filmmusikal konge selskapnorge klubbnorge fly motorsykkel tekselskap bro kirke romfart ulykke krig
+977676877 forfatter forfatterverden bysverige byspania bystorbritannia byfrankrike bydanmark byasia delstat vulkan hav innsjoverden elvverden fjellverden oynorge fjord fjell elv sopp krypdyr havdyr truetdyr turist statue kpop dj bandverden bandus banduk bandsvensk metalband gitarist
+876676777 programleder skuespillerno skuespillerus skuespilleruk film80 film90 film00 film10 film20 spillrolle spillplattform spillstrategi spill90 spill00 spill10 dataspillno manga fantasybok filmdok filmwarner filmuniversal album klubbspania klubbitalia klubbtyskland fotballkvinne fotballtrener fotballengland tennis langrenn skihopper skiskytter alpinist friidrett formel1 handball
+866665777 kjent80 kjent90 kjent00 kjent70 kjent60 kjent50 nordmann svenske amerikaner brite rike middelalder antikken ww2 forsker oppfinner grunder barnebok kunstner nobel mineral parti skip kystnorge nasjonalpark verdensarv bergen flyplass stasjonnorge kirkenorge museum bydelerverden matamerika serieuk
+765555777 danske tysker franskmann italiener spanjol russer fotballbrasil fotballspansk fotballtysk fotballfransk fotballitalia nba golfspiller bokser wrestler ishockey svommer syklist skoyter turner regissor skuespillersv filmsvensk filmdansk filmbritisk serieskandi spillselskap gresk helgen stoff president fodtoslo fodtbergen italia byafrika bysoramerika sprakafrika kokk premier
+754444766 kjent komponist pianist trommeslager jazz forfattersv forfatterus forfatteruk dikter krimforfatter romanbred roman filosof matematiker nobelbred arkitekt fotograf bakterie billedkunstner maleri skuespill revolusjonaer general kongelig person1800 diplomat slag1900 slag fodtlondon fodtnewyork fodtla fodtparis middelhav innsjo helikopter stjerne sprakprog pris sjakk vinner bond spielberg
+644343755 nobelfysikk romsonde mane stjernebilde kunstretning oppdager grunnstoff dinosaur
+643433644 navnjohn navndavid navnmichael navnrobert navnthomas navnpeter navnpaul navnjames navnwilliam navncharles navngeorge navnmartin navnalexander navndaniel navnrichard navnanna navnmaria navnelisabeth navnjohan navnerik navnchris navnjan navnfrank navnandre navnjose navnhenrik navnjulia navnsara navnjoseph navnstephen

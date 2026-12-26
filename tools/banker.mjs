@@ -232,7 +232,7 @@ function buildOwn(id) {
     const [name, al = ''] = l.split('|'), keys = [...new Set([name, ...al.split(';')].map(norm).filter(Boolean))];
     for (const k of keys) { if (own.has(k)) throw new Error(`«${k}» står både på ${own.get(k)} og ${name}`); own.set(k, name) }
     return [`${id}:${norm(name).replace(/ /g, '-')}`, name, keys.join(';'), b.why, 0] });
-  fs.writeFileSync(ROOT + `banks/${id}.json`, JSON.stringify({ id, cat: b.cat, lvl: b.lvl, q: b.q, hint: b.hint, def: b.def, made: new Date().toISOString().slice(0, 10), kilde: 'Redaksjonell liste', n: a.length, amb: {}, a }));
+  fs.writeFileSync(ROOT + `tools/raa/${id}.json`, JSON.stringify({ id, cat: b.cat, lvl: b.lvl, q: b.q, hint: b.hint, def: b.def, made: new Date().toISOString().slice(0, 10), kilde: 'Redaksjonell liste', n: a.length, amb: {}, a }));
   console.log(id, 'lagret', a.length, 'svar');
 }
 const PORSJON = process.env.NAVN_QLEVER ? 1000 : 300, NAVN = new Map();   // navn hentet tidligere i samme kjøring
@@ -328,22 +328,10 @@ async function build(id) {
   const ok = A.filter(a => a.keys.length);
   const out = { id, cat: b.cat, lvl: b.lvl, q: b.q, hint: b.hint, def: b.def, made: new Date().toISOString().slice(0, 10), kilde: 'Wikidata (CC0)',
     query: q.replace(/\s+/g, ' '), n: ok.length, amb, a: ok.map(a => [a.q, a.name, a.keys.join(';'), a.why, a.s]) };
-  fs.mkdirSync(ROOT + 'banks', { recursive: true });
-  fs.writeFileSync(ROOT + `banks/${id}.json`, JSON.stringify(out));
+  fs.mkdirSync(ROOT + 'tools/raa', { recursive: true });
+  fs.writeFileSync(ROOT + `tools/raa/${id}.json`, JSON.stringify(out));
   console.log(id, 'lagret', ok.length, 'svar,', Object.keys(amb).length, 'uklare');
 }
-// Oversikten spillet leser: spørsmål, kategori, nivå og faktisk antall svar per bank
-// since: første dag banken fantes. Den beholdes ved ombygging, så dagsrunden for en gitt dato aldri endres.
-function writeIndex() {
-  let old = []; try { old = JSON.parse(fs.readFileSync(ROOT + 'banks/index.json')) } catch {}
-  const list = [...Object.keys(B), ...Object.keys(EGNE)].filter(id => fs.existsSync(ROOT + `banks/${id}.json`)).map(id => {
-    const j = JSON.parse(fs.readFileSync(ROOT + `banks/${id}.json`)); return { id, cat: j.cat, lvl: j.lvl, q: j.q, hint: j.hint, def: j.def, n: j.n, made: j.made, since: old.find(o => o.id === id)?.since || j.made } });
-  // Rekkefølgen styrer trekningen av dagens dykk: gamle banker beholder plassen, nye legges sist
-  const pos = id => { const i = old.findIndex(o => o.id === id); return i < 0 ? 1e9 : i }; list.sort((x, y) => pos(x.id) - pos(y.id));
-  fs.writeFileSync(ROOT + 'banks/index.json', JSON.stringify(list, null, 0).replace(/},{/g, '},\n{'));
-  console.log('indeks:', list.length, 'banker,', list.reduce((s, x) => s + x.n, 0), 'svar');
-}
-// --index: bare skriv oversikten på nytt fra bankene som finnes
-const args = process.argv.slice(2), which = args[0] === '--index' ? [] : args.length ? args : [...Object.keys(B), ...Object.keys(EGNE)];
+// Skriver råbanker til tools/raa. Kjør tools/ferdig.mjs etterpå for å lage bankene spillet laster.
+const args = process.argv.slice(2), which = args.length ? args : [...Object.keys(B), ...Object.keys(EGNE)];
 for (const id of which) { if (!B[id] && !EGNE[id]) { console.error('ukjent bank', id); continue } try { await build(id); leggTil(id) } catch (e) { console.error(id, 'feilet:', e.message) } }
-writeIndex();

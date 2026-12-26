@@ -1,0 +1,6245 @@
+## skolefag|hverdag|begrep|skolefag|Nevn et skolefag eller noe man kan studere|Navnet på faget|Fag i grunnskole og videregående, studieretninger og universitetsstudier godkjennes, men ikke yrkestitler eller navn på skoler.
+Matte|matematikk;mattetime;math
+Norsk
+Gym|kroppsøving;kroppsøvingstime;gymtime;idrettsfag i skolen
+Engelsk
+Naturfag|science
+Samfunnsfag|samf;samfunnskunnskap
+KRLE|religion;krle;rle;kristendom;krl;kristendomskunnskap
+Kunst og håndverk|k&h;håndverk;forming
+Musikk
+Mat og helse|heimkunnskap;skolekjøkken;matlaging;husstell
+Historie
+Spansk
+Tysk
+Fransk
+Medisin|legestudiet;lege
+Jus|juss;rettsvitenskap;rettsstudiet;law
+Psykologi
+Fysikk
+Kjemi
+Biologi
+Økonomi
+Geografi
+Sykepleie|sykepleierstudiet;sykepleien
+Sløyd|treskjæring;trearbeid
+Ingeniørfag|ingeniør;ingeniørstudier
+Informatikk|datafag;it;data;informasjonsteknologi
+Programmering|koding
+Lærerutdanning|lærer;lærerstudiet;grunnskolelærer
+Utdanningsvalg|uv
+Valgfag
+Nynorsk
+Bokmål
+Tegning
+Samisk
+Kinesisk|mandarin
+Japansk
+Italiensk
+Russisk
+Arabisk
+Latin
+Portugisisk
+Koreansk
+Polsk
+Tegnspråk|norsk tegnspråk
+Gresk|gammelgresk
+Norrønt
+Nordisk|nordisk språk og litteratur
+Lingvistikk|språkvitenskap
+Litteraturvitenskap|litteratur
+R1|matematikk r1;r1 matte
+R2|matematikk r2;r2 matte
+S1|matematikk s1
+S2|matematikk s2
+1P|praktisk matematikk
+1T|teoretisk matematikk
+Statistikk
+Geometri
+Algebra
+Samfunnsøkonomi
+Bedriftsøkonomi|bedøk
+Entreprenørskap|entreprenørskap og bedriftsutvikling;ungdomsbedrift
+Markedsføring|markedsføring og ledelse
+Regnskap|revisjon;regnskap og revisjon
+Finans
+Siviløkonom|økonomi og administrasjon;økad;bedriftsledelse
+Rettslære
+Politikk og menneskerettigheter
+Statsvitenskap|politikk;politisk vitenskap
+Sosiologi
+Sosialantropologi|antropologi
+Sosiologi og sosialantropologi|sososa
+Kriminologi
+Filosofi|ex phil;examen philosophicum;historie og filosofi
+Etikk
+Teologi
+Religionsvitenskap|religion og etikk
+Pedagogikk
+Spesialpedagogikk
+Barnehagelærer|barnehagelærerutdanning;førskolelærer
+Barnevern|barnevernspedagog
+Sosialt arbeid|sosionom
+Vernepleie|vernepleier
+Tannlege|odontologi;tannlegestudiet
+Tannpleie
+Veterinær|veterinærmedisin;dyrlege
+Farmasi
+Fysioterapi
+Ergoterapi
+Ernæring|klinisk ernæring;kosthold
+Bioingeniør|bioingeniørfag
+Radiografi
+Paramedisin|ambulansefag
+Folkehelse|folkehelsevitenskap
+Idrett|idrettsfag;idrettsvitenskap;toppidrett
+Friluftsliv
+Dans
+Drama|teater;drama og teater
+Kor
+Arkitektur
+Design|grafisk design
+Interiørarkitektur|interiørdesign
+Industridesign
+Foto|fotografi
+Film|filmvitenskap;filmproduksjon;film og tv
+Kunsthistorie
+Billedkunst|kunst;maling
+Medier og kommunikasjon|mediefag;medievitenskap;media
+Journalistikk
+Studiespesialisering|studiespes;allmennfag
+Helse og oppvekst|helse- og oppvekstfag;helsefag
+Helsearbeiderfag|helsefagarbeider
+Barne- og ungdomsarbeider|barne- og ungdomsarbeiderfag
+Bygg og anlegg|byggfag;bygg- og anleggsteknikk
+Elektro|elektrofag;el og data;elektro og datateknologi
+Restaurant og matfag|kokkefag;restaurant- og matfag
+Naturbruk|landbruk;jordbruk
+Teknologi og industrifag|tip;mekanisk;industriteknologi
+Salg, service og reiseliv|service;salg
+Frisørfag|frisør
+Tømrerfag|tømrer
+Snekkerfag
+Rørleggerfag|rørlegger
+Bilfag|bilmekaniker
+Sveising
+Blomsterdekoratør
+Baking|bakerfag
+Gullsmed
+Produksjonsteknikk
+Kybernetikk
+Robotikk
+Maskinteknikk|maskin;maskiningeniør
+Elektronikk
+Nanoteknologi
+Bioteknologi
+Marinbiologi|havbiologi
+Molekylærbiologi
+Biokjemi
+Genetikk
+Zoologi
+Botanikk
+Økologi
+Geologi|geofag
+Meteorologi
+Astronomi|astrofysikk
+Miljøvitenskap|miljøfag;fornybar energi
+Petroleumsteknologi|petroleum
+Kunstig intelligens|ki;ai
+Informasjonssikkerhet|cybersikkerhet;datasikkerhet
+Spilldesign|spillutvikling
+Arkeologi
+Bibliotekvitenskap|bibliotek
+Museumskunnskap|museologi
+Kjønnsstudier|kjønnsforskning
+Utviklingsstudier
+Internasjonale studier|internasjonale relasjoner
+Afrikastudier
+Reiseliv|turisme
+Hotelledelse
+Eiendomsmegling|eiendom;eiendomsmegler
+Logistikk
+Prosjektledelse
+Ledelse|administrasjon;organisasjon og ledelse
+HR|personalledelse
+Havbruk|akvakultur;fiskeri
+Skogbruk|skogfag
+Agronomi|agronom
+Hestefag
+Nautikk|skipsfører
+Flygerutdanning|pilot;pilotutdanning;luftfart
+Flygelederutdanning
+Politihøgskolen|politi;politiutdanning
+Militærutdanning|krigsskolen;befalsskole;militærvitenskap
+Trafikk|trafikalt grunnkurs;trafikkvalgfag
+Trafikklærer
+Fordypningsfag|arbeidslivsfag;engelsk fordypning
+Fysisk aktivitet og helse
+Sal og scene
+Teknologi og design|teknologi;teknologi og forskningslære
+Livssyn og etikk|livssyn
+Samfunnsplanlegging|byplanlegging
+Landskapsarkitektur
+Jordmorfag|jordmor
+Logopedi
+Optometri|optiker
+Audiografi
+Nevrovitenskap
+Gastronomi
+Skuespill|skuespillerutdanning
+Musikkterapi
+Musikkvitenskap
+Håndarbeid|søm;tekstil;duodji
+Skriving|skrivekunst;formskrift;håndskrift
+Lesing
+Retorikk
+Tolkeutdanning|tolking
+Oversettelse
+O-fag|orienteringsfag;orientering
+Egyptologi
+Demografi
+
+## kroppsdel|vit|ting|kropp|Nevn en kroppsdel|Navnet på kroppsdelen|Alt som er en del av menneskekroppen godkjennes, både utvendig og innvendig, men ikke kroppsdeler bare dyr har.
+Arm
+Hånd|hender;neve;labb
+Fot|føtter
+Bein|ben
+Hode|hue
+Nese|snute
+Øye|øyne;auge
+Øre
+Munn|kjeft
+Finger
+Tå|tær
+Mage|magen;buk
+Kne|knær
+Albue
+Skulder|skuldre
+Hals
+Rygg
+Rumpe|ræv;rompe;bak;bakdel;stuss
+Hjerte
+Hjerne
+Lår
+Legg
+Hår
+Tunge
+Tann|tenner
+Navle
+Håndledd
+Ankel
+Hofte
+Bryst|brystkasse;bringe
+Hake
+Panne
+Kinn
+Leppe
+Nakke
+Øyenbryn|øyebryn;bryn
+Tommel|tommelfinger;tommeltott
+Negl
+Lunge
+Lever
+Nyre
+Hud|skinn
+Skjelett
+Pekefinger|slikkepott
+Langfinger|langemann
+Ringfinger|gullbrand
+Lillefinger|lille petter spillemann;lillefingeren
+Stortå
+Lilletå
+Hæl
+Midje|liv
+Øyevippe|øyenvipper;øyenvippe;vipper
+Ribbein|ribben
+Ryggrad|ryggsøyle;virvelsøyle
+Hodeskalle|kranium;skalle
+Magesekk
+Tarm|tarmer
+Tynntarm
+Tykktarm
+Blindtarm
+Endetarm
+Tolvfingertarm
+Milt
+Bukspyttkjertel|pankreas
+Galleblære
+Urinblære|blære
+Skjoldbruskkjertel|thyreoidea
+Binyre
+Muskel
+Biceps|bicep;overarmsmuskel
+Triceps
+Magemuskel|sixpack;six pack;magemuskler
+Brystmuskel|pecs
+Deltoid|skuldermuskel;deltamuskel
+Quadriceps|forlårsmuskel
+Hamstring|baklårsmuskel
+Setemuskel|gluteus
+Trapesmuskel|trapezius
+Ryggmuskel|latissimus dorsi;lats
+Tyggemuskel
+Mellomgulv|diafragma
+Tannemalje|emalje
+Jeksel
+Hjørnetann
+Fortann
+Visdomstann
+Tannrot
+Tannkjøtt|gom;gommer
+Gane
+Drøvel
+Mandel|mandler
+Svelg
+Strupe|strupehode
+Spiserør
+Luftrør
+Stemmebånd
+Adamseple
+Kjeve
+Underkjeve
+Overkjeve
+Kinnbein
+Tinning
+Isse
+Bakhode
+Hodebunn
+Panneben
+Neserygg
+Nesebor
+Nesetipp
+Bihule
+Øreflipp
+Trommehinne
+Sneglehuset|øresnegle;cochlea
+Hammeren
+Ambolten
+Stigbøylen
+Ytre øregang|øregang
+Pupill
+Iris|regnbuehinne
+Hornhinne
+Netthinne
+Linse
+Øyelokk
+Øyeeple
+Tårekanal
+Synsnerve
+Overarm
+Underarm
+Albuespiss
+Armhule
+Håndflate
+Håndbak
+Knoke
+Fingertupp
+Neglebånd
+Skulderblad
+Kragebein|kravebein
+Brystbein
+Brystvorte
+Overkropp|torso
+Underkropp
+Mellomkjøtt
+Side
+Korsrygg
+Korsbein
+Haleben|halebein
+Bekken
+Lyske
+Skritt|underliv;kjønnsorgan
+Hoftekam
+Lårbein|lårben
+Leggbein
+Skinnebein|skinneben
+Kneskål
+Knehase
+Akillessene|akilles
+Korsbånd
+Menisk
+Leddbånd
+Sene
+Ledd
+Brusk
+Knokkel|bein i kroppen;skjelettknokkel
+Beinmarg
+Ryggmarg
+Ryggvirvel|virvel
+Nakkevirvel
+Mellomvirvelskive|skive;skiver i ryggen
+Storhjerne
+Lillehjerne
+Hjernestamme
+Hypofyse
+Hypotalamus
+Amygdala
+Hippocampus
+Pannelapp
+Nerve
+Blod
+Blodåre|åre
+Arterie|pulsåre
+Vene
+Kapillær|hårrør
+Hovedpulsåre|aorta
+Hjerteklaff
+Hjertekammer
+Forkammer
+Lymfeknute
+Brissel|thymus
+Kjertel
+Spyttkjertel
+Svettekjertel
+Hårsekk
+Pore
+Overhud
+Underhud
+Fettvev|fett
+Celle
+Bindevev
+Overarmsbein
+Spolebein
+Albuebein
+Håndrot
+Mellomhånd
+Mellomfot
+Hælbein|hælben
+Fotsåle
+Fotblad
+Vrist
+Tåball
+Tånegl
+Smilehull
+Dobbelthake
+Rynke
+Arr
+Føflekk|fregne
+Skjegg
+Bart
+Kroppshår|leggehår
+Amorbue
+Munnvik
+Livmor|uterus
+Eggstokk
+Testikkel|pung
+Morkake
+Alveole|lungeblære
+Bronkie
+Ansikt|fjes;tryne;ansiktet
+
+## folelse|hverdag|begrep|folelse|Nevn en følelse|Én følelse|Følelser, stemninger og sinnstilstander godkjennes, både som substantiv og adjektiv, men ikke personlighetstrekk.
+Glad|glede
+Trist|tristhet;lei seg;lei meg
+Sint|sinne
+Redd|frykt;redsel
+Kjærlighet
+Sjalu|sjalusi
+Forelsket|forelskelse
+Lykkelig|lykke
+Sur
+Nervøs|nervøsitet
+Stresset|stress
+Flau|flauhet
+Hat
+Angst
+Skuffet|skuffelse
+Ensom|ensomhet
+Overrasket|overraskelse
+Spent|spenning
+Trøtt|trøtthet;søvnig
+Misunnelig|misunnelse
+Stolt|stolthet
+Sorg|sørgmodig
+Savn
+Skam|skamfull
+Irritert|irritasjon
+Sliten|slitenhet;utslitt
+Sulten|sult
+Skyldfølelse|skyld;skyldig
+Takknemlig|takknemlighet
+Trygg|trygghet
+Håp|håpefull
+Avsky|vemmelse;ekkel
+Anger|angrende
+Bekymret|bekymring
+Frustrert|frustrasjon
+Kjedsomhet|kjeder seg;lei;lede;kjede seg
+Rasende|raseri
+Begeistret|begeistring
+Panikk|panisk
+Forvirret|forvirring
+Deprimert|depresjon;depri
+Såret
+Rolig|ro
+Avslappet|avslapning
+Lettet|lettelse
+Fornøyd|tilfreds;tilfredshet
+Sjenert|sjenanse
+Usikker|usikkerhet
+Nysgjerrig|nysgjerrighet
+Entusiastisk|entusiasme
+Forventning|forventning;forventningsfull
+Melankoli|melankolsk
+Nostalgi|nostalgisk
+Hjemlengsel
+Lengsel|lengte
+Vemod|vemodig
+Medfølelse|sympati
+Empati
+Medlidenhet
+Ømhet|øm
+Lyst
+Avmakt|maktesløs;maktesløshet
+Hjelpeløs|hjelpeløshet
+Fortvilet|fortvilelse
+Håpløshet|håpløs
+Desperat|desperasjon
+Sjokkert|sjokk
+Forbauset|forbløffet
+Forundret|undring
+Beundring
+Ærefrykt|ærbødighet
+Respekt
+Forakt
+Bitter|bitterhet
+Hevnlyst|hevngjerrig
+Skadefryd
+Fornærmet
+Krenket
+Ydmyket|ydmykelse
+Trass|trassig
+Tillit|tillitsfull
+Mistro|mistenksom
+Mistillit
+Paranoia|paranoid
+Uro|urolig
+Rastløs|rastløshet
+Utålmodig|utålmodighet
+Likegyldig|likegyldighet
+Apati|apatisk
+Tomhet|tom
+Nummen|nummenhet
+Overveldet
+Eufori|euforisk
+Ekstase|ekstatisk
+Henrykt|henrykkelse
+Fryd
+Jubel|jublende
+Oppstemt
+Munter|munterhet
+Lattermild
+Inspirert|inspirasjon
+Motivert|motivasjon
+Engasjert|engasjement
+Fascinert|fascinasjon
+Selvsikker|selvtillit
+Mestringsfølelse|mestring
+Modig|mot
+Fri|frihetsfølelse;frihet
+Samhørighet|tilhørighet;fellesskap
+Varme|varm om hjertet
+Rørt|beveget
+Omsorg
+Vennskap
+Koselig|kos
+Harmonisk|harmoni
+Fred|fredfull;indre fred
+Velvære|velbehag
+Ubehag
+Kvalm|kvalme
+Smerte
+Lidelse
+Kjærlighetssorg|hjertesorg;knust hjerte
+Sorgtung|tungsinn;tung til sinns
+Nedstemt|nedfor
+Oppgitt|oppgitthet
+Motløs|motløshet
+Resignert|resignasjon
+Selvforakt|selvhat
+Selvmedlidenhet
+Skrekkslagen|skrekk
+Livredd|vettskremt
+Engstelig
+Lampefeber|sceneskrekk
+Sommerfugler i magen|sommerfugl i magen
+Høydeskrekk|fobi
+Klaustrofobisk|klaustrofobi
+Ambivalent|ambivalens;blandede følelser
+Tvil|tvilende
+Forfjamset|perpleks
+Brydd|pinlig berørt
+Forlegen
+Hysterisk|hysteri
+Gal|galskap
+Aggressiv|aggresjon
+Harm|harme;indignert
+Arg|ergrelse
+Gretten|grinete
+Opphisset
+Provosert|provokasjon
+Mett
+Tørst
+Energisk|full av energi
+Pigg|opplagt
+Livsglede|livsglad
+Lun
+Giret|hypet;hype
+Vinnerlyst|konkurranselyst;vinnervilje
+Overlegen|overlegenhet
+Underlegen|mindreverdig;mindreverdighet
+Utenfor|utenforskap
+Avvist|avvisning
+Forlatt
+Sviktet|svik
+Elsket
+Sett|anerkjent
+Verdsatt
+Verdiløs
+Sårbar|sårbarhet
+Tålmodig|tålmodighet
+FOMO|redd for å gå glipp av noe
+Reiselyst|vandrelyst;utferdstrang
+Weltschmerz|verdenssmerte
+Déjà vu|deja vu
+Fremmedgjort
+Andakt
+Høytidelig|høytidsstemt
+Tilgivelse|forsonet
+
+## egenskap|hverdag|ord|personlighet|Nevn et ord som beskriver personligheten til noen|Ett ord|Ord for væremåte og personlige egenskaper godkjennes, både positive og negative, men ikke utseende eller yrke.
+Snill
+Morsom|gøyal;artig;gøy
+Hyggelig|trivelig
+Slem|ond
+Smart|intelligent;lur
+Omsorgsfull
+Sjenert|sky;blyg
+Utadvendt|ekstrovert
+Innadvendt|introvert
+Egoistisk|egoist;selvisk
+Lat
+Ærlig
+Hjelpsom
+Sta
+Modig
+Rolig
+Positiv
+Negativ
+Sur
+Stille|taus
+Pratsom|skravlete;snakkesalig
+Energisk
+Kreativ
+Empatisk|medfølende
+Lojal|trofast
+Tålmodig
+Utålmodig
+Arrogant
+Selvsikker
+Usikker
+Glad|blid;gladlaks
+Sprudlende
+Irriterende
+Omtenksom
+Sjenerøs|gavmild;raus
+Gjerrig|gnien
+Sosial
+Usosial|asosial
+Ambisiøs
+Pålitelig|til å stole på
+Upålitelig
+Nysgjerrig
+Humoristisk|humørfylt
+Vennlig
+Frekk
+Uhøflig
+Høflig|veloppdragen
+Dum
+Klok|vis
+Impulsiv
+Spontan
+Ansvarsfull|ansvarlig
+Ansvarsløs|uansvarlig
+Strukturert|organisert;ryddig
+Rotete|kaotisk
+Punktlig|presis
+Arbeidsom|flittig;hardtarbeidende
+Målrettet|målbevisst
+Åpen
+Lukket|reservert;tilbakeholden
+Åpensinnet|fordomsfri
+Tolerant
+Trangsynt|sneversynt
+Fordomsfull
+Følsom|sensitiv;emosjonell
+Kald|kjølig;følelsesløs
+Varm|varmhjertet;godhjertet
+Hardhjertet
+Sint|hissig;bråsint;temperamentsfull
+Grinete|gretten;sutrete
+Aggressiv
+Bestemt|bestemmende
+Dominerende
+Sjefete
+Kontrollerende|kontrollfrik
+Beskjeden
+Ydmyk
+Skrytete|skrytepave;selvskrytende
+Selvgod|selvtilfreds
+Innbilsk|høy på seg selv;kjepphøy
+Forfengelig
+Narsissistisk|narsissist
+Selvsentrert|selvopptatt
+Sjalu
+Misunnelig
+Hevngjerrig
+Langsint
+Ettergivende
+Tilgivende
+Overbærende
+Forståelsesfull
+Diplomatisk
+Rettferdig
+Urettferdig
+Streng
+Dumsnill|for snill
+Godtroende|lettlurt
+Naiv
+Skeptisk
+Mistenksom|mistroisk
+Kynisk
+Sarkastisk
+Ironisk
+Vittig|slagferdig
+Tullete|fjollete;tøysete
+Barnslig|umoden
+Moden|voksen
+Gammelmodig|veslevoksen
+Leken
+Eventyrlysten
+Vågal|dristig;tøff
+Feig|pysete;pinglete
+Redd|engstelig
+Forsiktig
+Uforsiktig|skjødesløs;hensynsløs
+Hensynsfull
+Taktløs
+Taktfull
+Direkte|rett på sak
+Bråkete|høylytt
+Avslappet|avslappa;chill
+Stressa|stresset
+Nervøs
+Bekymret
+Optimistisk|optimist
+Pessimistisk|pessimist
+Realistisk|jordnær
+Drømmende
+Romantisk
+Filosofisk
+Tankefull|reflektert;ettertenksom
+Overfladisk
+Dyp
+Intens
+Lidenskapelig|engasjert
+Entusiastisk
+Likegyldig|likeglad
+Uinteressert
+Karismatisk|sjarmerende
+Sjarmløs
+Original
+Eksentrisk|sær;rar
+Nerdete|nerd
+Kul
+Kjedelig
+Interessant
+Mystisk|hemmelighetsfull
+Uforutsigbar
+Forutsigbar
+Selvstendig|uavhengig
+Avhengig
+Klengete
+Omgjengelig
+Vanskelig
+Fleksibel|tilpasningsdyktig
+Rigid|firkantet
+Perfeksjonistisk|perfeksjonist
+Pertentlig
+Nøyaktig|grundig;nøye
+Slurvete
+Glemsom|distré
+Fokusert|konsentrert
+Ukonsentrert
+Disiplinert
+Udisiplinert
+Lydig
+Ulydig|rampete
+Trassig
+Opprørsk|rebelsk
+Tradisjonell|konservativ
+Konkurranseinnstilt|konkurransemenneske
+Utholdende|standhaftig
+Robust|sterk;resilient
+Svak
+Sårbar
+Bløthjertet|bløt
+Dramatisk|dramaqueen
+Oppmerksomhetssyk
+Uærlig|løgnaktig
+Falsk
+Lumsk|slu;utspekulert
+Manipulerende
+Brutal|grusom
+Kritisk|dømmende
+Pirkete|kresen
+Masete
+Nysgjerrigper|snokete
+Sladrete
+Analytisk|logisk
+Løsningsorientert
+Praktisk|handy
+Upraktisk
+Klønete|klumsete
+Effektiv
+Treg|sendrektig
+Initiativrik|foretaksom
+Passiv
+Oppfinnsom
+Fantasifull
+Inspirerende
+Motiverende
+Støttende
+Beskyttende|overbeskyttende
+Moderlig
+Gjestfri
+Sparsommelig|nøysom
+Ødsel
+Grådig
+Uselvisk|oppofrende
+Autentisk|ekte
+Prinsippfast
+Moralsk|etterrettelig
+Umoralsk
+Humørsyk|lunefull
+Stabil
+Ustabil
+Melankolsk|tungsindig
+Livlig|livat
+Stoisk
+Alvorlig|seriøs
+Useriøs
+Snobbete
+Pretensiøs
+Folkelig
+Patriotisk
+Handlekraftig|besluttsom
+Ubesluttsom|vinglete
+Slitsom
+Elskverdig
+
+## familiemedlem|hverdag|person|familie|Nevn et ord for noen i familien eller i et forhold|Ett ord|Ord for slektninger, svigerfamilie, bonusfamilie og partnere godkjennes, men ikke navn på bestemte personer.
+Mor|mamma;mutter;mams;moren
+Far|pappa;fatter;paps
+Søster|søss;søstra;syster
+Bror|brødre;bro;broder
+Bestemor
+Bestefar
+Tante
+Onkel
+Kusine
+Fetter
+Mormor
+Morfar
+Farmor
+Farfar
+Kjæreste
+Kone|hustru;kjerring
+Mann|ektemann;husbond
+Sønn
+Datter|døtre
+Niese
+Nevø
+Lillebror|yngre bror;veslebror
+Lillesøster|yngre søster;veslesøster
+Storebror|eldre bror
+Storesøster|eldre søster
+Oldemor
+Oldefar
+Svigermor
+Svigerfar
+Svigerinne|svigersøster
+Svoger
+Stefar
+Stemor
+Stebror
+Stesøster
+Halvbror
+Halvsøster
+Samboer
+Barn|unge;unger;barna
+Barnebarn
+Tvilling
+Baby|spedbarn
+Søsken
+Foreldre|forelder;foreldrene
+Besteforeldre
+Tippoldemor
+Tippoldefar
+Tipptippoldemor
+Tipptippoldefar
+Oldeforeldre
+Tippoldeforeldre
+Oldebarn
+Tippoldebarn
+Sønnesønn
+Sønnedatter
+Dattersønn
+Datterdatter
+Svigersønn
+Svigerdatter
+Svigerforeldre
+Svigerfamilie|inngifte;svigers
+Bonusmor|bonusmamma
+Bonusfar|bonuspappa
+Bonusbror
+Bonussøster
+Bonusbarn
+Bonussøsken
+Bonusforeldre
+Bonusfamilie
+Bonusbestemor
+Bonusbestefar
+Stebarn
+Stesønn
+Stedatter
+Stesøsken
+Steforeldre
+Stefamilie
+Halvsøsken
+Søskenbarn|kusine eller fetter
+Tremenning
+Firmenning
+Femmenning
+Grandtante|gammeltante
+Grandonkel|gammelonkel
+Grandniese
+Grandnevø
+Fosterfar
+Fostermor
+Fosterbarn
+Fosterbror
+Fostersøster
+Fosterforeldre
+Fosterfamilie
+Adoptivbarn
+Adoptivfar
+Adoptivmor
+Adoptivsønn
+Adoptivdatter
+Adoptivforeldre
+Adoptivsøsken
+Gudmor|fadder
+Gudfar
+Gudbarn|fadderbarn
+Gudsønn
+Guddatter
+Ektefelle|ektemake
+Forlovede
+Brud
+Brudgom
+Partner
+Livsledsager|livspartner
+Eks|ekskjæreste;ex
+Ekskone
+Eksmann
+Elsker
+Elskerinne
+Date|deit
+Crush|flamme
+Enke
+Enkemann
+Trilling
+Firling
+Femling
+Tvillingsøster
+Tvillingbror
+Enebarn
+Eldstemann|førstefødt;eldstebarn;odelsgutt
+Yngstemann|attpåklatt;minstemann
+Mellombarn
+Tenåring
+Overhode|familieoverhode
+Slektning
+Forfedre|ane;forfader
+Etterkommer
+Arving
+Alenemor|alenemamma;aleneforsørger
+Alenefar|alenepappa
+Medmor
+Surrogatmor
+Verge|foresatt
+Familie
+Slekt
+Kjæledyr|hund;katt;husdyr
+Bestevenn|venn
+Barnevakt
+Kjæresten til mor|morens kjæreste
+Tantebarn
+Onkelbarn
+Brorsønn
+Brordatter
+Søstersønn
+Søsterdatter
+Brorskone
+Filletante
+Filleonkel
+Kjærestepar|par
+Ektepar
+Beiler|frier
+
+## morgen|hverdag|aktivitet|rutine|Vekkerklokka ringer. Hva gjør du før du går ut døra?|Én ting du gjør|Alt som er vanlig å gjøre om morgenen hjemme eller på vei ut godkjennes, men ikke ting som hører til resten av dagen.
+Spiser frokost|frokost;spise;spise frokost
+Pusser tennene|pusse tenner;pusse tennene;tannpuss
+Dusjer|dusje;ta en dusj
+Kler på seg|kle på seg;kler på meg;tar på klær;kle på meg
+Står opp|stå opp;ut av senga
+Drikker kaffe|kaffe;drikke kaffe;lage kaffe
+Snoozer|snooze;slumre;sove videre
+Slår av alarmen|skru av alarmen;slå av vekkerklokka;skru av vekkerklokka
+Sjekker mobilen|sjekke mobilen;scroller;ser på mobilen;scrolle
+Går på do|tisse;gå på do;gå på toalettet;tisser;bæsje
+Steller håret|grer håret;gre håret;børste håret;ordne håret;fikse håret
+Smører matpakke|lage matpakke;smøre matpakke;lage niste
+Vasker ansiktet|vaske ansiktet;vaske seg
+Sminker seg|sminke seg;ta på sminke;sminke
+Pakker sekken|pakke sekken;pakke skolesekken;pakke veska
+Lufter hunden|gå tur med hunden;gå med hunden
+Tar på sko|ta på sko;knyte skoene;tar på seg sko
+Tar på jakka|ta på jakke;ta på yttertøy
+Rer opp senga|re opp senga;re senga
+Gjesper|gjespe
+Strekker på seg|strekke seg;tøye ut
+Tar på deodorant|deodorant;ta på deodorant
+Våkner|våkne
+Trener|trene;morgentrening
+Jogger|jogge;løpetur;morgenjogg
+Barberer seg|barbere seg;barbering
+Leser avisa|lese avis;lese nyheter;sjekke nyhetene
+Hører på radio|høre på radio;radio
+Ser på tv|se på tv;se på morgennytt;frokost-tv
+Sjekker været|sjekke været;sjekke yr;ser på yr
+Drikker te|te;drikke te
+Drikker vann|drikke vann;ta et glass vann
+Drikker juice|drikke juice;appelsinjuice
+Drikker melk|drikke melk
+Drikker kakao|kakao
+Spiser frokostblanding|frokostblanding;kornblanding;spise cornflakes
+Spiser brødskive|spise brødskive;smøre brødskive;brødskive
+Spiser havregrøt|havregrøt;lage grøt
+Lager egg|koke egg;steke egg;spise egg
+Rister brød|riste brød;lage toast
+Lager smoothie|smoothie
+Spiser yoghurt|yoghurt
+Finner klær|velge klær;finne fram klær;bestemme antrekk
+Skifter truse|bytte undertøy;skifte undertøy
+Tar på sokker|ta på sokker;finne sokker;lete etter sokker
+Stryker skjorta|stryke skjorte;stryke tøy
+Tar vitaminer|vitaminer;ta tran;tran
+Tar medisin|ta medisiner;ta piller
+Skyller ansiktet|kaldt vann i ansiktet;skylle ansiktet
+Tar på solkrem|solkrem;smøre seg;ansiktskrem;fuktighetskrem
+Ser seg i speilet|se seg i speilet;speiler seg
+Tar på parfyme|parfyme;ta på parfyme
+Fletter håret|flette håret
+Føner håret|føne håret
+Retter håret|rette håret
+Krøller håret|krølle håret
+Tar på voks|hårvoks;hårgele
+Setter inn linser|linser;ta på linser;sette inn linser
+Tar på briller|ta på briller
+Tar på smykker|ta på smykker;ta på klokke
+Bruker tanntråd|tanntråd
+Skyller munnen|munnskyll;munnvann
+Mater katten|gi mat til katten;mate katten;mate dyrene
+Mater fisken|mate fisken
+Slipper ut katten|slippe ut katten
+Vekker barna|vekke barna;vekke ungene;vekke søsken;vekke andre
+Kler på barna|kle på barna
+Skifter bleie|bytte bleie
+Leverer i barnehagen|levere i barnehagen;kjøre barna
+Trekker fra gardinene|dra fra gardinene;åpne gardinene
+Åpner vinduet|lufte;åpne vinduet;lufte rommet
+Skrur på lyset|skru på lyset;tenne lyset
+Tømmer oppvaskmaskinen|tømme oppvaskmaskinen;ta ut av oppvaskmaskinen
+Tar ut søpla|gå ut med søpla;ta med søpla
+Dekker på bordet|dekke frokostbordet;dekke bordet
+Rydder av bordet|rydde etter frokost;sette inn i oppvaskmaskinen
+Fyller drikkeflaska|fylle drikkeflaske;fylle vannflaska
+Leter etter nøklene|finne nøklene;lete etter nøkler
+Leter etter mobilen|finne mobilen
+Tar laderen ut|koble fra laderen;ta mobilen av lading
+Stresser|stresse;ha det travelt
+Løper til bussen|rekke bussen;løpe til bussen;ta bussen
+Låser døra|låse døra;låse
+Måker snø|måke;måke snø;snømåking
+Skraper is av bilen|skrape bilen;skrape is
+Varmer opp bilen|starte bilen
+Pumper sykkelen|sykle;tar sykkelen
+Henter avisa|hente avisa;hente posten
+Mediterer|meditasjon;meditere
+Gjør yoga|yoga;gjøre yoga
+Tar pushups|armhevinger;ta armhevinger
+Tar et kaldt bad|kald dusj;isbade
+Tar et bad|bade
+Svarer på meldinger|svare på meldinger;sende snap;sende melding
+Sjekker e-post|sjekke mail;lese e-post
+Holder streaken på snap|snapstreak;streaks
+Tar Duolingo|duolingo
+Spiller Dypdykk|dypdykk;løse wordle;wordle
+Løser kryssord|kryssord
+Gjør lekser|gjøre lekser;gjøre ferdig lekser
+Øver til prøve|øve;pugge
+Skriver dagbok|dagbok;skrive dagbok
+Planlegger dagen|planlegge dagen;skrive huskeliste;sjekke kalenderen
+Sjekker timeplanen|sjekke timeplan
+Sier god morgen|si god morgen;hilse
+Sier ha det|si ha det;klemme familien;gi en klem
+Krangler om badet|bankende på baderomsdøra;vente på badet
+Hører på musikk|musikk;høre på musikk;sette på musikk
+Hører på podkast|podkast;høre på podcast
+Synger i dusjen|synge
+Klør seg i øynene|gni seg i øynene;gni søvnen ut av øynene
+Veier seg|veie seg
+Tar på tøfler|ta på tøfler
+Tar av pysjen|ta av pysj
+Fyrer i ovnen|fyre i peisen;tenne i peisen
+Vanner blomstene|vanne planter
+Setter på vaskemaskinen|sette på en vask
+Klager|klage;furte;være sur
+Forsover seg|forsove seg
+Teller mynter til bussen|finne busskortet
+Kysser kjæresten|kysse
+Ber morgenbønn|be;morgenbønn
+Tenner et lys|tenne stearinlys
+
+## utsette|hverdag|aktivitet|plikt|Hva pleier folk å utsette?|Én ting|Oppgaver, avtaler og beslutninger folk ofte skyver på godkjennes, men ikke ting de fleste gleder seg til.
+Lekser|gjøre lekser;hjemmelekser;skolearbeid
+Rydde|rydding;rydde rommet;rydde huset
+Oppvask|ta oppvasken;vaske opp
+Husarbeid|vaske huset;vask;rengjøring;vaske
+Trening|trene;begynne å trene
+Klesvask|vaske klær
+Tannlegen|tannlege;tannlegetime;bestille tannlegetime
+Eksamenslesing|lese til eksamen;øving;øve til prøve;lesing;pugging
+Innlevering|skoleoppgave;oppgave;skrive oppgave
+Stå opp|snooze;komme seg ut av senga
+Betale regninger|regninger;regning
+Legge seg|sove;legge seg tidlig
+Legen|legetime;bestille legetime;legebesøk
+Skattemelding|skatten;selvangivelse;levere skattemeldingen
+Jobb|arbeid;arbeidsoppgaver
+Slutte å røyke|røykeslutt;røykeslutt;stumpe røyken
+Slutte å snuse|snusslutt
+Slanking|slanke seg;diett;gå ned i vekt
+Støvsuging|støvsuge
+Vaske badet|badvask;vaske do;vaske toalettet
+Svare på meldinger|meldinger;svare på snap
+Svare på e-post|e-post;mail;svare på mail
+Ringe noen|telefonsamtale;ringe;ringe bestemor
+Handle mat|handle;handling
+Gå ut med søpla|søpla;ta ut søpla
+Klippe plenen|plenklipping
+Måke snø|snømåking
+Dusje|dusjing
+Klippe håret|frisør;bestille frisørtime
+Julegaver|kjøpe julegaver;gavekjøp
+Pakke kofferten|pakking;pakke
+Oppussing|pusse opp
+Male huset|male;male veggen
+Skifte dekk|dekkskift;legge om dekk
+Vaske bilen|bilvask
+EU-kontroll|bilverksted;service på bilen
+Pusse vinduer|vindusvask;vaske vinduer
+Skifte sengetøy|skifte på senga;bytte sengetøy
+Re opp senga|re senga
+Brette klær|legge sammen klær;brette tøy
+Stryke klær|stryking;stryke skjorter
+Rydde i boden|bod;rydde boden
+Rydde garasjen|garasjen
+Rydde loftet|loftet
+Rydde i kjelleren|kjelleren
+Rydde i skapet|klesskap;rydde klesskapet
+Vaske kjøleskapet|rydde i kjøleskapet
+Avrime fryseren|fryseren;avising av fryseren
+Vaske stekeovnen|stekeovn;rengjøre ovnen
+Rense sluket|sluk
+Henge opp bilder|bilder;henge opp bilde
+Skifte lyspære|bytte lyspære
+Montere møbler|skru sammen møbler;ikea-møbler
+Fikse noe som er ødelagt|reparere;reparasjoner;fikse ting
+Lufte hunden|gå tur med hunden
+Vanne plantene|vanne blomster
+Hagearbeid|luke;luke ugress;hage
+Rake løv|løvraking
+Beise terrassen|terrassen;male terrassen
+Rense takrenner|takrenner
+Stable ved|hogge ved
+Feie pipa|pipefeiing
+Ta oppkjøringen|førerkort;ta lappen;kjøretimer
+Søke jobb|jobbsøking;skrive jobbsøknad
+Skrive CV|cv;oppdatere cv
+Søke studier|studievalg;søke skole
+Bytte jobb|si opp jobben;slutte i jobben
+Skrive masteroppgave|masteroppgave;masteren
+Skrive bacheloroppgave|bacheloren
+Lånekassen|søke stipend;søke lån
+Forberede presentasjon|presentasjon;framføring;fremføring
+Lære seg et språk|lære språk;duolingo
+Lese en bok|lese bok;pensum
+Vaksine|ta vaksine
+Blodprøve|ta blodprøve
+Synstest|optiker;synsprøve
+Fysioterapeut|gjøre øvelsene fra fysioterapeuten
+Klippe neglene|neglklipp
+Barbere seg|barbering
+Fjerne sminken|ta av sminken
+Gå på do|do;tisse
+Bestille ferie|ferieplanlegging;bestille reise
+Fornye pass|pass;bestille passtime
+Bestille time
+Betale tilbake penger|vipse noen;vippse;vipps
+Sparing|spare penger;spare
+Budsjett|sette opp budsjett
+Pensjonssparing|pensjon
+Investere|kjøpe aksjer
+Testament|skrive testament
+Forsikring|bytte forsikring;ordne forsikring
+Bytte strømavtale|strømavtale
+Si opp abonnement|abonnementer;avslutte abonnement
+Si opp treningsmedlemskap|treningsmedlemskap
+Oppdatere mobilen|oppdatering;programvareoppdatering;oppdatere pc-en
+Sikkerhetskopi|backup;ta backup
+Bytte passord|passord
+Slette bilder|rydde i mobilen;rydde i bilder
+Rydde i innboksen|innboks
+Lage fotoalbum|fotobok
+Returnere en pakke|retur;sende tilbake pakke
+Hente pakke|hente i posten
+Sende takkekort|takkekort
+Levere tilbake bøker|levere bibliotekbøker
+Pante flasker|pante;pant
+Kaste ting|kaste gamle ting
+Selge ting på Finn|finn;selge ting
+Resirkulere|kildesortering;sortere søppel;kaste glass
+Vanskelige samtaler|vanskelig samtale;ta praten;ta opp noe vanskelig
+Si unnskyld|be om unnskyldning;beklage
+Slå opp|gjøre det slutt;avslutte forholdet
+Fri|frieri
+Gifte seg|bryllup
+Skilsmisse
+Få barn|barn
+Flytte|flytting;flytte ut
+Kjøpe bolig|boligkjøp
+Si ja eller nei|ta en beslutning;ta valg;bestemme seg
+Fortelle sannheten|innrømme noe;tilstå
+Be noen på date|be noen ut;spørre noen ut
+Besøke familie|besøke besteforeldre
+Ta kontakt med gamle venner|ta kontakt
+Planlegge bursdag
+Lage middag|middag;matlaging
+Smøre matpakke|lage matpakke
+Meal prep|storkoking;lage mat for uka
+Kutte ned på mobilbruk|legge vekk mobilen;kutte skjermtid
+Slutte med sukker|kutte sukker
+Slutte å bite negler|slutte med uvaner
+Leggetid for barna|legge barna
+Psykolog|søke hjelp;gå til psykolog
+Tømme postkassa|sjekke posten;åpne posten
+Tømme oppvaskmaskinen|oppvaskmaskin
+Tømme kattedoen|kattedo
+Vaske buret|dyrebur
+Rydde juletreet|ta ned julepynt;kaste juletreet
+Julerengjøring|julevask;vårrengjøring
+Bake til jul|julebakst
+Skifte batteri i røykvarsleren|røykvarsler;sjekke røykvarsleren
+Lese bruksanvisningen|bruksanvisning
+Sy på en knapp|sy;lappe klær
+Pusse sko|skopuss
+Impregnere sko|impregnering
+Nyttårsforsetter|nyttårsforsett
+Fylle bensin|tanke;fylle drivstoff
+Lade mobilen|lade
+Lade elbilen
+Vedlikehold av båten|båtpuss;pusse båten;båten
+
+## redd|hverdag|ting|frykt|Hva er folk redde for?|Én ting|Vanlige frykter og fobier godkjennes: dyr, situasjoner, steder og ting det er naturlig å være redd for.
+Edderkopper|edderkopp;araknofobi
+Slanger|slange;orm;hoggorm
+Høyder|høyde;høydeskrekk
+Mørket|mørke;mørkeredd
+Døden|død;å dø
+Klovner|klovn
+Spøkelser|spøkelse;gjenferd
+Hai|haier
+Fly|flyskrekk;flytur;å fly
+Tannlegen|tannlege;tannlegeskrekk
+Trange rom|klaustrofobi;små rom
+Sprøyter|sprøyte;nåler;sprøyteskrekk;nål
+Krig
+Å være alene|ensomhet;alene
+Mus|mus og rotter
+Rotter|rotte
+Veps|veps og bier
+Bier|bie
+Hunder|hund;hundeskrekk
+Torden|tordenvær;lyn;lyn og torden
+Monstre|monster;monster under senga
+Heis|heisen;sitte fast i heisen
+Å snakke foran folk|holde tale;framføring;presentasjon;fremføring;sceneskrekk;snakke høyt
+Å miste noen|miste noen man er glad i;miste familien
+Sykdom|sykdommer;å bli syk;kreft
+Blod
+Havet|dypt vann;dypet
+Drukning|å drukne;vann
+Brann|ild
+Skrekkfilm|skrekkfilmer
+Innbruddstyver|innbrudd;tyver;ran;innbruddstyv
+Mordere|drap;morder;bli drept
+Ulv|ulver
+Bjørn
+Insekter|innsekter;småkryp;kryp
+Sykehus|lege;leger;operasjon
+Bakterier|basiller;smitte;virus
+Eksamen|prøver;prøve
+Å dumme seg ut|dumme seg ut;bli flau;drite seg ut
+Å mislykkes|feile;nederlag;stryke
+Folkemengder|store folkemengder;agorafobi;mange folk
+Kidnapping|å bli kidnappet;kidnapper
+Terror|terrorangrep;terrorisme
+Atombomber|atomkrig;atombombe;atomvåpen
+Klimaendringer|klimakrise;global oppvarming
+Jordskjelv
+Tsunami|flodbølge
+Orkan|storm;tornado;uvær
+Vulkanutbrudd|vulkan
+Ras|snøskred;skred;steinras
+Flom|oversvømmelse
+Krokodille|krokodiller;alligator
+Løve|løver
+Tiger
+Isbjørn
+Elg
+Skorpion|skorpioner
+Tarantell|fugleedderkopp
+Tusenbein|skolopender
+Kakerlakk|kakerlakker
+Veggedyr|vegglus
+Flått
+Mygg
+Maur
+Brennmaneter|manet;maneter;brennmanet
+Blekksprut|kjempeblekksprut
+Spekkhogger
+Piraja|pirajaer
+Flaggermus
+Fugler|fugl;måker;måke
+Høner|høne;hane
+Hest|hester
+Ku|kuer;okse
+Geit
+Katter|katt
+Frosk|frosker;padde
+Snegler|snegle;brunsnegle
+Meitemark|mark
+Møll|nattsvermer;sommerfugl
+Øyenstikker|klegg;geitehams
+Små hull|trypofobi;hull
+Dukker|dukke;porselensdukke
+Masker|maske
+Julenissen|nisser;nisse
+Hekser|heks
+Zombier|zombie
+Vampyrer|vampyr
+Varulv
+Demoner|demon;djevelen;satan
+Romvesener|aliens;romvesen;ufo
+Troll
+Draugen
+Skjelett|skjeletter
+Lik|døde mennesker;død kropp
+Kirkegård
+Begravelse
+Å bli levende begravet|bli begravd levende
+Skog om natta|skogen;gå alene i skogen
+Kjelleren|kjeller
+Loftet|loft
+Tunneler|tunnel
+Bruer|bro;bru
+Tog
+Bilkjøring|kjøre bil;biler
+Bilulykke|trafikkulykke;ulykke;ulykker
+Båt|cruiseskip;båttur
+Berg-og-dal-bane|berg og dalbane;karuseller
+Pariserhjul
+Skiheis|stolheis;gondolbane
+Fallskjermhopp
+Strikkhopp
+Å falle|falle;fall
+Rulletrapp|trapper
+Speil
+Fyrverkeri|raketter;smell
+Ballonger|ballong som sprekker
+Høye lyder|høy lyd;plutselige lyder
+Stillhet
+Det ukjente|ukjent;fremtiden;framtiden
+Forandring|forandringer
+Å bli gammel|alderdom;bli gammel
+Å bli forlatt|bli dumpet;avvisning
+Utroskap|å bli bedratt
+Forpliktelse|å binde seg
+Å gifte seg|ekteskap
+Fødsel|føde
+Å få barn
+Å miste jobben|arbeidsledighet;få sparken
+Dårlig økonomi|fattigdom;gjeld;ikke ha råd
+Å bli blind|bli blind
+Demens|alzheimer
+Hjerteinfarkt|hjerneslag
+Pandemi|korona
+Oppkast|å kaste opp;spysjuke;omgangssyke
+Å sette noe i halsen|kvele seg;bli kvalt
+Matforgiftning
+Allergisk reaksjon|allergi
+Smerte|vondt
+Skudd|våpen;skytevåpen;pistol
+Kniv|kniver
+Motorsag
+Strøm|elektrisitet;få støt
+Barberblad
+Trafikk
+Politiet|politi
+Fengsel
+Rektor|lærere;lærer
+Sjefen|sjef
+Svigermor
+Foreldrene|sinte foreldre
+Mobbing|bli mobbet;mobbere
+Å bli ledd av|bli uglesett
+Å bli hacket|hacking;hackere
+At mobilen dør|miste mobilen;gå tom for strøm på mobilen
+Overvåkning|å bli overvåket
+Kunstig intelligens|ki;ai;roboter
+Å bli forfulgt|forfølgelse
+Fremmede|fremmede folk;ukjente mennesker
+Telefonsamtaler|ringe;snakke i telefonen;ringe folk
+Date|å gå på date
+Smalltalk|sosiale situasjoner;sosial angst
+Fest
+Fredag den 13.|fredag den trettende;uflaks
+Tallet 13
+Svarte hull|verdensrommet
+Meteor|asteroide;meteorittnedslag
+Verdens undergang|dommedag
+Helvete
+Mareritt|å sove
+Søvnparalyse
+Å gå seg vill|gå seg bort
+Is som sprekker|tynn is;gå gjennom isen
+Labyrint
+Sirener|flyalarm
+Å bli fanget
+Å gå glipp av noe|fomo
+Regninger|inkasso
+Vekten|gå opp i vekt
+Tatovering
+
+## frisyre|hverdag|begrep|frisyre|Nevn en frisyre eller skjeggtype|Navnet på frisyren|Hårklipper, håroppsetninger, frisyretyper og skjeggtyper godkjennes, men ikke hårfarger eller hårprodukter.
+Hestehale|ponytail
+Flette|fletter
+Skallet|snauklipt;snau;barbert hode;flintskalla
+Bart|mustasje;snurrbart
+Hockeysveis|mullet;hockeyfrisyre
+Afro
+Krøller|krøllete hår
+Bobfrisyre|bob
+Hanekam|mohawk;mohikaner
+Knute|hårknute;knute i nakken
+Dreads|dreadlocks;rastafletter
+Fullskjegg|helskjegg
+Pannelugg|lugg;pannehår
+Bollehår|bolleklipp;potteklipp;pottesveis;boller
+Sideskill
+Midtskill
+Fade|skin fade
+Musefletter|to fletter;pippifletter;flettene til pippi
+Fransk flette|innbakt flette
+Fippskjegg|hakeskjegg;goatee;geitebukkskjegg
+Skjegg
+Permanent|perm;permanentkrøller
+Langt hår|langhåret
+Kort hår|korthåret;kortklipt
+Buzzcut|buzz cut;maskinklipt;maskinklipp
+Undercut
+Sleik|tilbakestrøket hår;slick back;bakoversleik;sleiksveis
+Piggsveis|pigger;piggete hår
+Slått hår|utslått hår;løst hår
+Rett hår|glattet hår
+Bølgete hår|bølger;beach waves;strandkrøller
+Cornrows
+Box braids
+Rundstykke i håret|man bun;mannebolle;samuraihår
+Space buns|musehår;to hårknuter;to boller
+Hårbolle|bun;bolle
+Rotete knute|messy bun
+Ballerinaknute|ballettknute;donut-knute
+Halvt oppsatt|halvt oppe halvt nede;halv hestehale
+Høy hestehale
+Lav hestehale
+Sidehestehale|hestehale på siden
+Musehaler|dobbel hestehale;pigtails;kaniner;haler
+Fiskebeinsflette|fiskebensflette;fishtail
+Hollandsk flette
+Sideflette
+Kroneflette|flettekrone;gretchenflette;krans
+Fossflette|fossefallsflette;waterfall braid
+Bokserfletter|boxer braids
+Vikingfletter
+Pixie|pixiecut;pixieklipp
+Pageklipp|pagehår;page
+Langbob|lob;lang bob
+Shag|shagklipp
+Wolf cut|wolfcut
+Bixie
+Trappeklipp|lagklipp;etasjeklipp;lag i håret
+Curtain bangs|gardinlugg
+Sidelugg|skrålugg
+Emo-frisyre|emolugg;emosveis
+Bieber-sveis|justin bieber-hår;bieberhår
+Elvis-sveis|pompadour;elvisfrisyre
+Quiff
+Crew cut|crewcut
+Flat top|flattop
+High top fade
+Taper fade|low taper fade
+Low fade
+Mid fade
+High fade
+Burst fade
+Caesar-klipp|cæsar;keiserklipp
+French crop
+Militærklipp|militærsveis
+Comb over|overgredd;overkjemmet hår
+Tonsur|munkeklipp;munkesveis
+Rottehale|rotteflette
+Curly fade|broccolihår;brokkolisveis;brokkolihår
+Rockabilly-sveis|rockabilly;victory rolls
+Andebak|andebakfrisyre;rockesveis
+Bikubefrisyre|beehive;bikube
+Tupert hår|tupering;tupé
+Åttitallsfrisyre|80-tallsfrisyre
+Farrah Fawcett-hår
+The Rachel|rachel-klipp
+Hime cut
+Jheri curl
+S-krøller|slangekrøller;korketrekkerkrøller
+Vannkrøller|fingerbølger
+Bantu knots
+Twists|havana twists
+Sisterlocks
+Cornrow-hestehale
+Boblehestehale|boble-flette;bubble braid
+Fransk rull|fransk tvist;french twist;banan
+Chignon
+Oppsatt hår|håroppsats
+Brudefrisyre|bryllupshår
+Løst med spenne|klypeoppsett
+Våt sveis|wet look
+Parykk
+Hairextensions|extensions
+Barberte sider|barberte sidehår
+Barberte mønstre|hårtatovering;striper i håret
+Skillelugg|gardinhår;gardinsveis;90-tallssveis
+Leif Garrett-sveis|surfehår;surfesveis
+Prinsesseklipp
+Asymmetrisk klipp|asymmetrisk bob;skjev sveis
+A-bob|invertert bob
+Barneklipp
+Bowl cut fade
+Kinnskjegg|bakkenbarter
+Tredagersskjegg|3-dagersskjegg;skjeggstubber;stubber;dagsgammelt skjegg
+Koteletter
+Hipsterskjegg
+Nisseskjegg|langt skjegg
+Vikingskjegg
+Skipperskjegg|kapteinsskjegg;skipperkrans
+Fjonskjegg|dun;dunbart
+Tannbørstebart|chaplinbart;hitlerbart
+Hestesko-bart|hesteskobart;bikerbart
+Håndtaksbart|handlebar;sykkelstyrebart
+Hvalrossbart
+Blyantbart|blyantstrekbart
+Syttitallsbart|søttitallsbart
+Movember-bart
+Van Dyke|van dyke-skjegg
+Leppeskjegg|soul patch;flue
+Sirkelskjegg|circle beard;skjegg rundt munnen
+Balbo
+Fletteskjegg|flettet skjegg
+Ducktail-skjegg|ducktail
+Mutton chops|friendly mutton chops
+Garibaldi-skjegg|garibaldi
+Dali-bart|salvador dali-bart
+Fu Manchu|fu manchu-bart
+Barokkparykk|allongeparykk
+Jarlehår|vikingsveis
+
+## form|vit|begrep|form|Nevn en form eller et mønster|Én form eller ett mønster|Geometriske former, romfigurer, symbolformer og mønstre på stoff, tapet og lignende godkjennes, men ikke bare en farge.
+Sirkel|runding;rund
+Firkant
+Trekant|triangel
+Kvadrat
+Rektangel
+Hjerte
+Stjerne
+Kube|terning
+Striper|stripete;stripet
+Ruter|rutete;rutemønster;rutet
+Prikker|prikkete;prikket;polkaprikker
+Oval
+Femkant|pentagon
+Sekskant|heksagon
+Trapes
+Kule|sfære;ball
+Pyramide
+Sylinder
+Åttekant|oktogon
+Kjegle|kon
+Diamant
+Rombe|salmiakk;ruter i kortstokk
+Parallellogram
+Blomstrete|blomstermønster;blomster
+Spiral
+Sikksakk|sikk-sakk
+Ellipse
+Leopardmønster|leopard;leopardprikker
+Sebramønster|sebrastriper;sebra
+Kamuflasje|kamo;camouflage
+Sjakkmønster|sjakkbrett;sjakkrutet
+Halvsirkel
+Halvmåne|månesigd
+Kryss|x;iks
+Kors
+Pil
+Linje|strek
+Bølge|bølgete;bølger;bølgemønster
+Prisme
+Kvader|rett prisme;eske;boks
+Sjukant|heptagon;syvkant
+Nikant|nonagon
+Tikant|dekagon
+Tolvkant|dodekagon
+Mangekant|polygon
+Rettvinklet trekant
+Likesidet trekant
+Likebeint trekant
+Drage|dragefirkant
+Sektor|kakestykke;sirkelsektor
+Ring|torus;smultring
+Dråpe
+Egg|eggform
+Halvkule|kuppel
+Tetraeder
+Oktaeder
+Dodekaeder
+Ikosaeder
+Kløver|firkløver
+Spar
+Sky
+Lyn
+Blad|løv;løvblad
+Snøkrystall|snøfnugg;snøstjerne
+Blomst
+Sol
+Måne
+Plusstegn|pluss
+Uendelighetstegn|uendelig;liggende åttetall
+Åttetall
+Kurve|bue
+Vinkel
+Punkt|prikk
+Selburose|åttebladsrose;selbumønster
+Mariusmønster|marius
+Setesdalsmønster|setesdal;lusekofte
+Fanamønster|fanakofte
+Islandsk mønster
+Rosemaling
+Tartan|skotskrutet;skotsk rutemønster
+Paisley
+Fiskebein|fiskebeinsmønster;sildebein;fiskeben
+Hundetann|hanefot;pepita;houndstooth
+Argyle|argyle-ruter;burlington
+Gingham|picnicruter
+Tie dye|batikk;batikkmønster
+Mosaikk
+Arabesk
+Mandala
+Damask
+Nålestriper|nålestripet
+Breton-striper|sjømannsstriper
+Tigerstriper|tigermønster
+Slangeskinn|slangemønster
+Kumønster|kuflekker
+Giraffmønster|sjiraffmønster
+Krokodillemønster|krokodilleskinn
+Flekker|flekkete
+Skjell|skjellmønster;fiskeskjell
+Honningkake|bikube;bikakemønster;vaffelmønster
+Murstein|mursteinsmønster;murmønster
+Fliser|flismønster
+Parkett|parkettmønster
+Labyrint|labyrintmønster
+Nett|nettmønster;gitter
+Spindelvev
+Marmor|marmorert
+Tremønster|trestruktur;årringer
+Fraktal
+Yin og yang|yin-yang
+Triskel|triskele;trekspiral
+Valknute
+Keltisk knute
+Davidsstjerne|sekstakket stjerne;jødestjerne
+Pentagram|femtakket stjerne
+Olavsrose
+Hestesko
+Krone
+Nøkkel
+Sommerfugl
+Puslespillbrikke|puslebrikke
+Fotspor|pote
+Tannhjul
+Solkors
+Fransk lilje|liljemønster
+Meander|gresk bord;gresk nøkkelmønster
+Kringle
+Heliks|dobbeltspiral
+Parabel
+Hyperbel
+Ogiv|spissbue
+Avkortet kjegle
+Tønne
+Halvrund|d-form
+L-form
+T-form
+S-form
+U-form
+V-form|v;vinkelform
+Y-form
+Pæreform|pære
+Timeglass
+Banan|bananform
+Rosett
+Patchwork|lappeteppe
+Kniplinger|blonder;blondemønster
+Fargegradering|ombré;ombre
+Abstrakt|abstrakt mønster
+Geometrisk|geometrisk mønster
+Etnisk mønster|aztekisk mønster;aztekermønster
+Tropisk|hawaiimønster;palmer
+Retro|retromønster
+Batikkruter|ikat
+Perlebroderi
+Kabelstrikk|flettemønster;fletter
+Perlestrikk
+Vrangbord|ribbe;ribbestrikk
+Trekantet prisme|toblerone;tresidet prisme
+Flamme
+Kvart sirkel|kvartsirkel
+Amøbe|blob;klatt
+Skilpaddeskall
+Spor|dekkmønster
+Fingeravtrykk
+
+## sykehus|hverdag|ting|sykehus|Nevn noe eller noen du finner på et sykehus|Én ting eller person|Utstyr, rom, avdelinger, yrker og andre som er vanlige på et sykehus godkjennes, men ikke navn på bestemte sykehus eller personer.
+Lege|doktor
+Sykepleier|sykesøster
+Pasient|syke folk;syke mennesker
+Seng|sykehusseng;senger
+Sprøyte|sprøytespiss
+Medisin|medisiner;piller
+Rullestol
+Operasjonssal|operasjonsstue
+Kirurg
+Ambulanse|sykebil
+Venterom
+Stetoskop
+Røntgen|røntgenmaskin;røntgenapparat
+Bandasje
+Plaster
+Blod
+Krykker|krykke
+Baby|nyfødt;babyer
+Akuttmottak|akutten
+Legevakt
+Skalpell
+Hansker|engangshansker;latekshansker
+Munnbind
+Båre
+Drypp|intravenøst;dryppstativ;intravenøst stativ
+Gips
+MR-maskin|mr;mri;mr-skanner
+CT-maskin|ct;ct-skanner
+Fødeavdeling|fødestue;føden;barselavdeling
+Jordmor
+Resepsjon|skranke
+Besøkende|pårørende;besøk
+Hjertestarter|defibrillator
+Blodtrykksmåler|blodtrykksapparat
+Termometer
+Håndsprit|antibac;desinfeksjon
+Legefrakk|hvit frakk;frakk
+Kantine|kafeteria
+Kiosk|narvesen
+Heis
+Toalett|do
+Korridor|gang
+Pasientrom|sykerom
+Intensivavdeling|intensiven
+Barneavdeling
+Kreftavdeling|onkologisk avdeling
+Psykiatrisk avdeling|psykiatrien
+Poliklinikk
+Laboratorium|lab
+Apotek|sykehusapotek
+Kapell|sykehuskapell
+Likhus|lik
+Helikopter|legehelikopter;luftambulanse
+Helikopterplass|landingsplass
+Parkeringsplass|parkeringshus
+Kuvøse
+Respirator|pustemaskin
+Oksygenmaske|oksygen;surstoff
+Narkose|bedøvelse
+Anestesilege|narkoselege
+Anestesisykepleier
+Operasjonssykepleier
+Radiograf
+Radiolog
+Bioingeniør|laborant
+Helsefagarbeider|hjelpepleier
+Portør
+Renholder|vaskehjelp;vasker
+Sekretær|helsesekretær
+Ambulansearbeider|ambulansesjåfør;paramedic
+Fysioterapeut
+Ergoterapeut
+Psykolog
+Psykiater
+Sosionom
+Prest|sykehusprest
+Sykehusklovn|klovn
+Medisinstudent|student;sykepleierstudent;turnuslege
+Barnelege
+Kardiolog|hjertelege
+Nevrolog
+Onkolog|kreftlege
+Ortoped
+Gynekolog
+Hudlege
+Overlege
+Kokk
+Vaktmester
+Vekter
+Donor|blodgiver
+Blodbank
+Blodprøve
+Blodpose
+Kanyle|venekanyle;veneflon
+Kateter
+Bekken
+Rullator
+Gåstol|prekestol
+Kompress
+Bomullsdott|bomull
+Saks
+Pinsett
+Klemme|tang
+Nål og tråd|sting;suturer
+Operasjonslampe|lampe
+Operasjonsbord
+Operasjonshette|hårnett;hette
+Sykehusklær|sykehusskjorte;pasientskjorte
+Skotrekk|blå skotrekk
+Pasientarmbånd|navnebånd;armbånd
+Journal|pasientjournal
+Røntgenbilde
+Ultralyd|ultralydapparat
+EKG|ekg-apparat
+Hjertemonitor|monitor;skjerm
+Pulsmåler|pulsoksymeter
+Dialysemaskin|dialyse
+Cellegift
+Strålemaskin|stråling;strålebehandling
+Antibiotika
+Smertestillende|paracet;ibux
+Morfin
+Vaksine
+Salve|krem
+Alarmknapp|snor;ringeklokke;alarmsnor;ringesnor
+Personsøker|calling
+Nattbord
+Gardin|forheng
+Laken|sengetøy
+Pute
+Dyne
+TV
+Blomster
+Konfekt|sjokolade
+Bamse|kosedyr;teddybjørn
+Leker
+Lekerom
+Blader|ukeblad
+Stoler|stol
+Kaffeautomat|kaffe
+Brusautomat|automat;vannautomat
+Sykehusmat|mat
+Matbrett|brett
+Søppelbøtte|spesialavfall;kanyleboks
+Håndvask|vask;såpe
+Vannkanne
+Medisintralle|tralle
+Medisinskap
+Medisinglass|pillebeger
+Vekt
+Stellebord
+Bleier|bleie
+Smokk
+Tåteflaske
+Bakterier|smitte;sykehusbakterier
+Virus
+Skilt
+Informasjonsskranke|informasjon
+Skjelettmodell|skjelett
+Protese
+Bruddskadde|beinbrudd;brukket bein
+Nakkekrage
+Støttebandasje
+Organ til transplantasjon|organ;hjerte
+Transplantasjon
+Laser
+Endoskop|kamera;kikkhull
+Mikroskop
+Reagensrør|prøverør
+Refleksjonshammer|reflekshammer
+Otoskop|ørelykt
+Tungespatel|trespatel
+Lykt|pupillykt
+Isolasjonsrom|isolat;smitteisolat
+Oppvåkning|oppvåkningsavdeling;recovery
+Nødutgang
+Nødstrømsaggregat|nødaggregat
+Visittgruppe|legevisitt;visitt
+Bårerom
+Sykehusskole|lærer
+Bårevogn|tralleseng
+
+## kjokken|hverdag|ting|rom|Nevn noe du finner på et kjøkken|Én ting|Redskaper, maskiner, møbler, servise og tørrvarer som er vanlige på et kjøkken godkjennes, men ikke ferdige retter.
+Komfyr|stekeovn;ovn
+Kjøleskap
+Kniv|kjøkkenkniv
+Gaffel
+Skje|spiseskje
+Stekepanne|panne
+Kjele|gryte;kasserolle
+Tallerken|asjett;tallerkner
+Oppvaskmaskin
+Glass|vannglass
+Bestikk
+Vask|kum;oppvaskkum
+Mikrobølgeovn|mikro
+Kopp|krus
+Mat
+Kaffetrakter|kaffemaskin
+Bolle|skål
+Fryser
+Skap|kjøkkenskap
+Kjøkkenbenk|benk;benkeplate
+Skuff|skuffer;kjøkkenskuff
+Bord|kjøkkenbord;spisebord
+Stol|stoler
+Vannkoker
+Brødrister|toaster
+Skjærebrett|skjærefjøl;fjøl
+Visp
+Slikkepott
+Stekespade|spade
+Ostehøvel
+Platetopp|kokeplate;induksjonstopp
+Vifte|kjøkkenvifte;ventilator;avtrekksvifte
+Søppelbøtte|søppel;søppelkasse
+Mikser|håndmikser
+Kjøkkenmaskin|kenwood;kitchenaid;foodprosessor
+Stavmikser
+Blender|smoothiemaker
+Vaffeljern
+Airfryer|luftfrityr
+Kran|springen;vannkran;spring
+Oppvaskbørste|oppvaskkost
+Oppvaskmiddel|zalo;såpe
+Svamp|oppvasksvamp
+Klut|kjøkkenklut
+Kjøkkenhåndkle|håndkle;glasshåndkle
+Tørkerull|kjøkkenrull;tørkepapir
+Grytekluter|grytelapper;gryteklut;ovnsvotter;grillvott
+Krydder
+Salt
+Pepper|pepperkvern
+Mel
+Sukker
+Brød
+Brødboks
+Brødkniv
+Melk
+Smør
+Egg
+Olje|olivenolje;matolje
+Kaffe
+Te
+Pasta|spaghetti
+Ris
+Krydderhylle
+Teskje
+Øse|suppeøse
+Sleiv|tresleiv
+Rivjern
+Potetskreller|skreller
+Boksåpner
+Flaskeåpner|opptrekker
+Korketrekker|vinåpner
+Saks|kjøkkensaks
+Dørslag|sil
+Litermål|desilitermål;målebeger
+Måleskje|måleskjeer
+Kjøkkenvekt|vekt
+Kjevle
+Bakebolle
+Kakeform|springform;bakeform
+Brødform
+Muffinsform|muffinsbrett
+Pepperkakeform|kakeformer
+Stekebrett|bakebrett;langpanne
+Bakepapir|matpapir
+Aluminiumsfolie|folie
+Plastfolie|gladpack
+Matboks|plastboks;tupperware
+Fryseposer|brødposer;plastposer
+Ildfast form
+Wok|wokpanne
+Trykkoker
+Riskoker
+Eggekoker
+Eggedeler
+Eggeglass
+Eplekutter|epledeler
+Hvitløkspresse
+Sitronpresse|juicepresse
+Morter
+Salatslynge
+Salatbestikk
+Pizzahjul|pizzakniv
+Potetstapper|potetmoser
+Bakepensel|pensel
+Sprøytepose
+Kjøttklubbe
+Kjøttkvern
+Steketermometer
+Kakespade
+Isskje|isporsjonerer
+Knivblokk|knivstativ
+Knivsliper|bryne
+Slaktekniv|kokkekniv
+Smørkniv
+Grapefruktskje
+Spisepinner
+Sugerør
+Vinglass
+Champagneglass
+Ølglass|seidel
+Mugge|vannmugge
+Termos
+Tekanne
+Presskanne
+Espressomaskin|kapselmaskin;nespresso
+Kaffekvern
+Kaffefilter
+Melkeskummer
+Sodastream|sodamaskin
+Juicemaskin|saftsentrifuge
+Isbitform|isbiter
+Iskremmaskin|ismaskin
+Pannekaketakke|takke;pannekakepanne
+Toastjern|panini-grill
+Fonduesett|fondue
+Raclettejern
+Grill|bordgrill
+Slow cooker|sakkekoker
+Sous vide|sous vide-stav
+Forkle
+Kokebok|oppskriftsbok
+Kjøkkenklokke|eggeklokke;tidsur
+Kjøkkenøy
+Barkrakk
+Duk|spisebrikke
+Serviett|servietter
+Serveringsfat|fat
+Brødkurv|fruktkurv
+Fruktfat|fruktskål
+Frukt
+Sukkerskål
+Saltbøsse
+Bordskåner|gryteunderlag
+Dørmatte|kjøkkenmatte;teppe
+Kjøleskapsmagnet|magnet;magneter
+Oppvaskstativ|tørkestativ
+Oppvasktabletter|oppvasktablett
+Søppelpose|søppelposer
+Spisskammer|matskap
+Lampe|kjøkkenlampe;taklampe
+Radio
+Brannteppe
+Komfyrvakt
+Stekelokk|sprutlokk;lokk
+Trakt
+Hyssing|matsnor
+Eddik
+Bakepulver
+Gjær
+Kakao
+Honning
+Hermetikk|hermetikkboks
+Müsli|frokostblanding
+Havregryn
+Potet|poteter
+Løk
+Urter|basilikum;urteplante
+Tannpirker|tannpirkere
+Kakestativ|kakefat
+Krumkakejern
+Lefserull|riflet kjevle
+Sushimatte
+Pizzastein|bakestål
+Barnestol|tripp trapp
+
+## bryllup|hverdag|ting|fest|Nevn noe som hører til i et bryllup|Én ting|Personer, klær, mat, ritualer og gjenstander som er vanlige i bryllup i Norge eller ellers i verden godkjennes, men ikke navn på kjente brudepar.
+Brud|bruden
+Brudgom|brudgommen
+Bryllupskake|kake
+Ringer|gifteringer;giftering;ring
+Brudekjole|kjole;hvit kjole
+Kirke
+Prest
+Blomster
+Brudebukett|bukett
+Gjester|gjest;bryllupsgjester
+Champagne|bobler;musserende vin
+Dans
+Musikk
+Tale|taler
+Kyss
+Slør|brudeslør
+Dress|smoking
+Mat|bryllupsmiddag;middag
+Forlover
+Toastmaster
+Brudepike|brudepiker
+Gaver|bryllupsgave;gave
+Brudevals|første dans
+Fest
+Kjærlighet
+Bryllupsreise|hvetebrødsdager
+Invitasjon|innbydelse;innbydelser
+Bryllupsmarsj|brudemarsj;brudemarsjen
+Bunad
+Ja|si ja;ekteskapsløfte;løfte;løfter
+Fotograf|bilder;bryllupsbilder
+Foreldre|brudens far;brudens foreldre
+Kaste buketten|bukettkasting;kaste brudebuketten
+Brudesvenn|brudesvenner
+Tårer|gråt;lommetørkle
+Vin
+Alter
+Kirkeklokker
+Orgel|organist
+Band|bryllupsband
+DJ
+Ris|kaste ris;riskasting
+Såpebobler
+Konfetti
+Brudebil|bryllupsbil;bil
+Bokser bak bilen|just married-skilt;just married;nygift-skilt
+Limousin|limo
+Hest og vogn|kjerre
+Smykker
+Tiara|diadem
+Brudekrone
+Hansker
+Høye hæler|brudesko;sko
+Strømpebånd
+Noe blått|noe gammelt, noe nytt, noe lånt og noe blått;noe lånt;noe gammelt;noe nytt
+Sløyfe|tversoversløyfe
+Slips
+Knapphullsblomst|blomst i knapphullet;boutonniere
+Mansjettknapper
+Brudefrisyre|håroppsats;frisyre
+Sminke
+Skål|skåling
+Glass|klirre i glassene
+Bordkort
+Bordplan|bordplassering
+Meny
+Servietter|serviett
+Pyntede bord|bordpynt;duk;dekorasjoner
+Lys|stearinlys;telys
+Ballonger
+Rosett
+Roser|rose;roseblader;rosenblader
+Peoner|peon
+Brudeslørblomst|brudeslørblomst
+Kransekake
+Marsipan|marsipankake
+Bløtkake
+Kakefigur|kaketopp;brudepar på kaken
+Skjære kaka|kutte kaka
+Kaker|kakebord
+Nattmat|pølser
+Rømmegrøt
+Koldtbord|buffet;tapas
+Velkomstdrink|drinker;aperitif
+Bar
+Festlokale|lokale;selskapslokale
+Telt|partytelt
+Strand|strandbryllup
+Rådhus|tinghus;borgerlig vielse
+Slott|herregård;gård
+Hotell|bryllupssuite;bryllupsnatt
+Salmer|salme;bryllupssalme
+Bibel
+Bønn|velsignelse
+Solosang|sang;sanger
+Bryllupssang|bryllupsvise;sanghefte
+Leker|bryllupsleker
+Quiz
+Løfte bruden over dørstokken|dørstokken
+Klippe av sokken|klippe hull i sokken;klippe av slipset
+Trampe i gulvet|tråkke føttene;tramping
+Kniver mot tallerken|klirre med bestikket
+Gå under bordet og kysse|kysse på stol
+Knuse glass|tråkke på glass
+Baldakin|chuppa
+Hennamaling|henna
+Sari
+Kimono
+Hora|løftes på stol
+Hoppe over kosten|kost
+Vitner|vitne
+Vigselattest|vielsesattest;papirer;signatur
+Vigsler|borgermester
+Dommer
+Ordfører
+Ektepakt
+Ønskeliste|gaveliste
+Gjestebok
+Takkekort
+Gavebord
+Bryllupsplanlegger
+Utdrikningslag
+Frieri|forlovelse;forlovelsesring
+Prøvemiddag
+Ringpute|ringbærer;ringgutt
+Blomsterpike|blomsterjente;blomsterbarn
+Barn
+Bestemor|besteforeldre
+Svigermor|svigerforeldre
+Søsken
+Venner
+Onkel
+Barnebord|barnevakt
+Rød løper|løper;midtgang;kirkegang
+Kirkebenk|benkerader
+Dør|kirkedør
+Blomsterbue|blomsterportal;portal
+Lyslenker
+Photobooth|fotoboks;engangskamera
+Drone|videofilm;bryllupsvideo
+Fyrverkeri|stjerneskudd
+Duer|slippe duer
+Spillemann|felespiller;hardingfele
+Kjøkemester
+Morgengave
+Medgift
+Navneendring|nytt etternavn
+Bryllupsdag
+Brudefølge|prosesjon
+Spasertur til kirken|brudeferd
+Brudevask
+Polterabend
+Sjampanjetårn
+Sjokoladefontene
+Bryllupsmandler|sukkermandler;mandler
+Kjoleslep|slep
+Underskjørt|krinoline
+Skjerf
+Sjal
+Fascinator|hatt
+Kleskode|antrekk
+Dansegulv
+Nachspiel|vorspiel
+
+## byggeplass|hverdag|ting|jobb|Nevn noe du finner på en byggeplass|Én ting eller person|Verktøy, maskiner, materialer, sikkerhetsutstyr og yrker på byggeplasser godkjennes, men ikke navn på firmaer.
+Hammer
+Hjelm|vernehjelm
+Gravemaskin|gravemaskiner;gravko
+Kran|byggekran;heisekran;tårnkran
+Spiker
+Planker|planke;trematerialer;materialer;bord
+Sag|håndsag
+Snekker|tømrer
+Bygningsarbeider|arbeider;bygningsarbeidere;byggearbeider
+Sement
+Betong
+Murstein|mur;leca;stein
+Drill|bormaskin
+Stillas
+Skrue|skruer
+Refleksvest|gul vest;vest
+Vernesko|sko
+Lastebil
+Stige|gardintrapp
+Spade|spader
+Trillebår
+Skrutrekker|skrujern
+Skrumaskin
+Sikkerhetsgjerde|gjerde;byggegjerde
+Vernebriller|briller
+Hørselvern|øreklokker;ørepropper
+Arbeidshansker|hansker
+Maling
+Målebånd|meterstokk
+Tommestokk
+Vater|vaterpass
+Dumper|dumperbil
+Bulldoser
+Hjullaster
+Sementblander|betongblander;sementblandemaskin
+Betongbil|sementbil;betongpumpe
+Veivals|damptromler;damptrommel
+Truck|gaffeltruck
+Lift|sakselift;personlift
+Sirkelsag
+Gjærsag|kappsag
+Motorsag
+Stikksag
+Vinkelsliper
+Spikerpistol
+Slipemaskin|pussemaskin
+Høvel
+Meisel|hoggjern
+Slegge
+Brekkjern|kubein
+Skiftenøkkel
+Fastnøkkel
+Tang|avbitertang
+Kniv|tapetkniv
+Vinkel|snekkervinkel
+Blyant|tømmermannsblyant;snekkerblyant
+Loddsnor|krittsnor;snor
+Verktøykasse|verktøybelte
+Slagdrill|slagbor
+Trykkluftbor|pressluftbor;jackhammer
+Murskje|murerskje
+Malerkost|pensel
+Malerrull|rull
+Bor
+Lim|byggelim
+Fugemasse|fugepistol;silikon
+Sparkel|sparkelmasse
+Gips|gipsplater
+Sponplate|kryssfiner;finér;osb-plate
+Isolasjon|glava;rockwool
+Vindsperre|plastfolie;dampsperre
+Takstein
+Takpapp|takplater
+Stål|stålbjelker;bjelke
+Armeringsjern|armering;jernstenger
+Rør
+Kabel|ledning;kabler;ledninger
+Skjøteledning|kabeltrommel
+Strømskap|byggestrøm;strøm
+Aggregat|generator
+Kompressor
+Vifteovn|byggtørker;varmeovn
+Arbeidslampe|lyskaster;arbeidslys
+Presenning
+Pall|paller
+Sand
+Grus
+Pukk
+Jord|haug;jordhaug
+Hull|byggegrop;grop
+Søle|gjørme
+Støv|sagflis;spon
+Støvmaske|maske;munnbind;åndedrettsvern
+Fallsele|sikkerhetssele;sele
+Førstehjelpsskrin|førstehjelp
+Brannslukker|brannslukningsapparat
+Mobiltoalett|do;utedo;toalett
+Brakke|brakkerigg;arbeidsbrakke
+Spisebrakke|pauserom
+Matpakke
+Kaffe|kaffekopp;termos
+Radio
+Container|søppelcontainer;avfall
+Skilt|adgang forbudt-skilt;varselskilt
+Kjegle|trafikkjegle;kjegler
+Sperrebånd|sperring
+Bråk|støy
+Byggeleder|prosjektleder
+Bas|formann;sjef
+Elektriker
+Rørlegger
+Murer
+Maler
+Taktekker
+Betongarbeider|forskalingssnekker
+Jernbinder
+Kranfører
+Maskinfører
+Lastebilsjåfør|sjåfør
+Anleggsarbeider
+Sveiser
+Flislegger
+Blikkenslager
+Glassmester
+Arkitekt
+Ingeniør
+Landmåler|laser
+Hovedverneombud|verneombud
+Lærling
+Vaktmester|vekter
+Tegninger|byggetegning;plantegning
+Fliser
+Vinduer|vindu
+Dører|dør
+Parkett|gulvbord
+Panel|kledning
+Listverk|lister
+Trapp
+Grunnmur|fundament
+Vegger|vegg;reisverk
+Sveiseapparat
+Vibratorplate|hoppetusse;komprimator
+Borerigg|peler;pelemaskin
+Minigraver|minigravemaskin
+Traktor
+Varebil
+Asfalt
+Asfaltlegger|asfaltmaskin
+Fresemaskin|fres
+Knebeskyttere|knebeskytter
+Arbeidsbukse|arbeidsklær;snekkerbukse
+Kjeledress
+Regntøy
+Ståltråd
+Tape|gaffatape
+Lasersikte|nivelleringslaser;krysslaser
+Vannslange|slange
+Bøtte|spann
+Kost|feiekost
+Industristøvsuger|støvsuger
+Dynamitt|sprengstoff
+Tau|kjetting
+Wire
+Krok|krankrok
+Muttere|mutter;bolt;bolter
+Skive|skiver
+Plugg|plugger
+Unbrakonøkkel|umbrako
+Batteri|verktøybatteri;lader
+ID-kort|hms-kort;adgangskort
+Forskaling|forskalingsplater
+Ventilasjonsrør|ventilasjon
+Søppel
+Sikkerhetsnett|rekkverk
+Overvåkningskamera|kamera
+
+## drommejobb|hverdag|person|yrke|Hva drømmer barn om å bli når de blir store?|Én jobb|Yrker og roller barn gjerne drømmer om godkjennes, også litt fantasifulle, men ikke navn på bestemte personer.
+Brannmann|brannkonstabel;brannkvinne;brann
+Politi|politimann;politibetjent
+Astronaut
+Fotballspiller|fotballproff;proff
+Lege|doktor
+YouTuber|youtube
+Influenser|influencer
+Prinsesse
+Veterinær|dyrlege;dyredoktor
+Sanger|popstjerne;sangstjerne
+Skuespiller|filmstjerne
+Lærer
+Pilot|flyver;flyger
+Gamer|proffgamer;e-sportutøver;spille dataspill
+Danser
+Superhelt
+Kokk
+Artist|musiker
+TikToker
+Frisør
+Ballerina|ballettdanser
+Racerfører|racerbilsjåfør;formel 1-fører
+Forfatter
+Kunstner|maler
+Bonde|gårdbruker
+Sykepleier
+Dyrepasser|dyrepasser i dyrepark;jobbe i dyrepark
+Ingeniør
+Spillutvikler|lage spill;spilldesigner
+Soldat|militær
+Statsminister
+Politiker
+President
+Konge
+Dronning
+Prins
+Rockestjerne|rocker
+Forsker|vitenskapsmann
+Oppfinner
+Arkitekt
+Modell
+Designer|motedesigner;klesdesigner
+Baker
+Konditor
+Iskremselger|isselger;jobbe i isbutikk
+Godteributikkeier|jobbe i godteributikk;eie en godteributikk;godterismaker
+Sjokoladesmaker
+Leketester|jobbe i lekebutikk;leketøyselger
+Pirat|sjørøver
+Ninja
+Ridder
+Detektiv|etterforsker
+Spion|hemmelig agent;agent
+Søppelmann|søppelbilsjåfør;renovatør
+Bussjåfør
+Togfører|lokfører;lokomotivfører
+Lastebilsjåfør|trailersjåfør
+Gravemaskinfører|kjøre gravemaskin
+Traktorfører|kjøre traktor
+Kranfører
+Snekker|byggmester
+Mekaniker|bilmekaniker
+Flyvert|flyvertinne;kabinansatt
+Kaptein|skipskaptein;styrmann
+Fisker
+Dykker
+Badevakt|livredder
+Redningsmann|redningshelikopterpilot;redningsmannskap
+Ambulansesjåfør|ambulansearbeider
+Jegerpilot|jagerpilot;jagerflyger
+Helikopterpilot
+Håndballspiller
+Basketspiller|nba-spiller;basketballspiller
+Skiløper|langrennsløper;langrennsstjerne
+Alpinist
+Skihopper
+Skiskytter
+Snøbrettkjører|snowboarder
+Skateboarder|skater
+Tennisspiller
+Ishockeyspiller|hockeyspiller
+Golfspiller
+Svømmer
+Turner
+Friidrettsutøver|løper
+Bokser|kampsportutøver
+Bryter|wrestler
+Rytter|jobbe med hester;rideinstruktør;hestepasser;jockey
+Syklist
+Motocrosskjører|motorsyklist
+Sjakkspiller|sjakkmester
+Olympisk mester|idrettsutøver;idrettsstjerne
+Fotballtrener|trener
+Fotballkeeper|keeper;målvakt
+Dommer
+Advokat
+Tannlege
+Kirurg
+Barnehagelærer|barnehageansatt;jobbe i barnehage;barnehageonkel;barnehagetante
+Jordmor
+Psykolog
+Arkeolog|skattejeger
+Paleontolog|dinosaurforsker
+Marinbiolog|delfintrener
+Havforsker
+Biolog
+Kjemiker
+Astronom|romforsker
+Dyretrener
+Hundetrener|hundepasser;hundefrisør
+Dyrebutikkansatt|jobbe i dyrebutikk
+Klovn
+Sirkusartist|sirkusdirektør
+Akrobat
+Tryllekunstner|trollmann;magiker
+Komiker|stand up-komiker
+Programleder|tv-programleder;tv-kjendis
+Kjendis|bli kjent
+Journalist|reporter
+Værmelder|meteorolog
+Fotograf
+Filmregissør|regissør;filmskaper
+Stuntmann|stuntperson
+Dubber|stemmeskuespiller
+Tegneserieskaper|tegner;tegneserietegner;illustratør
+Animatør
+Blogger
+Streamer
+DJ
+Rapper
+Gitarist
+Trommeslager|trommis
+Pianist
+Fiolinist
+Dirigent
+Komponist|låtskriver
+Koreograf
+Sminkør|makeupartist
+Neglestylist|negledesigner
+Interiørdesigner|interiørarkitekt
+Smykkedesigner|gullsmed
+Blomsterdekoratør|florist
+Butikkmedarbeider|kassadame;jobbe i kassa;jobbe på kiwi
+Butikkeier
+Restauranteier
+Pizzabaker
+Servitør
+Kafeeier|barista
+Bibliotekar
+Postbud|postmann
+Gartner
+Skogvokter|parkvakt
+Fjellklatrer|klatrer;fjellguide
+Oppdagelsesreisende|eventyrer;polfarer
+Safari-guide|dyrelivsguide
+Reiseleder|reiseguide
+Programmerer|app-utvikler
+Hacker
+Robotbygger|robotingeniør
+Legobygger|lego-designer
+Karuselloperatør|jobbe på tivoli;jobbe i fornøyelsespark;karusellbygger
+Milliardær|millionær;rik
+Sjef|direktør;bedriftseier
+Eiendomsmegler
+Smed
+Vaktmester
+Prest
+Tatovør
+Trikkefører
+Feier
+Cowboy
+Viking
+Jeger
+Julenissen|nisse;nissehjelper
+Tannfe|fe
+Havfrue
+Dinosaur
+Pokémontrener|pokemontrener
+Mamma|pappa;mor;far
+
+## superkraft|hverdag|begrep|superkraft|Nevn en superkraft|Én superkraft|Overnaturlige evner fra tegneserier, film og fantasi godkjennes, men ikke navn på superhelter eller vanlige ferdigheter.
+Fly|å fly;kunne fly;flyving;flygning
+Usynlighet|usynlig;bli usynlig;være usynlig
+Superstyrke|supersterk;styrke;sterk
+Superfart|superrask;superhurtighet;fart;superhastighet;løpe fort
+Tankelesing|lese tanker;telepati;tankelesning
+Teleportering|teleportasjon;teleportere
+Røntgensyn|x-ray
+Udødelighet|udødelig;leve evig
+Tidsreise|reise i tid;tidsreiser
+Stoppe tiden|fryse tiden;stanse tiden;pause tiden
+Laserøyne|laserblikk;varmesyn;laserstråler fra øynene
+Kontrollere ild|ildkraft;ildkontroll;ild;pyrokinese
+Kontrollere vann|vannkraft;vannkontroll;styre vann
+Telekinese|flytte ting med tankene;flytte gjenstander
+Se inn i fremtiden|se framtiden;klarsyn;forutse fremtiden;spå fremtiden
+Hamskifte|formskifte;skifte form;forvandling;shapeshifting
+Snakke med dyr|dyrespråk;forstå dyr
+Puste under vann
+Helbredelse|helbrede;healing;kurere sykdom
+Selvhelbredelse|regenerering;regenerasjon;gro raskt
+Iskrefter|fryse ting;is;lage is;kontrollere is
+Usårbarhet|usårbar;skuddsikker;uknuselig
+Tankekontroll|kontrollere tanker;sinnskontroll;hjernevasking
+Kontrollere været|værkontroll;styre været
+Lynkrefter|kontrollere lyn;skyte lyn;tordenkraft
+Elektrisitet|kontrollere strøm;strøm;elektrokinese
+Bli kjempestor|vokse;bli gigantisk;kjempestørrelse
+Krympe|bli liten;bli bitteliten;minske
+Endre størrelse
+Gå gjennom vegger|gå gjennom ting;fasing
+Klatre på vegger|klatre som en edderkopp
+Skyte spindelvev|spindelvev;edderkoppnett;edderkoppkrefter
+Edderkoppsans|sjette sans;faresans
+Superhørsel|supergod hørsel
+Supersyn|teleskopsyn;haukeblikk;ørneblikk
+Nattsyn|se i mørket
+Superluktesans
+Superhopp|hoppe høyt
+Elastisk kropp|elastisitet;strekke seg;bli elastisk;tøyelig;gummikropp
+Kloning|klone seg selv;dobbeltgjenger;kopiere seg
+Kopiere krefter|stjele krefter;ta andres krefter;absorbere krefter
+Oppheve krefter|nøytralisere krefter;fjerne krefter
+Superintelligens|supersmart;supersmarthet;superhjerne;genialitet
+Fotografisk hukommelse|superhukommelse;huske alt
+Snakke alle språk|kunne alle språk;forstå alle språk
+Skru tiden tilbake|spole tilbake tiden;spole tid;tidskontroll
+Kontrollere planter|plantekraft;få planter til å vokse
+Kontrollere jord|jordkraft;styre stein;kontrollere stein
+Kontrollere vind|vindkraft;luftkontroll;styre luft
+Kontrollere metall|magnetisme;styre metall
+Kontrollere tyngdekraften|tyngdekraft;gravitasjon;antigravitasjon
+Kraftfelt|skjold;lage kraftfelt;beskyttende skjold
+Energistråler|skyte energi;energiball;laser
+Magi|trylling;trylle;trolldom
+Ønskeoppfyllelse|oppfylle ønsker
+Snakke med de døde|se spøkelser;se døde
+Vekke de døde|gjenoppliving;nekromanti
+Kontrollere drømmer|gå inn i drømmer;drømmekontroll
+Lage illusjoner|illusjoner;illusjon
+Hypnose|hypnotisere
+Løgndetektor|avsløre løgn;få folk til å si sannheten
+Føle andres følelser|empati;lese følelser
+Kontrollere følelser|styre følelser;få folk til å bli glade
+Få folk til å forelske seg|kjærlighetskraft
+Forvandle ting til gull|gullberøring;midasberøring
+Forvandle ting|gjøre ting om til mat;transmutasjon
+Skape ting av ingenting|lage ting;manifestere;materialisering
+Lage mat av ingenting|uendelig mat
+Lage penger|uendelig penger
+Bli til dyr|forvandle seg til dyr;dyreforvandling
+Bli til varulv|varulv
+Bli til stein|forvandle seg til stein;steinhud
+Bli til metall|stålhud;metallhud;metallkropp
+Bli til vann|flytende kropp
+Bli til ild|brennende kropp
+Bli til gass|bli til røyk;bli til tåke
+Forstene andre|gjøre folk til stein
+Superskrik|superstemme;soniske skrik
+Superpust|blåse hardt;ispust;fryseånde
+Spy ild|puste ild;drageild
+Syre|spytte syre;gift;giftangrep
+Metallklør|klør
+Vinger
+Fire armer|ekstra armer
+Gjeller
+Snakke med maskiner|kontrollere teknologi;teknopati;hacke alt
+Snakke med planter
+Kontrollere dyr|styre dyr
+Kontrollere insekter|styre maur
+Kontrollere skygger|skyggekraft;mørkekraft;mørke
+Kontrollere lys|lyskraft;lage lys;lyse
+Kontrollere sand|sandkraft
+Kontrollere lava|lavakraft
+Kontrollere lyd|lydkontroll
+Kontrollere blod
+Kontrollere flaks|flaks;alltid flaks;uendelig flaks
+Uflaks til andre|spre uflaks;gi uflaks
+Evig ungdom|aldri bli gammel;ikke eldes
+Aldri bli trøtt|slippe å sove;ikke trenge søvn;uendelig energi
+Aldri bli sulten|slippe å spise
+Aldri fryse|tåle kulde
+Tåle varme|ildfast;tåle ild
+Ikke føle smerte|smertefri
+Superreflekser|raske reflekser;refleks
+Supersmidighet|akrobatikk;smidighet
+Superutholdenhet|uendelig utholdenhet
+Perfekt sikte|presisjon;alltid treffe
+Kampferdigheter|kunne all kampsport
+Lære alt på et sekund|lære raskt
+Eksplosjoner|sprenge ting;eksplodere
+Gjennomsiktighet|bli gjennomsiktig
+Løpe på vann|gå på vann
+Overleve i verdensrommet|puste i verdensrommet
+Reise mellom dimensjoner|dimensjonsreise;multivers;åpne portaler;portaler
+Bytte kropp|kroppsbytte;ta over andres kropp;besette folk
+Astralprojeksjon|forlate kroppen
+Se fortiden
+Finne ting|finne bortkomne ting
+Høre gjennom vegger
+Kamuflere seg|kamuflasje;kameleon
+Få alt til å lukte godt|kontrollere lukt
+Gjøre seg lett|svevekraft;levitasjon;sveve
+Supertung|bli tung
+Endre farge|skifte farge
+Etterligne stemmer|stemmeimitasjon
+Slette minner|fjerne minner
+Allvitenhet|vite alt;allvitende
+Allmakt|allmektig;omnipotens
+Tenne lys med fingeren|skyte ild fra hendene;ildkuler
+Radioaktivitet|radioaktiv;atomkraft
+Suge energi|tappe energi;livskraft
+
+## varmt|hverdag|ting|varmkald|Nevn noe som er varmt|Én ting|Ting, steder, mat, klær og fenomener som er varme eller holder deg varm godkjennes, men ikke bare farger eller følelser.
+Sola|solen;sol
+Ild|bål;flammer
+Kaffe
+Sommer|sommeren
+Peis|peisen;ildsted
+Ovn|stekeovn
+Lava
+Badstue|sauna
+Te
+Kakao|varm sjokolade
+Suppe
+Komfyr|kokeplate;platetopp
+Syden|varme land
+Dyne
+Ullgenser|genser;strikkegenser
+Ørken|sahara
+Kokende vann|varmt vann
+Jakke|boblejakke;vinterjakke
+Afrika
+Dusj|varm dusj
+Boblebad|jacuzzi;badestamp;stamp
+Bad|varmt bad;badekar
+Teppe|pledd;ullteppe
+Pizza|nystekt pizza
+Vulkan
+Votter|vanter
+Hansker
+Lue
+Ullsokker|ullsokk;raggsokker
+Skjerf
+Radiator|panelovn
+Vedovn
+Grill
+Lys|stearinlys;telys
+Spania
+Dubai
+Hellas
+Tyrkia
+Egypt
+Thailand
+Ekvator
+Tropene|jungel;regnskog
+Middelhavet
+Australia
+India
+Mexico
+Brasil
+California
+Florida
+Gran Canaria|kanariøyene
+Helvete|helvetet
+Jordas indre|jordkjernen;jordens kjerne
+Stjerner|stjerne
+Lyn
+Eksplosjon|bombe
+Flammekaster
+Fakkel
+Fyrstikk|lighter
+Strykejern
+Krølltang|rettetang;glattetang
+Føner|hårføner
+Vannkoker
+Brødrister|toast
+Mikrobølgeovn
+Vaffeljern
+Vafler
+Stekepanne|panne
+Kjele|gryte
+Frityr|frityrgryte;frityrolje
+Airfryer
+Lyspære|lampe;halogenlampe
+Bilmotor|motor;eksosrør
+Panser|bil i sola;bilsete i sola
+Asfalt|asfalt om sommeren
+Sand|strand;sandstrand
+Mobil som lades|overopphetet mobil;mobil;mobilen
+PC|laptop;spill-pc
+Playstation
+Lader
+Feber
+Kropp|menneske;kroppsvarme
+Klem|kos
+Blod
+Tiss|urin
+Bæsj|hundebæsj
+Pust
+Hund|valp
+Katt
+Seng|senga
+Sovepose
+Varmeflaske
+Varmepute
+Elektrisk teppe|varmeteppe
+Varmekabler|gulvvarme;badegulv
+Varmepumpe
+Varmeovn|vifteovn;terrassevarmer
+Dress|parkdress;kjeledress
+Ullundertøy|ull;superundertøy;stillongs
+Fleece|fleecejakke
+Pels|pelskåpe;saueskinn
+Pysjamas|kosedress;onesie
+Tøfler|lodne tøfler
+Vintersko|vinterstøvler;cherrox
+Buff|balaklava
+Øreklaffer|ørevarmere
+Hettegenser|hoodie
+Kåpe|ullkåpe
+Frakk
+Grøt|risgrøt;havregrøt
+Lapskaus
+Taco
+Pølse|pølser;grillpølse
+Pommes frites
+Hamburger
+Poteter|kokte poteter;bakt potet
+Saus|brun saus
+Pasta|spaghetti
+Nudler
+Gløgg
+Solbærtoddy|toddy
+Boller|nybakte boller;nybakt brød
+Pannekaker
+Eplekake|eplepai
+Middag
+Kakaokopp|tekopp;kaffekopp;termos
+Olje|kokende olje
+Glør|glo;kull
+Aske
+Damp|kokende damp
+Geysir
+Varme kilder|varm kilde;den blå lagune;blå lagune;termalbad
+Drivhus|veksthus
+Bakeri|kjøkken
+Kjelrom|fyrrom
+Smie|esse
+Glassblåsing|smeltet glass
+Smeltet metall|smeltet jern;glødende jern;smeltet stål
+Loddebolt
+Sveising|sveiseflamme;sveiseapparat
+Krematorium
+Atomreaktor|kjernekraftverk
+Romferge|rakettmotor;rakett
+Meteoritt|meteor
+Venus
+Merkur
+Hetebølge|tropenatt;tropevarme
+Juli
+August
+Solbrenthet|solbrent hud
+Solarium
+Vinterdress
+Sofakrok|foran peisen
+Folkemengde|dansegulv
+Konsert
+Skolebuss|full buss;t-bane
+Klasserom
+Fly på rullebanen|flymotor
+Hetetokter
+Svette
+Trening|treningsstudio;løping
+Bikuber|bikube
+Kompost|komposthaug
+Høne på egg|nylagt egg;rugende høne
+Dynamo|generator
+Bålpanne|bålpanna
+Pizzaovn
+Grillkull
+Tørketrommel|nytørkede klær;klær rett fra tørketrommelen
+Oppvaskmaskin
+Lefse rett fra takka|takke
+
+## kaldt|hverdag|ting|varmkald|Nevn noe som er kaldt|Én ting|Ting, steder, mat, vær og fenomener som er kalde godkjennes, men ikke bare farger eller personligheter.
+Is|isen
+Snø
+Iskrem|softis;is på pinne;kuleis
+Vinter|vinteren
+Fryser|fryseboks;fryseren
+Kjøleskap
+Nordpolen
+Sørpolen
+Isbiter|isbit
+Antarktis
+Norge
+Isbad|kaldt bad;isbading
+Snømann
+Isfjell
+Vann|kaldt vann;isvann
+Arktis
+Sibir
+Grønland
+Svalbard|longyearbyen
+Brus|kald brus;cola
+Isbre|bre
+Vind|nordavind;kald vind
+Finnmark|karasjok
+Kautokeino
+Hav|havet;sjøen
+Regn
+Hagl
+Januar
+Februar
+Desember
+Russland
+Island
+Alaska
+Canada
+Finland
+Sverige
+Snøball
+Snøstorm|snøfokk
+Istapp|istapper
+Smoothie
+Milkshake
+Slush
+Iskaffe|kald kaffe
+Iste|kald te
+Øl|kald øl
+Melk
+Juice
+Saft
+Saftis|pinneis;isbåt
+Sorbet
+Gelato|italiensk is
+Frossen yoghurt|yoghurt
+Frossenpizza|frossen pizza
+Frosne erter|frosne grønnsaker
+Agurk
+Vannmelon|melon
+Tørris
+Flytende nitrogen|nitrogen
+Flytende oksygen
+Flytende helium
+Verdensrommet|universet
+Pluto
+Neptun
+Uranus
+Månen på natta|månen
+Mars
+Komet
+Mørke netter|natta;natt
+Høst
+Morgen|morgenluft
+Skygge
+Mount Everest|everest
+Galdhøpiggen|fjelltopp;fjellet;høyfjellet
+Finse
+Røros
+Nord-Norge|tromsø
+Yakutsk|jakutsk
+Oymyakon|ojmjakon
+Ishall|skøytebane;skøyteis
+Iglo|igloo
+Ishotell
+Skibakke|slalåmbakke
+Alpene
+Himalaya
+Skiheis|stolheis
+Telt om vinteren|telttur
+Bil om morgenen|kald bil
+Bilsete|skinnsete
+Kjeller
+Garasje
+Utedo|dosete;doring
+Metall|jern;stål
+Dørhåndtak
+Flaggstang|lyktestolpe
+Marmor|steinbenk
+Stein
+Flisgulv|badegulv;gulv
+Kirkegulv|gammel kirke
+Skje|metallskje
+Stetoskop
+Brostein|asfalt om vinteren
+Føtter|kalde føtter;tær
+Hender|kalde hender;fingre
+Nese|nesetipp
+Hundesnute
+Lik
+Reptiler|øgle
+Slange
+Fisk
+Fiskedisk|fiskedisken;kjøledisk
+Frysedisk|frysedisken
+Slaktehus|kjølerom;fryserom;kjølelager
+Fjord|fjorden;fjordvann
+Bekk|fjellbekk;elv
+Fossefall|foss
+Fjellvann|innsjø;vann på fjellet
+Brønn|brønnvann
+Badevann|svømmebasseng
+Kald dusj|dusj
+Vifte
+Aircondition|klimaanlegg;ac
+Kjølebag|kjøleboks
+Kjøleelement|ispose;isposer
+Slushmaskin|ismaskin
+Isbil|isbilen
+Rim
+Frost
+Sludd|sørpe
+Frossenfisk|fiskepinner;frosne reker
+Reker|rekeis
+Sushi
+Østers
+Majones|remulade
+Rømme
+Potetsalat|salat
+Gazpacho
+Smør
+Ost
+Pålegg|kjøttpålegg
+Matpakke|kald mat
+Kald pizza|gårsdagens pizza;pizza dagen etter
+Vaniljesaus|pannacotta;panna cotta
+Gelé
+Riskrem
+Krabbe|sjømat
+Isbjørn
+Pingvin
+Sel
+Hvalross
+Skøyter
+Snøhule
+Issvuller|issvull;holke
+Nordlysnatt|polarnatt;mørketid
+Nordishavet
+Barentshavet
+Nordsjøen
+Østersjøen
+Permafrost
+Tundra
+Mammut i is|istiden;istid
+Kryokammer|kryoterapi
+Kaldt blod
+Våte klær|våte sokker;våt ulldress
+Våt badedrakt|badetøy
+Åpent vindu|trekk;vindu
+Vindu om vinteren|enkeltvindu
+Aluminiumsboks|brusboks
+Aloe vera|aftersun
+Mentol|isbalsam;kjølende gel;tigerbalsam
+Neglelakkfjerner
+Desinfeksjonssprit|sprit;antibac
+## dyrt|hverdag|ting|dyrt|Nevn noe som er dyrt|Én ting|Varer, merker, opplevelser og tjenester som koster mye, eller som folk flest synes er dyre, godkjennes.
+Bil|biler
+Hus|bolig
+Gull
+Diamant|diamanter
+Klokke|rolex;armbåndsur
+iPhone|mobil;telefon
+Båt
+Leilighet
+Hytte
+Strøm|strømregning
+Mat|matvarer
+Smykker|smykke
+Ferrari
+Lamborghini
+Yacht|lystyacht
+Privatfly
+Fly|flyplass
+PC|datamaskin;mac;macbook
+Klær|merkeklær;designerklær
+Veske|merkeveske;designerveske
+Bensin|drivstoff;diesel
+Reise|ferie;sydentur
+Tannlege|tannlegetime
+Bryllup
+Barn|unger
+Hest
+Tesla
+Porsche
+Gucci
+Louis Vuitton
+Villa|herskapshus
+Slott
+Øy|privat øy
+Oslo|bolig i oslo
+Norge
+Sveits
+Ring|giftering;forlovelsesring
+Louboutin|louboutin-sko
+Chanel
+Hermès|birkin-veske;birkin bag
+Dior
+Prada
+Balenciaga
+Moncler|moncler-jakke
+Canada Goose
+Rolls-Royce
+Bugatti
+Bentley
+Aston Martin
+McLaren
+Mercedes
+BMW
+Audi
+Range Rover
+Motorsykkel
+Elbil
+Elsykkel|sykkel
+Snøscooter
+Vannscooter
+Bobil|campingvogn
+Helikopter
+Romferd|romreise;romferge
+Rakett
+Satellitt
+Cruise|cruiseskip
+Safari
+Businessklasse|første klasse
+Luksushotell|hotell
+Maldivene
+Dubai
+Monaco
+New York
+Kaviar
+Trøfler|trøffel
+Safran
+Kobekjøtt|wagyu;wagyubiff
+Hummer
+Kongekrabbe
+Østers
+Champagne|dom perignon
+Vin|rødvin
+Sjokolade
+Oksefilet|biff;indrefilet
+Pinnekjøtt
+Multer
+Vaniljestang|vanilje
+Kaffe|kaffe på flyplass
+Restaurant|michelin-restaurant;restaurantbesøk
+Taxi|drosje
+Parkering|p-bot;parkeringsbot
+Bot|fartsbot
+Bompenger|bom
+Førerkort|lappen;ta lappen
+Bilreparasjon|verksted;bilverksted
+Forsikring
+Håndverker
+Rørlegger
+Elektriker
+Oppussing|nytt bad;pusse opp bad
+Kjøkken|nytt kjøkken
+Sofa|møbler
+Seng|madrass
+TV
+Playstation|ps5
+Xbox
+Spill
+Kamera
+Drone
+Hodetelefoner|airpods
+Nettbrett|ipad
+VR-briller
+Høyttaleranlegg|stereoanlegg
+Støvsuger|robotstøvsuger
+Kjøleskap
+Vaskemaskin
+Bunad
+Bunadsølv|sølv
+Brudekjole
+Konfirmasjon
+Begravelse
+Barnehage
+Barnevogn
+Skole|privatskole
+Studier|studere i usa;universitet i utlandet
+Skolebøker|pensumbøker
+Russebuss|russetid;russetiden
+Alpinutstyr|ski;skiutstyr
+Slalåm|heiskort;alpinanlegg
+Hockeyutstyr|hockey
+Golf|golfutstyr
+Seiling|seilbåt
+Fotballsko|joggesko;sko
+Jordans|nike
+Fotballspiller|mbappé
+Neymar
+Fotballbilletter|konsert
+Konsertbilletter
+Super Bowl-billett|super bowl-reklame
+Formel 1
+Museum|maleri;kunst;mona lisa;picasso
+Skrik
+Antikviteter
+Piano|flygel
+Fiolin|stradivarius
+Gitar
+Parfyme
+Sminke
+Ansiktskrem|hudpleie
+Frisør|frisørtime;klippe seg;farge håret
+Tatovering
+Plastisk kirurgi
+Fettsuging
+Botox
+Tannregulering|regulering
+Briller
+Linser
+Laseroperasjon av øynene|øyelaser
+Medisin|medisiner
+Psykolog
+Operasjon
+Advokat
+Skatt|skatter
+Gjeld|lån;boliglån;renter
+Husleie|hybel;leie
+Tomt|landområde;jord
+Skog
+Svømmebasseng|basseng
+Boblebad
+Badstue
+Solceller|solcellepanel
+Varmepumpe
+Hund|rasehund
+Katt|rasekatt
+Veterinær|dyrlege
+Ridning|rideutstyr
+Platina
+Rubin
+Smaragd
+Safir
+Perler
+Bitcoin|kryptovaluta
+Aksjer
+Pels|pelskåpe
+Dress|skreddersydd dress
+Kjole
+Silke
+Kasjmir|kasjmirgenser
+Røyk|sigaretter
+Snus
+Alkohol|øl
+Godteri|smågodt
+Kinopopkorn|popkorn på kino;kinobillett
+Kino
+Brus på kino|brus
+Pizza
+Kebab|burger
+Is|kuleis
+Printerblekk|blekk;blekkpatron
+Barberblader|barberhøvler
+Abonnementer|strømmetjenester;netflix
+Skins|v-bucks;robux
+Lego
+Pokémonkort|pokemonkort
+Fornøyelsespark|disneyland;tusenfryd
+Operahus|bygninger;skyskraper
+Tunnel|bro;motorvei
+Krig|våpen;jagerfly;kampfly
+Olympiske leker|arrangere ol
+Idrett for barn|treningsleir
+Personlig trener|treningsstudio
+Høreapparat
+Grill
+Akvarium
+Laks
+Ost
+Kjøtt
+Frukt|bær;jordbær
+Frimerker|sjeldne frimerker
+Mynter|sjeldne mynter
+Meteoritt|månestein
+Skilsmisse
+
+## gront|hverdag|ting|farge|Nevn noe som er grønt|Én ting|Alt som vanligvis er grønt eller kjent for en grønn farge godkjennes, også mat, dyr, figurer og merker.
+Gress|gras;plen
+Tre|trær;trekrone
+Blad|løv;blader;løvblad
+Eple|grønt eple;granny smith
+Frosk
+Agurk
+Salat|isbergsalat
+Brokkoli
+Erter|ert
+Shrek
+Grantre|gran
+Juletre
+Grinchen|grinchen som stjal jula;grinch
+Skog
+Avokado
+Plante|planter
+Kaktus
+Krokodille|alligator
+Lime
+Hulken
+Mynte|peppermynte
+Pære
+Firkløver|kløver
+Trafikklys|grønn mann;grønt lys
+Spinat
+Squash
+Kiwi|kiwi-butikken;kiwibutikken
+Druer|grønne druer
+Paprika|grønn paprika
+Pesto
+Slange
+Yoda
+Luigi
+Skilpadde
+Gresshoppe
+Mose
+Furu
+Smaragd
+Spotify
+WhatsApp
+Kål|hodekål
+Rosenkål
+Grønnkål
+Asparges
+Oliven
+Bønner|grønne bønner
+Basilikum
+Persille
+Gressløk
+Koriander
+Dill
+Rosmarin
+Timian
+Oregano
+Ruccola|rucola
+Sukkererter
+Purre|purreløk
+Vårløk
+Stangselleri|selleri
+Artisjokk
+Jalapeño|jalapeno
+Edamame|edamamebønner
+Wasabi
+Guacamole
+Matcha
+Grønn te
+Sylteagurk
+Kapers
+Stikkelsbær
+Vannmelonskall|vannmelon;honningmelon
+Umoden banan|umoden frukt
+Tang|sjøgress
+Nori
+Alger
+Pistasj|pistasjnøtter
+Slim|slime
+Snørr|snott;buse
+Kermit
+Buzz Lightyear
+Mike fra Monsterbedriften|mike wazowski
+Yoshi
+Link fra Zelda|link
+Creeper|creeper fra minecraft
+Peter Pan
+Robin Hood
+Tingeling
+Ninja Turtles|teenage mutant ninja turtles
+Green Lantern
+Jokerens hår
+Poison Ivy
+Bulbasaur
+Elphaba|wicked
+Pepe
+Android|android-roboten
+Romvesen|marsboer;alien;aliens
+Drage|tabaluga
+Dinosaur|t-rex
+Troll
+Alv|nissehjelper
+Leprechaun
+St. Patrick's Day|st patricks day;st. patricks day
+Irland
+Brasil
+Saudi-Arabia|flagget til saudi-arabia
+Nigeria
+Italia|det italienske flagget
+Pakistan
+Mexicos flagg|mexico
+Wales
+Jamaica
+Militæret|militærklær;uniform;soldat;kamuflasje
+Tanks|stridsvogn;militærbil
+Miljøpartiet De Grønne|mdg
+Senterpartiet|sp
+Venstre
+Resirkulering|resirkuleringssymbol;gjenvinning
+Søppeldunk|matavfall;grønn pose;matavfallspose
+Søppelbøtte
+Vinflaske|glassflaske
+Ølflaske
+Heineken
+Carlsberg
+Tuborg
+7up|seven up;7-up
+Sprite
+Mountain Dew
+Monster|monster energy
+Jägermeister
+Absint
+Pringles sour cream|sour cream and onion
+Starbucks
+Subway
+Bama
+Xbox
+Nvidia
+BP
+Lacoste
+John Deere|traktor
+Land Rover
+Kawasaki
+DNB
+Neon|neongrønn
+Laserstråle|laserpeker
+Nødutgangsskilt|nødutgang;exitskilt;exit-skilt
+Tavle|krittavle
+Biljardbord|biljardkule
+Pokerbord|kasinobord
+Uno-kort
+Monopol-hus|monopolhus
+Legoklosser|lego;legoplate
+Golfbane|green
+Fotballbane|kunstgress
+Celtic
+Werder Bremen
+Wolfsburg
+Hammarby
+Boston Celtics
+Grønn trøye
+Eng|åker
+Park|hage
+Hekk
+Busk
+Drivhus
+Jungel|regnskog;amazonas
+Bjørk
+Bambus
+Palme
+Bregne
+Eføy
+Løvetannblad|løvetannstilk;stilk;blomsterstilk
+Brennesle|nesle
+Eik
+Einer
+Lønn
+Sitrongress
+Aloe vera
+Venusfluefanger
+Kristtorn
+Misteltein
+Krans|adventskrans
+Papegøye|undulat
+Kolibri
+Påfugl
+Andrik|stokkand
+Kameleon
+Øgle
+Iguan
+Gekko
+Larve|kålorm;aldri mett
+Kneler
+Grønnspett
+Bille
+Flue|spyflue
+Sommerfugl
+Jade
+Malakitt
+Irr|frihetsgudinnen;irret kobber
+Kobbertak
+Mugg|muggost;blåmuggost
+Nordlys
+Dollar|dollarsedler;pengesedler;penger
+Femtilapp|50-lapp;femtikroneseddel
+Øyne|grønne øyne
+Bunad|nordlandsbunad;grønn bunad
+Operasjonsklær|kirurgklær
+Grønn curry
+Gelé|jelly;grønn gelé
+Is|pæreis;grønn saftis
+Smoothie|grønn smoothie
+After Eight
+Non Stop|seigmenn;grønn seigmann;m&m
+Prinsessekake|svensk prinsessekake;marsipan
+Wrigley's Spearmint|spearmint;extra;tyggis
+Tannkrem med mynte
+Listerine|munnskyll
+Vannkanne|hageslange
+Grønland
+
+## gult|hverdag|ting|farge|Nevn noe som er gult|Én ting|Alt som vanligvis er gult eller kjent for en gul farge godkjennes, også mat, dyr, figurer og merker.
+Sola|sol;solen
+Banan
+Sitron
+Ost|gulost;norvegia
+Mais
+Svampebob|spongebob;svampebob firkant
+Pikachu
+Kylling|påskekylling
+Løvetann
+Solsikke
+Eggeplomme|egg
+Smør
+Sennep
+Ananas
+Bie|humle
+Minions|minion;minionene
+Påske|påskepynt
+The Simpsons|lisa simpson;marge simpson;homer simpson;simpsons;bart simpson
+Ole Brumm|brumm;winnie the pooh
+Paprika|gul paprika
+Påskelilje|påskeliljer
+Post-it-lapp|post-it;gul lapp;gule lapper
+McDonald's|mcdonalds;mcdonalds-logoen
+Emoji|smiley;smilefjes;emojier
+Snapchat|snap
+Gult kort|gule kort
+Trafikklys|gult lys
+Taxi|new york-taxi;yellow cab
+Skolebuss|amerikansk skolebuss
+Refleksvest|gul vest
+IKEA
+Sverige|det svenske flagget;svenske flagget;svensk flagg
+Bodø/Glimt|glimt;bodø glimt
+Brasil|brasils fotballdrakt
+Borussia Dortmund|dortmund
+LSK|lillestrøm;kanarifugla
+Start|ik start
+Veps
+Kanarifugl
+Løve
+Sjiraff
+Gepard
+Badeand|and;gummiand
+Andunge
+Marihøne|gul marihøne
+Sommerfugl|sitronsommerfugl
+Undulat
+Papegøye
+Kakadue
+Slange
+Labrador
+Kulefisk|fisk
+Sommer
+Strand|sand
+Ørken
+Gull
+Honning
+Potetgull|chips
+Pommes frites|pommes fries
+Potet|poteter
+Pannekake|pannekaker
+Vafler
+Vaniljesaus|vaniljekrem
+Karri|curry
+Gurkemeie
+Safran
+Ingefær
+Melon|galiamelon;honningmelon
+Mango
+Pære
+Eple|gult eple;golden delicious
+Fersken
+Plomme|gule plommer
+Pasjonsfrukt
+Stjernefrukt
+Nektarin
+Multe|multer
+Kantarell
+Squash|gul squash
+Løk
+Tomat|gul tomat
+Pasta|spaghetti
+Makaroni
+Mac and cheese
+Popkorn
+Majones
+Dijonnaise|bearnaise;bearnaisesaus
+Omelett|eggerøre
+Suksessterte|suksesskake
+Gulrotkake
+Sitronkake|sitronpai
+Ostepop|ostepops
+Kvikk Lunsj|kvikklunsj
+Laban|gul seigmann
+Solo
+Sitronbrus|fanta lemon;farris sitron
+Juice|eplejuice
+Appelsinjuice
+Øl
+Hvitvin
+Mountain Dew
+Iste
+Tiss|urin
+Puss|kvise
+Gule tenner|tenner;tann
+Hår|blondt hår;blondt
+Ørevoks
+Gulsott
+DHL
+Ferrari|ferrari-logoen
+Lamborghini
+Renault
+Bumblebee|bumblebee fra transformers
+Pac-Man|pacman
+Belle|kjolen til belle
+Tweety
+Pluto|hunden pluto
+psyduck
+Nebb|donald ducks nebb
+Lego|legofigurer;legomann;legohode
+Tusenfryd
+Flagget til Ukraina|ukraina
+Tyskland|tyske flagget
+Spania
+Belgia
+Colombia
+Romania
+Tour de France|gul ledertrøye;ledertrøye
+Los Angeles Lakers|lakers
+Pittsburgh Steelers
+Tennisball
+Wolverine|wolverines drakt
+Batmans logo|batman
+Wu-Tang Clan
+Yellow Submarine|gul ubåt
+Regnjakke|regnfrakk;sydvest;gult regntøy
+Gummistøvler
+Hjelm|byggehjelm
+Gravemaskin|cat;caterpillar;maskiner
+Midtstripe|veimerking;gul stripe;gule striper på veien
+Trafikkskilt|varselskilt
+Parkeringsbot|parkeringslapp;gebyrlapp
+Postkasse
+Fyr|fyrtårn
+Lyn
+Stjerne|stjerner
+Måne|månen
+Lys|lampe;lyspære
+Ild|flamme
+Høstløv|løv;høst
+Hestehov
+Smørblomst
+Gullris|forsythia;gullregn
+Tulipan|tulipaner
+Rose|gul rose
+Mimosa
+Påskekrim-omslag|påskeegg
+Krokus
+Raps|rapsåker;kornåker
+Hvete
+Høy|halm
+Lerk
+Karse
+Marianøkleblom|kusymre
+Stemorsblomst
+Tusj|markeringstusj;gul markør
+Blyant|gul blyant
+Oppvaskmiddel|zalo
+Oppvaskhansker|gummihansker
+Svamp|vaskesvamp
+National Geographic
+Nikon
+Stanley-verktøy|stanley
+DeWalt
+Kärcher|karcher
+Bic|bic-penn
+Hertz
+Lipton|lipton iced tea
+Nesquik|nesquik-kaninen
+Cheerios
+Cheddar
+Toblerone
+Chiquita
+Maarud
+Schweppes
+Vegg|gult hus;gule hus
+Avis|gulnet papir;gamle bøker
+Gule sider|telefonkatalog
+Citrin
+Topas
+Rav
+Svovel
+Messing|trompet;messinginstrument
+Biohazard-skilt|radioaktivt skilt
+Sjøstjerne
+Ku-merke|øremerke
+
+## mykt|hverdag|ting|mykt|Nevn noe som er mykt|Én ting|Ting, stoffer, mat, dyr og kroppsdeler som føles myke godkjennes, men ikke lyder eller personligheter.
+Pute|hodepute
+Bamse|teddybjørn;kosedyr
+Seng
+Dyne
+Teppe|pledd
+Katt|kattepels
+Sofa
+Pels
+Kanin
+Bomull
+Kattunge
+Hund|hundepels
+Madrass
+Hår
+Ull
+Silke
+Fløyel
+Sky|skyer
+Genser|ullgenser
+Hettegenser
+Marshmallow|marshmallows;skumfiduser
+Brød|loff;ferskt brød
+Fjær
+Smør
+Hud|babyhud
+Snø|nysnø
+Baby
+Leppe|lepper
+Svamp
+Håndkle
+Babyrumpe|babyrompe
+Kinn
+Rumpe|rompe
+Mage
+Mose
+Gress|plen
+Sauepels|saueskinn;skinnfell
+Sau
+Lam
+Kylling
+Andunge
+Valp
+Alpakka|lama
+Chinchilla
+Hamster
+Marsvin
+Is|softis;iskrem
+Sukkerspinn
+Skumgummi|skum
+Bolle|boller;hvetebolle
+Pannekake|pannekaker
+Kake|bløtkake;sukkerbrød
+Muffins
+Krem|pisket krem
+Banan|moden banan
+Avokado
+Mango|moden frukt;moden mango
+Pasta
+Grøt
+Potetmos|potetstappe
+Ost|brie;camembert
+Mokkabønner
+Gelé
+Pudding
+Sjokoladepudding
+Yoghurt
+Leverpostei
+Egg|bløtkokt egg;eggerøre
+Tofu
+Mochi
+Focaccia
+Rundstykke
+Lefse
+Lompe
+Donut|smultring
+Berlinerbolle
+Kanelbolle|skolebolle
+Fiskekake|fiskepudding
+Seigmenn|vingummi;gelégodteri
+Laban
+Karamell
+Fudge
+Fleece|fleecejakke
+Kasjmir|kasjmirgenser
+Velur
+Plysj
+Sateng
+Mohair
+Angora
+Semsket skinn|semsket
+Lær
+Jersey
+Flanell
+Bambusstoff|bambus
+Mikrofiber
+Dun|dunjakke;dundyne
+Pysjamas|pysj
+Kosedress|onesie
+Sokker|ullsokker;kosesokker
+Tøfler
+Morgenkåpe|badekåpe
+Joggebukse|koseklær
+Lue
+Skjerf
+Votter
+T-skjorte
+Bleie|bleier
+Klut|kluter
+Dopapir|toalettpapir
+Papirlommetørkle|kleenex;serviett
+Bomullsdott|q-tips
+Garn|garnnøste
+Fuskepels|kunstpels
+Leire|modellkitt;plastelina;play-doh;play doh
+Slim
+Kinetisk sand
+Sand|fin sand
+Gjørme
+Jord
+Deig|bolledeig;pizzadeig
+Voks|stearin
+Såpeskum|barberskum
+Ansiktskrem|håndkrem;krem på tube
+Leppepomade
+Stressball
+Squishy|squishmallow;squishmallows
+Sakkosekk|saccosekk
+Hoppeslott
+Trampoline
+Skumbasseng|skumgrop
+Yogamatte|turnmatte;tjukkas
+Liggeunderlag
+Sovepose
+Hengekøye
+Lenestol
+Stol
+Gulvteppe|vegg-til-vegg-teppe
+Badematte|dørmatte
+Ryepute|sofapute;nakkepute
+Kosteklut|sutteklut;koseklut
+Sminkesvamp|sminkekost;sminkebørste
+Tannbørste med myk bust|myk tannbørste
+Pensel
+Pompong|dusk
+Ballong|vannballong
+Ball|softball;skumball;ertepose
+Tennisball
+Rose|roseblad;blomsterblad;kronblad
+Gåsunger|gåsung
+Myrull
+Løvetann|løvetannfnugg
+Lammeøre|blad
+Pepperkakedeig
+Sommerfuglvinge
+Ugle|fugl
+Due
+Fuglereir
+Selunge|sel
+Panda
+Koala
+Rev
+Bjørn
+Hest|hestemule;mule
+Kalv
+Ku
+Geitekilling
+Ilder
+Mink
+Mus
+Muldvarp
+Ekorn|ekornhale
+Dovendyr
+Blekksprut
+Manet
+Snegle|snegl
+Meitemark
+Østers
+Tunge
+Øreflipp|øre
+Bryst
+Lår
+Fett
+Hjerne
+Muskel|slapp muskel
+Fontanell
+Bart|skjegg
+Hånd|hender
+Klem
+Kjole|ballkjole
+Truse
+Buff|halstørkle
+Øreklaffer
+Bilsete|sete
+Viskelær
+Gummi
+Skumbad|badeskum
+Hjemmestrikk|strikketøy
+Drøvel
+Smultring til bading|badering
+Sovemaske
+
+## klissete|hverdag|ting|klissete|Nevn noe som er klissete|Én ting|Ting, mat og stoffer som kliner, kleber eller henger fast godkjennes, både fra naturen og fra kjøkkenet.
+Lim
+Honning
+Sirup|lys sirup;mørk sirup
+Tyggis|tyggegummi
+Tape|teip;limbånd
+Kjærlighet på pinne|slikkepinne;slikkepinner
+Syltetøy
+Karamell|karameller;karamellsaus
+Godteri
+Slim
+Is|smeltet is;iskrem;softis
+Sukkerspinn
+Marshmallow|marshmallows
+Deig|bolledeig;pizzadeig;kakedeig
+Brus|sølt brus;cola
+Sjokolade|smeltet sjokolade;sjokoladesaus
+Nugatti|nutella;sjokoladepålegg
+Superlim
+Limstift
+Kvae
+Klistremerke|klistremerker
+Barnehender|barnefingre;barn;unger;fingre
+Ris|sushiris
+Grøt
+Saft|saftkonsentrat;juice
+Lønnesirup
+Svette|svett hud
+Post-it-lapp|post-it
+Plaster
+Kinogulv|gulv på kino;gulvet på fest;bargulv
+Gulv|gulvet
+Seigmenn|vingummi;gelégodteri
+Smågodt
+Hubba Bubba
+Peanøttsmør|peanut butter
+Smør
+Kake|glasur;sjokoladekake
+Melis|melisglasur
+Kanelbolle|skillingsbolle;skolebolle
+Skolebrød
+Donut|smultring
+Wienerbrød
+Baklava
+Mochi
+Dadler|daddel
+Fiken
+Rosiner|rosin
+Tørket mango|tørket frukt
+Mango
+Ananas
+Appelsin|appelsinjuice
+Vannmelon|melon
+Banan|most banan
+Fersken
+Nektarin
+Bringebær|knuste bær;bær
+Pasta|overkokt pasta
+Potetmos|potetstappe
+Ost|smeltet ost;smelteost
+Brunost
+Prim
+Kondensert melk|søtet melk
+Karamellpudding
+Agavesirup|agave
+Melasse
+Sukkerlake|sukkervann
+Karamellepler|karamelleple
+Popkorn med karamell|karamellpopkorn
+Müslibar|energibar
+Proteinbar
+Bamsemums|laban
+Hobby|smash
+Fudge
+Toffee|toffifee;daim
+Fluff|marshmallow fluff
+Teriyakisaus|teriyaki
+Barbecuesaus|bbq-saus;grillsaus
+Ketchup
+Sweet chili|søt chilisaus;chilisaus
+Spareribs|ribs
+Hot wings|kyllingvinger
+Kleggete brød|deigete brød;rå brød
+Surdeig|surdeigsstarter
+Egg|eggehvite;rått egg
+Energidrikk
+Iste|sportsdrikk
+Likør|baileys;drinker
+Øl|sølt øl
+Maling|våt maling
+Lakk
+Tjære
+Asfalt|varm asfalt
+Harpiks|resin;epoxy
+Blekk
+Sparkel|fugemasse;silikon
+Trelim
+Tapetlim|tapetklister;tapet
+Tacky gel|heftemasse;lærertyggis
+Dobbeltsidig tape
+Gaffatape|gaffa
+Limpistol|varmlim
+Neglelakk
+Lipgloss|leppeglans
+Leppestift
+Leppepomade
+Hårgele|hårvoks;hårspray;gele
+Voks|hårfjerningsvoks;voksstrimler
+Solkrem|sololje
+Bodylotion|krem
+Vippelim
+Selvbruning
+Hud|klam hud
+Klær|klissete klær
+Hår|fett hår;hårsprayet hår
+Hender
+Ansikt|babyansikt;barneansikt
+Snørr|snott
+Spytt|sikkel
+Blod
+Puss
+Ørevoks
+Oppkast|spy
+Gjørme|søle
+Leire
+Snegle|snegler;snegleslim;brunsnegle
+Frosk|padde
+Ål|fisk
+Manet
+Blekksprut
+Sopp|smørsopp;slimsopp
+Tang|alger
+Spindelvev|edderkoppnett
+Fluepapir|fluefanger
+Borrelås|borre;borrer
+Bark|granbar;tre
+Pollen
+Nektar
+Bivoks|bikube;honningkake
+Soldugg|venusfluefanger
+Løvetannsaft|løvetann
+Bladlus|bil under lindetre;honningdugg
+Skiklister|klister
+Skismøring
+Håndballharpiks|klister til håndball;håndballklister;håndball
+Frimerke|konvolutt
+Etikett|prislapp;klistreetikett
+Kontaktpapir|bokplast
+Slime|play-doh;play doh;modellkitt;plastelina
+Slush|smoothie
+Milkshake
+Tastatur|klissete tastatur
+Kontroller|spillkontroller;fjernkontroll
+Bord|klissete bord;kjøkkenbord
+Kjøkkenbenk
+Oppvaskklut|svamp
+Smokk|tåteflaske
+Bilsete|barnesete
+Komfyr|kjøkkenvifte;stekefett;fett
+Olje|matolje
+Dørhåndtak
+Buss-sete|bussete;skinnsofa
+Gecko|gekko;gekkoføtter
+Snø|kram snø
+Tannkrem
+Hostesaft
+Napoleonskake|vaniljekrem
+Marsipan
+Lefsedeig|pepperkakedeig
+Tiramisu|pudding
+Pepperkakehus|pepperkakehus-lim;smeltet sukker
+
+## lukt|hverdag|ting|lukt|Nevn noe som lukter sterkt|Én ting|Alt som er kjent for en tydelig lukt godkjennes, både godt og vondt, men ikke navn på bestemte personer.
+Parfyme
+Bæsj|avføring;hundebæsj;dritt;møkk
+Promp|fis;fjert
+Søppel|søppelbøtte;søppeldunk;søppelbil
+Bensin|bensinstasjon
+Hvitløk|hvitløksånde
+Løk
+Ost|gammelost
+Fisk|død fisk
+Svette|svettelukt
+Sokker|gamle sokker;svette sokker;sure sokker
+Kaffe|kaffebønner
+Surströmming
+Tær|føtter;tåfis;sure tær
+Do|toalett;utedo
+Røyk|sigaretter;sigarettrøyk;tobakk
+Blåmuggost|muggost;roquefort
+Maling|våt maling
+Skunk|stinkdyr
+Lakris|salmiakk
+Rakfisk
+Klor|svømmehall;svømmebasseng
+Blomster
+Fjøs|gjødsel;møkkakjeller;kugjødsel
+Lutefisk
+Tiss|urin;kattetiss
+Bleie|bleier;babybleie
+Nybakte boller|bakst;boller
+Nybakt brød|bakeri;brød
+Spy|oppkast
+Råttent egg|råtne egg;egg;svovel
+Lim
+Neglelakk
+Neglelakkfjerner|aceton
+Deodorant|axe
+Bål|røyk fra bål;bålrøyk
+Dårlig ånde|ånde;morgenånde
+Joggesko|sko;gamle sko
+Gymbag|gymsko;treningsklær;gymtøy
+Garderobe|guttegarderobe
+Hockeybag|hockeyutstyr;hockeyhansker
+Fotballsko|leggskinner
+Kebab
+Karri|curry
+Krydder
+Kanel
+Pepper
+Chili
+Nellik
+Kardemomme
+Vanilje
+Ingefær
+Mynte|peppermynte
+Basilikum
+Koriander
+Rosmarin
+Oregano
+Timian
+Sitron
+Appelsin
+Surkål|kimchi
+Kål|kokt kål
+Blomkål|brokkoli
+Eddik
+Sennep
+Pepperrot|wasabi
+Trøffel|trøfler
+Tunfisk
+Makrell i tomat|makrell
+Reker|rekeskall
+Kaviar
+Sild|sursild
+Krabbe|skalldyr
+Hummer
+Tørrfisk|boknafisk;klippfisk
+Fiskemarked|fiskemottak;fiskebrygge
+Fiskesaus
+Tran
+Lever|leverpostei
+Pinnekjøtt
+Smalahove
+Fårikål
+Bacon|stekt bacon
+Taco
+Pizza
+Popkorn
+Grillmat|grill
+Frityrolje|frityr;pommes frites
+Durian
+Banan|bananskall
+Gammel melk|sur melk
+Gammel mat|råtten mat;matavfall;kompost
+Råtten potet|råtne poteter
+Råttent kjøtt|kadaver;lik
+Mugg|muggen mat
+Kloakk|avløp
+Sluk
+Septiktank|slambil
+Kattedo|kattesand
+Våt hund|hund
+Hest|stall
+Gris|grisefjøs;grisehus
+Geit|geitebukk
+Sau|saueull
+Høns|hønsehus;hønsegård
+Gnager|marsvinbur;hamsterbur;rotte
+Rev|reveurin
+Villsvin
+Ilder
+Moskus
+Hvalkadaver|hval
+Tang|fjære;råtten tang
+Myr
+Diesel
+Eksos
+Propan|gass;gasslekkasje
+Tjære
+Asfalt|nylagt asfalt
+Terpentin|white spirit
+Lynol|rødsprit
+Tusj|sprittusj
+Lakk|bunnstoff
+Beis
+Ammoniakk|salmi;salmiakkvann
+Klorin
+Grønnsåpe|såpe
+Vaskemiddel|rengjøringsmiddel
+Tøymykner|skyllemiddel
+Antibac|håndsprit;alkohol
+Sprit
+Øl
+Brennevin|whisky
+Vin|gløgg
+Snus
+Sigar
+Pipe|pipetobakk
+Vape
+Røkelse
+Duftlys
+Wunderbaum|bil-luftfrisker;luftfrisker
+Hårspray|hårlakk
+Permanentvæske|hårfarge
+Sjampo|hårbalsam
+Selvbruning
+Tigerbalsam|mentol
+Eukalyptus|kamfer
+Vicks|hostedrops;fisherman's friend
+Etterbarberingsvann|aftershave;barbersprit
+Solkrem
+Hårfjerningskrem|hårfjerner
+Lush|badebomber;badebombe
+Kicks|parfymebutikk;sephora
+Tanntråd|tannlegekontor
+Sykehus
+Roser|rose
+Lavendel
+Syrin|syriner
+Liljer|lilje
+Sjasmin|jasmin
+Hyasint|hyasinter
+Hegg|heggeblomst
+Liljekonvall
+Peon
+Hestehov|raps;rapsåker
+Ramsløk|bjørnelauk
+Brennesle
+Tagetes
+Likblomst|kjempelikblomst
+Gran|juletre;grantre
+Furu|kvae
+Sagflis|nysaget tre
+Nyklipt gress|gress
+Høy
+Regn på asfalt|våt asfalt;regn
+Fuktig kjeller|kjeller;muggsopp
+Gamle bøker
+Møllkuler
+Nye biler|ny bil
+Skinn|lær
+Gummi|bildekk;brent gummi
+Svidd mat|brent mat;brent toast
+Brent hår
+Brent plast|plast
+Fyrverkeri|krutt
+Fyrstikker
+Fyringsolje|parafin
+Vått ulltøy|våt ull
+Oppvaskklut|sur klut
+Svamp|gammel oppvasksvamp
+Matboks|glemt matpakke;gammel matboks
+Kjøleskap|fryser
+Buss|t-bane;folk på bussen
+Klasserom
+Campingtoalett|festivaldo;mobiltoalett
+Festivaltelt|telt
+Te
+Kakao
+Brie|camembert
+Ridderost|port salut
+Pultost
+Norzola
+Hvitløksbrød|aioli
+Stekt løk
+Ramen|nudler;asiatisk mat
+Hundemat|kattemat
+Fôr|ensilasje;silo
+Blod
+Armhule|armhuler
+Navle|navlelo
+Skistøvler|skisko
+Dykkerdrakt|våtdrakt
+
+## irriterende|hverdag|ting|irriterende|Nevn noe som er irriterende|Én ting|Ting, situasjoner, lyder og vaner mange irriterer seg over godkjennes, men ikke navn på bestemte personer.
+Mygg
+Søsken|lillebror;lillesøster;småsøsken;bror;søster
+Reklame|annonser;reklamepauser
+Lekser
+Vekkerklokke|alarm;alarmen
+Smatting|folk som smatter;smatte;smattelyder
+Regn|dårlig vær;regnvær
+Kø|køer;køståing
+Dårlig internett|tregt nett;dårlig wifi;tregt internett;dårlig nett
+Unger|barn;skrikende barn;barnegråt;skrikende unger
+Tom mobil|tomt batteri;tom for strøm;mobil uten strøm
+Forsinket buss|buss;forsinkelser;forsinket tog;miste bussen
+Folk|mennesker;irriterende folk
+Mandag|mandager
+Foreldre
+Fluer|flue
+Veps|vepser
+Støy|bråk;høye lyder
+Naboer|nabo;bråkete naboer
+Lærere|lærer
+Trafikk|bilkø;rushtrafikk
+Masing|mas;folk som maser
+Snorking|snorke;folk som snorker
+Sokker som sklir ned|våte sokker;hull i sokken;sokker
+Å stå opp|stå opp tidlig
+Kviser|kvise
+Å tråkke på lego|tråkke på lego;legokloss
+Folk som går sakte|gå sakte;trege folk
+Å bli avbrutt|avbryte;folk som avbryter
+Å slå lilletåa|slå tåa;lilletå
+Papirkutt|kutte seg på papir
+Kløe|klø;myggstikk
+Hikke
+Snufsing|snufse;folk som snufser
+Forkjølelse|tett nese;snue
+Hodepine
+Hoste|hosting
+Edderkopper
+Maur
+Flått
+Måker|måkeskrik
+Bjeffing|bjeffende hund;hund som bjeffer
+Ødelagt ladekabel|lader som ikke virker;lader
+Ledning som floker seg|hodetelefonledning;flokete ledninger
+Passord|glemt passord;glemme passordet
+Oppdateringer|windows-oppdatering;oppdatering
+Cookies|informasjonskapsler;cookie-varsler
+Captcha|jeg er ikke en robot
+Spam|søppelpost
+Telefonselgere|telefonsalg;selger
+Svindelforsøk|svindel;svindelmeldinger
+Reklame på youtube|youtube-reklame
+Buffering|lasting;video som hakker
+Lagg|lag;lagging
+Treg pc|treg datamaskin;treg mobil
+Skriver som ikke virker|printer;skriver;printeren
+Autokorrektur|autocorrect;stavekontroll
+Gruppechat|varsler;gruppechatter
+Folk som ikke svarer|å bli ghostet;seen;bli satt på seen
+Taleoppdrag|talemeldinger;voicemelding
+Høyttaler på bussen|høy musikk på bussen;tiktok uten hodetelefoner
+Folk som snakker høyt|snakke høyt;roping
+Snakke på kino|snakke under film;prating på kino
+Spoilere|spoiler;å bli spoilet
+Skryting|skrytepaver;folk som skryter
+Bedrevitere|bedreviter;besserwisser
+Løgn|løgnere;folk som lyver
+Baksnakking|sladder
+Snik i køen|sniking i kø;folk som sniker i køen
+Venting|vente;ventetid;venterom
+Å komme for sent|folk som kommer for sent
+Å glemme noe|glemsel
+Å miste nøklene|miste nøkler;lete etter ting;lete etter nøkler
+Oppvask
+Husarbeid|rydding;rydde
+Klesvask|enslige sokker
+Tomt dopapir|tom dorull;tomt for dopapir
+Dolokk oppe|dosete oppe
+Hår i sluket|sluk
+Kald dusj|tomt for varmtvann
+Dryppende kran|drypping
+Klokke som tikker|tikking
+Røykvarsler som piper|røykvarsler;piping
+Bilalarm
+Drilling|naboen som pusser opp;oppussing
+Gressklipper|løvblåser
+Motorsykkel|moped;eksosanlegg
+Elsparkesykler|sparkesykler;elsparkesykkel
+Syklister|syklist
+Bilister|dårlige sjåfører;folk som ikke blinker
+Rødt lys
+Bompenger|bomstasjon
+Parkering|p-bot;parkeringsbot
+Veiarbeid
+Holke|glatta;is på veien
+Snømåking|snø;snøslaps;slaps
+Vind|motvind
+Varme|hetebølge
+Kulde
+Pollen|pollenallergi;allergi
+Solbrenthet
+Tynne plastposer|pose som revner;handlepose som revner
+Emballasje|vanskelig emballasje;plastemballasje
+Korker som sitter fast|kork;korken på brusflaska;korker festet til flaska
+Folie på yoghurten
+Tyggis under pulten|tyggis på skoen;tyggis
+Hundebæsj|tråkke i hundebæsj
+Stein i skoen
+Lapp i nakken|merkelapp;kløende genser
+Truse som kryper opp|kile i buksa
+Glidelås som setter seg|glidelås
+Skolisser som går opp|skolisser
+Dårlig hårdag|hår i munnen;hår
+Hangnail|neglerot;flis
+Flis i fingeren
+Munnsår|bite seg i tunga;bite seg i leppa
+Mat mellom tennene
+Tannregulering
+Eksamen|prøver;prøve
+Gruppearbeid
+Rektor|skole;skolen
+Overtid|jobb;sjefen;sjef
+Møter|møte
+Regninger|regning
+Skatt
+Høye priser|dyr mat;prisøkning;strømpriser
+Krympflasjon|halvfulle chipsposer
+Utsolgt|tomt for varer
+Handlekurv med skeivt hjul|handlevogn
+Selvbetjente kasser|selvbetjening;selvbetjent kasse
+Kassalapp|kvittering
+Chatbot|kundeservice;telefonkø;ventemusikk
+Politikere|politikk;valgkamp
+Influensere|influencer;tiktok
+Clickbait|betalingsmur
+Kommentarfelt|nettroll
+Juksere|juks;hackere i spill
+Tape i dataspill|tape;å tape
+Dommere|dommer
+Dårlige tapere|dårlig taper
+Sang som sitter på hjernen|sang på hjernen;øreorm
+Julemusikk i oktober|julemusikk
+Russemusikk|russen
+Negler mot tavla|negler på tavle;krafselyd
+Penneklikking|klikking med penn;tromming med fingrene
+Knekke knoker|knekking
+Gaffel mot tallerken|bestikklyd
+Plystring|nynning
+Hakking i setet|spark i stolryggen;folk som sparker i setet
+Folk som står i døra|folk som står i veien;folk som stopper midt på veien
+Paraply som vrenger seg|paraply
+Tåkete briller|skitne briller
+Dugg på brillene
+Knust skjerm|ripe i skjermen
+IKEA-møbler|bruksanvisning
+Stoler som knirker|knirking;knirkende gulv
+Statisk elektrisitet|støt
+Smuler i senga|smuler
+Støv
+Søppel på bakken|forsøpling
+Røyk|røykere;sigarettsneiper
+Prompelukt|vond lukt;dårlig ånde
+Smalltalk
+Unnskyldninger|dårlige unnskyldninger
+Klaging|klage;folk som klager;sutring
+Morgenfugler|morgenmennesker
+Å bli vekket
+Å ikke få sove|søvnløshet
+Å måtte tisse|doen er opptatt;dokø
+Sult|å bli sulten
+Dårlige vitser|pappavitser
+Sarkasme|erting;erte
+Drama
+Jetlag|sommertid;stille klokka
+Bagasje som ikke kommer|mistet bagasje
+Sand i skoen|sand;sand i maten
+Skarpt lys|møtende fjernlys;fjernlys
+
+## gratis|hverdag|ting|gratis|Nevn noe som er gratis|Én ting|Ting, tjenester og opplevelser som vanligvis ikke koster noe i Norge godkjennes, også naturopplevelser og følelser.
+Luft|oksygen;puste;å puste
+Kjærlighet
+Vann|springvann;vann fra springen
+Klem|klemmer
+Skole|grunnskole;skolen
+Smil|å smile
+Naturen|natur
+Tur|gå tur;turgåing;skogstur
+Bibliotek|bibliotekbøker;låne bøker
+Sol|sola;sollys;solskinn
+Vennskap|venner
+Skolebøker
+Sykehus|sykehusopphold
+Snø
+Regn
+Søvn|sove;å sove
+Vareprøver|smaksprøver;prøver
+Latter|le;å le
+Wifi|gratis wifi;wi-fi
+Bad i sjøen|bade;strand;stranda;badestrand
+Google
+YouTube
+Snapchat
+TikTok
+Instagram
+Facebook
+Gmail|e-post
+Wikipedia
+Fortnite
+Roblox
+Among Us
+Dypdykk|tidsdykk
+Wordle
+Brawl Stars
+Clash Royale|clash of clans
+Rocket League
+Counter-Strike|cs
+Valorant
+League of Legends
+Apex Legends
+Pokémon Go|pokemon go
+Spotify Free|spotify med reklame
+NRK|nrk tv;nrk radio;radio
+NRK Super
+Yr|yr.no
+Kart|google maps
+Podkast|podkaster
+ChatGPT|chat gpt
+Discord
+WhatsApp
+Messenger
+Duolingo
+Apper|app
+Spill på mobilen|mobilspill
+Nettspill|dataspill
+Kunnskap|lære noe
+Tanker|å tenke;fantasi;tenke
+Drømmer|dagdrømming;drømme
+Komplimenter|kompliment
+Kyss
+Høflighet|være høflig;å være snill;snillhet;vennlighet
+Lykke|glede
+Livet|liv
+Tid
+Musikk|synge;sang
+Dans|danse
+Løping|jogging;løpetur;trening ute;trene ute
+Pushups|armhevinger
+Lekeplass
+Fotballbane|fotball i skolegården;ballbinge
+Skatepark
+Akebakke|aking
+Skiløyper|gå på ski
+Fjelltur|topptur
+Isbading|skøyteis ute
+Bær i skogen|plukke bær;blåbær;bærplukking
+Sopp i skogen|sopp;soppplukking
+Fisking i sjøen|fiske;sjøfiske
+Telting|sove i telt;allemannsretten;friluftsliv
+Bål
+Stjernehimmel|stjernekikking;stjerner
+Nordlys
+Solnedgang|soloppgang
+Utsikt
+Fuglesang|se på fugler
+Snøballkrig|lage snømann;snømann
+Steiner|stein
+Skjell
+Pinner
+Blomster i enga|plukke blomster;markblomster
+Vind
+Lukt|frisk luft
+Fastlege for barn|lege for barn;legetime for barn
+Tannlege for barn|tannlege;tannlege under 18;skoletannlege
+Helsesykepleier|helsestasjon;skolehelsetjeneste
+Barnevaksiner|vaksiner;koronavaksine
+Ambulanse
+Politiet|politi
+Brannvesenet|brannvesen
+Nødnummer|nødnumre;113;112
+Fødsel|føde på sykehus
+Universitet|studier;høyskole
+Videregående skole
+Skolelunsj|skolemat;skolefrukt
+Skolebuss|buss til skolen
+PC på skolen|skole-pc;ipad på skolen
+Kirke|gudstjeneste;gå i kirka
+Dåp
+Museum på gratisdag|museum;gratis museum
+Vigelandsparken|frognerparken;park;parker
+Operataket|gå på operataket
+Festival i parken|gratiskonsert;gratis konsert
+17. mai-tog|17 mai;barnetoget
+Fyrverkeri på nyttårsaften|se på fyrverkeri
+Åpen dag
+Offentlig toalett|toalett;do
+Benk i parken|sitte på en benk
+Kildesortering|gjenvinning;gjenvinningsstasjon
+Brukte ting på Finn|gis bort;gis bort på finn;finn gis bort
+Avlagte klær|arv etter søsken;arvede klær
+Gave|gaver;bursdagsgave;julegaver
+Godteri på halloween|halloweengodteri
+Vindusshopping|gå i butikker
+Ketchup|servietter;ketchupposer;sugerør
+Påfyll|påfyll av kaffe
+Kaffe på jobben|kaffe
+Brosjyrer|brosjyre;katalog;kataloger
+Avis på nett|gratisavis;nettaviser
+Reklame|reklamepenner;penn;reflekser;refleks
+Klistremerker
+Frakt|gratis frakt
+Prøveperiode|gratis prøvetid
+Kupong|kuponger
+To for én|kjøp to betal for en;den tredje i 3 for 2
+Parkering om natta|søndagsparkering;gratis parkering
+Barnebillett for småbarn|buss for småbarn
+Sykkel til låns|bua;låne utstyr på bua;utlånssentral
+Turhytte|gapahuk
+DNT-merkede stier|turstier;sti
+Frukt til barn i butikken|frukt;gratis frukt i butikken
+Pølse på åpningsdagen|gratis pølse;pølse på stand
+Kake på jobben|kake
+Mat hos bestemor|middag hjemme;mat hjemme;bo hjemme
+Haiking|haike
+Skyss av mamma|skyss av foreldre
+Barnevakt av besteforeldre|barnevakt
+Vitser|vits;humor
+Gode råd|råd
+Hjelp|hjelpe noen
+Meninger|ytringsfrihet;mening
+Stemme ved valg|stemme;stemmerett;valg
+Demokrati|rettigheter;menneskerettigheter
+Bønn|be;tro;religion
+Meditasjon|yoga hjemme
+Lek|gjemsel;leke;sisten
+Tegne|tegning
+Lesing|lese
+Skrive dagbok
+Kortspill hjemme|kortspill;kabal
+Solitaire på PC|sjakk på nett;chess.com
+Google Translate|google oversetter
+Google Docs
+Canva
+CapCut
+LibreOffice|openoffice
+Linux
+VLC
+Firefox|chrome;nettleser
+Wikihow
+Store norske leksikon|snl
+Kahoot
+Quizlet
+GeoGebra
+Scratch
+Reddit
+Pinterest
+BeReal
+Zoom
+Vipps til venner|vipps
+Bankkonto|bankkort
+Organdonasjon|donorkort
+Blodgivning|gi blod;blodtest hos blodbanken
+Frivillig arbeid|dugnad;dugnadsarbeid
+Kos med hunden|kose med katten;kos
+Øyekontakt|vinke;et vink;håndtrykk;high five
+Stillhet|ro
+Skygge
+Tyngdekraft
+Regnbue
+En lur|powernap;hvile
+Støv|smuler
+Problemer|mas;bekymringer
+Vinne konkurranse|konkurransepremie;premie
+
+## glede|hverdag|ting|glede|Hva gjør folk glade?|Én ting|Ting, opplevelser, mennesker og hendelser som ofte skaper glede godkjennes, men ikke navn på bestemte privatpersoner eller noe som er skadelig.
+Venner|vennskap
+Familie|familien
+Penger
+Mat|god mat
+Kjærlighet|kjæreste;forelskelse
+Sol|solskinn;sola;fint vær
+Godteri|smågodt
+Ferie|sommerferie;reise;reiser
+Musikk
+Gaver|gave;få gave;presang
+Hund|hunder;valp;valper
+Sommer|sommeren
+Fotball
+Jul|julaften
+Bursdag|geburtsdag
+Smil
+Latter|le;å le
+Is|iskrem;softis
+Fest
+Sjokolade
+Klem|klemmer
+Barn|barna;barnebarn
+Katt|katter;kattunge
+Helg|fredag;helgen
+Pizza
+Spill|spille;gaming;dataspill
+Trening|trene
+Film|filmkveld;se film
+Søvn|sove;sove lenge
+Kake
+Komplimenter|kompliment;ros
+Fri|fridag;fri fra skolen;skolefri
+Å vinne|vinne;seier
+Strand|bade;badetur;badestrand
+Snø
+Humor|vitser;vits;komedie
+Dans|danse
+Kaffe
+Taco|fredagstaco
+Kebab
+Shopping|handle;nye klær
+Gull i OL|gull;medalje
+Lønning|lønn;lønningsdag
+Lottogevinst|vinne i lotto;lotto
+Feriepenger|skattepenger;penger igjen på skatten
+God karakter|gode karakterer;sekser;bestått eksamen
+Få jobb|ny jobb;forfremmelse
+Få baby|baby;fødsel;graviditet
+Bryllup|gifte seg;frieri
+Kyss
+Konsert
+Festival
+Kos|filmkos;fredagskos
+Tur|gå tur;skogtur;fjelltur
+Natur|naturen
+Soloppgang|solnedgang
+Blomster|få blomster
+Vår
+Regnbue
+Nordlys
+Hytte|hyttetur;påskeferie
+Påske
+17. mai|17 mai
+Halloween
+Nyttårsaften|fyrverkeri
+Skitur|ski;alpint;slalåm
+Aking|ake
+Sykkeltur|sykling
+Klatring
+Ridning|hest;hester
+Fiske|fisketur;å få fisk
+Båttur|båt
+Tivoli|fornøyelsespark;berg-og-dal-bane;tusenfryd
+Sydentur|syden
+Solbading
+Dyr|kjæledyr
+Kanin
+Marsvin
+Hamster
+Dyrepark|dyreparken
+Lek|leke;lekeplass
+Lego
+Leker
+Brettspill|kortspill
+Yatzy
+Ludo
+Karaoke|synge;sang
+Spille instrument|spille gitar;spille piano
+Lese bok|bok;bøker;lesing
+Tegneserier
+Tegning|male;tegne
+Strikking|strikke;hobby;hobbyer
+Matlaging|bake;baking
+Hagearbeid|hage
+Boller|nybakte boller;kanelboller
+Vafler
+Pannekaker
+Hamburger|burger;mcdonalds;mcdonald's
+Sushi
+Bacon
+Potetgull|chips
+Popkorn
+Brus|cola
+Kakao
+Mormors mat|middag hos bestemor;bestemors kaker
+Besteforeldre|bestemor;bestefar
+Besøk|få besøk
+Gjensyn|å møte en gammel venn;reunion
+Å hjelpe andre|hjelpe noen;gi gaver;gode gjerninger
+Snille mennesker|snillhet;vennlighet
+Takknemlighet|et takk
+Få melding|melding fra crushet;melding;brev
+Likes|mange likes;følgere
+TikTok|morsomme videoer;kattevideoer;youtube
+Memes|meme
+Serier|netflix
+Serie
+Ny mobil|mobil;ny telefon
+Ny bil|bil;førerkort;få lappen
+Nytt hus|ny leilighet;eget hjem
+Playstation|ps5;xbox;nintendo switch
+Ren seng|rent sengetøy;nyvasket sengetøy
+Rent hus|ryddig rom
+Varm dusj|boblebad;bad;badekar
+Badstue|isbading
+Peiskos|peis;stearinlys
+Massasje|spa
+Ny frisyre|frisør;ny hårklipp
+Sminke|nye sko;parfyme
+Fred|verdensfred
+Frihet
+God helse|bli frisk;helse
+Trygghet
+Mestring|å få til noe;å mestre noe
+Å nå et mål|måloppnåelse
+Selvtillit
+Håp
+Overraskelse|overraskelser;overraskelsesfest
+Tilbud|salg;rabatt
+Gratis ting|gratis mat;noe gratis
+Finne penger|finne en hundrelapp i lomma
+Pakke i posten|pakke;pakke på døra
+Avlyst time|vikar;avlyst skole;fri fra jobb;snøfri
+Skoleslutt|siste skoledag;konfirmasjon
+Grønt lys|rekke bussen;ingen kø
+Ledig parkeringsplass
+Kald drikke på en varm dag|slush
+Pakkekalender|adventskalender
+Julegaver
+Julenissen
+Juletre|julepynt
+Julemat
+Pinnekjøtt
+Ribbe
+Pepperkaker
+Tannfeen
+Mål|å score mål;score mål
+Laget vinner|favorittlaget vinner;hjemmeseier;norge vinner
+Fotballkamp|vm;kamp
+Skiskyting på tv|skiskyting
+Håndball
+Sang av favorittartisten|favorittsang;ny sang
+Møte en kjendis|autograf
+Teater|musikal;revy
+Stand up
+Kino
+Sirkus|klovn
+Såpebobler
+Ballonger
+Trampoline|badeland;hoppeslott
+Snøballkrig|snømann
+Hoppe i sølepytter|sølepytt
+Høst|hoppe i løv
+Babylatter|babysmil
+Gamle bilder|minner;gode minner
+Nostalgi
+Drømmer|drøm
+Kunst|museum
+Farger
+Yoga|meditasjon
+Tro|gud;religion
+Løpetur|jogging;endorfiner
+God natt i telt|telttur;bål
+Stjerneklar himmel|stjerneskudd
+Fuglesang
+Lukta av nyklipt gress
+Roadtrip|biltur
+Dypdykk|løse kryssord;wordle
+
+## restaurantting|hverdag|ting|serveringssted|Du er ute og spiser på restaurant. Hva ser du rundt deg?|Én ting eller person|Inventar, dekketøy, folk og vanlige ting på en restaurant godkjennes, også på kjøkkenet, men ikke navn på bestemte restauranter eller enkeltretter.
+Mat
+Bord
+Stol|stoler
+Kelner|servitør;servitører
+Meny|menyer
+Kokk|kokker
+Tallerken|tallerkener
+Glass|vannglass
+Gaffel
+Kniv
+Bestikk
+Folk|gjester;kunder;mennesker
+Serviett|servietter
+Duk|hvit duk
+Vin|vinflaske
+Vann|vannkaraffel;vannmugge
+Lys|stearinlys;telys
+Skje
+Kjøkken
+Regning|regningen;kvittering
+Bar
+Toalett|do
+Salt og pepper|saltbøsse;pepperkvern;salt;pepper
+Vinglass
+Drikke|brus
+Bartender
+Lampe|lamper;lysekrone
+Blomster|vase;blomst
+Barnestol
+Barnemeny
+Drikkekart|vinkart;vinliste;drikkemeny
+Betalingsterminal|kortterminal;bankterminal
+Kasse|kassaapparat
+Tips|tipskrukke;driks
+Reservasjon|reservert-skilt;bordreservasjon;reservert
+Hovmester|vertskap;vert
+Vinkelner|sommelier
+Kjøkkensjef|sjefskokk;souschef
+Oppvasker
+Ryddegutt|ryddehjelp;runner
+Eier|restauranteier;daglig leder
+Barn|barnefamilie;familie
+Kjærestepar|par på date;date
+Musikk|bakgrunnsmusikk
+Pianist|live musikk
+Piano
+Band
+Maleri|bilder;bilde;kunst
+Vindu|vinduer;utsikt
+Dør|inngangsdør
+Gardiner|gardin
+Sofa|sofabenk;bås
+Barkrakk
+Teppe|gulv
+Plante|planter;potteplanter
+Speil
+Garderobe|knagger;jakker;stumtjener;knaggrekke
+Paraplystativ
+Tavle|dagens rett;krittavle;dagens meny
+Åpningstider|skilt;åpent-skilt
+Uteservering|terrasse
+Parasoll
+Varmelampe|pledd
+Akvarium|hummertank
+Peis
+TV|storskjerm
+Brød|brødkurv;brød og smør
+Smør|aioli;olivenolje
+Forrett
+Hovedrett
+Dessert|dessertmeny
+Suppe
+Salat|salatbar;salatfat
+Buffet
+Fisk
+Biff|kjøtt
+Pizza|pizzaovn
+Pasta
+Burger
+Saus|saus i skål;dipp
+Ketchup|ketchupflaske
+Sennep
+Eddik
+Soyasaus
+Tabasco
+Sitronskive|sitron;sitronbåt
+Isbiter|vinkjøler;isbøtte
+Sugerør
+Kaffe|kaffekopp;espresso;kaffemaskin
+Te
+Øl|ølkran;ølglass
+Champagne|champagneglass
+Drinker|cocktail;drinkparaply
+Mugge|karaffel
+Korketrekker|vinåpner
+Notatblokk|blokk og penn;penn
+Brett|serveringsbrett
+Forkle
+Uniform|skjorte og sløyfe
+Kokkelue|kokkehatt
+Spisebrikke|kuvertbrikke;kuvertbrikker
+Asjett|brødtallerken
+Dyp tallerken|bolle;skål
+Biffkniv
+Dessertskje|kaffeskje
+Spisepinner
+Tannpirker|tannpirkere
+Mints|peppermynte;drops
+Våtserviett
+Tegnesaker|fargeblyanter;fargestifter
+Røykvarsler|brannslukningsapparat
+Nødutgang
+Smilefjesplakat|smilefjes;smilefjes fra mattilsynet;mattilsynet
+Michelin-stjerne|diplom
+QR-kode|qr-kode på bordet;nettbrett
+Komfyr|ovn;stekeovn
+Grill
+Frityr|frityrgryte
+Stekepanne|panner
+Gryter|kjele;gryte
+Oppvaskmaskin|oppvask
+Kjøleskap|kjølerom
+Vinskap|vinkjeller;vinhylle
+Barhylle|flasker
+Bestillingsluke|pass;luke
+Bonger|bong;bestilling;ordre
+Klokke|ringeklokke
+Varmeskap
+Take away-boks|takeaway;doggybag;doggy bag;pizzaeske
+Matbud|foodora;wolt;matbud fra foodora
+Kø|ventende gjester
+Tomme tallerkener|matrester
+Skitten duk|flekk;vinflekk
+Flue
+Bursdagsfeiring|bursdagskake;stjerneskudd i kake
+Firmafest|julebord
+Matanmelder
+Hund på uteserveringen|hund
+Mobiltelefon|mobil;folk som tar bilde av maten
+Veske|håndveske
+Søppelbøtte|søppel
+Vask|håndvask;såpe
+Håndtørker|papirhåndklær
+Lyslenke|lyslenker;fakler
+Statue|skulptur;pynt
+Hyller|bokhylle
+Kjøleelement med kaker|kakedisk;kakemonter
+Trapp
+Tak|takvifte;vifte
+Bordnummer
+Bordkort
+Grønnsaker|potet;tilbehør
+Pommes frites
+Allergiliste|allergener
+Høyttaler|høyttalere
+Lukt av mat|matlukt
+Flammer|flambering
+Kjøkkenheis|matheis;serveringstralle
+Røykere utenfor|askebeger
+Spillebrett|leker;lekekrok;lekerom
+
+## gate|hverdag|ting|by|Du går nedover en gate i byen. Hva ser du?|Én ting eller person|Alt som er vanlig å se utendørs i en by godkjennes: kjøretøy, folk, bygninger, skilt og dyr, men ikke navn på bestemte personer.
+Biler|bil
+Folk|mennesker;fotgjengere;person
+Hus
+Butikker|butikk
+Trafikklys|lyskryss
+Buss|busser;bybuss
+Fotgjengerfelt|gangfelt;fotgjengerovergang
+Lyktestolpe|gatelys;gatelykt;lysstolpe
+Sykkel|sykler
+Skilt|trafikkskilt;gateskilt
+Fortau
+Trikk
+Trær|tre
+Søppelbøtte|søppelkasse;søppelspann
+Taxi|drosje
+Restaurant|restauranter
+Hund|hunder;folk som lufter hund
+Elsparkesykkel|sparkesykkel;elsparkesykler;løperhjul
+Kafé|kafeer;kaffebar
+Bygninger|bygning;blokker;bygårder;blokk
+Benk
+Duer|due
+Søppel|avfall;forsøpling
+Syklist|syklister
+Politibil
+Politi
+Reklameplakat|reklame;plakater;reklameskilt;plakat
+Asfalt|vei
+Brostein
+Kiosk|narvesen;7-eleven
+Motorsykkel
+Moped|scooter
+Lastebil
+Varebil
+Trailer
+Ambulanse
+Brannbil
+Søppelbil
+Barnevogn|foreldre med barnevogn
+Barn|skolebarn
+Turister|turist
+Gatemusikant|gatemusikanter;gatemusikk
+Tigger|tiggere
+Hjemløse
+Bussholdeplass|busstopp;busskur
+T-banestasjon|t-bane;t-baneinngang
+Togstasjon|jernbanestasjon
+Matbutikk|kiwi;rema 1000;joker;dagligvarebutikk
+McDonald's|mcdonalds
+Burger King
+Kebabsjappe|kebab;gatekjøkken
+Bakeri
+Frisørsalong|frisør
+Apotek
+Bank
+Minibank
+Hotell
+Kirke
+Skole
+Museum
+Kino
+Teater
+Bibliotek
+Kjøpesenter
+Klesbutikk|h&m
+Bokhandel
+Blomsterbutikk|blomsterbod
+Leketøysbutikk
+Vinmonopolet|polet
+Optiker
+Pub|bar;utested
+Uteservering
+Parasoll
+Pølsebod|pølsevogn
+Matvogn|foodtruck;food truck
+Isbutikk|iskiosk;isbar
+Marked|torg;torgbod;bondens marked
+Statue|skulptur;monument
+Fontene|vannfontene
+Park
+Lekeplass
+Bro
+Tunnel|undergang
+Rundkjøring
+Kryss|veikryss
+Parkeringsplass|parkerte biler;parkeringshus
+Parkeringsautomat|parkometer
+Parkeringsvakt|trafikkbetjent
+Ladestasjon|elbillader
+Elbil|tesla
+Sykkelstativ
+Bysykler|bysykkel
+Sykkelfelt|sykkelvei
+Bom|trafikkjegler;trafikkjegle;sperringer
+Pullert|pullerter
+Veiarbeid|gravemaskin;anleggsarbeid
+Byggeplass|kran;byggekran
+Stillas
+Kumlokk|kum
+Sluk|rist
+Rennestein
+Kantstein
+Brannhydrant|hydrant
+Postkasse|postkasser
+Strømskap|koblingsboks
+Telefonkiosk|telefonboks
+Pantestativ|panteflasker;pantesamler;flaskesamler
+Graffiti|tagging;gatekunst;veggmaleri
+Klistremerker|klistremerke
+Neonskilt|lysreklame
+Butikkvindu|utstillingsvindu;vindu;vinduer
+Dører|dør;inngangsparti
+Port
+Trapp
+Balkong
+Flagg|flaggstang;norsk flagg
+Klokke|tårnklokke
+Blomsterkasse|blomsterbed;blomster;blomsterpotte
+Busk
+Hekk
+Gress
+Ugress|løvetann
+Løv|høstløv
+Snø|brøytekant
+Is|holke;strøsand
+Brøytebil|feiebil
+Vannpytt|sølepytt
+Regn|paraply;paraplyer
+Måke|måker
+Spurv|spurver;fugler;fugl
+Kråke|skjære
+Katt
+Rotte|rotter
+Ekorn
+Politihest|hest;hest og kjerre
+Hestevogn
+Postbud|postbil
+Matbud|sykkelbud;foodora-bud;wolt-bud
+Renholder|gatefeier;kommunearbeider
+Bygningsarbeider|veiarbeider
+Selger|gateselger;magasinselger;=oslo-selger
+Verver|ververe
+Demonstrasjon|demonstranter
+Joggere|jogger
+Eldre|pensjonist;gammel dame;rullator
+Ungdommer|studenter;tenåringer
+Russ|russebuss
+Kjærestepar
+Dresskledd person|forretningsfolk;folk i dress
+Skatere|skateboard
+Gjeng
+Guidet tur|guide;turistbuss
+Bobil|campingvogn
+Limousin
+Kortesje|17. mai-tog;tog
+Julebelysning|julepynt;julelys;julegate
+Overvåkningskamera|kamera
+Sikkerhetsvakt|vekter;vakter
+Kø
+Gågate
+Handleposer|bæreposer;shoppingposer
+Sigarettsneiper|sneip;sneiper;røyk
+Tyggis på bakken|tyggis;tyggegummi
+Hundebæsj
+Glasskår|knust glass
+Mistet vott|vott;hanske
+Kaffekopp|pappkrus;take away-kaffe
+Avisstativ
+Avis
+Bensinstasjon|circle k
+Sykehus|legevakt
+Rådhus
+Skyskraper|høyhus;kontorbygg
+Eiendomsmegler|visningsskilt;til salgs-skilt
+Tatoveringssjappe|tatovør
+Bruktbutikk|fretex
+Treningssenter|sats
+Asiatisk butikk|innvandrerbutikk;frukt og grønt-butikk
+Nedlagt butikk|til leie-skilt
+Offentlig toalett|urinal
+Drikkefontene
+Infotavle|bykart;infoskilt
+Trikkeskinner|skinner
+Trikkeledninger|kontaktledning;ledninger
+Speil på hjørnet|trafikkspeil
+Fartsdump|fartshump
+Fartsboks|fotoboks
+Bomstasjon
+Bakgård|smug;bakgate
+Takstein|pipe;takrenne
+Himmel
+Skyer
+Sol
+Fly
+Helikopter
+Eksos
+Støy
+Snublestein|minnetavle;blått skilt
+Bud på lastesykkel|lastesykkel
+Rullestol|rullestolbruker
+Førerhund|blind person
+
+## post|hverdag|ting|post|Nevn noe man kan sende eller få i posten|Én ting|Brev, kort, papirer og varer som kan komme i postkassa eller som pakke godkjennes, men ikke levende dyr eller noe det er ulovlig å sende.
+Brev
+Pakke|pakker
+Regning|regninger;faktura
+Postkort
+Reklame|reklameblad;kundeavis;tilbudsavis
+Avis
+Julekort
+Klær
+Gave|gaver;presang
+Invitasjon|innbydelse;bursdagsinvitasjon
+Bøker|bok
+Blad|magasin;ukeblad;magasiner
+Kjærlighetsbrev
+Penger|kontanter;sedler
+Bankkort|kredittkort;visa-kort
+Bursdagskort|gratulasjonskort
+Pass
+Sko|joggesko
+Mobil|telefon;iphone
+Katalog|ikea-katalogen;kataloger
+Donald Duck|donald-blad;donald;donald duck & co
+Godteri|sjokolade
+Førerkort|lappen
+Stemmeseddel|valgkort;forhåndsstemme
+Bot|parkeringsbot;fartsbot
+Innkalling|innkalling til time;legetime;timeinnkalling
+Skattemelding|skatteoppgjør;skattekort
+Blomster|blomsterbukett
+Gavekort
+Kort
+Takkekort
+Konvolutt
+Frimerker|frimerke
+Smykker|smykke
+Sminke
+Parfyme
+Hudpleie|krem
+Spill|dataspill
+PC|datamaskin;laptop
+Leker|leke
+Lego
+Hodetelefoner|airpods;ørepropper
+Lader|ladekabel;mobillader
+Mobildeksel|deksel
+Klokke
+Briller|solbriller
+Linser|kontaktlinser
+Medisiner|medisin;resept
+Vitaminer|kosttilskudd;tran
+Proteinpulver
+Bilder|fotografier;fremkalte bilder
+Fotobok|fotoalbum
+Billetter|konsertbilletter;billett
+Kontrakt|dokumenter;papirer;avtale
+Vitnemål|diplom;attest
+Søknad|jobbsøknad
+Brev fra skolen|opptaksbrev;studietilbud
+Brev fra legen|prøvesvar
+Brev fra kommunen|nabovarsel;brev fra nav
+Rettsinnkalling|stevning;jurytjeneste
+Innkalling til sesjon|sesjon;innkalling til militæret
+Forsikringspapirer|forsikring
+Kontoutskrift|årsoppgave
+PIN-kode|kodebrikke;pinkode
+SIM-kort
+Lånekort
+Medlemskort|kundekort
+Abonnement|abonnementsblad
+Lokalavis
+Menighetsblad|menighetsbladet
+Tegneserie|pondus;tegneserier
+Kryssordblad|kryssord
+Bompengebrikke|autopass-brikke;bombrikke
+Bilskilt|nummerskilt
+Refleks
+Vareprøver|gratisprøve;gratisprøver
+Flyer|brosjyre;flygeblad
+Matkasse|hellofresh;godtlevert;adams matkasse
+Kaffe|kaffeabonnement
+Te
+Mat
+Vin
+Ost
+Pepperkaker|kaker;hjemmebakst
+Lefse
+Julegave
+Adventskalender|julekalender
+Bryllupsinvitasjon|save the date
+Konfirmasjonsinvitasjon|dåpsinvitasjon
+Dødsannonse|kondolansekort
+Valentinskort|valentinskort fra en hemmelig beundrer
+God bedring-kort|god bedring
+Barnetegning|tegning
+Dagbok
+Penn|skrivesaker
+Planner|kalender
+Skolebøker|pensumbøker
+Tekstil|stoff;garn
+Strikketøy|ullsokker;strikkepakke
+Ullgenser|genser
+Bukse
+Jakke
+Kjole
+Sokker
+Undertøy|truser
+BH
+Badetøy|bikini
+Hatt
+Lue
+Veske
+Sekk
+Bunad
+Fotballdrakt|drakt
+Treningsutstyr|treningsklær
+Ski
+Skistaver
+Fiskeutstyr|sluk;fluer
+Verktøy
+Reservedel|reservedeler
+Møbler|møbel
+Bord
+Kommode
+Lampe|lyspærer
+Batterier|batteri
+Teppe
+Sengetøy
+Pute
+Gardiner
+Plakat|poster
+Ramme|maleri
+Interiør|pynt
+Stearinlys
+Kjøkkenutstyr
+Kniv
+Vannflaske
+Termos
+Hundemat|kattemat;dyrefôr
+Frø|blomsterfrø
+Planter|stiklinger
+Kamera
+Playstation|xbox;spillkonsoll
+Kontroller
+Nettbrett|ipad;lesebrett
+Tastatur|datamus
+Kabel|kabler
+Ruter|router
+Vinyl|vinylplate;lp
+CD
+DVD|film
+Instrument|gitarstrenger
+Gitar
+Brettspill|puslespill
+Pokémonkort|fotballkort;samlekort
+Mynter|samlemynter
+Hobbyartikler|perler
+Klistremerker
+Blekkpatron|blekk;skriverblekk
+Bleier
+Barneutstyr|babyklær
+Kosedyr|bamse
+Kostyme|halloweenkostyme
+Parykk
+Hårprodukter|sjampo
+Barberblader|barberhøvel
+Tannbørste
+DNA-test|testkit;blodprøvesett
+Tarmscreening|avføringsprøve;screeningprøve
+Vigselsattest|navneattest;fødselsattest
+Ringer|giftering
+Nøkler|nøkkel
+Retur|returpakke
+Hentelapp|hentemelding
+Flaskepost
+Kjedebrev
+Telegram
+Brev til julenissen|ønskeliste;ønskeliste til julenissen
+Autograf|signert bilde
+Søppelsekker|matavfallsposer;tømmeplan
+Loddbok|lodd
+Giroer|giro;innbetalingskort
+Purring|inkassovarsel;inkasso
+Årsrapport
+Testament
+Skjøte
+Leiekontrakt|oppsigelse
+Avslag
+Feilsendt post|naboens post
+
+## tidsord|sprak|ord|tid|Nevn et ord som har med tid å gjøre|Ett ord|Ord for tidsrom, tidspunkter, klokkeslett, dager, årstider, høytider og ting som måler tid godkjennes.
+Klokke|ur
+Time
+Minutt
+Sekund
+Dag
+År
+Måned
+Uke|veke
+Natt
+Morgen|morra
+Kveld
+I dag|idag
+I morgen|imorgen;i morra
+I går|igår
+Kalender
+Nå|no
+Snart
+Sommer
+Vinter
+Høst|haust
+Vår
+Årstid
+Mandag
+Tirsdag
+Onsdag
+Torsdag
+Fredag
+Lørdag
+Søndag
+Januar
+Februar
+Mars
+April
+Mai
+Juni
+Juli
+August
+September
+Oktober
+November
+Desember
+Helg|weekend
+Senere|seinere
+Tidlig
+Sent|seint
+Før
+Etter|etterpå;deretter
+Alltid
+Aldri
+Fortid
+Fremtid|framtid
+Nåtid
+Århundre|hundreår;sekel
+Tiår
+Årtusen
+Ettermiddag
+Formiddag
+Middag|midt på dagen
+Midnatt
+Stoppeklokke
+Timeglass
+Armbåndsur
+Vekkerklokke
+Alarm
+Timer|nedteller;eggeklokke
+Døgn
+Evighet
+Øyeblikk
+Stund
+Kvarter
+Halvtime|halv time
+Kvart over
+Kvart på
+Halv
+Klokkeslett
+Tidspunkt
+Tidssone
+Tidsreise
+Tidsfrist|frist;deadline
+Forsinket|forsinkelse
+Punktlig|presis
+Ventetid|vente
+Pause
+Hastverk|travelt;tidspress;tidsnød
+Tidsklemma
+Fritid
+Ferie
+Jul|julaften
+Påske
+Nyttår|nyttårsaften
+Bursdag
+Jubileum
+Skuddår
+Skuddårsdag|skuddag
+Sommertid
+Vintertid
+Solverv|sommersolverv;vintersolverv
+Jevndøgn|vårjevndøgn;høstjevndøgn
+Soloppgang|daggry
+Solnedgang|skumring
+Grålysning|gry
+Millisekund
+Nanosekund
+Mikrosekund
+Lysår
+Epoke
+Æra
+Periode
+Tidsalder
+Tidsepoke
+Steinalder|steinalderen
+Bronsealder|bronsealderen
+Jernalder|jernalderen
+Middelalder|middelalderen
+Vikingtid|vikingtiden
+Istid|istiden
+Antikken
+Renessansen
+Barndom|barndommen
+Ungdomstid
+Alder
+Generasjon
+Alderdom
+Semester|termin
+Skoleår
+Kvartal
+Halvår
+Sesong
+Fjor|i fjor
+Neste år
+I år
+I kveld
+I natt
+I forgårs|forgårs
+I overmorgen|overmorgen
+Nylig
+Nettopp|akkurat nå
+Straks|med en gang;umiddelbart
+Ofte
+Sjelden
+Av og til|noen ganger;iblant
+Innimellom|tidvis
+Daglig
+Ukentlig
+Månedlig
+Årlig
+Mens|samtidig
+Imens
+Under
+Siden
+Inntil|frem til
+Først
+Sist|til slutt
+Gammel
+Ny|moderne
+Lenge
+Kort tid|en liten stund
+Rask|fort
+Treg|langsom
+Viser|minuttviser;timeviser;langviser
+Sekundviser
+Urskive
+Pendel|pendelur
+Solur
+Kirkeklokke
+Gjøkur|gauk
+Digitalklokke|digital
+Analog
+Smartklokke
+Atomur
+Lommeur
+Urmaker
+Tikk takk|tikk;tikktakk
+Timeplan|tidsplan
+Agenda
+Rutetabell|rutetider
+Dato
+Årstall
+Tidslinje
+Historie
+Fødselsdag|fødselsår
+Åpningstid
+Leggetid
+Skjermtid
+Arbeidstid
+Overtid
+Kjernetid
+Spilletid|omgang
+Tilleggstid
+Ekstraomganger
+Reaksjonstid
+Rekord
+Nedtelling
+Utløpsdato|holdbarhetsdato;best før
+Datolinjen
+Jetlag
+Normaltid|greenwich;gmt;utc
+Fullmåne
+Månefase
+Høytid
+Advent
+Ramadan
+Hverdag
+Virkedag|arbeidsdag
+Skift
+Nattskift
+Uketall
+Kronologi|kronologisk
+Kronometer
+Klokkeradio
+Metronom
+Romtid|den fjerde dimensjon
+Relativitetsteori
+Tidsmaskin
+Tidskapsel
+Tidsfordriv
+Tidløs
+Udødelig
+Midlertidig
+Foreløpig
+Plutselig
+Vår tidsregning|etter kristus;før kristus
+Oldtid
+Urtid|forhistorisk
+Juratiden|jura
+Mesozoikum
+Kritt|kritt-tiden
+Trias
+Perm
+Seint på natta|grytidlig
+Olsok
+Lillejulaften
+Mørketid
+Matpause
+Storefri
+Friminutt
+Presens
+Preteritum
+Perfektum
+
+## smykke|hverdag|ting|smykke|Nevn et smykke eller noe man pynter seg med|Én ting|Smykker, piercinger, edelstener, hårpynt, bunadsølv og andre pyntegjenstander man har på seg godkjennes, men ikke vanlige klesplagg.
+Ring
+Halskjede|kjede;halssmykke;halsbånd
+Armbånd
+Øredobb|øredobber;ørepynt;øreringer;ørering
+Klokke|armbåndsur;ur
+Diamant|diamantring
+Giftering|vielsesring
+Gull|gullsmykke
+Perlekjede|perler;perle;perlesmykke
+Tiara|diadem
+Krone
+Brosje
+Piercing
+Sløyfe|hårsløyfe
+Slips
+Hårspenne|hårklype;hårklemme;hårspenner
+Sminke
+Hårbøyle|bøyle
+Hårbånd
+Hatt
+Skjerf|sjal
+Solbriller
+Ankelkjede|ankellenke;fotlenke
+Forlovelsesring
+Sølv|sølvsmykke
+Gullkjede|gullenke
+Sølvkjede
+Nesering|nesepiercing;nesestudd
+Navlepiercing
+Leppestift
+Neglelakk
+Falske negler|løsnegler;gelénegler
+Belte
+Veske|håndveske
+Parfyme
+Tatovering|gnitatovering
+Sølje|bunadsølje;søljer
+Bunadsølv
+Mansjettknapp|mansjettknapper
+Slipsnål|slipsklype
+Hårstrikk|scrunchie
+Lommetørkle|brystlommetørkle
+Tversoversløyfe|butterfly
+Blomsterkrans|blomsterkrans i håret;hårkrans
+Anheng
+Medaljong
+Charm|charms;berlokk
+Kors|korskjede
+Hjerteanheng|hjertesmykke
+Pandora-armbånd|pandora
+Vennskapsarmbånd|vennskapsbånd
+Perlearmbånd|loomarmbånd;gummistrikkarmbånd
+Armring|armring i sølv;bangle
+Tennisarmbånd
+Festivalarmbånd
+Choker
+Lenke|panserlenke;cuban link
+Tåring|tåringer
+Signetring
+Klassering|mesterskapsring
+Evighetsring|alliansering
+Humørring
+Septumpiercing|septumring;septum
+Tungepiercing
+Øyenbrynspiercing
+Leppepiercing
+Tragus|traguspiercing
+Helix|helixpiercing;bruskpiercing
+Industrial|industrialpiercing
+Tunnel i øret|tunneler;plugg;tøyning
+Ear cuff|earcuff
+Kreoler|hoops;store øreringer
+Ørestikker|ørepinner;studs
+Klips|øreclips;clips
+Dråpeøredobber
+Tanngull|grillz;gulltann
+Tannsmykke|tannstein
+Rubin
+Smaragd
+Safir
+Opal
+Ametyst
+Topas
+Turkis
+Rav
+Jade
+Granat
+Akvamarin
+Månestein
+Zirkonia|kubisk zirkonia
+Krystall|krystaller;swarovski
+Strass|rhinestones
+Bergkrystall
+Rosenkvarts
+Onyks
+Tigerøye
+Malakitt
+Lapis lazuli
+Platina
+Hvitt gull|hvitt gull-ring
+Rosegull
+Titan|stål
+Kobber|kobberarmbånd
+Tinn|samisk tinnarmbånd;tinntrådsarmbånd
+Lærarmbånd
+Trekuler|treperler
+Skjell|skjellkjede;puka-kjede;puka
+Makaroni-kjede|makaronikjede
+Pastiller-kjede|godterikjede;godteriarmbånd
+Knappenål|pin;pins;jakkemerke
+Button
+Broderi
+Medalje|orden;ordensbånd
+Ordførerkjede|ordførerkjede
+Rosenkrans
+Torshammer
+Davidsstjerne
+Amulett|talisman
+Øyet mot ondt|det onde øyet;hamsa;fatimas hånd
+Runesmykke|vikingsmykke
+Halsknapp|halsknapp til bunad;kragenål
+Beltespenne|bunadsbelte
+Bringesølv|bolesølv;ringnål
+Hårnål|hårpinne;hårpinner
+Hårkam
+Brudekrone
+Brudeslør|slør
+Fjær|fjærboa;boa
+Fjær i håret|fjærpynt;fascinator
+Paljetter|glitter;kroppsglitter
+Bindi
+Henna|mehndi
+Ansiktsmaling
+Falske vipper|løsvipper
+Pannebånd
+Bandana
+Turban
+Hodetørkle
+Lue
+Caps
+Hansker|lange hansker
+Vifte
+Monokkel|briller;lorgnett
+Lommeur|klokkekjede
+Smartklokke|apple watch
+Knapphullsblomst|blomst i jakka
+Corsage
+Kroppskjede|magekjede;midjekjede
+Ryggsmykke
+Håndkjede|ringarmbånd
+Nøkkelring|nøkkelknippe
+Mala|bønnekjede;buddhistarmbånd
+Hawaiikrans|lei
+Navnesmykke|navnekjede;bokstavsmykke
+Stjernetegnsmykke|stjernetegnkjede
+Livets tre
+Uendelighetssmykke
+Halvt hjerte|bff-kjede;best friends-kjede
+Silikonarmbånd|gummiarmbånd;livestrong-armbånd
+Dødningehodering
+Dogtag|dog tag;id-lapp
+Lærkjede|lærreim
+Tåneglelakk
+Parykk
+Extensions|hairextensions
+Rouge|highlighter
+Øyenskygge
+Julepynt i håret|nisselue
+17. mai-sløyfe|17 mai-sløyfe;17. mai-rosett;rosett
+Rosa sløyfe
+
+## bibliotek|hverdag|ting|bygning|Nevn noe du finner på et bibliotek|Én ting eller person|Medier, inventar, folk, tilbud og vanlige ting på et bibliotek godkjennes, men ikke titler på bestemte bøker.
+Bøker|bok
+Bibliotekar|bibliotekarer
+Hyller|bokhylle;bokhyller
+Stol|stoler
+Datamaskin|pc;datamaskiner;pc-er
+Bord|lesebord;arbeidsbord
+Stillhet|ro;fred og ro
+Tegneserier|tegneserie
+Folk|mennesker;besøkende;lånere
+Blader|magasiner;ukeblader;blad
+Aviser|avis
+Filmer|film;dvd
+Studenter|elever;skoleelever
+Lydbøker|lydbok
+Skrivere|skriver;printer
+Lånekort|bibliotekkort
+Sofa|sofaer
+Barnebøker|barnebok;bildebøker
+Leksikon|oppslagsverk
+Barneavdeling|barnekrok;barnehjørne
+Barn|unger;barnehagebarn
+Spill|dataspill;playstation-spill;tv-spill
+Brettspill
+CD|cd-er;musikk
+Skranke|resepsjon;utlånsskranke
+Lampe|leselampe;lamper
+Romaner|roman;skjønnlitteratur
+Fagbøker|faglitteratur;sakprosa
+Ordbok|ordbøker
+Krimbøker|krim
+Fantasy|fantasybøker
+Manga
+Ungdomsbøker
+Diktsamling|dikt;lyrikk
+Biografier|biografi
+Kokebøker|kokebok
+Reiseguider|reisebøker
+Kart
+Atlas
+Noter|notehefter
+Tidsskrifter|tidsskrift
+Historiebøker
+Skolebøker|pensumbøker;pensum
+Bibelen|bibel
+Koranen
+Eventyrbøker|eventyr
+Pekebøker|pekebok
+Lettlestbøker|lettlest
+Bøker på andre språk|engelske bøker
+E-bøker|e-bok;lesebrett
+Vinylplater|vinyl;plater
+Utlånsautomat|selvbetjeningsautomat;automat
+Innleveringsautomat|innleveringsluke;returkasse;innkast
+Strekkode|strekkodeleser;skanner
+Kopimaskin
+Wifi|internett;trådløst nett
+Stikkontakt|ladere;strømuttak
+Lesesal|leseplass;studieplass
+Grupperom|møterom;stillerom
+Lenestol
+Sakkosekk|saccosekk
+Puter
+Stige|krakk
+Boktralle|tralle;bokvogn
+Bokstøtte|bokstøtter
+Bokmerke|bokmerker
+Skilt|hysj-skilt;stille-skilt
+Støv
+Hysjing|hvisking;hysj
+Klokke
+Vindu|vinduer
+Dør
+Trapp
+Heis
+Toalett|do
+Garderobe|skap;garderobeskap
+Kafé|kaffeautomat
+Kaffe
+Søppelbøtte
+Planter|potteplante
+Plakater|plakat;oppslagstavle
+Brosjyrer|brosjyre
+Teppe|gulvteppe
+Lekekrok|leker
+Bamser|kosedyr
+Dukketeater
+Lesestund|eventyrstund;høytlesning
+Forfatterbesøk|forfatter;bokbad
+Foredrag|kurs;arrangement
+Språkkafé|språkkafe
+Leksehjelp|lekser
+Bokklubb|lesesirkel
+Sommerles|lesekampanje
+Quiz
+Konsert
+Filmvisning
+Utstilling|kunst;maleri
+Scene
+Strikkekafé|strikkekafe
+Makerspace|3d-printer;verksted
+Symaskin
+VR-briller|vr
+Podkaststudio|studio
+Playstation|xbox;nintendo switch;spillkonsoll
+Gamingrom|gaming-pc
+Verktøy til utlån|verktøy;drill
+Sportsutstyr|ski
+Frøbibliotek|frø
+Instrumenter
+Gitar
+Piano
+Hodetelefoner|headset
+Projektor|lerret;storskjerm
+TV|skjerm
+Nettbrett|ipad
+Tastatur|datamus
+Mikrofilm
+Gamle aviser|avisarkiv;arkiv
+Lokalhistorie|bygdebøker;bygdebok
+Kirkebøker
+Slektsbøker
+Håndskrifter|manuskript
+Sjeldne bøker|gamle bøker;førsteutgaver
+Magasin|kjeller
+Katalog|bibliotekkatalog;søkemaskin
+Kortkatalog|kartotek
+Deweynummer|dewey;deweysystemet
+Bokryggetikett|etikett;klistrelapp
+Plastbind|bokplast
+Stempel|datostempel
+Purring|gebyr;purregebyr;bot
+Reserverte bøker|reservasjonshylle
+Nyhetshylle|nyheter;nye bøker
+Bestselgere|bestselger
+Anbefalinger|bokanbefalinger;utvalgte bøker
+Bruktboksalg|kasserte bøker;boksalg
+Penn|blyant
+Papir
+Notatbok|skriveblokk
+Sekk|skolesekk
+Laptop|macbook
+Matpakke
+Kaffekopp|vannflaske;drikkefontene
+Vekter|sikkerhetsvakt;vakt
+Alarmport|sikkerhetsport;alarm
+Vaktmester|renholder
+Biblioteksjef|bibliotekleder
+Småbarnsforeldre|foreldre;mamma
+Pensjonister|eldre
+Barnevogn|barnevognparkering
+Sovende student|noen som sover
+Forskere|forsker
+Postkasse|postkasse for bøker
+Pakkeautomat
+Juletre|julepynt
+Globus
+Puslespill
+Sjakkbrett|sjakk
+Tegnesaker|fargeblyanter;tegneark
+Malebok|fargeleggingsark
+Lydisolert boks|telefonboks;telefonkabinett
+Lukt av bøker|boklukt;gammel boklukt
+Bokbuss
+Kunnskap|informasjon;læring
+Ord|bokstaver
+Historier|fortellinger;fantasi
+Leseombud
+Punktskriftbøker|blindeskrift;punktskrift
+Storskriftbøker|storskrift
+
+## butikkting|hverdag|ting|butikk|Nevn noe du finner i en klesbutikk|Én ting eller person|Klær, tilbehør, inventar, folk og vanlige ting i en klesbutikk godkjennes, men ikke navn på butikkjeder.
+Klær
+Bukse|bukser
+Genser|gensere
+T-skjorte|t-skjorter;tskjorte
+Kjole|kjoler
+Jakke|jakker
+Prøverom|prøverommet
+Sko
+Kleshenger|henger;hengere;kleshengere
+Speil
+Sokker
+Kasse|kassa;kassaapparat
+Skjorte
+Skjørt
+Truse|undertøy;truser;boksershorts;bokser
+Shorts
+Hettegenser|hoodie;hoodies
+Olabukse|jeans;dongeribukse;ongbukse
+Ansatt|butikkansatt;butikkmedarbeider;ekspeditør;selger
+Kunder|folk;kunde;mennesker
+Prislapp|prislapper
+Mannekeng|utstillingsdukke;utstillingsdukker;mannequin
+Lue|luer
+Skjerf
+Dress
+BH
+Votter|hansker
+Vanter
+Belte
+Topp|singlet
+Caps
+Smykker|smykke
+Øredobber
+Halskjede
+Veske|vesker
+Handlepose|pose;poser;bærepose
+Klesstativ|stativ
+Hyller|hylle
+Bluse
+Badetøy|badedrakt
+Bikini
+Badebukse
+Pysjamas|pysj;nattøy
+Dressjakke|blazer
+Tights|leggings
+Joggebukse
+Strømpebukse|strømper
+Regnjakke|regntøy
+Kåpe|frakk
+Boblejakke|dunjakke;vinterjakke
+Vest
+Cardigan|strikkejakke
+Ullundertøy|ulltøy;ull;stillongs
+Slips
+Sløyfe|tversoversløyfe
+Solbriller
+Hatt
+Joggesko
+Støvler|støvletter
+Høye hæler|pumps
+Sandaler|sandal
+Tøfler
+Treningsklær|treningstøy
+Barneklær|babyklær
+Body
+Dameklær|dameavdeling
+Herreklær|herreavdeling
+Barneavdeling
+Polo|poloskjorte;pikéskjorte
+Høyhalser|høyhalset genser;pologenser
+Collegegenser|collegejakke
+Olajakke|dongerijakke;jeansjakke
+Skinnjakke
+Skinnbukse
+Bomberjakke
+Fleecejakke|fleece
+Trenchcoat
+Poncho
+Anorakk
+Skibukse|ytterbukse;skidress
+Parkdress|vinterdress
+Kjeledress
+Cargobukse
+Chinos|finbukse;dressbukse
+Palazzo-bukse|vid bukse;baggy bukse
+Shapewear|hold in-truse
+G-streng|tanga
+Sports-BH
+Morgenkåpe|badekåpe
+Kosedress|onesie
+Ballkjole|selskapskjole
+Brudekjole
+Minikjole|sommerkjole
+Miniskjørt|olaskjørt
+Jumpsuit
+Overall|snekkerbukse
+Crop top|magetopp
+Lommebok|kortholder
+Sekk|ryggsekk
+Paraply
+Sokkepose|tennissokker;flerpakning sokker
+Ullsokker|raggsokker
+Ankelsokker
+Bukseseler|seler
+Pannebånd
+Hårstrikk|hårpynt;scrunchie
+Hårbøyle
+Klokke
+Ring|ringer
+Sminke
+Parfyme
+Neglelakk|leppepomade
+Skopuss|impregnering;impregneringsspray
+Størrelser|størrelse;størrelseslapp;str m
+Salg|tilbud;rabatt;50 prosent
+Salgsplakat|salgsskilt;skilt;plakater
+Tilbudskasse|tilbudskurv;tilbudsbord
+Kvittering|kassalapp
+Betalingsterminal|kortterminal;bankterminal
+Selvbetjent kasse|selvbetjening
+Gavekort
+Gaveinnpakning|gavepapir;gaveeske
+Alarmbrikke|tyverialarm;alarm;alarmbrikker
+Alarmport|sikkerhetsport
+Vekter|sikkerhetsvakt
+Overvåkningskamera|kamera
+Gardin|forheng;prøveromsgardin
+Knagg|knagger
+Krakk|stol;benk;sofa
+Kjedet kjæreste|ventende mann;ventende kjæreste
+Skohorn
+Målebånd
+Strykejern|damper;steamer
+Lamper|lys;spotlys
+Musikk|høyttaler;høyttalere
+Butikkvindu|utstillingsvindu;vindu
+Dør|inngang;svingdør
+Rulletrapp|trapp;heis
+Lager|varelager
+Pappesker|eske;esker;skoesker
+Handlekurv|handlenett;kurv
+Kø|kassakø
+Butikksjef|sjef;leder
+Stylist|personal shopper
+Skredder
+Motedesigner|merkeklær;designerklær
+Plagg på gulvet|rot;klær på gulvet
+Brettede klær|klesbunke;brettebord;bord
+Vaskelapp|vaskeanvisning;merkelapp
+Reserveknapp|knapp;knapper;ekstra knapp
+Glidelås|lomme;lommer
+Reklameskjerm|skjerm;reklame
+Kundeklubb|medlemskap;kundekort
+Returvarer|bytte;retur
+Kassedame
+Barn|foreldre;ungdommer
+Barnevogn
+Støv|tøylo
+Planter|dekorasjon;pynt
+Matte|teppe;gulv
+Nødutgang
+Buksepress|buksehenger
+Bunad|bunadskjorte
+Russedress|russebukse
+Fotballdrakt
+Kostyme|julegenser;nissedrakt
+Arbeidsklær|uniform
+Gravidklær|mammaklær;ammetopp
+Silkeskjorte|silketopp
+Linskjorte|linbukse
+Bomull|stoff
+Kasjmirgenser
+Buff|halstørkle
+Sjal
+Øreklaffer|ørevarmere
+Tøyveske|tote bag;handlenett i stoff
+Belteveske|rumpetaske;bumbag
+Crocs
+Flip-flops|flipflops;slippers;slides
+Mansjettknapper
+Lommetørkle
+Nålepute|knappenål;sikkerhetsnål
+Bruktklær|vintageklær

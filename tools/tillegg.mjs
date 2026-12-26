@@ -120,8 +120,9 @@ medisin: 'Paracet|paracetamol\nIbux|ibuprofen;ibumetin\nPenicillin\nMorfin\nRita
 };
 // Sexleketøy, pornosider og pornoskuespillere skal aldri være svar eller eksempler i spillet
 const SPERR = /^(.*dildo.*|.*vibrator|fleshlight.*|teledildonics|penisfutteral|penisring|onlyfans|pornhub|xvideos|xnxx|xhamster|brazzers|pornopedia|.*adult film database|pornografisk skuespiller|pornografiavhengighet|debbie does dallas|days in porn|johnny sins|mia khalifa|riley reid|jenna jameson|stormy daniels|traci lords|rocco siffredi|linda lovelace|belle delphine|brandi love)$/i, SPERR2 = /porno(skue|stjern|graf|mod|reg)/i;
+export const sperret = x => SPERR.test(x[1]) || SPERR2.test(x[3] || '');
 export function leggTil(id) {
-  const t = TILLEGG[id], fil = ROOT + `banks/${id}.json`; if (!fs.existsSync(fil)) return;
+  const t = TILLEGG[id], fil = ROOT + `tools/raa/${id}.json`; if (!fs.existsSync(fil)) return;
   const b = JSON.parse(fs.readFileSync(fil)), for_ = b.a.length, own = new Map();
   b.a = b.a.filter(x => !SPERR.test(x[1]) && !SPERR2.test(x[3] || '')); if (!t && b.a.length === for_) return; b.a.forEach(x => x[2].split(';').forEach(k => own.has(k) || own.set(k, x)));
   let ny = 0, plass = Math.min(40, b.a.length);
@@ -132,11 +133,11 @@ export function leggTil(id) {
     if (x) { if (fri.length) x[2] = [x[2], ...fri].join(';'); fri.forEach(k => { own.set(k, x); delete b.amb[k] }) }
     else { const y = [qid, name, fri.join(';'), why, s]; b.a.splice(i, 0, y); fri.forEach(k => { own.set(k, y); delete b.amb[k] }); ny++; return true } };
   for (const l of (t || '').replace(/\u00ad/g, '').split('\n')) {
-    if (l[0] === '+') { for (const x of JSON.parse(fs.readFileSync(ROOT + `banks/${l.slice(1)}.json`)).a) { let i = b.a.findIndex(y => y[4] < x[4]); inn(x[0], x[1], x[2].split(';'), x[3], x[4], i < 0 ? b.a.length : i) } continue }
+    if (l[0] === '+') { for (const x of JSON.parse(fs.readFileSync(ROOT + `tools/raa/${l.slice(1)}.json`)).a) { let i = b.a.findIndex(y => y[4] < x[4]); inn(x[0], x[1], x[2].split(';'), x[3], x[4], i < 0 ? b.a.length : i) } continue }
     if (!l) continue;
     const [name, al = ''] = l.split('|'), keys = [...new Set([name, ...al.split(';')].map(norm).filter(Boolean))];
     if (inn(`${id}:${norm(name).replace(/ /g, '-')}`, name, keys, '', 0, plass)) plass++;
   }
   b.n = b.a.length; fs.writeFileSync(fil, JSON.stringify(b)); console.log(id, 'tillegg:', ny, 'nye, i alt', b.n);
 }
-if (import.meta.url === `file://${process.argv[1]}`) fs.readdirSync(ROOT + 'banks').filter(f => f !== 'index.json').forEach(f => leggTil(f.slice(0, -5)));
+if (import.meta.url === `file://${process.argv[1]}`) fs.readdirSync(ROOT + 'tools/raa').forEach(f => leggTil(f.slice(0, -5)));

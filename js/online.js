@@ -65,6 +65,19 @@ async function pushProg(){if(!isAcct())return;const p=P();const{error}=await sb.
 function pushSoon(){if(!isAcct())return;clearTimeout(pushT);pushT=setTimeout(()=>pushProg().catch(console.warn),800)}
 function sendReport(rep){if(!NET.ok)return;ensureUser().then(()=>sb.from('reports').insert({bank:rep.id,question:rep.q,answer:rep.t.slice(0,80)})).catch(console.warn)}
 
+// Redaktørsiden for administrator: forslag fra spillere og hvordan spørsmålene faktisk går. Serveren avgjør tilgangen (kvalitet.sql)
+async function adminKvalitet(el){if(!NET.ok||!isAcct()||!(await sb.schema('public').rpc('is_admin')).data||!el.isConnected)return;
+  let R,Q;try{[R,Q]=await Promise.all([rpc('report_overview'),rpc('question_stats')])}catch(e){console.warn(e);el.innerHTML='<p>Tallene kunne ikke hentes akkurat nå.</p>';return}
+  await Promise.all([...new Set(R.map(x=>x.bank))].filter(id=>meta(id)).map(id=>loadBank(id).catch(()=>{})));if(!el.isConnected)return;
+  const pct=(a,b)=>b?Math.round(100*a/b)+' %':'–',sum=k=>Q.reduce((s,x)=>s+ +x[k],0),
+    tips=x=>{const b=BANK[x.bank],j=b&&judge(b,x.answer);return !b?'Spørsmålet er tatt ut':j?.a?`Godtas nå som «${esc(j.a.name)}»`:j?.amb?`Ligner på ${j.amb.slice(0,3).map(n=>'«'+esc(n)+'»').join(', ')}`:'Finnes ikke'},
+    N={ny:'Ny',alias:'Legges inn som skrivemåte',nytt:'Legges inn som nytt svar',avvist:'Avvist'};
+  el.innerHTML=`<h2 style="margin-top:28px">Forslag fra spillere</h2><p class="small muted">Bare du ser dette. Godkjente forslag legges inn i neste versjon av svarbanken, aldri midt i en dag.</p>
+   <div class="scroll"><table><thead><tr><th>Forslag</th><th>Spørsmål</th><th>Spillere</th><th>Kontroll</th><th>Avgjørelse</th></tr></thead><tbody>${R.map((x,i)=>`<tr><td>${esc(x.answer)}</td><td>${esc(x.question)}</td><td>${x.players}</td><td>${tips(x)}</td><td><select class="f" data-rs="${i}" aria-label="Avgjørelse for ${esc(x.answer)}">${Object.entries(N).map(([k,n])=>`<option value="${k}" ${k===x.status?'selected':''}>${n}</option>`).join('')}</select></td></tr>`).join('')||'<tr><td colspan="5" class="muted">Ingen forslag ennå.</td></tr>'}</tbody></table></div>
+   <h2 style="margin-top:28px">Slik går spørsmålene</h2><p class="small muted">Dagens dykk siste 90 dager, lavest svarprosent først. Rettet ${fmt(sum('fixed'))} ganger, angret ${fmt(sum('undone'))}.</p>
+   <div class="scroll"><table><thead><tr><th>Spørsmål</th><th>Vist</th><th>Fikk svar</th><th>Ikke godkjente forsøk</th><th>Rettet</th><th>Angret</th><th>Vanligste svar</th></tr></thead><tbody>${Q.map(x=>`<tr><td>${esc(meta(x.bank)?.q||x.bank)}</td><td>${fmt(+x.shown)}</td><td>${pct(+x.correct,+x.shown)}</td><td>${fmt(+x.misses)}</td><td>${fmt(+x.fixed)}</td><td>${fmt(+x.undone)}</td><td>${x.top.slice(0,5).map(t=>`${esc(t.name)} (${t.n})`).join(', ')||'–'}</td></tr>`).join('')||'<tr><td colspan="7" class="muted">Ingen tall ennå.</td></tr>'}</tbody></table></div>`;
+  el.querySelectorAll('[data-rs]').forEach(s=>s.onchange=async()=>{const x=R[+s.dataset.rs];try{await rpc('report_status',{p_bank:x.bank,p_answer:x.answer,p_status:s.value});toast('Lagret.')}catch(e){s.value=x.status;toast(e.message)}})}
+
 /* konto: knapper i menyen og panelet */
 function drawAcct(){const box=$('#acct');if(!box)return;box.hidden=!NET.ok;const p=P();
   box.innerHTML=isAcct()?`<button class="me" id="am">${avatar(coatOf(p),32)}<span>${esc(p.name||'Min konto')}</span></button>`:`<button class="btn ghost sm" id="ai">Logg inn</button><button class="btn cta sm" id="an">Opprett konto</button>`;
@@ -108,7 +121,7 @@ function acct(mode=isAcct()?'meg':'inn'){
 
 /* dagsresultat, antall dykkere og toppliste */
 function submitDaily(r){if(!NET.ok||r.kind!=='daily'||r.practice)return Promise.resolve();
-  return ensureUser().then(()=>rpc('submit_daily',{p_day:r.key,p_pts:r.pts,p_answers:r.ans.map((a,i)=>({id:r.ids[i],name:a.a?.name||null,tier:a.tier,pts:a.pts}))})).catch(e=>console.warn('Resultatet ble ikke lagret på serveren',e))}
+  return ensureUser().then(()=>rpc('submit_daily',{p_day:r.key,p_pts:r.pts,p_answers:r.ans.map((a,i)=>({id:r.ids[i],name:a.a?.name||null,tier:a.tier,pts:a.pts,miss:a.misses?.length||0,fix:a.corrected?1:0,undo:a.undo||0}))})).catch(e=>console.warn('Resultatet ble ikke lagret på serveren',e))}
 function countUp(el,n,ms=1200){const t0=performance.now();const f=t=>{const k=calm()?1:Math.min(1,(t-t0)/ms);el.textContent=fmt(n*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
 async function dayCount(el){if(!NET.ok||!el)return;try{const[n,top]=await Promise.all([rpc('day_count',{p_day:today()}),rpc('day_board',{p_day:today()})]);if(!el.isConnected)return;
   el.innerHTML=n?`<span class="avs">${top.slice(0,4).map(x=>avatar(x.suit||'gul',22)).join('')}</span><b id="cn">0</b> har fullført dagens dykk`:'Ingen har fullført dagens dykk ennå. Bli den første.';el.hidden=false;n&&countUp($('#cn',el),n)}catch{}}
@@ -256,7 +269,7 @@ async function gdRoom(code){
     if(host){$('#lb').innerHTML=`<div class="qcard">${head}<div class="row" style="margin-top:14px"><button class="btn ghost" id="stop">Avslutt spørsmålet nå</button><button class="btn ghost" id="end">Avslutt gruppedykket</button></div></div>`;
       $('#stop').onclick=()=>{L.rv=1;rpc('room_reveal',{p_code:code})};$('#end').onclick=()=>rpc('room_end',{p_code:code});tick();return}
     if(L.mine){const a=L.mine.a;$('#lb').innerHTML=`<div class="qcard">${head}<div class="fb"><p class="okline">${a?`<span class="okmark" aria-hidden="true">✓</span> Godkjent: <b>${esc(a.name)}</b>`:'<span class="okmark no" aria-hidden="true">–</span> Ingen svar'}</p><p class="muted">Svaret er sendt. Dybden avsløres når tiden er ute.</p></div></div>`;tick();return}
-    $('#lb').innerHTML=`<div class="qcard">${head}<div id="body"></div></div>`;ansBox($('#body'),b,send);tick()}
+    $('#lb').innerHTML=`<div class="qcard">${head}<div id="body"></div></div>`;ansBox($('#body'),b,send,()=>new Date(L.r.q_start)-snow()+L.r.q_secs*1000);tick()}
   async function drawReveal(){const r=L.r,b=BANK[r.ids[r.i]];
     const[{data:ans},sc]=await Promise.all([sb.from('room_answers').select('user_id,name,tier,pts').eq('code',code).eq('i',r.i),rpc('room_scores',{p_code:code})]);
     if(L.r.phase!=='reveal')return;const by=Object.fromEntries((ans||[]).map(a=>[a.user_id,a])),old=L.order;L.order=sc.map(x=>x.user_id);
@@ -279,12 +292,15 @@ async function gdRoom(code){
     snd('slutt');const w=sc[0]&&L.pl.find(p=>p.user_id===sc[0].user_id);if(w&&curMap&&(host||w.user_id===me.id)){curMap.pan(sc[0].pts,800);curMap.flag('f'+w.seat)}}}
 
 /* svarfelt for Gruppedykk: samme autoretting og valg mellom uklare navn som i dagens dykk */
-function ansBox(el,b,send){
+function ansBox(el,b,send,igjen=()=>9e9){
   el.innerHTML=`<form class="ansrow" id="f" autocomplete="off"><label class="sr" for="in">Ditt svar</label><input id="in" enterkeyhint="send" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="Skriv svaret ditt"><button class="btn cta">Send</button></form><div class="msg" id="msg" aria-live="polite"></div><div id="sg"></div>`;
   const inp=$('#in',el);inp.focus({preventScroll:true});
   $('#f',el).onsubmit=e=>{e.preventDefault();const v=inp.value.trim();if(!v)return;const j=judge(b,v);
+    // Retting: kort angrefrist uten å vise poeng. Fristen i rommet går som vanlig
+    if(j?.a&&j.kind==='fuzzy'){$('#msg',el).innerHTML=`Vi rettet «${esc(v)}» til <b>«${esc(j.a.name)}»</b>. <button type="button" class="btn ghost sm" id="undo">Angre</button>`;inp.readOnly=true;
+      const t=setTimeout(()=>inp.isConnected&&send(j.a,v),Math.max(0,Math.min(1500,igjen()-800)));$('#undo',el).onclick=()=>{clearTimeout(t);inp.readOnly=false;$('#msg',el).textContent='';inp.focus();inp.select()};return}
     if(j?.a)return send(j.a,v);
-    if(j?.amb){const ch=ambChoices(b,j.amb);$('#sg',el).innerHTML=ch.length?`<div class="sug"><span>«${esc(v)}» kan bety flere svar. Hvilket mener du?</span>${ch.map((a,i)=>`<button type="button" class="btn teal" data-ch="${i}">${esc(a.name)}</button>`).join('')}</div>`:'';
+    if(j?.amb){const ch=ambChoices(b,j.amb,j.mente);$('#sg',el).innerHTML=ch.length?`<div class="sug"><span>${j.mente?'Mente du':`«${esc(v)}» kan bety flere svar. Hvilket mener du?`}</span>${ch.map((a,i)=>`<button type="button" class="btn teal" data-ch="${i}">${esc(a.name)}</button>`).join('')}</div>`:'';
       if(!ch.length)$('#msg',el).textContent=`«${v}» kan bety flere svar. Skriv mer presist.`;el.querySelectorAll('[data-ch]').forEach(x=>x.onclick=()=>send(ch[+x.dataset.ch],v));return}
     snd('feil');$('#msg',el).innerHTML=`<span class="warn">«${esc(v)}» står ikke i svarbanken.</span> Prøv igjen.`;inp.select()}}
 

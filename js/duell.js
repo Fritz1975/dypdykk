@@ -69,10 +69,17 @@ function duelView(G,h){
     setTimeout(()=>{show();$('#dagain').onclick=e=>{e.target.disabled=true;h.again()};
       $('#dshare').onclick=async()=>{const t=`Dykkerduell i Dypdykk\n${nm(0)} ${fmt(a)} m – ${fmt(c)} m ${nm(1)}\n${w==null?'Uavgjort':nm(w)+' vant'}\n${location.origin+location.pathname}`;
         try{if(navigator.share)await navigator.share({text:t});else{await navigator.clipboard.writeText(t);toast('Resultatet er kopiert.')}}catch{}}},calm()?0:1200)}
-  $('#f').onsubmit=e=>{e.preventDefault();if(G.phase!=='q'||!h.mine(G))return;const v=inp.value.trim();if(!v)return;const b=BANK[G.ids[G.rnd-1]],j=judge(b,v);
-    if(!j?.a){$('#msg').innerHTML=`<span class="warn">${j?.amb?`«${esc(v)}» kan bety flere svar – skriv mer presist.`:`Fant ikke «${esc(v)}» i svarbanken. Prøv igjen.`}</span> Klokka går.`;curMap.pose('p'+G.turn,'d-puzzle',900);inp.select();return}
+  let vent=0;
+  $('#f').onsubmit=e=>{e.preventDefault();if(vent||G.phase!=='q'||!h.mine(G))return;const v=inp.value.trim();if(!v)return;const b=BANK[G.ids[G.rnd-1]],j=judge(b,v);
+    if(!j?.a){$('#msg').innerHTML=`<span class="warn">${j?.mente?`Mente du ${j.amb.map(n=>'«'+esc(n)+'»').join(' eller ')}? Skriv det på nytt.`:j?.amb?`«${esc(v)}» kan bety flere svar – skriv mer presist.`:`Fant ikke «${esc(v)}» i svarbanken. Prøv igjen.`}</span> Klokka går.`;curMap.pose('p'+G.turn,'d-puzzle',900);inp.select();return}
     if(G.used.some(u=>u.r===G.rnd&&u.q===j.a.q)){$('#msg').innerHTML=`<span class="warn">${esc(j.a.name)} er allerede brukt.</span> Klokka går.`;inp.select();return}
-    $('#msg').textContent=`${j.kind==='fuzzy'?`Rettet til ${j.a.name}. `:''}${j.a.name}: ${TIER[j.a.tier].n}, +${TIER[j.a.tier].p} m.`;h.submit(j,v)};
+    const ok=()=>{$('#msg').textContent=`${j.a.name}: ${TIER[j.a.tier].n}, +${TIER[j.a.tier].p} m.`;h.submit(j,v)};
+    if(j.kind!=='fuzzy')return ok();
+    // Retting: kort angrefrist uten poeng, innenfor spillerens egen tid
+    const dl=G.dl;$('#msg').innerHTML=`Vi rettet «${esc(v)}» til <b>«${esc(j.a.name)}»</b>. <button type="button" class="btn ghost sm" id="undo">Angre</button>`;inp.readOnly=true;
+    const slutt=()=>{clearTimeout(vent);vent=0;inp.readOnly=false};
+    vent=setTimeout(()=>{slutt();if(inp.isConnected&&G.phase==='q'&&G.dl===dl)ok()},Math.max(0,Math.min(1500,G.dl-Date.now()-700)));
+    $('#undo').onclick=()=>{slutt();$('#msg').textContent='Rettingen er angret. Klokka går.';inp.focus();inp.select()}};
   // Klokka: lesetid før første tur i runden, så 15 sekunder per tur
   S.tick=setInterval(()=>{const left=G.dl-Date.now();
     if(G.phase==='read'){$('#tn').textContent='';$('#tr').setAttribute('stroke-dashoffset',0);$('#tr').setAttribute('stroke','var(--line)');if(left<=0)h.go?.()}

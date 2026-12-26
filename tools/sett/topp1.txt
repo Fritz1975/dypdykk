@@ -1,0 +1,3730 @@
+## topp-yrke|hverdag|ting|yrke|Nevn et yrke|Ett svar|Yrker og profesjoner med norsk navn i Wikidata.
+Lege|doktor
+Lærer|skolelærer
+Politi|politimann;politibetjent;politikvinne
+Sykepleier|sjukepleier
+Snekker
+Brannmann|brannkonstabel;brannmannskap
+Advokat
+Rørlegger
+Elektriker
+Kokk
+Frisør
+Tannlege
+Pilot|flyger
+Ingeniør
+Tømrer
+Bonde|gårdbruker
+Barnehagelærer|førskolelærer
+Fisker
+Baker
+Butikkmedarbeider|butikkansatt
+Bussjåfør
+Skuespiller
+Fotballspiller
+Vaktmester
+Psykolog
+Journalist
+Arkitekt
+Selger
+Renholder|vaskehjelp;renholdsarbeider
+Kasserer
+Lastebilsjåfør|trailersjåfør
+Maler
+Veterinær|dyrlege
+Mekaniker|bilmekaniker
+Statsminister
+Rektor
+Servitør|kelner
+Politiker
+Programmerer|utvikler;systemutvikler
+Dommer
+Prest
+Soldat
+Fysioterapeut
+Barnevakt
+Kirurg
+Regnskapsfører
+Sanger
+Sveiser
+Taxisjåfør|drosjesjåfør
+Gartner
+Murer
+Slakter
+Vekter
+Jordmor
+Farmasøyt|apoteker
+Helsefagarbeider|hjelpepleier
+Resepsjonist
+Musiker
+Bibliotekar
+Flyvert|flyvertinne;kabinansatt
+Forfatter
+Kunstner
+Eiendomsmegler|megler
+Økonom
+Fotograf
+Designer
+Forsker
+Sosionom
+Astronaut
+Barista
+Revisor
+Sekretær
+Ambulansearbeider|ambulansesjåfør
+Vernepleier
+Barnevernspedagog
+Kaptein|skipskaptein
+Sjømann|matros
+Gravemaskinfører
+Optiker
+Konditor
+Skredder
+Urmaker
+Smed
+Modell
+Skomaker
+Danser
+Biolog
+Postbud
+Logoped
+Agronom
+Glassmester
+Feier
+Lokfører|togfører
+Meteorolog
+
+## topp-dyr|dyr|dyr|dyr|Nevn et dyr|Ett svar|Svarene er hentet fra Wikidata etter kriteriet i spørsmålet, sortert etter hvor kjent de er. Listen har høyst 1500 svar.
+Hund|bikkje
+Katt|pus
+Løve
+Elefant
+Hest
+Ku|storfe
+Tiger
+Gris|svin
+Sau
+Sjiraff|giraff
+Bjørn
+Elg
+Ape
+Kanin
+Ulv
+Rev
+Fisk
+Fugl
+Geit
+Slange
+Høne|kylling;høns
+Mus
+Sebra
+Krokodille
+Hai
+Delfin
+Hval
+Flodhest
+Panda|kjempepanda
+Pingvin
+Neshorn
+Hjort
+Rotte
+Kamel
+Reinsdyr|rein
+Isbjørn
+Esel
+Frosk
+Skilpadde
+Hamster
+Marsvin
+Ekorn
+Kenguru
+Koala
+Ørn
+And
+Gaupe
+Gorilla
+Leopard
+Gepard
+Pinnsvin
+Sel
+Øgle|firfisle
+Edderkopp
+Grevling
+Hare
+Rådyr
+Gås
+Lama
+Oter
+Kråke
+Papegøye
+Blekksprut
+Sjimpanse
+Ugle
+Dovendyr
+Krabbe
+Struts
+Jerv
+Alpakka
+Påfugl
+Bever
+Hyene
+Due
+Maur
+Maursluker
+Bie
+Laks
+Sommerfugl
+Svane
+Hummer
+Kalkun
+Flamingo
+Snegle
+Flaggermus
+Hvalross
+Vaskebjørn
+Jaguar
+Puma
+Spekkhogger
+Mark|meitemark
+Bøffel
+Okse
+Torsk
+Iguan
+Kameleon
+Mår
+Bison
+Orangutang
+Moskus
+Villsvin
+Nebbdyr
+Surikat
+Reke
+
+## topp-film|film|verk|film|Nevn en film|Ett svar|Svarene er hentet fra Wikidata etter kriteriet i spørsmålet, sortert etter hvor kjent de er. Listen har høyst 1500 svar.
+Titanic
+Harry Potter og de vises stein|harry potter;harry potter 1
+Star Wars|stjernekrigen
+Ringenes herre: Ringens brorskap|ringenes herre;lord of the rings;ringens brorskap;lotr
+Avatar
+Løvenes konge|lion king;the lion king
+Frost|frozen
+Shrek
+Flåklypa Grand Prix|flåklypa
+Gudfaren|the godfather;godfather
+Interstellar
+Inception
+Barbie
+Oppenheimer
+Tre nøtter til Askepott
+Alene hjemme|home alone
+Toy Story
+Biler|cars
+Max Manus
+Fast and Furious|the fast and the furious;fast & furious
+Oppdrag Nemo|finding nemo;nemo
+Grusomme meg|despicable me
+Minions
+The Dark Knight|dark knight
+Pulp Fiction
+Spider-Man|spiderman
+Avengers: Endgame|endgame
+The Avengers|avengers
+Batman
+Superman
+Forrest Gump
+The Matrix|matrix
+Jurassic Park
+Trolljegeren
+Kon-Tiki
+Den 12. mann|12. mann
+Bølgen
+Dune
+Gladiator
+Fight Club
+Vaiana|moana
+Joker
+Top Gun
+Iron Man
+Haisommer|jaws
+Frihetens regn|the shawshank redemption;shawshank redemption
+Ice Age|istid
+Kung Fu Panda
+Madagaskar|madagascar
+Zootropolis|zootopia
+Mamma Mia!
+Grease
+Love Actually
+Twilight
+Pirates of the Caribbean|pirates of the carribean
+Hunger Games|the hunger games;dødslekene
+Black Panther
+Deadpool
+James Bond: Skyfall|skyfall
+Casino Royale
+Askepott|cinderella
+Aladdin
+Den lille havfruen|the little mermaid
+Snøhvit|snow white;snøhvit og de syv dverger
+Skjønnheten og udyret|beauty and the beast
+Se opp|up
+Innsiden ut|inside out
+Olsenbanden
+Troll
+Rocky
+Rambo
+Terminator|the terminator
+Die Hard
+E.T.|et
+Tilbake til fremtiden|back to the future
+Mean Girls
+The Hangover|hangover
+Wolf of Wall Street|the wolf of wall street
+Django Unchained|django
+Scarface
+Hobbiten: En uventet reise|hobbiten;the hobbit
+Godzilla
+King Kong
+Verdens verste menneske
+Wicked
+Børning
+Snømannen|the snowman
+Elf|alv
+Polarekspressen|the polar express;polar express
+Parasitt|parasite
+Schindlers liste|schindler's list
+Seven|se7en
+Scream|skrik
+It|det
+Ratatouille
+Wall-E
+Nordsjøen
+Skjelvet
+Hodejegerne
+Tatt av kvinnen
+Affeksjonsverdi|sentimental value
+Hawaii, Oslo
+Buddy
+Mulan
+Bambi
+Peter Pan
+
+## topp-tvserie|film|verk|tvserie|Nevn en TV-serie|Ett svar|TV-serier fra hele verden med artikkel på minst 12 Wikipedia-språk, og alle norske, svenske og danske TV-serier og norske TV-programmer i Wikidata.
+Friends|venner for livet
+Skam
+Breaking Bad
+Game of Thrones|got
+Stranger Things
+The Simpsons|simpsons;simpsonfamilien
+Squid Game
+The Office
+Exit
+Grey's Anatomy|greys anatomy;greys
+Vikingane|vikingene;norsemen
+Lilyhammer
+Paradise Hotel
+Peaky Blinders
+Prison Break
+How I Met Your Mother|himym
+Gossip Girl
+Hotel Cæsar
+Kompani Lauritzen
+Farmen
+Family Guy
+The Big Bang Theory|big bang theory
+Svampebob Firkant|svampebob;spongebob;spongebob squarepants
+Okkupert
+Modern Family
+The Last of Us
+Wednesday
+Rådebank
+Brooklyn Nine-Nine|brooklyn 99;b99
+Better Call Saul
+Sherlock
+Black Mirror
+Side om side
+Suits
+The Walking Dead|walking dead
+Vikings
+La casa de papel|money heist
+The Sopranos|sopranos
+Kongen av Queens|king of queens
+Two and a Half Men|to og en halv mann
+South Park
+Pokémon
+The Crown
+Narcos
+Lost
+Bridgerton
+House|house m.d.
+Dexter
+The Boys
+Euphoria
+The Summer I Turned Pretty
+Outer Banks|obx
+Vampire Diaries|the vampire diaries
+Riverdale
+Førstegangstjenesten
+Furia
+Broen|bron
+Phineas og Ferb|phineas and ferb
+Jul i Blåfjell
+Jul i Skomakergata|skomakergata
+Månetoppen
+Snøfall
+The Julekalender
+Ragnarok
+Mandalorian|the mandalorian
+House of the Dragon
+Succession
+Emily in Paris
+Sex og singelliv|sex and the city
+Seinfeld
+Heimebane
+State of Happiness|lykkeland
+Makta
+Kids in Crime
+Skal vi danse
+Idol
+71 grader nord
+Mesternes mester
+Nytt på nytt
+Ex on the Beach
+Love Island
+The Bear
+Yellowstone
+Chernobyl
+Band of Brothers
+Naruto
+One Piece
+Dragon Ball
+Arcane
+The Witcher|witcher
+Adolescence
+Arrested Development
+Desperate Housewives|frustrerte fruer
+Baywatch
+Matador
+Peppa Gris|peppa pig
+Paw Patrol
+Postmann Pat
+Pingu
+Tom og Jerry|tom and jerry
+Uti vår hage
+Match
+Team Ingebrigtsen
+
+## topp-rett|mat|mat|rett|Nevn en matrett eller matvare|Ett svar|Retter og matvarer fra hele verden med norsk navn, alt Wikidata regner som en slags «rett» (også brød, honning og iskrem).
+Pizza
+Taco
+Hamburger|burger
+Fårikål
+Spaghetti|spagetti;spaghetti bolognese
+Pasta
+Kjøttkaker|kjøttkake
+Lasagne
+Sushi
+Brød
+Pannekaker|pannekake
+Kebab
+Pølse|pølser
+Biff
+Fiskekaker|fiskekake
+Pinnekjøtt
+Ribbe|svineribbe
+Fiskegrateng
+Grøt|havregrøt
+Kylling
+Suppe
+Ris
+Laks
+Lapskaus
+Pommes frites|fries
+Raspeball|komle;klubb;kumle;potetball
+Vafler|vaffel
+Lutefisk
+Kjøttboller
+Salat
+Tomatsuppe
+Ost
+Risgrøt|risengrynsgrøt
+Fish and chips|fish & chips
+Egg
+Potet
+Karbonader|karbonade
+Omelett
+Is|iskrem
+Brunost|geitost
+Makaroni
+Pytt i panne
+Rømmegrøt
+Torsk
+Wok
+Finnbiff
+Kyllingsuppe
+Fiskesuppe
+Fiskeboller
+Bacon
+Lefse
+Knekkebrød
+Syltetøy
+Smalahove
+Curry|karri
+Tikka masala|chicken tikka masala;kylling tikka masala
+Ramen
+Nudler
+Burrito
+Nuggets|kyllingnuggets;chicken nuggets
+Kake|bløtkake
+Leverpostei
+Kjøttdeig
+Bønner
+Rekesalat
+Chili con carne
+Nachos
+Potetmos
+Potetgull|chips
+Boller|bolle
+Toast
+Carbonara|pasta carbonara;spaghetti carbonara
+Pølse i brød|hotdog;hot dog
+Biff stroganoff|stroganoff
+Benløse fugler
+Honning
+Skinke
+Reker
+Risotto
+Pad thai
+Quesadilla
+Paella
+Gulasj
+Couscous
+Falafel
+Hummus
+Vårruller
+Tacograteng
+Plukkfisk
+Rakfisk
+Kåldolmer
+Dumplings
+Smørbrød
+Blodpudding
+Syltelabb
+Enchiladas
+Croissant
+Moussaka
+Ravioli
+Gnocchi
+Tortilla
+Tapas
+Ertesuppe
+Betasuppe
+
+## topp-sang|musikk|verk|sang|Nevn en låt|Ett svar|Svarene er hentet fra Wikidata etter kriteriet i spørsmålet, sortert etter hvor kjent de er. Listen har høyst 1500 svar.
+Take On Me
+Bohemian Rhapsody
+Shape of You
+Blinding Lights
+Billie Jean
+Dancing Queen
+Mamma Mia
+Someone Like You
+Faded
+Thriller
+Levels
+Bad Guy
+Despacito
+Ja, vi elsker dette landet|ja vi elsker
+Wonderwall
+Rolling in the Deep
+Hello
+All I Want for Christmas Is You|all i want for christmas
+Last Christmas
+Wake Me Up
+Baby
+Viva la Vida
+Smells Like Teen Spirit
+Fairytale
+The Fox|what does the fox say;the fox (what does the fox say?)
+Firestone
+Hey Jude
+Let It Be
+Yesterday
+Imagine
+Hotel California
+Stairway to Heaven
+We Will Rock You
+We Are the Champions
+Don't Stop Me Now
+Perfect
+Thinking Out Loud
+Halo
+Single Ladies
+Umbrella
+Diamonds
+Uptown Funk
+Happy
+Gangnam Style
+Old Town Road
+Sweet Child o' Mine
+Highway to Hell
+Thunderstruck
+Back in Black
+Lose Yourself
+Beat It
+Smooth Criminal
+Purple Rain
+Fix You
+Yellow
+Shake It Off
+Love Story
+Anti-Hero
+Blank Space
+Espresso
+Birds of a Feather
+APT.
+Golden
+Flowers
+Wrecking Ball
+Party in the U.S.A.
+Poker Face
+Bad Romance
+Shallow
+Firework
+Roar
+Hot n Cold
+As It Was
+Watermelon Sugar
+Sorry
+Love Yourself
+Waterloo
+The Winner Takes It All
+Gimme! Gimme! Gimme!|gimme gimme gimme
+Africa
+Livin' on a Prayer|livin on a prayer
+Eye of the Tiger
+The Final Countdown|final countdown
+Never Gonna Give You Up
+Let It Go|la den gå
+Titanium
+My Heart Will Go On
+I Will Always Love You
+Zombie
+Mr. Brightside
+Seven Nation Army
+In the End
+Numb
+Every Breath You Take
+Jolene
+Nothing Else Matters
+Enter Sandman
+Bjelleklang|jingle bells
+Glade jul|silent night
+Optimist
+Kjærlighet
+Harryland
+Splitter pine
+Vill ha dig
+Euphoria
+Tattoo
+Sandstorm
+Barbie Girl
+Macarena
+Waka Waka
+
+## topp-fotballklubb|sport|sted|fotballklubb|Nevn en fotballklubb|Ett svar|Svarene er hentet fra Wikidata etter kriteriet i spørsmålet, sortert etter hvor kjent de er. Listen har høyst 1500 svar.
+Manchester United|man united;man utd;man u;united
+Liverpool
+Rosenborg|rbk
+Brann
+Barcelona|fc barcelona;barca
+Real Madrid
+Manchester City|man city;city
+Arsenal
+Chelsea
+Bodø/Glimt|glimt;bodø glimt
+Vålerenga|vif
+Tottenham|tottenham hotspur;spurs
+Viking
+Molde
+Paris Saint-Germain|psg
+Bayern München|bayern munich;bayern
+Lillestrøm|lsk
+Juventus|juve
+AC Milan|milan
+Inter|inter milan;internazionale
+Borussia Dortmund|dortmund;bvb
+Leeds United|leeds
+Newcastle United|newcastle
+Aston Villa|villa
+Everton
+West Ham United|west ham
+Fredrikstad|ffk
+Tromsø|til
+Start|ik start
+Odd|odds ballklubb
+Strømsgodset|godset
+Stabæk
+Atlético Madrid|atletico madrid;atletico
+Ajax
+Haugesund|fk haugesund;fkh
+Sarpsborg 08|sarpsborg
+Aalesund|aafk
+Sandefjord
+Lyn
+Skeid
+KFUM Oslo|kfum
+HamKam|ham-kam;hamarkameratene
+Kristiansund|kristiansund bk;kbk
+Leicester City|leicester
+Wolverhampton Wanderers|wolves;wolverhampton
+Crystal Palace
+Brighton|brighton & hove albion
+Fulham
+Brentford
+Nottingham Forest|forest
+Southampton
+Burnley
+Sunderland
+Blackburn Rovers|blackburn
+Celtic
+Rangers|glasgow rangers
+Roma|as roma
+Napoli
+Lazio
+Benfica
+Porto|fc porto
+Sporting|sporting lisboa;sporting cp
+Sevilla
+Valencia
+Villarreal
+Real Sociedad
+Athletic Bilbao|bilbao
+Real Betis|betis
+RB Leipzig|leipzig
+Bayer Leverkusen|leverkusen
+FC København|københavn;fck
+Brøndby
+Malmö FF|malmø;malmö
+Midtjylland|fc midtjylland
+AIK
+Hammarby
+Djurgården
+IFK Göteborg|gøteborg
+Galatasaray
+Fenerbahçe|fenerbahce
+Beşiktaş|besiktas
+PSV Eindhoven|psv
+Feyenoord
+Inter Miami
+Al-Nassr|al nassr
+Al-Hilal|al hilal
+LA Galaxy|los angeles galaxy
+Boca Juniors
+River Plate
+Santos
+Flamengo
+Marseille|olympique marseille
+Lyon|olympique lyon
+Monaco|as monaco
+Bournemouth
+Sheffield United
+Sheffield Wednesday
+Derby County|derby
+Mjøndalen
+Bryne
+Sogndal
+Kongsvinger|kil
+Raufoss
+Hødd
+Moss
+Ranheim
+Egersund
+Salzburg|red bull salzburg
+Schalke 04|schalke
+Atalanta
+
+## topp-skuespiller|film|person|skuespiller|Nevn en skuespiller|Ett svar|Svarene er hentet fra Wikidata etter kriteriet i spørsmålet, sortert etter hvor kjent de er. Listen har høyst 1500 svar.
+Leonardo DiCaprio|dicaprio
+Brad Pitt
+Tom Cruise
+Johnny Depp
+Tom Hanks
+Will Smith
+Aksel Hennie
+Angelina Jolie
+Kristofer Hivju|hivju
+Robert De Niro|de niro
+Al Pacino
+Dwayne Johnson|the rock
+Adam Sandler
+Morgan Freeman
+Jennifer Aniston
+Tom Holland
+Zendaya
+Margot Robbie
+Emma Watson
+Daniel Radcliffe
+Ryan Reynolds
+Ryan Gosling
+Robert Downey Jr.|robert downey jr;downey
+Jim Carrey
+Julia Roberts
+Arnold Schwarzenegger|schwarzenegger;arnold
+Sylvester Stallone|stallone
+Timothée Chalamet|timothee chalamet;chalamet
+Scarlett Johansson
+Jennifer Lawrence
+Matt Damon
+George Clooney
+Pål Sverre Hagen
+Nicolas Cage
+Cillian Murphy
+Keanu Reeves
+Samuel L. Jackson
+Denzel Washington
+Meryl Streep
+Sandra Bullock
+Kevin Hart
+Jason Statham
+Bruce Willis
+Christian Bale
+Matthew McConaughey
+Ben Affleck
+Natalie Portman
+Emma Stone
+Chris Hemsworth
+Chris Evans
+Chris Pratt
+Hugh Jackman
+Hugh Grant
+Heath Ledger
+Robin Williams
+Eddie Murphy
+Harrison Ford
+Sean Connery
+Daniel Craig
+Pierce Brosnan
+Roger Moore
+Vin Diesel
+Paul Walker
+Jackie Chan
+Marilyn Monroe
+Charlie Chaplin
+Renate Reinsve
+Nicolai Cleve Broch
+Jakob Oftebro
+Thorbjørn Harr
+Herman Flesvig
+Trond Espen Seim
+Ane Dahl Torp
+Tobias Santelmann
+Stellan Skarsgård
+Alexander Skarsgård
+Mads Mikkelsen
+Steven Van Zandt
+Liv Ullmann
+Wenche Foss
+Leif Juster
+Anders Baasmo|anders baasmo christiansen
+Jon Øigarden
+Anders Danielsen Lie
+Rolv Wesenlund
+Henki Kolstad
+Kate Winslet
+Anne Hathaway
+Joaquin Phoenix
+Jack Nicholson
+Jack Black
+Owen Wilson
+Ben Stiller
+Will Ferrell
+Steve Carell
+Millie Bobby Brown
+Pedro Pascal
+Sydney Sweeney
+Jenna Ortega
+Bryan Cranston
+Robert Pattinson
+Kristen Stewart
+Anthony Hopkins
+Clint Eastwood
+Mel Gibson
+Liam Neeson
+Russell Crowe
+Orlando Bloom
+Elijah Wood
+Ian McKellen
+
+## topp-klaer|hverdag|ting|klesplagg|Nevn et klesplagg|Ett svar|Klesplagg, sko og hodeplagg med norsk navn i Wikidata.
+Bukse
+Genser
+T-skjorte|t-shirt;tskjorte
+Jakke
+Sokker|sokk
+Skjorte
+Kjole
+Skjørt
+Lue
+Hettegenser|hoodie
+Shorts|kortbukse
+Truse
+Boksershorts|bokser;boxershorts
+Sko
+Jeans|dongeribukse;olabukse;denimbukse
+BH|brystholder
+Votter|vott
+Hansker|hanske
+Skjerf
+Caps
+Topp|singlet
+Strømpebukse
+Dress
+Joggebukse
+Hatt
+Frakk|kåpe
+Vest
+Regnjakke
+Strikkegenser|ullgenser
+Dressjakke|blazer
+Slips
+Boblejakke|dunjakke
+Bunad
+Belte
+Underbukse
+Bikini
+Badebukse|badeshorts
+Badedrakt
+Bluse
+Støvler|støvel
+Joggesko|sneakers
+Pysjamas|pyjamas
+Tights|leggings
+Cardigan|kofte;strikkejakke
+Høyhælte sko|høye hæler;pumps
+Stillongs
+Sandaler|sandal
+Superundertøy|ulltrøye
+Regnbukse
+Tøfler|tøffel
+Allværsjakke|skalljakke
+Dongerijakke|olajakke
+Skinnjakke
+Morgenkåpe|badekåpe
+Trøye
+Pologenser|høyhalset genser
+Piquéskjorte|poloskjorte;pique
+Sløyfe
+Buff
+Lusekofte
+Parkdress
+Regndress
+Skibukse
+Dressbukse
+Overall|snekkerbukse
+Selebukse
+Kjeledress|jumpsuit
+Smoking
+Brudekjole
+Slippers|flip flops;flipflops
+Strømper|strømpe
+Anorakk
+Treningsjakke
+Beanie
+Cargobukse
+Miniskjørt
+Undertrøye
+Vindjakke
+Kilt
+Kimono
+Sari
+Turban
+Hijab
+Poncho
+Forkle
+Pannebånd
+Bukseseler|seler
+Leggvarmere
+Body
+Tunika
+Sydvest
+Gummistøvler
+Treningsdress|joggedress
+Fleecejakke|fleece
+Snippkjole|kjole og hvitt
+Trenchcoat
+Korsett
+Bandana
+Alpelue|beret
+Flosshatt
+Balaklava|finlandshette
+Sjal
+
+## topp-dataspill|spill|verk|dataspill|Nevn et dataspill|Ett svar|Data- og videospill med artikkel på minst 12 Wikipedia-språk, og alle LEGO-spill.
+Minecraft
+Fortnite
+FIFA|ea sports fc;ea fc;fc 25;fc 26
+Call of Duty|cod
+Counter-Strike|cs;csgo;cs2;cs go;counter strike 2;counter strike global offensive
+League of Legends|lol
+Grand Theft Auto V|gta;gta 5;gta v;grand theft auto
+The Sims|sims
+Roblox
+Super Mario Bros.|super mario;mario
+Mario Kart
+World of Warcraft|wow
+Tetris
+Pokémon|pokemon
+Pac-Man|pacman
+Valorant
+Rocket League
+Overwatch
+Among Us
+Red Dead Redemption 2|red dead;red dead redemption;rdr2
+The Legend of Zelda|zelda
+The Last of Us
+God of War
+Assassin's Creed
+Battlefield
+Football Manager|fm
+Apex Legends|apex
+Dota 2|dota
+Halo
+Elden Ring
+Skyrim|the elder scrolls v: skyrim
+The Witcher 3|the witcher;witcher
+Cyberpunk 2077|cyberpunk
+Sonic the Hedgehog|sonic
+Animal Crossing
+Wii Sports
+Angry Birds
+Terraria
+Hogwarts Legacy
+Stardew Valley
+Age of Empires|aoe
+Civilization|civ
+Hearts of Iron IV|hoi4;hearts of iron
+PUBG|playerunknown's battlegrounds
+Rainbow Six Siege|rainbow six;r6
+Diablo
+StarCraft
+Fall Guys
+Farming Simulator
+Euro Truck Simulator 2|euro truck simulator
+Cities: Skylines
+SimCity|sim city
+NHL
+NBA 2K
+F1|formula 1
+Forza Horizon|forza
+Gran Turismo
+Need for Speed|nfs
+Doom
+Half-Life
+Portal
+Super Smash Bros.|smash;smash bros;super smash
+Mario Party
+Donkey Kong
+LEGO Star Wars
+LEGO Batman
+LEGO City Undercover
+Guitar Hero
+Just Dance
+SingStar
+Crash Bandicoot
+Spyro the Dragon|spyro
+Tomb Raider
+Uncharted
+Spider-Man|marvel's spider-man
+Resident Evil
+Dark Souls
+Fallout
+Dead by Daylight
+Phasmophobia
+Rust
+ARK: Survival Evolved|ark
+Garry's Mod|gmod
+Subnautica
+Hollow Knight
+Undertale
+Cuphead
+Baldur's Gate 3|baldurs gate
+Hades
+It Takes Two
+Lethal Company
+Pong
+Space Invaders
+Snake
+Kabal|solitaire
+Minesveiper|minesweeper
+Street Fighter
+Mortal Kombat
+Tekken
+Metal Gear Solid
+Final Fantasy
+Kirby
+Splatoon
+Monster Hunter
+Hitman
+Far Cry
+Team Fortress 2|tf2
+Left 4 Dead
+Valheim
+RuneScape
+
+## topp-guttenavn|hverdag|ord|guttenavn|Nevn et guttenavn|Ett svar|Svarene er hentet fra Wikidata etter kriteriet i spørsmålet, sortert etter hvor kjent de er. Listen har høyst 1500 svar.
+Ole
+Lars
+Per
+Jakob|jacob
+Lukas|lucas
+Emil
+Oskar|oscar
+Magnus
+Kristian|christian
+Henrik
+Jonas
+Martin
+Erik
+Eirik
+Noah
+Oliver
+William
+Filip|philip
+Thomas|tomas
+Andreas
+Markus|marcus
+Mathias|matias;mattias
+Sander
+Tobias
+Elias
+Isak|isac
+Aksel|axel
+Jan
+Kåre
+Knut
+Alexander|aleksander
+Daniel
+Hans
+Olav
+Arne
+Petter
+Peter
+Johannes
+Kristoffer|christoffer
+Simen
+Fredrik
+Håkon|haakon
+Jens
+Theodor|teodor
+Sebastian
+Ludvig
+Victor|viktor
+Jørgen
+Benjamin
+Adrian
+Odin
+Johan
+Sondre
+Anders
+Morten
+Trond
+Geir
+Svein
+Bjørn
+Kjell
+Tor|thor
+Harald
+Espen
+Stian
+Even
+Ola
+Mohammed|muhammad;mohammad;mohamed
+Pål
+Paul
+Leon
+Kasper|casper
+Tore
+Nils
+Liam
+Gustav
+Herman
+Mikkel
+Sverre
+Rune
+Øyvind
+Eivind
+Terje
+Marius
+Håvard
+Finn
+David
+Kevin
+Sigurd
+Trym
+Vetle
+Ulrik
+Erling
+Linus
+Adam
+Max
+Gunnar
+Leif
+Einar
+Torstein
+Sindre
+Robin
+Iver
+Ivar
+Vegard
+Joakim
+Steinar
+Odd
+Roar
+Frode
+Eskil
+
+## topp-jentenavn|hverdag|ord|jentenavn|Nevn et jentenavn|Ett svar|Svarene er hentet fra Wikidata etter kriteriet i spørsmålet, sortert etter hvor kjent de er. Listen har høyst 1500 svar.
+Emma
+Nora|norah
+Sofie|sophie
+Kari
+Anna
+Ida
+Ingrid
+Sara|sarah
+Maria
+Emilie
+Thea|tea
+Maja|maia;maya
+Anne
+Julie
+Marie
+Hanna|hannah
+Ella
+Olivia
+Linnea|linnéa
+Amalie
+Lise
+Frida
+Vilde
+Silje
+Camilla|kamilla
+Ingeborg
+Mia
+Leah|lea
+Astrid
+Sofia|sophia
+Karoline|caroline
+Malin
+Eline
+Kristine|christine
+Lisa
+Mari
+Marte|marthe
+Tiril
+Solveig
+Mathilde|matilde
+Aurora
+Oda
+Hedda
+Jenny
+Selma
+Victoria|viktoria
+Martine
+Andrea
+Elise
+Kristin
+Siri
+Berit
+Hege
+Helene
+Line
+Stine
+Ada
+Live
+Synne
+Tone
+Eva
+Randi
+Turid
+Inger
+Bente
+Anita
+Marit
+Trine
+Liv
+Else
+Heidi
+Linda
+Nina
+Monica|monika
+Elisabeth
+Iben
+Hilde
+Pernille
+Rikke
+Celine
+Tina
+Alma
+Signe
+Johanne
+Agnes
+Sigrid
+Guro
+Ragnhild
+Mille
+Alva
+Ellinor
+Iselin
+Karen
+Katrine|cathrine;kathrine
+Lena
+Oline
+Isabella
+Ellen
+Gerd
+Bjørg
+Vigdis
+Åse
+Wenche
+Elin
+Mona
+Laura
+Nathalie|natalie
+Eira
+Tomine
+Helle
+
+## topp-pattedyr|dyr|dyr|pattedyr|Nevn et pattedyr|Ett svar|Alle pattedyr (klassen Mammalia) med norsk navn: arter og grupper som «hval» eller «bjørn». Utdødde arter teller.
+Hund
+Hval
+Menneske
+Katt
+Ku|storfe
+Elefant
+Delfin
+Hest
+Løve
+Bjørn
+Gris|svin
+Sau
+Elg
+Ape
+Ulv
+Tiger
+Flaggermus
+Geit
+Sjiraff
+Rev
+Mus
+Rotte
+Isbjørn
+Kanin
+Hare
+Hjort
+Reinsdyr|rein
+Sel
+Spekkhogger
+Blåhval
+Nebbdyr
+Sebra
+Kenguru
+Gorilla
+Sjimpanse
+Flodhest
+Neshorn
+Panda|kjempepanda
+Ekorn
+Gaupe
+Kamel
+Koala
+Esel
+Rådyr
+Pinnsvin
+Leopard
+Gepard
+Hamster
+Marsvin
+Bever
+Oter
+Grevling
+Jerv
+Nise
+Hyene
+Mammut
+Lama
+Orangutang
+Dovendyr
+Hvalross
+Alpakka
+Villsvin
+Vaskebjørn
+Puma
+Jaguar
+Lemen
+Mår
+Knølhval
+Spermhval
+Vågehval
+Finnhval
+Narhval
+Bison
+Bøffel
+Moskus
+Fjellrev|polarrev
+Surikat
+Røyskatt
+Mink
+Maursluker
+Beltedyr
+Antilope
+Gaselle
+Chinchilla
+Bavian
+Okapi
+Dromedar
+Jak
+Muldyr
+Piggsvin|hulepinnsvin
+Muldvarp
+Spissmus
+Snømus
+Ilder
+Ørkenrev
+Rødrev
+Brunbjørn
+Svartbjørn
+Sjakal
+Prærieulv|coyote
+Dingo
+Steinkobbe
+Lemur
+Kapybara|capybara
+Tapir
+Hvithval|beluga
+Vombat
+Pungdjevel|tasmansk djevel
+Impala
+Snøleopard
+
+## topp-fisk|dyr|dyr|fisk|Nevn en fisk|Ett svar|Strålefinnefisker og bruskfisker (haier, skater) med norsk navn. Hvaler og blekkspruter er ikke fisk.
+Laks
+Torsk|skrei
+Ørret|aure
+Sei
+Makrell
+Hyse|kolje
+Sild
+Gjedde
+Kveite|hellefisk
+Hai
+Gullfisk
+Abbor
+Tunfisk
+Klovnefisk
+Ål
+Røye
+Steinbit
+Breiflabb
+Hvithai
+Rødspette
+Piraja
+Uer
+Lyr
+Lange
+Brosme
+Skate
+Sjøhest
+Karpe
+Kulefisk|blåsefisk
+Flyndre
+Sardin
+Ansjos
+Havabbor
+Regnbueørret
+Sik
+Harr
+Brisling
+Lodde
+Sverdfisk
+Håkjerring
+Hammerhai
+Tigerhai
+Hvalhai
+Brugde
+Pigghå
+Håbrann
+Piggvar
+Blåkveite
+Sjøørret
+Mort
+Brasme
+Lake
+Leppefisk
+Berggylt|berggylte
+Rognkjeks|rognkall
+Horngjel
+Stør
+Stingsild
+Ørekyt|ørekyte
+Suter
+Gjørs
+Lomre
+Rokke|piggrokke
+Malle
+Guppy
+Kampfisk
+Tilapia
+Dorade
+Flygefisk
+Månefisk
+Havål
+Sandflyndre
+Hvitting
+Knurr
+Fjesing
+Ulke
+Tangsprell
+Taggmakrell
+Djevelrokke|manta
+Sil|tobis
+Kolmule
+Lysing
+Vassild
+Laue
+Vederbuk
+Lagesild
+Krøkle
+Blåhai
+Sebrafisk
+Neontetra
+Havmus
+Blåstål
+Grønngylt
+Bergnebb
+Pangasius
+Barrakuda
+Marlin
+Seilfisk
+Skolest
+Tunge|sjøtunge
+Kirurgfisk
+Koi
+Oksehai
+
+## topp-idrett|sport|aktivitet|idrett|Nevn en idrett|Ett svar|Idretter og sportsgrener med norsk navn i Wikidata.
+Fotball
+Håndball
+Langrenn|ski;skigåing
+Basketball|basket
+Ishockey|hockey
+Tennis
+Svømming
+Friidrett
+Volleyball
+Skiskyting
+Alpint|alpin
+Turn
+Golf
+Boksing
+Skihopp|hopp
+Sykling
+Bandy
+Innebandy
+Badminton
+Skøyter|hurtigløp på skøyter;hurtigløp;skøyteløp
+Løping
+Snowboard
+Judo
+Karate
+Taekwondo
+Amerikansk fotball
+Dans
+Ridning
+Bryting
+Bordtennis
+Sjakk
+Rugby
+Baseball
+Kunstløp
+Roing
+Curling
+Padling|kajakk
+Klatring
+Dart
+Orientering
+Seiling
+Padel
+Squash
+Maraton
+Fekting
+Bueskyting
+Vektløfting
+Spydkast|spyd
+Lengdehopp|lengde
+Høydehopp|høyde
+Stavhopp|stav
+Kulestøt|kule
+Diskoskast|diskos
+Sleggekast|slegge
+Hekkeløp|hekk
+Formel 1
+Motocross
+Surfing
+Kampsport|mma
+Triatlon
+Kombinert|nordisk kombinert
+Cricket
+Skating|skateboard
+Bowling
+Biljard
+Snooker
+Cheerleading
+Landhockey
+Vannpolo
+Stuping
+Slalåm|slalom
+Storslalåm|storslalom
+Utfor
+Super-G
+Freestyle
+Telemark
+Rytmisk gymnastikk|rytmisk sportsgymnastikk;rsg
+Sprangridning
+Dressur
+Travsport|trav
+Bob|bobsleigh
+Aking
+Skeleton
+Sandvolleyball|beachvolleyball
+Strandhåndball
+Futsal
+Softball
+Lacrosse
+Frisbeegolf|discgolf;frisbee golf
+Ultimate|ultimate frisbee
+CrossFit
+Styrkeløft
+Bodybuilding|kroppsbygging
+Kickboksing
+Thaiboksing|muay thai
+Aikido
+Jiu-jitsu|jujutsu;brasiliansk jiu-jitsu;bjj
+Sumo|sumobryting
+Rally
+Speedway
+Kiting
+Windsurfing
+Vannski
+Dykking
+Tresteg
+Tikamp
+Stafett
+Petanque|boccia
+E-sport
+Terrengsykling|mountainbike
+
+## topp-byverden|geo|sted|by|Nevn en by i verden|Ett svar|Svarene er hentet fra Wikidata etter kriteriet i spørsmålet, sortert etter hvor kjent de er. Listen har høyst 1500 svar.
+Oslo
+Paris
+London
+New York|new york city;nyc
+Bergen
+Trondheim
+Stockholm
+København|copenhagen
+Berlin
+Madrid
+Barcelona
+Roma|rome
+Tokyo
+Stavanger
+Los Angeles|la
+Tromsø
+Milano|milan
+Amsterdam
+Kristiansand
+Praha|prague
+Dubai
+Beijing|peking
+Moskva|moscow
+Athen
+Helsinki|helsingfors
+Las Vegas|vegas
+Hamburg
+Sydney
+Istanbul
+Wien|vienna
+Bangkok
+Budapest
+München|munich
+Dublin
+Liverpool
+Manchester
+Miami
+Chicago
+Washington|washington dc;washington d.c.
+Rio de Janeiro|rio
+San Francisco
+Drammen
+Bodø
+Göteborg|gøteborg;gothenburg
+Lisboa|lisbon
+Venezia|venice;venedig
+Napoli|naples
+Warszawa|warsaw
+Kraków|krakow
+Kairo|cairo
+Hongkong|hong kong
+Singapore
+Shanghai
+Seoul|seul
+Brussel|brussels
+Reykjavik
+Malmö|malmø
+Riga
+Tallinn
+Vilnius
+Gdańsk|gdansk
+Kyiv|kiev
+Edinburgh
+Glasgow
+Firenze|florence
+Torino|turin
+Pisa
+Nice
+Lyon
+Marseille
+Bordeaux
+Sevilla|seville
+Valencia
+Málaga|malaga
+Alicante
+Porto
+Zürich|zurich
+Genève|geneve
+Frankfurt
+Köln|cologne
+Dortmund
+Toronto
+Vancouver
+Boston
+Dallas
+Houston
+Seattle
+Orlando
+Buenos Aires
+São Paulo|sao paulo
+Mexico by|mexico city
+Havanna|havana
+Melbourne
+Cape Town
+Johannesburg
+Nairobi
+Marrakech|marrakesh
+Mumbai|bombay
+Delhi|new delhi
+Osaka
+Kyoto
+Bagdad
+Teheran
+Jerusalem
+Tel Aviv
+Doha
+Ålesund
+Fredrikstad
+Aarhus|århus
+Dubrovnik
+
+## topp-fotballspiller|sport|person|fotballspiller|Nevn en fotballspiller|Ett svar|Fotballspillere fra hele verden med artikkel på minst 40 Wikipedia-språk.
+Erling Haaland|haaland;erling braut haaland
+Lionel Messi|messi
+Cristiano Ronaldo|ronaldo;cr7
+Martin Ødegaard|ødegaard
+Kylian Mbappé|mbappe
+Neymar
+Mohamed Salah|salah;mo salah
+Lamine Yamal|yamal
+Pelé|pele
+Diego Maradona|maradona
+Zlatan Ibrahimović|zlatan;ibrahimovic
+David Beckham|beckham
+Vinícius Júnior|vinicius;vini jr;vinicius jr
+Kevin De Bruyne|de bruyne;kdb
+Harry Kane|kane
+Jude Bellingham|bellingham
+Ole Gunnar Solskjær|solskjær
+Wayne Rooney|rooney
+Alexander Sørloth|sørloth
+Zinédine Zidane|zidane
+Ada Hegerberg|hegerberg
+Steven Gerrard|gerrard
+Robert Lewandowski|lewandowski
+Luka Modrić|modric
+Ronaldinho
+Virgil van Dijk|van dijk
+Luis Suárez|suarez
+Sergio Ramos|ramos
+Bukayo Saka|saka
+Andrés Iniesta|iniesta
+Xavi|xavi hernandez
+Karim Benzema|benzema
+Gareth Bale|bale
+Ronaldo Nazário|r9;ronaldo luis nazario de lima
+John Arne Riise|riise
+Thierry Henry|henry
+Cole Palmer|palmer
+Phil Foden|foden
+Bruno Fernandes
+Marcus Rashford|rashford
+Antoine Griezmann|griezmann
+Paul Pogba|pogba
+Manuel Neuer|neuer
+Gianluigi Buffon|buffon
+Toni Kroos|kroos
+Frank Lampard|lampard
+John Terry
+Didier Drogba|drogba
+Eden Hazard|hazard
+Son Heung-min|son
+Sadio Mané|mane
+Roberto Firmino|firmino
+Alisson Becker|alisson
+Declan Rice|rice
+Jack Grealish|grealish
+Raheem Sterling|sterling
+Rodri
+Pedri
+Gavi
+Ousmane Dembélé|dembele
+Raphinha
+Robert Pirès|pires
+Johan Cruyff|cruyff
+Franz Beckenbauer|beckenbauer
+Eric Cantona|cantona
+Ryan Giggs|giggs
+Paul Scholes|scholes
+Peter Schmeichel|schmeichel
+Kaká|kaka
+Rivaldo
+Roberto Carlos
+Andrea Pirlo|pirlo
+Francesco Totti|totti
+Paolo Maldini|maldini
+Iker Casillas|casillas
+Gerard Piqué|pique
+Carles Puyol|puyol
+Sergio Busquets|busquets
+Sergio Agüero|aguero
+Ángel Di María|di maria
+Arjen Robben|robben
+Franck Ribéry|ribery
+Thomas Müller|müller
+Mesut Özil|ozil
+Marco Reus|reus
+Fernando Torres|torres
+Robin van Persie|van persie
+Ruud van Nistelrooy|van nistelrooy
+Dennis Bergkamp|bergkamp
+George Best
+Alan Shearer|shearer
+Michael Owen|owen
+N'Golo Kanté|kante
+Olivier Giroud|giroud
+Romelu Lukaku|lukaku
+Alexander Isak|isak
+Viktor Gyökeres|gyøkeres
+Florian Wirtz|wirtz
+Jamal Musiala|musiala
+Trent Alexander-Arnold|trent
+Achraf Hakimi|hakimi
+Marta
+Alexia Putellas|putellas
+Aitana Bonmatí|bonmati
+
+## topp-mobilspill|spill|verk|mobilspill|Nevn et mobilspill|Ett svar|Svarene er hentet fra Wikidata etter kriteriet i spørsmålet, sortert etter hvor kjent de er. Listen har høyst 1500 svar.
+Candy Crush Saga|candy crush
+Clash of Clans|coc
+Clash Royale
+Subway Surfers
+Angry Birds
+Pokémon GO|pokemon go
+Brawl Stars
+Temple Run
+Flappy Bird
+Among Us
+Hay Day
+Wordfeud
+Roblox
+Snake
+Minecraft
+Fruit Ninja
+Block Blast
+Geometry Dash
+8 Ball Pool
+Tetris
+Wordle
+Quizkampen
+Kabal|solitaire
+Sudoku
+Fortnite
+Monopoly Go
+Hill Climb Racing
+Candy Crush Soda Saga|candy crush soda
+Call of Duty: Mobile|cod mobile
+PUBG Mobile|pubg
+Plants vs. Zombies
+Cut the Rope
+Doodle Jump
+2048
+Crossy Road
+Royal Match
+Homescapes
+Gardenscapes
+Township
+Farm Heroes Saga|farm heroes
+Boom Beach
+FarmVille
+Jetpack Joyride
+Paper.io
+Agar.io
+Slither.io
+Color Switch
+Helix Jump
+Stack
+Sjakk|chess.com;chess
+Ludo King|ludo
+Yatzy
+Bubble Shooter
+Pou
+My Talking Tom|talking tom
+Where's My Water?|wheres my water
+Asphalt 9|asphalt
+Mario Kart Tour
+Super Mario Run
+Genshin Impact
+Stumble Guys
+Cookie Run: Kingdom|cookie run
+Coin Master
+Toon Blast
+Bejeweled
+Words with Friends
+Ruzzle
+Draw Something
+Trivia Crack
+Piano Tiles
+Mobile Legends|mobile legends: bang bang
+Free Fire|garena free fire
+FIFA Mobile|ea sports fc mobile
+Score! Hero|score hero
+Football Manager Mobile
+The Sims Mobile|sims mobile
+The Sims FreePlay|sims freeplay
+Minesveiper|minesweeper
+Pac-Man|pacman
+Tiny Wings
+Alto's Adventure
+Monument Valley
+The Room
+Heads Up!
+Terraria
+Stardew Valley
+Marvel Snap
+Hearthstone
+Pokémon TCG Pocket|pokemon pocket
+Dragon City
+Episode
+Toca Boca|toca life world;toca world
+Two Dots
+Dumb Ways to Die
+Bad Piggies
+Bloons TD 6|bloons;btd6
+Vampire Survivors
+Balatro
+Wild Rift|league of legends wild rift
+Last War: Survival|last war
+Whiteout Survival
+Traffic Rider
+Zombie Tsunami
+Mini Metro
+Threes!
+Best Fiends
+Pet Rescue Saga|pet rescue
+Bubble Witch Saga|bubble witch
+Triple Town
+
+## topp-figur|kultur|figur|figur|Nevn en oppdiktet person eller figur|Ett svar|Svarene er hentet fra Wikidata etter kriteriet i spørsmålet, sortert etter hvor kjent de er. Listen har høyst 1500 svar.
+Harry Potter
+Donald Duck|donald
+Mikke Mus|mickey mouse;mikke
+Spider-Man|spiderman;edderkoppen;peter parker
+Batman|bruce wayne
+Superman|clark kent
+Pippi Langstrømpe|pippi
+Super Mario|mario
+Julenissen|santa;santa claus
+Shrek
+Svampebob Firkant|svampebob;spongebob
+Askeladden
+Ole Brumm|winnie the pooh;brumm
+Homer Simpson|homer
+Bart Simpson|bart
+James Bond|007
+Elsa
+Sherlock Holmes
+Askepott
+Snøhvit
+Rødhette
+Hulken|hulk
+Iron Man|tony stark
+Kaptein Sabeltann
+Barbie
+Darth Vader
+Luke Skywalker
+Pikachu
+Sonic
+Karius og Baktus|karius
+Hermine Grang|hermine;hermione;hermione granger
+Ronny Wiltersen|ron weasley;ronny
+Voldemort
+Humlesnurr|dumbledore;albus humlesnurr
+Gandalf
+Frodo|frodo baggins;frodo lommelun
+Gollum
+Emil i Lønneberget|emil
+Simba
+Langbein|goofy
+Pluto
+Skrue McDuck|onkel skrue;skrue
+Teskjekjerringa
+Albert Åberg
+Reodor Felgen
+Solan Gundersen|solan
+Ludvig
+Fantomet
+Tintin
+Obelix
+Asterix
+Lucky Luke
+Pondus
+Nemi
+Harry Hole
+Fantorangen
+Karsten og Petra|karsten
+Postmann Pat
+Byggmester Bob
+Peppa Gris
+Elias
+Drakula|dracula
+Frankensteins monster|frankenstein
+Peter Pan
+Kaptein Krok|captain hook
+Tingeling|tinker bell
+Ariel
+Belle
+Anna
+Olaf
+Aladdin
+Mulan
+Vaiana|moana
+Pinocchio
+Bambi
+Dumbo
+Nemo
+Lynet McQueen|lightning mcqueen
+Buzz Lightyear
+Woody
+Jokeren|joker;the joker
+Kaptein Amerika|captain america
+Thor
+Wonder Woman
+Deadpool
+Wolverine
+Thanos
+Yoda
+Han Solo
+Prinsesse Leia|leia
+Jack Sparrow
+Katniss Everdeen|katniss
+Bella Swan
+Walter White
+Jon Snow
+Eleven
+Luigi
+Prinsesse Peach|peach
+Link
+Kirby
+Garfield|pusur
+Hello Kitty
+Mummitrollet|mummi
+Politimester Bastian|bastian
+Peer Gynt
+Tommy og Tiger'n|tommy
+Tarzan
+Robin Hood
+Zorro
+Mr. Bean
+
+## topp-butikk|hverdag|merke|butikk|Nevn en butikk eller butikkjede|Ett svar|Svarene er hentet fra Wikidata etter kriteriet i spørsmålet, sortert etter hvor kjent de er. Listen har høyst 1500 svar.
+Rema 1000|rema
+Kiwi
+H&M|hm;hennes og mauritz
+Coop Extra|extra
+Meny
+Ikea
+Elkjøp
+XXL
+Coop
+Joker
+Bunnpris
+Spar
+Clas Ohlson
+Europris
+Power
+Zara
+Normal
+Cubus
+Obs|coop obs
+Obs Bygg
+Biltema
+Bik Bok
+Vinmonopolet|polet
+Jula
+Narvesen
+Dressmann
+Sport 1
+Intersport
+Nille
+Lindex
+Carlings
+Rusta
+Kremmerhuset
+Ark
+Norli
+Komplett
+Kicks
+Vita
+Jysk
+Maxbo
+Plantasjen
+Weekday
+Volt
+KappAhl
+7-Eleven|7 eleven
+Skeidar
+Bohus
+Apple Store|apple
+Lekia
+Ringo
+Sprell
+Mix
+Coop Prix|prix
+Coop Mega|mega
+Matkroken
+Lidl
+Boots
+Apotek 1
+Vitusapotek
+Boozt
+Zalando
+Temu
+Shein
+Amazon
+Walmart
+Monki
+Gina Tricot
+Match
+Urban
+Follestad
+Eurosko
+Skoringen
+Princess
+Kid|kid interiør
+Hemtex
+Søstrene Grene
+Flying Tiger|tiger;flying tiger copenhagen
+Lagerhaus
+Black Design
+Felleskjøpet
+Byggmax
+Montér|monter
+Byggmakker
+Megaflis
+Panduro
+Stormberg
+Anton Sport
+Milrab
+Løplabben
+Sport Outlet
+Outland
+GameStop
+Synsam
+Specsavers
+Brilleland
+Telenor|telenorbutikken
+Telia
+Eplehuset
+Holzweiler
+Høyer
+Steen & Strøm
+Glasmagasinet
+Primark
+Uniqlo
+Bertel O. Steen
+Mester Grønn
+Interflora
+Thune
+Bjørklund
+Gullfunn
+
+## topp-merkevare|hverdag|merke|merkevare|Nevn en merkevare|Ett svar|Svarene er hentet fra Wikidata etter kriteriet i spørsmålet, sortert etter hvor kjent de er. Listen har høyst 1500 svar.
+Nike
+Apple
+Coca-Cola|cola;coca cola;coke
+Adidas
+Samsung
+McDonald's|mcdonalds;mcd
+Tine
+Freia
+Pepsi
+Gucci
+Tesla
+Lego
+Ikea
+H&M|hm
+Louis Vuitton|lv
+Google
+BMW
+Mercedes-Benz|mercedes
+Volvo
+Toyota
+Helly Hansen|hh
+Puma
+Gilde
+Orkla
+Microsoft
+Sony
+Grandiosa
+Audi
+Volkswagen|vw
+Rolex
+Prada
+Chanel
+Zara
+Disney
+Jordan|air jordan
+Red Bull
+Monster|monster energy
+Solo
+Nestlé
+Stabburet
+Toro
+Mills
+Norrøna
+Bergans
+Dale of Norway|dale
+Stormberg
+Swix
+Ralph Lauren|polo ralph lauren
+Tommy Hilfiger
+Levi's|levis
+Calvin Klein
+The North Face|north face
+Lacoste
+Converse
+Vans
+New Balance
+Under Armour
+Dior
+Versace
+Balenciaga
+Hermès|hermes
+Armani
+Ferrari
+Porsche
+Lamborghini
+Ford
+Skoda
+Hyundai
+Nissan
+Honda
+Nintendo
+PlayStation
+Xbox
+Dell
+HP
+Lenovo
+LG
+Huawei
+Bose
+JBL
+Canon
+Netflix
+Spotify
+Amazon
+Facebook
+Instagram
+TikTok
+YouTube
+Starbucks
+Burger King
+KFC
+Subway
+Nivea
+L'Oréal|loreal
+Dove
+Gillette
+Colgate
+Zalo
+Lano
+Jif
+Lilleborg
+Friele
+Evergood
+Nidar
+Kvikk Lunsj
+Maarud
+Kims
+Oreo
+Nutella
+Heinz
+
+## topp-tegneserie|bok|verk|tegneserie|Nevn en tegneserie|Ett svar|Tegneserier, tegneseriestriper og tegneserieblader.
+Donald Duck|donald duck & co;donald;donald duck og co
+Pondus
+Nemi
+Lunch
+Tintin
+Asterix
+Fantomet|the phantom
+Tommy og Tigern|calvin og hobbes;calvin and hobbes;tommy & tigern
+Spider-Man|spiderman;edderkoppen
+Batman
+Superman
+Lucky Luke
+Pusur|garfield
+Billy|beetle bailey;basserne
+Hårek|hårek den hardbalne;hagar the horrible
+M
+Knoll og Tott
+91 Stomperud|stomperud
+Knøttene|peanuts;snoopy
+Rocky
+Zits
+X-Men
+Mikke Mus|mikke;mickey mouse
+Smurfene|smurf
+Dilbert
+Sprint|spirou;sprint og co
+Radio Gaga
+Eon
+Blondie
+Fiinbeck og Fia|fiinbeck
+Vangsgutane
+Jens von Bustenskjold|bustenskjold
+Smørbukk
+Hulken|the hulk;hulk
+Avengers|the avengers
+Iron Man
+Captain America|kaptein amerika
+Fantastic Four|fantastiske fire
+Naruto
+One Piece
+Dragon Ball
+Death Note
+Attack on Titan
+Bleach
+Demon Slayer
+Sailor Moon
+Pokémon
+Watchmen
+The Walking Dead
+Sandman
+Wonder Woman
+Thor
+Deadpool
+Daredevil
+The Flash|flash
+Green Lantern
+Spawn
+Hellboy
+Sin City
+V for Vendetta
+Maus
+Persepolis
+Agent X9|x9
+Agent 327
+Sølvpilen
+Tex Willer
+Modesty Blaise
+Prins Valiant
+Flash Gordon|lyn gordon
+Tarzan
+Pyton
+MAD|mad magazine
+Bamse
+Ernie
+Tegnehanne
+Kollektivet
+Storefri
+Dunce
+Nils og Blåmann
+Ingeniør Knut Berg
+Larsons gale verden|the far side;far side
+Trollmannen fra Id|the wizard of id
+Bizarro
+Skipper'n|popeye
+Onkel Skrue|skrue
+Donald Pocket
+Valhall|valhalla
+Iznogood|storvesiren
+Linda og Valentin|valerian
+Blueberry
+Thorgal
+Marsupilami
+Viggo|gaston;viggo vaktmester
+Archie
+Tank Girl
+Scott Pilgrim
+Heartstopper
+Invincible
+The Boys
+Akira
+Astro Boy
+Fullmetal Alchemist
+Jujutsu Kaisen
+My Hero Academia
+Punisher|the punisher
+Judge Dredd
+Kick-Ass
+
+## topp-kjendisno|kultur|person|kjendis|Nevn en kjent nordmann som lever i dag|Ett svar|Svarene er hentet fra Wikidata etter kriteriet i spørsmålet, sortert etter hvor kjent de er. Listen har høyst 1500 svar.
+Erling Haaland|erling braut haaland;haaland
+Martin Ødegaard|ødegaard
+Kong Harald|harald v;kongen
+Jonas Gahr Støre|støre;jonas gahr
+Kronprins Haakon|haakon;haakon magnus
+Magnus Carlsen
+Jens Stoltenberg|stoltenberg
+Erna Solberg|erna
+Petter Northug|northug
+Dronning Sonja|sonja;dronninga
+Johannes Høsflot Klæbo|klæbo;johannes klæbo
+Mette-Marit|kronprinsesse mette-marit
+Kygo|kyrre gørvell-dahll
+Therese Johaug|johaug
+Marit Bjørgen|bjørgen
+Jakob Ingebrigtsen
+Karsten Warholm|warholm
+Alan Walker
+Prinsesse Ingrid Alexandra|ingrid alexandra
+Sylvi Listhaug|listhaug
+Prinsesse Märtha Louise|märtha louise;martha louise
+Casper Ruud
+Ole Gunnar Solskjær|solskjær
+Vegard Ylvisåker|vegard ylvis
+Bård Ylvisåker|bård ylvis
+Aurora Aksnes|aurora
+Astrid S|astrid smeplass
+Marcus Gunnarsen
+Martinus Gunnarsen
+Ole Einar Bjørndalen|bjørndalen
+Aksel Lund Svindal|svindal
+Alexander Rybak|rybak
+Morten Harket
+Jo Nesbø|nesbø
+Herman Flesvig|flesvig
+Kristofer Hivju|hivju
+Aksel Hennie
+Harald Eia
+Bård Tufte Johansen
+Atle Antonsen
+Ada Hegerberg|hegerberg
+Bjørn Dæhlie|dæhlie
+Fredrik Skavlan|skavlan
+Trygve Slagsvold Vedum|vedum
+Alexander Sørloth|sørloth
+Ståle Solbakken
+Viktor Hovland|hovland
+Lars Monsen|monsen
+Petter Stordalen|stordalen
+Else Kåss Furuseth
+Otto Jespersen
+Dag Otto Lauritzen
+Gro Harlem Brundtland|gro
+Knut Arild Hareide
+Tix|andreas haukeland
+Sigrid Raabe|sigrid
+Gabrielle Leithaug|gabrielle
+Sondre Justad
+Magdi Omar Ytreeide Abdelmaguid|magdi
+Chirag Rashmikant Patel|chirag
+Jon Fosse|fosse
+Karl Ove Knausgård|knausgård
+Erik Solbakken
+Haddy N'jie
+Jenny Skavlan
+Dorthe Skappel
+Harald Rønneberg
+Linn Skåber
+Thomas Giertsen
+Nicolay Ramm
+Mads Hansen
+Sophie Elise Isachsen|sophie elise
+Isabel Raad
+Amalie Snøløs
+Vegard Harm
+Oskar Westerlin
+Renate Reinsve
+Liv Ullmann
+Erik Thorstvedt
+John Arne Riise|riise
+John Carew|carew
+Egil Drillo Olsen|drillo;egil olsen
+Caroline Graham Hansen
+Kjetil Jansrud
+Kjetil André Aamodt
+Lasse Kjus
+Johann Olav Koss
+Tarjei Bø
+Johannes Thingnes Bø
+Tiril Eckhoff
+Marte Olsbu Røiseland
+Henrik Kristoffersen
+Andreas Thorkildsen
+Gustav Iden
+Kristian Blummenfelt|blummenfelt
+Nora Mørk
+Stine Bredal Oftedal
+Katrine Lunde
+Suzann Pettersen
+Thor Hushovd
+Petter Solberg
+Ingrid Bjørnov
+Anne Lindmo
+Marcus Paus
+Bjørn Eidsvåg
+Sissel Kyrkjebø|sissel
+Jan Eggum
+Lene Marlin
+Maria Mena
+Erling Kagge
+
+## topp-artist|musikk|person|norskartist|Nevn en norsk artist eller musiker|Ett svar|Personer med norsk statsborgerskap og yrke som sanger, musiker, rapper eller låtskriver.
+Kygo|kyrre gørvell-dahll
+Alan Walker
+Aurora|aurora aksnes
+Astrid S|astrid smeplass
+Sigrid|sigrid raabe
+Morten Harket
+Tix|andreas haukeland
+Marcus Gunnarsen|marcus & martinus;marcus og martinus;marcus
+Martinus Gunnarsen|martinus
+Sondre Justad
+Alexander Rybak|rybak
+Gabrielle|gabrielle leithaug
+Lene Marlin
+Bjørn Eidsvåg
+Sissel Kyrkjebø|sissel
+Maria Mena
+Edvard Grieg|grieg
+Ramón|ramon
+Isah
+Vidar Villa
+Hkeem
+Unge Ferrari
+Arif|arif murakami
+Magdi Omar Ytreeide Abdelmaguid|magdi
+Chirag Rashmikant Patel|chirag
+Jahn Teigen|teigen
+Halvdan Sivertsen
+Åge Aleksandersen|åge
+Jan Eggum
+Anne Grete Preus
+Wenche Myhre
+Ole Paus
+Lars Lillo-Stenberg
+Emma Steinbakken
+Dagny
+Girl in Red|marie ulven
+Emelie Hollow
+Ari Bajgora
+Staysman|stian thorbjørnsen
+Lars Vaular|vaular
+Onkl P|onkel p
+Jaa9
+Lazy Lazz|lazz
+Kamelen
+Myra
+Stig Brenner
+Cezinando
+Sivert Høyem
+Magne Furuholmen|magne f
+Pål Waaktaar-Savoy|pål waaktaar
+Susanne Sundfør
+Ane Brun
+Janove Ottesen|janove
+Kurt Nilsen
+Espen Lind
+Jonas Alaska
+Thomas Dybdahl
+Kaja Gunnufsen
+Elisabeth Andreassen|bettan
+Hanne Krogh
+Anita Skorgan
+Odd Nordstoga|nordstoga
+Øyvind Staveland
+Aslag Haugen
+Lillebjørn Nilsen
+Alf Prøysen|prøysen
+Erik Bye
+Tor Endresen
+Ravi
+Vinni
+Don Martin
+Tommy Tee
+Adelén|adelen
+Ulrikke Brandstorp|ulrikke
+Alessandra Mele|alessandra
+Tom Hugo
+Agnete Saba|agnete
+Mari Boine
+Jan Garbarek
+Ole Edvard Antonsen
+Leif Ove Andsnes
+Ole Bull
+Bugge Wesseltoft
+Nils Petter Molvær
+Silje Nergaard
+Bertine Zetlitz
+Annie|anne lilia berge strand
+Ida Maria
+Hanne Hukkelberg
+Ingebjørg Bratland
+Moddi
+Stein Torleif Bjella
+Trygve Skaug
+Sigvart Dagsland
+Herborg Kråkevik
+Finn Kalvik
+Inger Lise Rypdal
+Jens Pikenes
+Matoma|tom stræte lagergren
+Julie Bergan
+Margaret Berger
+Tone Damli
+Aleksander Walmann
+Christine Guldbrandsen
+Maria Haukaas Mittet
+Heine Totland
+Trine Rein
+Venke Knutson
+Atle Pettersen
+Vegard Ylvisåker
+
+## topp-kjoretoy|hverdag|ting|kjoretoy|Nevn et kjøretøy|Ett svar|Svarene er hentet fra Wikidata etter kriteriet i spørsmålet, sortert etter hvor kjent de er. Listen har høyst 1500 svar.
+Bil|personbil
+Buss
+Motorsykkel|mc
+Sykkel
+Tog
+Lastebil
+Traktor
+Trikk
+Fly
+Båt
+Moped
+Elsparkesykkel|el-sparkesykkel
+Trailer|vogntog
+T-bane|tbane;metro;undergrunnsbane
+Helikopter
+Scooter
+Varebil
+Ambulanse|sykebil
+Gravemaskin
+Taxi|drosje
+Brannbil
+Elsykkel
+ATV|firhjuling
+Snøscooter
+Politibil
+Elbil
+Bobil
+Sparkesykkel
+Ferge|ferje
+Skip
+Minibuss
+Tank|stridsvogn;tanks
+Søppelbil
+Go-kart|gokart
+Hjullaster
+Vannscooter|jetski
+Seilbåt
+Skateboard|rullebrett
+Rullestol
+Truck|gaffeltruck
+Racerbil
+Sportsbil
+Segway
+Firehjulstrekker|jeep;suv
+Stasjonsvogn
+Pickup
+Limousin
+Hest og vogn|hestevogn
+Cabriolet|kabriolet
+Bulldoser
+Tråkkemaskin|løypemaskin
+Skurtresker
+Lokomotiv
+Enhjulssykkel|enhjuling
+Trehjulssykkel|trehjuling
+Tandemsykkel|tandem
+Lastesykkel|transportsykkel
+Mopedbil
+Ubåt
+Kano
+Kajakk
+Robåt
+Motorbåt|speedbåt
+Cruiseskip
+Hurtigbåt|katamaran
+Romferge|romskip
+Rakett
+Luftballong|varmluftsballong
+Luftskip|zeppeliner
+Trolleybuss
+Campingvogn
+Kranbil|mobilkran
+Betongbil
+Tankbil
+Brøytebil
+Veihøvel
+Dumper
+Kassebil
+Rickshaw|riksja
+Tuk-tuk
+Hundeslede
+Slede
+Spark|sparkstøtting
+Kabelbane|fløibanen
+Høyhastighetstog|lyntog
+Damptog|damplokomotiv
+Monorail
+Leddbuss
+Dobbeltdekker|toetasjes buss
+Golfbil
+Likbil|begravelsesbil
+Crossmotorsykkel|crosser
+Veivals|damptromle
+Snøfreser
+Gressklippertraktor|plentraktor
+Skogsmaskin|hogstmaskin
+Beltevogn
+Panservogn
+Amfibiekjøretøy|amfibiebil
+Seilfly
+Jetfly|jagerfly
+Månebil
+Luftputefartøy|hovercraft
+Terrengsykkel
+Bybane
+
+## topp-fugl|dyr|dyr|fugl|Nevn en fugl|Ett svar|Alle fugler (klassen Aves) med norsk navn, både arter og grupper som «måke». Utdødde arter teller.
+Ørn
+Måke
+Kråke
+Spurv
+Due
+Skjære
+Ugle
+And
+Blåmeis
+Kjøttmeis
+Svane
+Papegøye
+Høne|høns;kylling
+Trost
+Hauk
+Gås
+Dompap
+Falk
+Svale
+Stær
+Pingvin
+Ravn
+Struts
+Hakkespett
+Rødstrupe
+Gjøk
+Lundefugl|lunde
+Linerle
+Fossekall
+Rype
+Tiur|storfugl;røy
+Orrfugl|orrhane
+Flamingo
+Påfugl
+Kalkun
+Undulat
+Havørn
+Kongeørn
+Hønsehauk
+Spurvehauk
+Hubro
+Kaie
+Trane
+Hegre|gråhegre
+Kanarifugl
+Kolibri
+Tukan
+Ara
+Kakadue
+Nymfekakadue|nymfeparakitt
+Gribb
+Kondor
+Stork
+Pelikan
+Albatross
+Dronte|dodo
+Emu
+Kiwi
+Tjeld
+Ærfugl
+Stokkand
+Terne|rødnebbterne
+Skarv
+Alke
+Lomvi
+Teist
+Krykkje
+Havsule
+Gråmåke
+Svartbak
+Fiskemåke
+Svarttrost
+Gråtrost
+Rødvingetrost
+Måltrost
+Bokfink
+Bjørkefink
+Grønnfink
+Grønnsisik|sisik
+Gråspurv
+Pilfink
+Gulspurv
+Snøspurv
+Låvesvale
+Taksvale
+Tårnseiler
+Lerke|sanglerke
+Vipe
+Rugde
+Enkeltbekkasin
+Heilo
+Lirype
+Fjellrype
+Jerpe
+Fasan
+Vaktel
+Rapphøne
+Kattugle
+Perleugle
+Snøugle
+Haukugle
+Spurveugle
+Tårnugle
+Tårnfalk
+Vandrefalk
+Jaktfalk
+Dvergfalk
+Fiskeørn
+Musvåk
+Fjellvåk
+
+## topp-instrument|musikk|ting|instrument|Nevn et musikkinstrument|Ett svar|Musikkinstrumenter fra hele verden med norsk navn i Wikidata.
+Gitar
+Piano|klaver
+Trommer|tromme;trommesett;slagverk
+Fiolin|fele
+Fløyte|tverrfløyte
+Trompet
+Bass|bassgitar;elbass
+Saksofon|sax;saxofon
+Trombone
+Cello
+Klarinett
+Blokkfløyte
+Harpe
+Trekkspill
+Ukulele
+Tuba
+Elgitar
+Keyboard|synthesizer;synth
+Triangel
+Xylofon
+Kontrabass
+Orgel
+Munnspill
+Hardingfele
+Banjo
+Obo
+Tamburin
+Kornett
+Bratsj
+Horn|valthorn
+Fagott
+Flygel
+Sekkepipe
+Mandolin
+Panfløyte
+Didgeridoo
+Maracas|rumbaristel
+Bongotrommer|bongo
+Cajon|cajón
+Djembe
+Cymbal|cymbaler
+Gong
+Euphonium
+Baryton
+Althorn
+Flygelhorn
+Pikkolofløyte|piccolo;piccolofløyte
+Kastanjetter
+Pauker|pauke
+Skarptromme
+Basstromme
+Marimba
+Vibrafon
+Klokkespill
+Cembalo
+Langeleik
+Munnharpe
+Lur|neverlur
+Bukkehorn
+Seljefløyte
+Sitar
+Kazoo
+Vuvuzela
+Balalaika
+Lutt
+Lyre
+Sampler
+Theremin
+Okarina
+Kubjelle
+Conga|congas
+Steeldrum|steel pan;oljefat
+Handpan|hang
+Kalimba|tommelpiano
+Runebomme|samisk tromme
+Akustisk gitar|kassegitar
+Harmonium
+Bouzouki
+Tinnfløyte|tin whistle
+Engelsk horn
+Bassklarinett
+Tenorsaksofon
+Altsaksofon
+Barytonsaksofon
+Sopransaksofon
+Sousafon
+Tabla
+Taiko
+Koto
+Shamisen
+Erhu
+Nyckelharpa|nøkkelharpe
+Kantele
+Psalter
+Claves
+Rørklokker
+Skje|skjeer
+Bjeller
+Kirkeorgel|pipeorgel
+Hammondorgel
+Melodika
+Lirekasse
+Dreielire
+Pedal steel|steelgitar
+Vaskebrett
+Regnmaker|regnstav
+Bodhrán|bodhran
+
+## topp-sprak|sprak|ord|sprak|Nevn et språk|Ett svar|Levende og utdødde naturlige språk med norsk navn i Wikidata.
+Norsk
+Engelsk
+Spansk
+Tysk
+Fransk
+Svensk
+Dansk
+Italiensk
+Kinesisk|mandarin
+Russisk
+Japansk
+Arabisk
+Polsk
+Portugisisk
+Finsk
+Nederlandsk|hollandsk
+Samisk|nordsamisk
+Koreansk
+Latin
+Gresk
+Islandsk
+Tyrkisk
+Hindi
+Urdu
+Somali|somalisk
+Ukrainsk
+Persisk|farsi
+Kurdisk
+Tamil|tamilsk
+Thai|thailandsk
+Vietnamesisk
+Ungarsk
+Tsjekkisk
+Rumensk
+Bulgarsk
+Kroatisk
+Serbisk
+Bosnisk
+Albansk
+Hebraisk
+Færøysk
+Litauisk
+Latvisk
+Estisk
+Slovakisk
+Slovensk
+Irsk
+Walisisk
+Skotsk gælisk|gælisk
+Swahili
+Punjabi|panjabi
+Bengali|bengalsk
+Afrikaans
+Katalansk
+Baskisk
+Indonesisk
+Tagalog|filippinsk
+Nynorsk
+Bokmål
+Norrønt|gammelnorsk
+Grønlandsk
+Kvensk
+Tigrinja|tigrinya
+Amharisk
+Dari
+Pashto
+Makedonsk
+Maltesisk
+Mongolsk
+Armensk
+Georgisk
+Hviterussisk|belarusisk
+Jiddisch
+Sanskrit
+Luxembourgsk
+Kantonesisk
+Tibetansk
+Nepali|nepalsk
+Zulu
+Xhosa
+Yoruba
+Igbo
+Hausa
+Oromo
+Lulesamisk
+Sørsamisk
+Romani|romanes
+Singalesisk
+Marathi
+Telugu
+Gujarati
+Malayisk
+Burmesisk
+Khmer
+Laotisk|lao
+Javanesisk
+Hawaiisk
+Maori
+Kasakhisk
+Usbekisk
+Aserbajdsjansk
+Turkmensk
+Kirgisisk
+Tadsjikisk
+Bretonsk
+Galisisk
+Oksitansk
+Korsikansk
+Sardinsk
+Frisisk
+
+## topp-farge|hverdag|ord|farge|Nevn en farge|Ett svar|Svarene er hentet fra Wikidata etter kriteriet i spørsmålet, sortert etter hvor kjent de er. Listen har høyst 1500 svar.
+Blå
+Rød
+Grønn
+Gul
+Rosa
+Lilla
+Svart|sort
+Hvit
+Oransje
+Brun
+Grå
+Turkis
+Beige
+Lyseblå
+Mørkeblå|marineblå;navy;marine
+Gull
+Sølv
+Fiolett
+Burgunder
+Magenta
+Cyan
+Lysegrønn
+Mørkegrønn
+Kremhvit|krem
+Indigo
+Bordeaux|bordeauxrød
+Mintgrønn|mint
+Lyserosa
+Mørkerød
+Neongrønn
+Neongul
+Olivengrønn|oliven
+Khaki
+Gammelrosa
+Korall|korallrød
+Fersken
+Lavendel
+Bronse
+Kobber
+Sennepsgul|sennep
+Koboltblå
+Himmelblå
+Kongeblå
+Babyblå
+Isblå
+Petrol|petroleum
+Skoggrønn
+Flaskegrønn
+Militærgrønn
+Limegrønn|lime
+Gressgrønn
+Smaragdgrønn
+Rust|rustrød
+Terrakotta
+Plomme
+Aubergine
+Syrin
+Fuksia
+Cerise
+Sjokkrosa|hot pink
+Knallrosa
+Laksrosa|lakserosa
+Vinrød
+Blodrød
+Karminrød
+Skarlagen|skarlagensrød
+Purpur
+Mørkebrun
+Lysebrun
+Kastanjebrun
+Sjokoladebrun
+Nøttebrun
+Karamell
+Sand
+Kamel
+Oker
+Sitrongul
+Rav
+Lysegrå
+Mørkegrå
+Koksgrå
+Antrasitt
+Eggehvit
+Offwhite|brukket hvit
+Elfenben
+Perlehvit
+Champagne
+Platina
+Ultramarin
+Akvamarin
+Blågrønn
+Asurblå
+Safirblå
+Sjøgrønn
+Salviegrønn
+Jadegrønn|jade
+Pistasj
+Eplegrønn
+Oransjerød
+Rubinrød
+Kirsebærrød
+Mursteinsrød
+Falurød
+Mauve
+Sepia
+Umbra
+Sienna
+Taupe
+Gråbrun
+Kritthvit
+
+## topp-insekt|dyr|dyr|insekt|Nevn et insekt|Ett svar|Insekter (klassen Insecta) med norsk navn. Edderkopper og flått er ikke insekter.
+Flue
+Maur
+Mygg
+Bie
+Veps|kveps
+Sommerfugl
+Humle
+Marihøne
+Bille
+Gresshoppe
+Klegg
+Kakerlakk
+Knott
+Øyenstikker|libelle
+Møll
+Saksedyr|tvestjert
+Lus|hodelus
+Loppe
+Sirisser|siriss
+Tordivel
+Termitt
+Veggedyr|veggelus
+Nattsvermer
+Sølvkre
+Skjeggkre
+Husflue
+Bananflue
+Honningbie
+Vannløper
+Hjortelusflue
+Ildflue|lysbille
+Kneler|kjempekneler
+Stankelbein|myhank
+Bladlus
+Døgnflue
+Spyflue
+Blomsterflue
+Løpebille
+Pinnedyr|vandrende pinne
+Barkbille
+Granbarkbille
+Vårflue
+Steinflue
+Tege
+Bærfis|breitege
+Geithams
+Trebukk|geitbukk
+Skarabé|møkkbille
+Eikehjort|hjortebille
+Snutebille
+Smeller
+Gullbasse
+Oldenborre
+Sitronsommerfugl
+Neslesommerfugl
+Dagpåfugløye
+Admiral
+Kålsommerfugl
+Klesmøll
+Snylteveps
+Skogmaur|rød skogmaur
+Stokkmaur
+Sukkermaur|svart jordmaur
+Hærmaur
+Ildmaur
+Malariamygg
+Stikkmygg
+Fjærmygg
+Sikade
+Tsetseflue
+Brems|reinbrems
+Vannkalv
+Ryggsvømmer
+Buksvømmer
+Blåvinge
+Monark
+Apollosommerfugl
+Svalestjert
+Tistelsommerfugl
+Sørgekåpe
+Perlemorvinge
+Silkespinner
+Dødningehode|dødninghodesvermer
+Bloddråpesvermer
+Frostmåler
+Melbille
+Pelsbille|teppebille
+Husbukk
+Moskusbukk
+Coloradobille
+Bladbille
+Rapsglansbille
+Løvgresshoppe
+Markgresshoppe
+Vandregresshoppe
+Jordloppe
+Rovflue
+Gulløye
+Maurløve
+Skumsikade
+Støvlus
+Åtselbille
+Steinhumle
+Jordhumle
+Åkerhumle
+
+## topp-plante|dyr|natur|plante|Nevn en plante|Ett svar|Planter (riket Plantae) med norsk navn: trær, blomster, gress, mose og bregner. Sopp og alger teller ikke.
+Rose
+Løvetann
+Kaktus
+Tulipan
+Solsikke
+Hvitveis
+Blåveis
+Gress|gras
+Bjørk
+Gran
+Furu
+Orkidé
+Prestekrage
+Hestehov
+Brennesle|nesle
+Kløver|rødkløver;hvitkløver
+Eik
+Monstera
+Blåklokke
+Aloe vera
+Palme
+Lilje
+Bregne
+Lavendel
+Påskelilje
+Mose
+Bambus
+Tomat|tomatplante
+Lønn
+Smørblomst|engsoleie;soleie
+Julestjerne
+Liljekonvall
+Syrin
+Rododendron
+Blåbær|blåbærlyng
+Lyng|røsslyng
+Pelargonium|geranium
+Rogn
+Hortensia
+Selje
+Osp
+Ask
+Alm
+Eføy
+Hasselnøtt|hassel
+Potet
+Jordbær
+Bringebær
+Tyttebær
+Multe
+Geitrams|geiterams
+Fioler|fiol;stemorsblomst
+Forglemmegei
+Basilikum
+Mynte
+Tujahekk|tuja
+Einer
+Peon
+Krokus
+Snøklokke
+Hyasint|svibel
+Bjørnebær
+Revebjelle
+Rødsildre
+Rabarbra
+Hundekjeks
+Bjørneklo|tromsøpalme;kjempebjørneklo
+Lupin
+Hvete
+Bygg
+Havre
+Rug
+Mais
+Ris
+Epletre
+Plommetre
+Kirsebærtre
+Pæretre
+Bøk
+Lind
+Or
+Hestekastanje|kastanje
+Pil
+Sypress
+Oliventre
+Bananplante
+Timian
+Persille
+Gressløk
+Rosmarin
+Dill
+Valmue
+Nellik
+Krysantemum
+Dahlia
+Iris
+Magnolia
+Jasmin
+Amaryllis
+Begonia
+Petunia
+Fredslilje
+Svigermors tunge
+Gullranke
+Edderkopplante|grønnrenner
+Fikus|gummiplante;bjørkefiken
+Yucca
+Agave
+Fluefanger|venus fluefanger
+Tiriltunge
+
+## topp-sykdom|vit|begrep|sykdom|Nevn en sykdom|Ett svar|Sykdommer og lidelser med norsk navn i Wikidata, også typer av sykdommer som influensa og covid-19.
+Kreft
+Influensa
+Korona|covid-19;covid;corona;koronavirus;covid 19
+Diabetes|sukkersyke
+Forkjølelse
+Vannkopper
+Astma
+Lungebetennelse
+ADHD
+Meslinger
+Omgangssyke
+Demens
+Hjerteinfarkt
+Alzheimer|alzheimers sykdom
+Slag|hjerneslag
+Depresjon
+Tuberkulose
+Epilepsi
+Parkinsons sykdom|parkinson;parkinsons
+Migrene
+AIDS|hiv
+Svartedauden|pest;byllepest
+ALS
+MS|multippel sklerose
+Kyssesyke|mononukleose
+Leukemi|blodkreft
+Lungekreft
+Brystkreft
+Bronkitt
+Halsbetennelse|halsesyke;streptokokker
+Kikhoste
+Hjernehinnebetennelse|meningitt
+Røde hunder
+Kusma
+Polio|poliomyelitt
+Malaria
+Kols
+Cøliaki
+Leddgikt|revmatoid artritt
+Gikt
+Psoriasis
+Eksem|atopisk eksem
+Allergi
+Pollenallergi|høysnue
+Ebola
+Kolera
+Lepra|spedalskhet
+Kopper
+Bulimi
+Anoreksi
+Schizofreni
+Bipolar lidelse|bipolar
+Angst
+Autisme
+Tourettes syndrom|tourette;tourettes
+Downs syndrom
+Blindtarmbetennelse
+Urinveisinfeksjon|blærekatarr
+Ørebetennelse
+Bihulebetennelse
+Øyekatarr
+Matforgiftning
+Salmonella
+Tyfus|tyfoidfeber
+Gulsott
+Hepatitt|leverbetennelse
+Crohns sykdom|crohns
+Ulcerøs kolitt
+Irritabel tarm|ibs
+Magesår
+Osteoporose|beinskjørhet
+Artrose|slitasjegikt
+Bechterews sykdom|bechterew
+Fibromyalgi
+ME|kronisk utmattelsessyndrom
+Lupus
+Cystisk fibrose
+Huntingtons sykdom|huntington
+Hjertesvikt
+Høyt blodtrykk|hypertensjon
+Åreforkalkning
+Blodpropp
+Anemi|blodmangel
+Jernmangel
+Blødersykdom|hemofili
+Lavt stoffskifte|hypotyreose
+Høyt stoffskifte|hypertyreose
+Prostatakreft
+Tarmkreft
+Hudkreft|føflekkreft;melanom
+Hjernesvulst|hjernekreft
+Bukspyttkjertelkreft
+Helvetesild
+Skarlagensfeber
+Difteri
+Stivkrampe|tetanus
+Rabies
+Borreliose
+Skjørbuk
+Skabb
+Brennkopper
+Hånd-, fot- og munnsyke|hånd fot munn
+Fugleinfluensa
+Svineinfluensa
+Gulfeber
+Zikafeber|zika
+Denguefeber
+Grønn stær|glaukom
+Grå stær|katarakt
+Nyrestein
+
+## topp-bilmodell|hverdag|merke|bilmodell|Nevn en bilmodell|Ett svar|Svarene er hentet fra Wikidata etter kriteriet i spørsmålet, sortert etter hvor kjent de er. Listen har høyst 1500 svar.
+Tesla Model Y|model y
+Tesla Model 3|model 3
+Volkswagen Golf|vw golf;golf
+Toyota Yaris|yaris
+Toyota Corolla|corolla
+Tesla Model S|model s
+Volkswagen Polo|vw polo;polo
+Nissan Leaf|leaf
+Ford Mustang|mustang
+Toyota RAV4|rav4
+Volkswagen Passat|vw passat;passat
+Volvo XC90|xc90
+Tesla Model X|model x
+BMW M3|m3
+Porsche 911|911
+Volvo V70|v70
+Audi e-tron|etron
+Volkswagen ID.4|id4;vw id4;id.4
+Audi A4|a4
+Volkswagen Boble|folkevognboble;vw boble;boble;beetle;vw beetle
+Volvo XC60|xc60
+Audi R8|r8
+Ford Focus|focus
+Ford Fiesta|fiesta
+Volvo 240|240
+BMW X5|x5
+BMW M5|m5
+BMW i3|i3
+Audi A6|a6
+Audi A3|a3
+Audi Q8|q8
+Audi Q7|q7
+Audi Q5|q5
+Volkswagen ID.3|id3;vw id3;id.3
+Volkswagen e-Golf|e-golf
+Volkswagen Tiguan|tiguan
+Volkswagen Caddy|caddy
+Volkswagen Transporter|transporter
+Volkswagen ID. Buzz|id buzz
+Volkswagen Up!|e-up;vw up
+Volkswagen Touareg|touareg
+Skoda Octavia|octavia
+Skoda Enyaq|enyaq
+Skoda Superb|superb
+Skoda Fabia|fabia
+Skoda Kodiaq|kodiaq
+Toyota Hilux|hilux
+Toyota Land Cruiser|land cruiser
+Toyota Prius|prius
+Toyota Avensis|avensis
+Toyota Aygo|aygo
+Toyota Auris|auris
+Toyota Supra|supra
+Toyota C-HR|chr
+Toyota bZ4X|bz4x
+Tesla Cybertruck|cybertruck
+Tesla Roadster|roadster
+Porsche Taycan|taycan
+Porsche Cayenne|cayenne
+Porsche Panamera|panamera
+Porsche Macan|macan
+Mercedes G-klasse|g-wagon;g klasse;mercedes g-wagon
+Mercedes C-klasse|c-klasse
+Mercedes E-klasse|e-klasse
+Mercedes S-klasse|s-klasse
+Mercedes A-klasse|a-klasse
+Mercedes Vito|vito
+Mercedes Sprinter|sprinter
+Mercedes EQC|eqc
+BMW 3-serie|3-serie
+BMW 5-serie|5-serie
+BMW iX|ix
+BMW i4|i4
+Volvo EX30|ex30
+Volvo XC40|xc40
+Volvo V60|v60
+Volvo V90|v90
+Volvo V40|v40
+Volvo Amazon
+Polestar 2
+Hyundai Kona|kona
+Hyundai Ioniq 5|ioniq 5
+Hyundai Ioniq|ioniq
+Hyundai Tucson|tucson
+Kia Niro|niro
+Kia Soul
+Kia EV6|ev6
+Kia EV9|ev9
+Kia Sportage|sportage
+Nissan Qashqai|qashqai
+Nissan GT-R|gtr;nissan gtr
+Nissan Micra|micra
+Mitsubishi Outlander|outlander
+Mazda CX-5|cx5
+Mazda MX-5|mx5;miata
+Mazda 3
+Mazda 6
+Honda Civic|civic
+Honda CR-V|crv
+Subaru Outback
+Subaru Forester|forester
+Subaru Impreza|impreza
+Suzuki Swift
+Suzuki Jimny|jimny
+Peugeot 208|208
+Peugeot 206|206
+Peugeot 307|307
+Citroën Berlingo|berlingo
+Citroën C3|c3
+Citroën 2CV|2cv
+
+## topp-elektronikk|tek|ting|elektronikk|Nevn en elektronisk dings|Ett svar|Svarene er hentet fra Wikidata etter kriteriet i spørsmålet, sortert etter hvor kjent de er. Listen har høyst 1500 svar.
+Mobiltelefon|mobil;telefon;smarttelefon;iphone
+PC|datamaskin;stasjonær pc
+Nettbrett|ipad;tablet
+TV|fjernsyn;television
+Laptop|bærbar pc;macbook;bærbar datamaskin
+Smartklokke|apple watch;smartwatch
+PlayStation|ps5;ps4;playstation 5
+Øretelefoner|airpods;ørepropper;earpods
+Hodetelefoner|headset;headphones
+Høyttaler|bluetooth-høyttaler;høytaler
+Kamera|digitalkamera;fotoapparat
+Xbox
+Nintendo Switch|switch
+Radio
+Fjernkontroll
+Mikrobølgeovn|mikro
+Drone
+Lader|mobillader
+Tastatur
+Datamus|mus
+Printer|skriver
+Kalkulator
+Skjerm|pc-skjerm;dataskjerm;monitor
+Powerbank|nødlader
+Robotstøvsuger
+Spillkonsoll|konsoll
+Elektrisk tannbørste|eltannbørste
+VR-briller|vr;virtual reality-briller
+Støvsuger
+GPS
+Ruter|router;modem
+Kindle|lesebrett;e-bokleser
+Vannkoker
+Kaffemaskin|kaffetrakter
+Projektor|prosjektor
+Brødrister
+Minnepenn|usb-pinne;usb
+Webkamera
+Mikrofon
+Lommelykt
+Vekkerklokke|klokkeradio
+Hårføner|føner
+Hårtrimmer|barbermaskin
+Rettetang
+Smarthøyttaler|google home;alexa;amazon echo
+Airfryer
+Vaskemaskin
+Oppvaskmaskin
+Tørketrommel
+Kjøleskap
+Komfyr|stekeovn
+MP3-spiller|ipod;mp3
+DVD-spiller
+Blu-ray-spiller
+CD-spiller
+Platespiller
+Videospiller|vhs-spiller
+Walkman
+Game Boy|gameboy
+Nintendo Wii|wii
+Nintendo DS
+Steam Deck
+Spillkontroll|håndkontroll;kontroller;joystick
+Actionkamera|gopro
+Videokamera
+Røykvarsler
+Alarm|innbruddsalarm
+Overvåkningskamera
+Ringeklokke med kamera|videodørklokke
+Smartring
+Pulsklokke|garmin
+Pulsbelte
+Skritteller
+Badevekt|digital vekt
+Termometer|digitalt termometer
+Blodtrykksmåler
+Høreapparat
+Pacemaker
+Walkie-talkie
+Babycall
+Fasttelefon|hustelefon
+Personsøker
+Faksmaskin|faks
+Skanner|scanner
+Harddisk|ekstern harddisk
+Skjermkort|grafikkort
+Minnekort
+Lydplanke
+Forsterker
+Soundboks
+Dekoder
+Chromecast
+Apple TV
+Smartpenn|apple pencil
+Tegnebrett
+Tamagotchi
+LED-lys|led-stripe
+Smartpære
+Elektrisk sparkesykkel|elsparkesykkel
+Robotgressklipper
+3D-skriver|3d-printer
+AirTag
+Vifte
+Luftfukter
+Varmepumpe
+Raspberry Pi
+Synthesizer
+Metalldetektor
+Stavmikser
+Kjøkkenmaskin

@@ -14,7 +14,9 @@ const ld=(k,d)=>{try{const v=localStorage.getItem('ts-'+k);return v==null?d:JSON
 const sv=(k,v)=>{try{localStorage.setItem('ts-'+k,JSON.stringify(v))}catch{}};
 const pad=n=>String(n).padStart(2,'0');
 const dstr=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
-const today=()=>dstr(new Date());
+// Dagen følger norsk tid for alle, uansett hvor telefonen tror den er. Sommer- og vintertid håndteres av nettleseren
+const OSLO=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Oslo',year:'numeric',month:'2-digit',day:'2-digit'});
+const today=()=>OSLO.format(new Date());
 const dnice=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('nb-NO',{weekday:'long',day:'numeric',month:'long'})};
 const dshort=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('nb-NO',{day:'numeric',month:'long'})};
 const addDays=(s,n)=>{const[y,m,d]=s.split('-').map(Number);return dstr(new Date(y,m-1,d+n))};
@@ -69,47 +71,30 @@ const icon=c=>`<svg viewBox="0 0 56 56" aria-hidden="true">${IC[c]||IC.blanding}
 /* ---------- svarbanker ---------- */
 let IDX=[];const BANK={};
 // Spørsmål med færre enn 30 godkjente svar står på pause (under arbeid) og brukes ikke i runder
-const MINN=30,live=()=>IDX.filter(b=>b.n>=MINN);
+const MINN=30,live=()=>IDX.filter(b=>b.n>=MINN&&b.k!=='D');   // D: for smale, spilles bare i gamle runder i arkivet
 const TIER={vanlig:{n:'Vanlig svar',p:50},mindre:{n:'Mindre vanlig',p:150},sjelden:{n:'Sjeldent svar',p:300},gull:{n:'Gullsvar',p:500},ingen:{n:'Ingen poeng',p:0}};
-// Redaksjonelt anslag: rangert etter hvor kjent svaret er (antall Wikipedia-språk). Fast for hver bankversjon.
-// Fra 27. desember 2026: større lister, så flere kjente svar regnes som vanlige (4 %) og mindre vanlige (20 %)
-function tierOf(r,n){if(n>=500&&today()>='2026-12-27')return r<Math.max(60,n*.04)?'vanlig':r<Math.max(150,n*.2)?'mindre':'sjelden';
-  return r<Math.min(25,n*.25)?'vanlig':r<Math.min(100,n*.5)?'mindre':'sjelden'}
-// Ett skjult gullsvar per spørsmål og dag, likt for alle spillere. Trekkes blant middels kjente svar, så det går an å treffe det.
-function goldOf(id,n,day){const lo=Math.floor(n*.1),hi=Math.max(lo+1,Math.floor(n*.5));return lo+Math.floor(rng('gull:'+id+':'+day)()*(hi-lo))}
+// Redaksjonelt anslag, fast for hver bankversjon: banken er sortert etter hvor sannsynlig det er at nordmenn kommer på svaret
+// (egen rekkefølge, visninger på norsk Wikipedia og antall språk). Grensene v og m og gullkandidatene g er regnet ut på forhånd.
+const NYPOENG='2026-12-28';
+function tierOf(j,d){const n=j.a.length;if(j.g&&d>=NYPOENG)return r=>r<j.v?'vanlig':r<j.m?'mindre':'sjelden';
+  if(n>=500&&d>='2026-12-27')return r=>r<Math.max(60,n*.04)?'vanlig':r<Math.max(150,n*.2)?'mindre':'sjelden';
+  return r=>r<Math.min(25,n*.25)?'vanlig':r<Math.min(100,n*.5)?'mindre':'sjelden'}
+// Ett skjult gullsvar per spørsmål og dag, likt for alle. Trekkes blant kandidater folk kjenner, men sjelden tenker på først
+function goldOf(id,j,day){const x=rng('gull:'+id+':'+day)(),n=j.a.length;if(j.g?.length&&day>=NYPOENG)return j.g[Math.floor(x*j.g.length)];
+  const lo=Math.floor(n*.1),hi=Math.max(lo+1,Math.floor(n*.5));return lo+Math.floor(x*(hi-lo))}
+// Ekte ord som aldri rettes til noe annet. Hentes i bakgrunnen; uten lista virker alt som før
+const loadOrd=()=>fetch('banks/ord.txt?v=1').then(r=>r.ok?r.text():'').then(t=>settEkte(t.split('\n'))).catch(()=>{});
 async function loadIdx(){if(IDX.length)return IDX;const r=await fetch('banks/index.json',{cache:'no-cache'});if(!r.ok)throw new Error('index');IDX=await r.json();return IDX}
 const meta=id=>IDX.find(b=>b.id===id);
 async function loadBank(id){
-  if(BANK[id])return BANK[id];
-  const m=meta(id),r=await fetch(`banks/${id}.json${m?'?v='+m.made+'-'+m.n:''}`);if(!r.ok)throw new Error(id);const j=await r.json();
-  const g=goldOf(id,j.a.length,today()),a=j.a.map(([q,name,keys,why,s],i)=>({q,name,keys:keys.split(';'),why,s,rank:i,tier:i===g?'gull':tierOf(i,j.a.length)}));
-  const map=new Map(),st=new Map(),amb=new Map(Object.entries(j.amb||{}));
-  for(const x of a)for(const k of x.keys){if(!map.has(k))map.set(k,x);const s=stem(k);if(!st.has(s))st.set(s,x)}
-  // Dyr og planter: «løvetann» kan være både slekten og arten. Da godtas det mest kjente med en gang, uten valg
-  for(const[k,names]of amb)if(j.cat==='dyr'||names.length===1){const x=a.find(y=>names.includes(y.name));if(x){map.set(k,x);amb.delete(k)}}
-  for(const k of amb.keys()){const s=stem(k);if(!st.has(s))st.set(s,null)}
-  return BANK[id]={...j,a,map,st,amb};
+  // Poeng og gullsvar gjelder én dag: står siden åpen over midnatt, lastes banken på nytt
+  const d=today();if(BANK[id]?.dag===d)return BANK[id];
+  const m=meta(id),fr=FRYS[d]?.includes(id),r=await fetch(fr?`banks/frys/${id}.json?v=${d}`:`banks/${id}.json${m?'?v='+m.made+'-'+m.n:''}`);if(!r.ok)throw new Error(id);const j=await r.json();j.type||=m?.type;
+  const g=goldOf(id,j,d),t=tierOf(j,d),a=j.a.map(([q,name,keys,why,s],i)=>({q,name,keys:keys.split(';'),why:why||'',s,rank:i,tier:i===g?'gull':t(i)}));
+  const b=BANK[id]={...j,dag:d,a,...byggOppslag(j,a)};
+  // Oppslaget for skrivefeil bygges i en ledig stund, så den første feilstavingen ikke gir hakk
+  (window.requestIdleCallback||setTimeout)(()=>skrivefeilIndeks(b),{timeout:2000});return b;
 }
-const forms=n=>n.length<5?[]:['ene','ane','ne','er','en','et','ar','a','e','s','n','r','t'].filter(x=>n.endsWith(x)&&n.length-x.length>=3).map(x=>n.slice(0,-x.length));
-function lev(a,b){const m=a.length,n=b.length;let p=[...Array(n+1).keys()];for(let i=1;i<=m;i++){const c=[i];for(let j=1;j<=n;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[n]}
-// Vurdering: eksakt navn eller variant → bøyd form → uklart navn → entydig skrivefeil (første bokstav må stemme)
-function judge(b,input){
-  const n=norm(input);if(!n)return null;
-  if(b.map.has(n))return{a:b.map.get(n),kind:'exact'};
-  // Et uklart navn som er hovednavnet til et svar («Bergen»), betyr det svaret. Heter flere det samme, menes det mest kjente
-  if(b.amb.has(n)){const own=b.a.filter(x=>norm(x.name)===n);return own.length?{a:own[0],kind:'exact'}:{amb:b.amb.get(n)}}
-  // Bøyde former: «løven», «løver», «eplene» → grunnformen
-  for(const f of forms(n))if(b.map.has(f))return{a:b.map.get(f),kind:'exact'};
-  const s=stem(n);if(b.st.has(s)){const a=b.st.get(s);return a?{a,kind:'exact'}:{amb:b.amb.get(n)||['flere svar']}}
-  if(n.length<4)return null;
-  let best=null,bd=9,second=9;
-  for(const[k,a]of b.map){if(k[0]!==n[0]||Math.abs(k.length-n.length)>2)continue;
-    const lim=k.length<6?1:k.length<10?2:3,d=lev(n,k);if(d>lim)continue;
-    if(d<bd){if(best!==a)second=bd;best=a;bd=d}else if(a!==best&&d<second)second=d}
-  return best&&second>bd?{a:best,kind:'fuzzy'}:null;
-}
-// Et uklart navn gir et kort valg mellom svarene det kan bety
-const ambChoices=(b,names)=>names.map(n=>b.a.find(x=>x.name===n)).filter(Boolean).slice(0,4);
 
 /* ---------- havet: scene med kamera, dykkere og dybde ---------- */
 let SEAU=0;
@@ -192,27 +177,9 @@ const coatOf=p=>SUITS[p.coat]?p.coat:'gul';
 const trailOf=p=>(COS.find(c=>c.t==='trail'&&c.id===p.trail)||COS[6]).v;
 
 /* ---------- runder ---------- */
-// Dagens dykk: fem spørsmål fra fem ulike kategorier, likt for alle ut fra datoen. Bare brede banker (minst 100 svar)
-// som fantes før dagen, så runden er lik hele dagen. Frøet er uendret fra Tankespor, så tidligere runder er de samme.
-// Fra DAILY2: bankene som har ventet lengst velges først (ingen gjentas så lenge det finnes ubrukte), og ingen kategori
-// fra gårsdagens dykk så lenge det går. Dagene før DAILY2 er uendret.
-// Fra 27. desember 2026 følger dagens dykk en fast plan (js/plan.js, laget av tools/plan.mjs): bare brede spørsmål med minst
-// 500 svar, og samme spørsmål tidligst igjen etter 60 dager. Resten av bankene finnes fortsatt under Kategorier.
-const DAILY2='2026-12-21',DMEMO={};
-const planned=d=>PLAN.ids[Math.round((Date.parse(d)-Date.parse(PLAN.start))/864e5)];
-function dailyIds(d){if(d<DAILY2)return dailyV1(d);const pl=planned(d);if(pl&&pl.every(meta))return pl;if(DMEMO[d])return DMEMO[d];
-  const back=n=>{const t=new Date(d+'T12:00:00');t.setDate(t.getDate()-n);return dstr(t)};
-  const age={},yCats=new Set();for(let n=40;n>=1;n--)for(const x of dailyIds(back(n)))age[x]=n;   // dager siden sist brukt
-  for(const x of dailyIds(back(1)))yCats.add(meta(x).cat);
-  const r=rng('tankespor:'+d),ok=IDX.filter(b=>b.n>=100&&(b.since||'')<d).map(b=>({b,a:age[b.id]??99,j:r()}));
-  const best=c=>ok.filter(o=>o.b.cat===c).sort((x,y)=>y.a-x.a||x.j-y.j)[0];
-  const cats=[...new Set(ok.map(o=>o.b.cat))].map(c=>({c,o:best(c),j:r()})).sort((x,y)=>yCats.has(x.c)-yCats.has(y.c)||y.o.a-x.o.a||x.j-y.j);
-  const out=cats.slice(0,5).map(x=>x.o.b.id);
-  for(const o of ok.sort((x,y)=>y.a-x.a||x.j-y.j))if(out.length<5&&!out.includes(o.b.id))out.push(o.b.id);return DMEMO[d]=out}
-function dailyV1(d){const r=rng('tankespor:'+d),ok=IDX.filter(b=>b.n>=100&&(b.since||'')<d),cats=[...new Set(ok.map(b=>b.cat))];
-  for(let i=cats.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[cats[i],cats[j]]=[cats[j],cats[i]]}
-  const out=cats.slice(0,5).map(c=>{const bs=ok.filter(b=>b.cat===c);return bs[Math.floor(r()*bs.length)].id});
-  for(const b of ok)if(out.length<5&&!out.includes(b.id))out.push(b.id);return out}
+// Dagens dykk følger en fast plan, lik for alle (js/plan.js, laget av tools/plan.mjs og prøvd av tools/plansjekk.mjs).
+// Rundene før planen står som de ble spilt. Etter siste planlagte dag starter planen på nytt, så spillet aldri står uten runde.
+function dailyIds(d){const n=Math.round((Date.parse(d)-Date.parse(PLAN.start))/864e5);return n<0?SPILT[d]||[]:PLAN.ids[n%PLAN.ids.length]}
 function dailyName(ids){const c=[...new Set(ids.map(id=>CATS[meta(id).cat].k))];return 'Dagens dykk – '+c.slice(0,-1).join(', ')+' og '+c.at(-1)}
 function themeIds(cat,lvl,seed=Math.random()+'',n=5){const r=rng(seed),pool=live().filter(b=>cat==='blanding'||b.cat===cat);
   const pick=[...pool].sort((a,b)=>(lvl?Math.abs(a.lvl-lvl)-Math.abs(b.lvl-lvl):0)||r()-.5);
@@ -241,7 +208,7 @@ const ROUNDT=25000;
 /* ---------- visninger og navigasjon ---------- */
 const V={},ALIAS={temaer:'kategorier',profil:'journal',lagspill:'gruppedykk'};
 let curMap=null;
-function render(){curMap?.stop();curMap=null;clearInterval(S.tick);S.off?.();S.off=null;S.skip=false;document.querySelectorAll('.panel,.scrim').forEach(e=>e.remove());
+function render(){curMap?.stop();curMap=null;clearInterval(S.tick);clearTimeout(S.vent);S.off?.();S.off=null;S.skip=false;document.querySelectorAll('.panel,.scrim').forEach(e=>e.remove());
   let h=location.hash.slice(1)||'hjem';h=ALIAS[h]||h;
   const room=h.match(/^(gd|duell|gruppe)-([A-Z0-9]{5,6})$/i);
   document.querySelectorAll('[data-nav]').forEach(a=>{const on=a.dataset.nav===(room?{gd:'gruppedykk',duell:'duell',gruppe:'journal'}[room[1]]:V[h]?h:'hjem');on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
@@ -336,38 +303,41 @@ function ask(){
   const r=S.run,b=BANK[r.ids[r.i]];
   if(!r.dl){r.dl=Date.now()+ROUNDT;r.miss=[];saveRun()}
   $('#body').innerHTML=`<form class="ansrow" id="f" autocomplete="off"><label class="sr" for="in">Ditt svar</label><input id="in" enterkeyhint="send" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="Skriv svaret ditt"><button class="btn cta" id="send">Send</button></form><div class="msg" id="msg" aria-live="polite"></div><div id="sg"></div>`;
+  let vent=0,fest=()=>{};
   const inp=$('#in');inp.focus({preventScroll:true});setTimeout(()=>inp.scrollIntoView({block:'nearest'}),300);
   $('#f').onsubmit=e=>{e.preventDefault();
-    const v=inp.value.trim();if(!v)return;const j=judge(b,v);
-    // En sikker retting låses inn med en gang og kan angres; et gyldig svar endres aldri til et annet
-    if(j?.a)return lock(j.a,v,j.kind==='fuzzy');
-    if(j?.amb){const ch=ambChoices(b,j.amb);
-      $('#sg').innerHTML=ch.length?`<div class="sug"><span>«${esc(v)}» kan bety flere svar. Hvilket mener du?</span>${ch.map((a,i)=>`<button type="button" class="btn teal" data-ch="${i}">${esc(a.name)}</button>`).join('')}</div>`:'';
-      $('#msg').innerHTML=ch.length?'Ingen tidsstraff.':`«${esc(v)}» kan bety flere svar. Skriv mer presist. Ingen tidsstraff.`;
+    if(vent)return fest();const v=inp.value.trim();if(!v)return;const j=judge(b,v);
+    // En sikker retting vises først uten poeng og kan angres i 2,5 sekunder. Klokka går hele tiden, så angring gir verken mer tid eller innsyn
+    if(j?.a&&j.kind==='fuzzy'){$('#sg').innerHTML='';$('#msg').innerHTML=`Vi rettet «${esc(v)}» til <b>«${esc(j.a.name)}»</b>. <button type="button" class="btn ghost sm" id="undo">Angre</button>`;
+      fest=()=>{fest=()=>{};lock(j.a,v,true)};S.vent=vent=setTimeout(()=>fest(),2500);inp.readOnly=true;
+      $('#undo').onclick=()=>{clearTimeout(vent);vent=0;fest=()=>{};inp.readOnly=false;$('#msg').textContent='Rettingen er angret. Klokka går.';r.undo=(r.undo||0)+1;inp.focus();inp.select()};return}
+    if(j?.a)return lock(j.a,v,false);
+    if(j?.amb){const ch=ambChoices(b,j.amb,j.mente);
+      $('#sg').innerHTML=ch.length?`<div class="sug"><span>${j.mente?'Mente du':`«${esc(v)}» kan bety flere svar. Hvilket mener du?`}</span>${ch.map((a,i)=>`<button type="button" class="btn teal" data-ch="${i}">${esc(a.name)}</button>`).join('')}</div>`:'';
+      $('#msg').innerHTML=ch.length?'':`«${esc(v)}» kan bety flere. Skriv ${b.type==='person'?'hele navnet':'mer presist'}.`;
       document.querySelectorAll('[data-ch]').forEach(x=>x.onclick=()=>lock(ch[+x.dataset.ch],v,false));inp.select();return}
     miss(v)};
   const tick=()=>{if(r.notime)return;const left=Math.max(0,r.dl-Date.now()),s=Math.ceil(left/1000);$('#tn')&&($('#tn').textContent=s);
     $('#tr')?.setAttribute('stroke-dashoffset',144.5*(1-left/ROUNDT));$('#tr')?.setAttribute('stroke',s<=5?'var(--korall)':'var(--turkis)');
     if((s===10||s===5)&&$('#tlive')&&$('#tlive').dataset.s!=s){$('#tlive').dataset.s=s;$('#tlive').textContent=`${s} sekunder igjen`}
-    if(left<=0){clearInterval(S.tick);lock(null,inp.value,false)}};
+    if(left<=0){clearInterval(S.tick);if(vent)fest();else lock(null,inp.value,false)}};
   tick();S.tick=setInterval(tick,100);
   function miss(v){const n=norm(v),first=!r.miss.includes(n);if(first){r.miss.push(n);saveRun()}
     curMap?.pose('me','d-puzzle',1200);snd('feil');
     $('#msg').innerHTML=`<span class="warn">«${esc(v)}» står ikke i svarbanken${first?'':' (allerede prøvd)'}.</span> Prøv igjen.`;inp.select()}}
 function lock(a,input,corrected){
-  const r=S.run;clearInterval(S.tick);
+  const r=S.run;clearInterval(S.tick);clearTimeout(S.vent);
   const left=r.notime?0:Math.max(0,r.dl-Date.now()),tier=a?a.tier:'ingen',pts=TIER[tier].p;
-  r.ans[r.i]={input,corrected,left,misses:r.miss||[],a:a&&{q:a.q,name:a.name,why:a.why,tier,rank:a.rank},pts,tier};r.pts+=pts;r.dl=null;saveRun();feedback(true)}
+  r.ans[r.i]={input,corrected,left,misses:r.miss||[],undo:r.undo||0,a:a&&{q:a.q,name:a.name,why:a.why,tier,rank:a.rank},pts,tier};r.pts+=pts;r.dl=null;r.undo=0;saveRun();feedback(true)}
 async function feedback(fresh){
   const r=S.run,A=r.ans[r.i],last=r.i===r.ids.length-1;$('#ptot')&&($('#ptot').textContent=fmt(r.pts)+' m');pstat(r.pts);
   if($('#tn'))$('#tn').textContent='';$('#tr')?.setAttribute('stroke-dashoffset',144.5);
   $('#body').innerHTML=`<div class="fb" aria-live="polite">${A.a?`
     <p class="okline"><span class="okmark" aria-hidden="true">✓</span> Godkjent: <b>${esc(A.a.name)}</b> <span class="badge t-${A.tier}">${TIER[A.tier].n}</span> <span class="gain">+${A.pts} m</span></p>
-    ${A.corrected?`<p class="small" style="margin:0">Rettet fra «${esc(A.input)}». <button class="btn ghost sm" id="undo">Angre</button></p>`:''}`
+    ${A.corrected?`<p class="small" style="margin:0">Rettet fra «${esc(A.input)}».</p>`:''}`
    :`<p class="okline"><span class="okmark no" aria-hidden="true">–</span> Tiden er ute <span class="gain zero">+0 m</span></p><p class="small muted" style="margin:0">Etter dykket kan du foreslå svar du mener burde vært godkjent.</p>`}
     <p class="depthnow">Dybde nå: <b>${fmt(r.pts)} m</b> · ${zoneOf(r.pts)[0]}</p>
     <div><button class="btn cta" id="next">${last?'Se hvor dypt du kom':'Neste spørsmål'}</button></div></div>`;
-  $('#undo')&&($('#undo').onclick=()=>{r.pts-=A.pts;r.dl=Date.now()+A.left;r.miss=A.misses;const inp=A.input;r.ans.length=r.i;saveRun();curMap.place('me',r.pts);$('#ptot').textContent=fmt(r.pts)+' m';pstat(r.pts);curMap.follow('me');ask();$('#in').value=inp;$('#in').focus()});
   $('#next').onclick=()=>{if(last){r.phase='end';saveRun();finish();location.hash='resultat'}else{r.i++;saveRun();render()}};
   if(fresh){$('#next').focus();if(A.a){snd(A.tier==='gull'?'perle':'boble');if(A.tier==='gull')goldFx();curMap.label('me',`+${A.pts} m`);await curMap.move('me',r.pts);
     if(A.tier==='gull'||A.tier==='sjelden')curMap.burst('me',A.tier==='gull'?'#FFD166':'#18C9C2')}}
@@ -426,7 +396,7 @@ function drawCard(r){
    <label class="sr" for="aq">Søk i svarene</label><input type="search" id="aq" placeholder="Søk etter et svar"><select id="as" class="f" style="margin-top:8px">${r.ids.map((id,i)=>`<option value="${id}">${i+1}. ${esc(BANK[id].q)}</option>`).join('')}</select><ul class="qs" id="al"></ul>`;
   requestAnimationFrame(()=>$('#rc').classList.add('show'));
   $('#ql').innerHTML=r.ans.map((a,i)=>{const b=BANK[r.ids[i]],ex=b.a.find(x=>x.tier==='gull');
-    return `<div class="qrow"><span class="num">${i+1}</span><div><b>${esc(b.q)}</b><br>${a.a?`Ditt svar: <b>${esc(a.a.name)}</b> <span class="badge t-${a.tier}">${TIER[a.tier].n}</span>${a.corrected?` <span class="small muted">(rettet fra «${esc(a.input)}»)</span>`:''}<br><span class="small muted">${esc(a.a.why)} · <a href="https://www.wikidata.org/wiki/${esc(a.a.q)}">Kilde</a></span>`:'<span class="muted">Ingen svar godkjent</span>'}
+    return `<div class="qrow"><span class="num">${i+1}</span><div><b>${esc(b.q)}</b><br>${a.a?`Ditt svar: <b>${esc(a.a.name)}</b> <span class="badge t-${a.tier}">${TIER[a.tier].n}</span>${a.corrected?` <span class="small muted">(rettet fra «${esc(a.input)}»)</span>`:''}<br><span class="small muted">${esc(a.a.why)}${/^Q\d+$/.test(a.a.q)?`${a.a.why?' · ':''}<a href="https://www.wikidata.org/wiki/${esc(a.a.q)}">Kilde</a>`:''}</span>`:'<span class="muted">Ingen svar godkjent</span>'}
       ${ex?`<br><span class="small">Dagens gullsvar: <b>${esc(ex.name)}</b></span>`:''}
       ${(a.misses||[]).length?`<div class="small miss">Ikke godkjent fordi svaret ikke står i svarbanken for dette spørsmålet: ${a.misses.map(m=>`<button class="btn ghost sm" data-rep="${i}" data-t="${esc(m)}">Foreslå «${esc(m)}»</button>`).join(' ')}</div>`:''}</div><span class="p">+${a.pts} m</span></div>`}).join('');
   document.querySelectorAll('[data-rep]').forEach(x=>x.onclick=()=>{const p=P(),id=r.ids[+x.dataset.rep],rep={id,q:BANK[id].q,t:x.dataset.t,d:today()};p.reports.push(rep);saveP(p);window.sendReport?.(rep);x.disabled=true;x.textContent='Foreslått';
@@ -517,13 +487,13 @@ V.regler=()=>{app.innerHTML=`<section class="sec"><div class="wrap" style="max-w
 V.redaktor=()=>{
   const p=P();
   app.innerHTML=`<section class="sec"><div class="wrap"><h1>Redaktør</h1>
-  <p class="muted">Faktiske tall fra svarbankene. Svarene er hentet fordi de oppfyller spørsmålets kriterier i Wikidata, med Wikidata-ID som kilde. Hverdagsbankene er håndskrevne lister uten ekstern kilde. Faktasjekkstatus: automatisk kontrollert, ingen svar er lest gjennom manuelt ennå. Spørsmål med færre enn 30 svar står som «under arbeid» og brukes ikke; dagens dykk følger en fast plan med brede banker på minst 500 svar.</p>
+  <p class="muted">Faktiske tall fra svarbankene. Svar med Wikidata-ID oppfyller spørsmålets kriterier der. De andre er redaksjonelle lister uten ekstern kilde. Bankene er kontrollert automatisk, ikke lest gjennom svar for svar. Nivå S, A og B er redaksjonelle vurderinger, ikke tall fra spillere, og bare de brukes i dagens dykk.</p>
   <div class="kpi"><div><span class="small muted">Spørsmål</span><b>${IDX.length}</b></div><div><span class="small muted">Godkjente svar</span><b>${fmt(IDX.reduce((s,b)=>s+b.n,0))}</b></div><div><span class="small muted">Kandidater</span><b>0</b></div><div><span class="small muted">Forslag fra deg</span><b>${p.reports.length}</b></div></div>
   <p><button class="btn teal" id="all">Last alle banker for varianter og uklare navn</button></p>
-  <div class="scroll"><table><thead><tr><th>Spørsmål</th><th>Kategori</th><th>Nivå</th><th>Status</th><th>Godkjente</th><th>Varianter</th><th>Uklare navn</th><th>Bygget</th></tr></thead><tbody id="tb"></tbody></table></div>
+  <div class="scroll"><table><thead><tr><th>Spørsmål</th><th>Kategori</th><th>Nivå</th><th>Vurdering</th><th>Godkjente</th><th>Varianter</th><th>Uklare navn</th><th>Bygget</th></tr></thead><tbody id="tb"></tbody></table></div>
   <h2 style="margin-top:28px">Dine forslag</h2><p class="small muted">Et forslag gir aldri poeng eller legger svaret inn automatisk.</p>
-  <div class="scroll"><table class="stack"><thead><tr><th>Dato</th><th>Spørsmål</th><th>Forslag</th></tr></thead><tbody>${p.reports.map(x=>`<tr><td>${esc(x.d)}</td><td>${esc(x.q)}</td><td>${esc(x.t)}</td></tr>`).join('')||'<tr><td colspan="3" class="muted">Ingen forslag.</td></tr>'}</tbody></table></div></div></section>`;
-  const rows=()=>{$('#tb').innerHTML=IDX.map(b=>{const B=BANK[b.id];return `<tr><td>${esc(b.q)}</td><td>${CATS[b.cat].n}</td><td>${['Lett','Middels','Vanskelig'][b.lvl-1]}</td><td>${b.n>=MINN?'Publisert':'Under arbeid (pause)'}</td><td>${fmt(b.n)}</td><td>${B?fmt(B.a.reduce((s,x)=>s+x.keys.length,0)):'–'}</td><td>${B?fmt(B.amb.size):'–'}</td><td>${esc(b.made)}</td></tr>`}).join('')};rows();
+  <div class="scroll"><table class="stack"><thead><tr><th>Dato</th><th>Spørsmål</th><th>Forslag</th></tr></thead><tbody>${p.reports.map(x=>`<tr><td>${esc(x.d)}</td><td>${esc(x.q)}</td><td>${esc(x.t)}</td></tr>`).join('')||'<tr><td colspan="3" class="muted">Ingen forslag.</td></tr>'}</tbody></table></div><div id="adm"></div></div></section>`;window.adminKvalitet?.($('#adm'));
+  const rows=()=>{$('#tb').innerHTML=IDX.map(b=>{const B=BANK[b.id];return `<tr><td>${esc(b.q)}</td><td>${CATS[b.cat].n}</td><td>${['Lett','Middels','Vanskelig'][b.lvl-1]}</td><td>${b.k||'–'}</td><td>${fmt(b.n)}</td><td>${B?fmt(B.a.reduce((s,x)=>s+x.keys.length,0)):'–'}</td><td>${B?fmt(B.amb.size):'–'}</td><td>${esc(b.made)}</td></tr>`}).join('')};rows();
   $('#all').onclick=async e=>{e.target.disabled=true;let k=0;for(const b of IDX){await loadBank(b.id).catch(()=>{});e.target.textContent=`Laster ${++k} av ${IDX.length} …`}rows();e.target.textContent='Alle banker lastet'}};
 
 /* ---------- oppstart ---------- */
@@ -532,7 +502,7 @@ async function boot(d){
   sndToggle($('#sndf'));
   try{await loadIdx()}catch{app.innerHTML='<div class="wrap sec"><h2>Svarbankene kunne ikke lastes</h2><p>Last siden på nytt for å prøve igjen.</p></div>';return}
   if(S.run&&S.run.phase!=='end'&&S.run.kind==='daily'&&S.run.key!==today())S.run=null;
-  $('#playnow').onclick=e=>{e.preventDefault();playNow()};
+  loadOrd();$('#playnow').onclick=e=>{e.preventDefault();playNow()};
   // Rom og sider med serverdata venter på spillserveren; resten vises med en gang
   const net=window.netInit?.()||Promise.resolve(),h=location.hash.slice(1);
   if(/^(gd|duell|gruppe)-/.test(h))await net;

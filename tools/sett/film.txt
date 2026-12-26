@@ -1,0 +1,5060 @@
+## superhelt|film|figur|filmfigur|Nevn en superhelt|Navnet på helten|Helter med krefter, drakt eller hemmelig identitet fra tegneserier, film, TV og spill godkjennes, også superheltlag, men ikke rene skurker.
+Superman|Supermann;Clark Kent;Kal-El;Stålmannen
+Spider-Man|Spiderman;Edderkoppen;Peter Parker;Edderkoppmannen
+Batman|Bruce Wayne;Lynvingen;The Dark Knight;Flaggermusmannen
+Iron Man|Ironman;Tony Stark;Jernmannen
+Hulk|Hulken;The Hulk;Bruce Banner;The Incredible Hulk
+Captain America|Kaptein Amerika;Steve Rogers;Cap
+Thor|Tordenguden Thor;Thor Odinson
+Wonder Woman|Diana Prince;Wonderwoman
+Black Panther|Den svarte panter;T'Challa
+Deadpool|Wade Wilson
+The Flash|Flash;Barry Allen;Lynet
+Ant-Man|Antman;Maurmannen;Scott Lang
+Wolverine|Jerv;Logan
+Aquaman|Arthur Curry
+Fantomet|The Phantom;Phantom
+Black Widow|Natasha Romanoff;Svarte enke
+Doctor Strange|Dr. Strange;Doktor Strange;Stephen Strange
+Robin|Batman og Robin
+Green Lantern|Grønn lykt;Hal Jordan
+Captain Marvel|Kaptein Marvel;Carol Danvers
+Hawkeye|Clint Barton
+Supergirl|Kara Danvers;Kara Zor-El
+Catwoman|Selina Kyle;Kattekvinnen
+Batgirl|Barbara Gordon
+Mr. Incredible|Mister Incredible;Bob Parr;Herr Utrolig
+Elastigirl|Helen Parr;Mrs. Incredible
+De utrolige|The Incredibles
+Dash|Dash Parr
+Violet Parr|Violet;Fiolett
+Jack-Jack|Jack Jack
+Frozone
+Groot|Baby Groot;I am Groot
+Star-Lord|Starlord;Peter Quill
+Rocket Raccoon|Rocket
+Gamora
+Drax|Drax the Destroyer
+Mantis
+Nebula
+Scarlet Witch|Wanda;Wanda Maximoff
+Vision|The Vision
+Falcon|The Falcon;Sam Wilson
+Winter Soldier|Bucky Barnes;Bucky;The Winter Soldier
+War Machine|James Rhodes;Rhodey
+Quicksilver|Pietro Maximoff
+The Wasp|Wasp;Hope van Dyne
+Avengers|The Avengers
+X-Men|Xmen
+Justice League
+Fantastic Four|De fantastiske fire;Fantastiske fire
+Guardians of the Galaxy
+Professor X|Charles Xavier;Professor Xavier
+Storm|Ororo Munroe
+Cyclops|Scott Summers;Kyklop
+Jean Grey|Phoenix;Dark Phoenix
+Rogue
+Beast|Hank McCoy
+Nightcrawler|Kurt Wagner
+Gambit
+Colossus
+Iceman|Bobby Drake
+Mystique
+Human Torch|Menneskefakkelen;Johnny Storm
+The Thing|Ben Grimm;Tingen
+Mr. Fantastic|Reed Richards;Mister Fantastic
+Invisible Woman|Sue Storm;Usynlige kvinne
+Silver Surfer|Sølvsurferen
+Daredevil|Matt Murdock
+Jessica Jones
+Luke Cage
+Iron Fist|Danny Rand
+Punisher|The Punisher;Frank Castle
+Shazam|Billy Batson
+Cyborg|Victor Stone
+Green Arrow|Arrow;Oliver Queen
+Venom
+Miles Morales
+Spider-Gwen|Gwen Stacy;Ghost-Spider
+Supergutt|Superboy;Conner Kent
+Fantonald|Paperinik;Duck Avenger;Donald Duck som Fantonald
+Superlangbein|Super Goof;Supergoof
+Ladybug|Miraculous Ladybug;Marinette
+Cat Noir|Chat Noir;Adrien
+Catboy|Kattegutten
+Owlette
+Gekko
+Pysjheltene|PJ Masks;Pyjamasheltene
+Teenage Mutant Ninja Turtles|Ninja Turtles;Turtles;TMNT
+Leonardo
+Michelangelo
+Donatello
+Raphael
+Power Rangers
+Powerpuffjentene|Powerpuff Girls;Powerpuff-jentene
+Blossom
+Bubbles
+Buttercup
+Captain Underpants|Kaptein Supertruse;Kaptein Underbuks
+Moon Knight|Marc Spector
+She-Hulk|She Hulk;Jennifer Walters
+Ms. Marvel|Kamala Khan
+Shang-Chi
+Kick-Ass|Kick Ass
+Hit-Girl|Hit Girl
+Hellboy
+Spawn
+Blade
+Ghost Rider|Johnny Blaze
+Nick Fury
+Nightwing|Dick Grayson
+Raven
+Starfire
+Beast Boy
+Teen Titans
+Martian Manhunter|J'onn J'onzz
+Black Canary
+Batwoman
+Zatanna
+John Constantine|Constantine
+Swamp Thing
+Blue Beetle
+Black Lightning
+Booster Gold
+Doctor Fate|Dr. Fate
+Hawkgirl
+Hawkman
+Black Adam
+Peacemaker
+Watchmen
+Rorschach
+Doctor Manhattan|Dr. Manhattan
+Ozymandias
+Nite Owl
+One Punch Man|Saitama;One-Punch Man
+All Might
+Deku|Izuku Midoriya
+Sailor Moon
+Invincible|Mark Grayson
+Omni-Man
+Starlight
+Homelander
+Hancock
+Megamind
+Hiro Hamada
+Baymax
+Big Hero 6
+He-Man|He Man
+She-Ra
+Zorro
+The Mask|Masken
+The Lone Ranger|Lone Ranger
+The Green Hornet|Green Hornet
+Kato
+Judge Dredd
+Darkman
+The Crow
+The Shadow
+RoboCop|Robocop
+Darkwing Duck
+Mighty Mouse|Supermus
+Underdog
+Mega Man|Megaman
+Captain Planet|Kaptein Planet
+Krypto|Krypto the Superdog;Superhunden Krypto
+Eternals
+Sersi
+Kate Bishop
+Yelena Belova|Yelena
+Valkyrie
+Wong
+Namor
+Shuri
+Ironheart|Riri Williams
+Okoye
+Squirrel Girl
+Howard the Duck
+Beta Ray Bill
+Adam Warlock
+Cable
+Domino
+Negasonic Teenage Warhead
+Kitty Pryde|Shadowcat
+Jubilee
+Psylocke
+Havok
+Elektra
+Cloak and Dagger
+Black Bolt
+Sentry
+Nova
+Static Shock|Static
+Red Hood|Jason Todd
+Huntress
+Spider-Ham|Peter Porker
+Spider-Man Noir|Spider Noir
+Silk
+Spider-Woman|Spiderwoman;Jessica Drew
+Plastic Man
+The Atom
+Firestorm
+Metamorpho
+Mister Terrific|Mr. Terrific
+Vixen
+The Tick
+The Rocketeer|Rocketeer
+Danny Phantom
+Larryboy
+American Maid
+The Greatest American Hero
+Umbrella Academy|The Umbrella Academy
+
+## filmskurk|film|figur|skurk|Nevn en skurk fra film, TV eller spill|Navnet på skurken|Kjente skurker, slemme figurer og filmmonstre fra film, TV, spill, bøker og tegneserier godkjennes, ikke virkelige kriminelle.
+Jokeren|The Joker;Joker
+Darth Vader|Anakin Skywalker;Vader
+Voldemort|Lord Voldemort;Tom Riddle;Han-hvis-navn-ikke-må-nevnes;Du-vet-hvem;Tom Venster;Voldemort Venster
+Thanos
+Scar
+Cruella de Vil|Cruella;Cruella de Ville
+Kaptein Krok|Captain Hook;Hook;Kaptein Hook
+Bowser|Kong Koopa;King Koopa
+Kaptein Sabeltann|Sabeltann
+Ursula|Sjøheksa Ursula
+Jafar
+B-gjengen|Beagle Boys;B-gutta
+Magica fra Tryll|Magica;Magica de Spell
+Svarte-Petter|Svarte Petter;Pete
+Spøkelseskladden|Kladden;The Phantom Blot
+Gargamel
+Sauron
+Hannibal Lecter|Hannibal
+Den onde dronningen|The Evil Queen;Snøhvits stemor;Den onde stemoren til Snøhvit
+Maleficent|Malefika;Vonde;Den onde feen
+Stemoren til Askepott|Lady Tremaine;Askepotts stemor;Den onde stemoren
+Loke|Loki
+Green Goblin|Norman Osborn;Grønne Goblin
+Pennywise|Klovnen i It;It;Det
+Freddy Krueger|Freddy
+Jason Voorhees|Jason
+Michael Myers
+Chucky|Dukken Chucky
+Ghostface|Scream
+Dracula|Grev Dracula
+Frankensteins monster|Frankenstein
+Gollum|Gollum Sméagol;Sméagol
+Saruman
+Keiseren|Palpatine;Darth Sidious;Emperor Palpatine;Sheev Palpatine
+Darth Maul
+Kylo Ren|Ben Solo
+Grev Dooku|Count Dooku
+Jabba the Hutt|Jabba
+Boba Fett
+General Grievous|Grievous
+Snoke
+Penguin|Pingvinen;The Penguin
+Harley Quinn
+Bane
+Two-Face|Harvey Dent;Two Face
+The Riddler|Riddler;Gåtemannen
+Poison Ivy
+Mr. Freeze|Mister Freeze
+Scarecrow|Fugleskremselet
+Catwoman
+Ra's al Ghul
+Lex Luthor
+General Zod|Zod
+Doctor Octopus|Doc Ock;Dr. Octopus;Otto Octavius
+Venom
+Carnage
+Sandman
+Lizard|The Lizard
+Mysterio
+Kingpin
+Vulture
+Electro
+Magneto
+Mystique
+Ultron
+Hela
+Red Skull
+Killmonger
+Doctor Doom|Dr. Doom
+Galactus
+Apocalypse
+Darkseid
+Gru
+Vector
+Dr. Nefario
+El Macho
+Scarlet Overkill
+Syndrome
+Lord Farquaad|Farquaad
+Gudmoren i Shrek|Fairy Godmother
+Rumleskaft|Rumpelstiltskin
+Prins Charming|Prince Charming
+Gaston
+Shere Khan
+Kaa|Slangen Kaa
+Hades
+Frollo|Dommer Frollo
+Dr. Facilier|Doktor Facilier;Shadow Man
+Gothel|Mor Gothel;Mother Gothel
+Prins Hans|Hans
+Tamatoa
+Hjerterdronningen|Hjerter dame;Queen of Hearts;Hjerter Dronning
+Medusa|Madame Medusa
+Professor Ratigan|Ratigan
+Prins John
+Sheriffen av Nottingham
+Hyenene i Løvenes konge|Hyenene;Shenzi;Banzai;Ed
+Yzma
+Shan Yu
+Guvernør Ratcliffe|Ratcliffe
+Clayton
+Madam Mim
+Kong Candy|King Candy;Turbo
+Ernesto de la Cruz
+Lotso|Lotso Huggin' Bear
+Stinky Pete
+Sid|Sid Phillips
+Zurg|Keiser Zurg;Emperor Zurg
+Al fra Al's Toy Barn
+Randall|Randall Boggs
+Hopper
+Darla
+Chef Skinner|Skinner
+Charles Muntz|Muntz
+AUTO
+Bellwether
+Bellatrix Lestrange|Bellatrix;Bellatrix DeMons
+Draco Malfang|Draco Malfoy;Malfang
+Dolores Uffert|Dolores Umbridge;Uffert;Umbridge
+Lucius Malfang|Lucifus Malfang;Lucius Malfoy
+Grindelwald|Gellert Grindelwald
+Desperantene|Dementorer;Dementors
+Basilisken
+Den hvite heksen|Jadis;Isdronningen;The White Witch
+Heksa fra vest|Wicked Witch of the West;Elphaba;Den onde heksen fra vest
+Agent Smith
+Terminator|The Terminator;T-800
+T-1000
+Predator
+Alien|Xenomorph
+Haien i Haisommer|Haisommer;Jaws;Haien
+King Kong
+Godzilla
+Hans Gruber
+Goldfinger|Auric Goldfinger
+Blofeld|Ernst Stavro Blofeld
+Dr. No
+Beisseren i James Bond
+Scaramanga|Francisco Scaramanga
+Le Chiffre
+Raoul Silva|Silva
+Norman Bates
+Jack Torrance
+Leatherface
+Pinhead
+Jigsaw|John Kramer
+Annabelle
+Nonnen|The Nun;Valak
+Samara|Jenta i The Ring
+Babadook
+M3GAN
+Dr. Evil|Doctor Evil
+Biff Tannen|Biff
+Ivan Drago
+Clubber Lang
+Johnny Lawrence
+Tony Montana|Scarface
+Don Vito Corleone|Gudfaren;Don Corleone
+Walter White|Heisenberg
+Gus Fring|Gustavo Fring
+Negan
+Joffrey Baratheon|Joffrey;Kong Joffrey
+Cersei Lannister|Cersei
+Ramsay Bolton
+Nattkongen|Night King;The Night King
+Vecna
+Demogorgon
+Homelander
+The Front Man|Front Man
+Professor Moriarty|Moriarty
+Dalekene|Daleks
+Cybermen
+The Master
+Khan
+Borg|The Borg
+Long John Silver
+Davy Jones
+Barbossa|Kaptein Barbossa
+Jack Uthuggeren|Jack the Ripper
+Ganon|Ganondorf
+Dr. Eggman|Eggman;Dr. Robotnik;Robotnik
+Wario
+Waluigi
+Donkey Kong
+King Boo|Kong Boo
+King Dedede
+Bowser Jr.|Bowser Junior
+Kamek
+Sephiroth
+GLaDOS
+Team Rocket|Jessie og James
+Giovanni
+Mewtwo
+Herobrine
+Enderdragen|Ender Dragon
+Micah Bell
+Vaas
+Handsome Jack
+Albert Wesker|Wesker
+Nemesis
+Pyramid Head
+M. Bison
+Shao Kahn
+Freddy Fazbear
+Huggy Wuggy
+Mr. Burns|Montgomery Burns
+Sideshow Bob
+Plankton
+Dr. Doofenshmirtz|Doofenshmirtz;Heinz Doofenshmirtz
+Mojo Jojo
+Shredder
+Krang
+Skeletor
+Megatron
+Cyrus
+Frieza
+Cell
+Majin Buu|Buu
+Orochimaru
+Madara Uchiha|Madara
+Light Yagami
+Dio Brando|Dio
+Muzan|Muzan Kibutsuji
+Sukuna|Ryomen Sukuna
+Prins Zuko
+Azula
+Ildherren Ozai|Fire Lord Ozai;Ozai
+Swiper
+Langemann
+Rasputin
+Count Olaf|Grev Olaf
+Frøken Trunchbull|Miss Trunchbull
+Overheksa i Heksene|Grand High Witch
+Oogie Boogie
+Grinchen|The Grinch
+Harry og Marv|The Wet Bandits;Marv;Harry Lime
+Barnefangeren|Child Catcher
+Smaug
+Balrog
+Heksekongen av Angmar|The Witch-king of Angmar;Witch King;Nazgûl
+Orkene|Ork
+President Snow|Coriolanus Snow
+Baron Harkonnen|Vladimir Harkonnen
+Immortan Joe
+Anton Chigurh
+Hans Landa
+Keyser Söze
+Amy Dunne
+Annie Wilkes
+Nurse Ratched|Søster Ratched
+Patrick Bateman
+Commodus
+Longshanks
+Colonel Miles Quaritch|Quaritch
+Elle Driver
+Grendel
+
+## norskserie|film|verk|serie|Nevn en norsk TV-serie|Tittelen på serien|Norske drama-, humor-, barne-, jule- og dokumentarserier fra TV og strømming godkjennes, ikke utenlandske serier eller enkeltfilmer.
+Skam
+Exit
+Hotel Cæsar|Hotel Cesar;Hotell Cæsar;Hotell Cesar
+Lilyhammer|Lillyhammer
+Vikingane|Norsemen;Vikingene
+Side om side
+Rådebank
+Pørni|Pernille
+Ragnarok
+Blank
+Okkupert|Occupied
+Kids in Crime
+Heimebane|Home Ground
+Kampen om tungtvannet|The Heavy Water War
+Mammon
+Neste sommer
+Hjem til jul|Home for Christmas
+Jul i Blåfjell|Blåfjell
+Jul i Skomakergata|Skomakergata
+Snøfall
+Månetoppen|Jul på Månetoppen
+Julekongen
+Jul i Svingen
+Linus i Svingen|Barna i Svingen
+Kaptein Sabeltann|Kaptein Sabeltann og kongens skatt;Kongens skatt
+Pelle Politibil
+Elias|Den lille redningsskøyta Elias;Redningsskøyta Elias
+Karsten og Petra
+Fantorangen
+Sesam Stasjon
+Mot i brøstet
+Karl & Co|Karl og Co
+Fleksnes|Fleksnes fataliteter;Marve Fleksnes
+Wisting
+Varg Veum
+Harry Hole|Jo Nesbøs Harry Hole;Detective Hole
+Lykkeland|State of Happiness
+Krigsseileren|War Sailor
+22. juli
+Atlantic Crossing
+Førstegangstjenesten
+Helt perfekt
+Dag
+Unge lovende|Young and Promising
+Etterglød|Afterglow
+Lovleg
+Himmelblå
+Kodenavn Hunter|Hunter
+Frikjent|Acquitted
+Fremvandrerne|Beforeigners
+Valkyrien
+Monster
+Makta|Power Play
+La Palma
+Milliardærøya|Billionaire Island
+Nissene på låven
+Nissene over skog og hei
+Tre brødre som ikke er brødre
+Team Antonsen
+Åpen post
+Uti vår hage
+Lille lørdag
+Brødrene Dal|Brødrene Dal og spektralsteinene;Brødrene Dal og professor Drøvels hemmelighet;Brødrene Dal og legenden om Atlant-is
+Borettslaget
+Berlinerpoplene
+Halvbroren
+Portveien 2|Portveien to
+Trio|Trio – Odins gull;Odins gull
+MK-X|MKX
+Lik meg
+Jenter
+ZombieLars|Zombie Lars
+Hvite gutter
+De syv søstre|Familiesagaen De syv søstre;De 7 søstre;Syv søstre
+Offshore
+Venner og fiender
+Holms
+Hvaler
+Kampen for tilværelsen|Struggle for Life
+Kollektivet
+Norsk-ish|Norskish
+Koselig med peis
+Parterapi
+Taxi
+Twin
+Magnus
+Post Mortem|Ingen dør på Skarnes;Post Mortem: Ingen dør på Skarnes
+Bloodride
+Julestorm|A Storm for Christmas
+Nudes
+Stjernestøv
+Aber Bergen
+Grenseland|Borderliner
+Nobel|Nobel – fred for enhver pris
+Det tredje øyet|The Third Eye
+Øyevitne|Eyewitness
+Dama til
+Basic Bitch
+Furia
+Heksejakt|Witch Hunt
+Delete Me
+Elven|The River
+Requiem for Selina
+Outlaw
+So Long, Marianne
+Fenris
+Utmark
+Kielergata
+Oslo Zoo
+Line fikser kroppen
+17
+Innafor
+Folkeopplysningen
+Sånn er Norge
+Hjernevask
+Ikke gjør dette hjemme
+Brennpunkt
+Uro|Leo Ajkic Uro
+Flukt
+Rus
+Der ingen skulle tru at nokon kunne bu|Der ingen skulle tru;Der ingen skulle tro at noen kunne bo
+Ut i naturen
+Monsen, Monsen og Mattisen
+Gutta på tur
+Team Ingebrigtsen
+Petter Uteligger
+Verdens rikeste land
+Rikets røst
+Underholdningsavdelingen
+Melonas
+Manshow
+Raske menn
+Golden Goal
+Rubenmann
+Hjelp, vi er russ
+Martin og Mikkelsen
+Bot og bedring
+Storbynatt
+Melonveien
+Schmokk
+Etaten
+Hos Martin
+D'ække bare, bare Bernt|Dække bare bare Bernt
+Halvveis til Haugesund
+Hombres
+Torpedo
+Svarte penger, hvite løgner
+Størst av alt
+Vestavind
+Seks som oss
+Hjem
+Erobreren
+Brigaden
+Fox Grønland
+Sejer
+Kvinnen i mitt liv
+Skjergardsdoktoren|Skjærgårdsdoktoren
+Fredrikssons fabrikk
+Soria Moria
+Blodsbånd
+Fortuna
+Sofies verden
+Ved kongens bord
+Harry & Charles|Harry og Charles
+Buzz Aldrin, hvor ble det av deg i alt mylderet?|Buzz Aldrin
+Thomas Hylland Eriksen og historien om origamijenta|Origamijenta
+Jul på Kutoppen
+Jul i Tøyengata
+Jul i Valhall
+Amalies jul
+The Julekalender
+Teodors julekalender
+Vertshuset Den gyldne hale|Den gyldne hale
+Kristianias magiske tivoliteater|Kristiania Magiske Tivolitheater
+Olsenbandens første kupp
+Kometkameratene
+Vikingskool
+Mysteriet på Sommerbåten
+Operasjon Mørkemann
+Newton
+Sara
+Mia
+ORPS
+Jul med Prøysen og Snekker Andersen
+Rød snø
+Jenny
+Benoni og Rosa
+Lars Monsen på villspor|På villspor
+Nordkalotten 365
+Canada på tvers med Lars Monsen|Canada på tvers
+Monsens hytteliv
+Schrödingers katt
+Leo & U-landslaget|Leo og U-landslaget
+Pompel og Pilt
+Kråkeklubben
+Lekestue
+Halvsju
+Superkviss
+Energikampen
+Trygdekontoret
+Tore på sporet
+
+## julefilm|film|verk|julefilm|Du skal se en julefilm eller juleserie. Hva setter du på?|Tittelen|Filmer, julekalendere og serier som handler om jul eller er fast julestund på TV godkjennes, ikke sanger eller bøker som aldri er filmet.
+Alene hjemme|Home Alone;Hjemme alene;Alene hjemme 1
+Tre nøtter til Askepott|Tre nøtter for Askepott;Askepott
+Reisen til julestjernen|Julestjernen
+Grevinnen og hovmesteren|Grevinnen;90-årsdagen;Dinner for One
+Elf|Alven;Buddy the Elf
+Grinchen|The Grinch;Grinchen – Julen er stjålet;Grinch;How the Grinch Stole Christmas
+Love Actually|Love Actually – Kjærlighet hele veien
+Die Hard|Operasjon Skyskraper
+Alene hjemme 2|Home Alone 2;Alene hjemme 2: Forlatt i New York;Hjemme alene 2
+Polarekspressen|The Polar Express;Polar Express
+Jul i Blåfjell|Blåfjell
+Jul i Skomakergata|Skomakergata
+Snøfall
+Hjem til jul|Home for Christmas
+Donald Duck og vennene hans|Fra alle oss til alle dere;Donald på julaften;From All of Us to All of You;Donald Duck julaften
+Hjelp, det er juleferie|Christmas Vacation;National Lampoon's Christmas Vacation;Fetter Eddies jul
+The Holiday
+Julekongen
+Månetoppen|Jul på Månetoppen
+The Julekalender
+En julefortelling|A Christmas Carol;Et juleeventyr;Disneys En julefortelling
+Snekker Andersen og julenissen|Snekker Andersen
+The Nightmare Before Christmas|Nightmare Before Christmas
+Mikkes julefortelling|Mickey's Christmas Carol;Mikkes juleeventyr
+Klaus
+Flåklypa Grand Prix|Flåklypa
+Solan og Ludvig: Jul i Flåklypa|Jul i Flåklypa
+Karsten og Petras vidunderlige jul|Karsten og Petra jul
+Santa Clause|The Santa Clause;Nissefar
+Julenatt i Blåfjell
+Jul i Svingen
+Julestorm|A Storm for Christmas
+Prinsebyttet|The Princess Switch
+The Christmas Chronicles|Christmas Chronicles
+En prins til jul|A Christmas Prince
+Let It Snow
+Last Christmas
+Gremlins
+Livet er vidunderlig|It's a Wonderful Life;Det er herlig å leve
+Miracle on 34th Street|Miraklet på 34th Street;Miraklet i Manhattan
+Snømannen|The Snowman
+Rudolf med rød nese|Rudolph the Red-Nosed Reindeer;Rudolf
+Frosty the Snowman|Snømannen Frosty
+Four Christmases|Fire juler
+The Family Stone
+Deck the Halls
+Jingle All the Way
+Fred Claus
+Santa Clause 2|The Santa Clause 2
+Santa Clause 3|The Santa Clause 3
+Bad Santa
+Violent Night
+Red One
+Krampus
+Office Christmas Party
+The Night Before
+Arthur Christmas|Arthurs julegaveraid
+Jul i Valhall
+Jul i Tøyengata
+Jul på Kutoppen
+Stjernestøv
+Amalies jul
+Teodors julekalender
+Vertshuset Den gyldne hale|Den gyldne hale
+Kristianias magiske tivoliteater|Kristiania Magiske Tivolitheater
+Jul med Prøysen og Snekker Andersen
+Emil i Lønneberget|Jul i Katthult
+Vi på Saltkråkan
+Pippi Langstrømpe
+Alle vi barna i Bakkebygrenda|Barna i Bakkebygrenda;Bakkebygrenda
+Nissene på låven
+Nissene over skog og hei
+Pyrus|Alle tiders nisse
+Rare Exports
+Alene hjemme 3|Home Alone 3
+Alene hjemme 4|Home Alone 4
+Home Sweet Home Alone
+Nøtteknekkeren og de fire kongerikene|The Nutcracker and the Four Realms;Nøtteknekkeren
+Skjønnheten og udyret: Den fortryllede julen|Belles magiske verden
+Shrek the Halls|Shreks jul
+Olafs frosne eventyr|Olaf's Frozen Adventure
+Prep & Landing
+A Charlie Brown Christmas|Baltus' jul;Charlie Brown jul
+The Muppet Christmas Carol|Muppets julefortelling
+Scrooged
+Scrooge
+Spirited
+Noelle
+Jingle Jangle
+Falling for Christmas
+Single All the Way
+Love Hard
+The Knight Before Christmas
+Holidate
+Holiday in the Wild
+Operation Christmas Drop
+Holiday Calendar|The Holiday Calendar
+Hot Frosty
+Carry-On
+Our Little Secret
+That Christmas
+Best. Christmas. Ever!
+The Merry Gentlemen
+Something from Tiffany's
+Happiest Season
+Dash & Lily|Dash and Lily
+The Noel Diary
+Candy Cane Lane
+The Boy Called Christmas|A Boy Called Christmas;En gutt som het Jul
+A Christmas Story
+Black Christmas
+Silent Night
+Anna and the Apocalypse
+Better Watch Out
+White Christmas
+Holiday Inn
+The Bishop's Wife
+Meet Me in St. Louis
+The Shop Around the Corner
+Serendipity
+While You Were Sleeping|Mens du sov
+Bridget Jones' dagbok|Bridget Jones
+Edward Saksehånd|Edward Scissorhands
+Batman Returns
+Kiss Kiss Bang Bang
+Lethal Weapon|Dødelig våpen
+Trading Places|Ombyttede roller
+Just Friends
+Christmas with the Kranks
+Surviving Christmas
+Jack Frost
+I'll Be Home for Christmas
+Unaccompanied Minors
+Nativity!
+The Man Who Invented Christmas
+Last Holiday
+The Holdovers
+Almost Christmas
+This Christmas
+The Best Man Holiday
+Bad Moms Christmas|A Bad Moms Christmas
+Daddy's Home 2
+The Nativity Story
+Fanny og Alexander
+Joyeux Noël
+Tokyo Godfathers
+Carol
+Tangerine
+
+## filmserie|film|verk|filmserie|Nevn en filmserie med flere filmer|Navnet på filmserien|Filmer som har minst én oppfølger, og filmunivers, godkjennes, ikke enkeltstående filmer eller rene TV-serier.
+Harry Potter
+Star Wars|Stjernekrigen
+Ringenes herre|Lord of the Rings;The Lord of the Rings;LOTR
+James Bond|Bond;007;Agent 007
+Fast & Furious|Fast and Furious;The Fast and the Furious
+Marvel|Marvel Cinematic Universe;MCU
+Olsenbanden
+Shrek
+Toy Story
+Spider-Man|Spiderman
+Avengers|The Avengers
+Jurassic Park|Jurassic World
+Pirates of the Caribbean
+Grusomme meg|Despicable Me
+Hunger Games|The Hunger Games;Dødslekene
+Twilight
+Batman|The Dark Knight
+Alene hjemme|Home Alone;Hjemme alene
+Istid|Ice Age
+Indiana Jones
+Mission: Impossible|Mission Impossible
+Rocky
+Die Hard
+Terminator|The Terminator
+Transformers
+Hobbiten|The Hobbit
+Biler|Cars
+Kung Fu Panda
+Madagaskar|Madagascar
+Dragetreneren|How to Train Your Dragon
+Frost|Frozen
+Minions
+Tilbake til fremtiden|Back to the Future
+Gudfaren|The Godfather
+Matrix|The Matrix
+Rambo
+Avatar
+John Wick
+Dune
+De utrolige|The Incredibles
+Oppdrag Nemo|Finding Nemo;Oppdrag Dory
+Innsiden ut|Inside Out
+Narnia|Legenden om Narnia;The Chronicles of Narnia
+Saw
+Scream|Skrik
+Halloween
+Fredag den 13.|Friday the 13th;Fredag den trettende
+A Nightmare on Elm Street|Terror på Elm Street;Nightmare on Elm Street
+Alien|Aliens
+Predator
+Jaws|Haisommer
+X-Men|Xmen
+Iron Man|Ironman
+Captain America
+Thor
+Guardians of the Galaxy
+Ant-Man|Antman
+Black Panther
+Doctor Strange
+Deadpool
+Superman|Supermann
+Wonder Woman
+Aquaman
+Fantastic Four|De fantastiske fire
+Venom
+Ghostbusters
+Men in Black|MIB
+Mad Max
+Apenes planet|Planet of the Apes
+Top Gun
+Ocean's|Ocean's Eleven;Oceans Eleven
+Hangover|Hangoveren;The Hangover;Bakrus
+American Pie
+Mamma Mia!|Mamma Mia
+Bridget Jones|Bridget Jones' dagbok
+Fifty Shades|Fifty Shades of Grey;50 Shades;Femti nyanser
+Divergent
+Maze Runner|The Maze Runner
+Percy Jackson
+Fabeldyr|Fantastic Beasts;Fabeldyr og hvor de er å finne;Fantastiske beist
+The Conjuring|Conjuring
+Annabelle
+Insidious
+Paranormal Activity
+The Purge
+Final Destination
+A Quiet Place
+Det|It
+Smile
+Terrifier
+Evil Dead|The Evil Dead
+Chucky|Child's Play
+Eksorsisten|The Exorcist
+Bourne|Jason Bourne;The Bourne Identity
+Kingsman
+Taken
+The Equalizer|Equalizer
+Knives Out
+Now You See Me
+Sherlock Holmes
+Austin Powers
+Johnny English
+Mr. Bean
+Kill Bill
+Zoolander
+Rush Hour
+Bad Boys
+Dødelig våpen|Lethal Weapon
+Beverly Hills Cop|Purk i Beverly Hills
+Police Academy|Politiskolen
+Den nakne pistol|The Naked Gun;Naken pistol
+Scary Movie
+Grown Ups
+Jumanji
+Natt på museet|Night at the Museum
+Sonic|Sonic the Hedgehog
+Super Mario|The Super Mario Bros. Movie;Super Mario Bros.
+Pokémon|Pokemon
+Paddington
+Alvin og gjengen|Alvin and the Chipmunks;Alvin and the Chipmunks
+Smurfene|The Smurfs
+Hotel Transylvania
+Croods|The Croods
+Sing|Syng
+Kjæledyrenes hemmelige liv|The Secret Life of Pets
+Rio
+Zootropolis|Zootopia
+Vaiana|Moana
+Løvenes konge|The Lion King
+Aladdin
+Monsterbedriften|Monsters, Inc.;Monsters Inc;Monsteruniversitetet
+Fly|Planes
+Tingeling|Tinker Bell
+Wreck-It Ralph|Rive-Rolf;Riv-Ralf
+High School Musical
+Descendants
+Camp Rock
+Princess Diaries|The Princess Diaries;En prinsesses dagbok
+Meet the Parents|Meet the Fockers;Svigers er verst
+Dumb and Dumber|Dum og dummere;Dum og dummere to
+Ted
+Legally Blonde|Lovlig blond
+Mean Girls
+Pitch Perfect
+Step Up
+Magic Mike
+Expendables|The Expendables
+Creed
+Karate Kid|The Karate Kid
+Free Willy|Frigi Willy
+Beethoven
+Air Bud
+Hjelp, vi krympet barna|Honey, I Shrunk the Kids;Hjelp! Jeg har krympet barna
+Gremlins
+Mumien|The Mummy
+Tomb Raider|Lara Croft
+Resident Evil
+Underworld
+Blade
+Hellboy
+Sin City
+300
+Pacific Rim
+Godzilla
+King Kong
+Star Trek
+Independence Day
+Tron
+Blade Runner
+Riddick
+Cloverfield
+Starship Troopers
+RoboCop|Robocop
+Gladiator
+Troll
+Fritt vilt
+Død snø
+Askeladden|Askeladden – I Dovregubbens hall
+Flåklypa|Solan og Ludvig;Jul i Flåklypa
+Knerten
+Karsten og Petra
+Kaptein Sabeltann
+Olsenbanden jr.|Olsenbanden junior;Olsenbanden Jr
+Børning
+Bølgen|Skjelvet;Bølgen og Skjelvet
+Elling
+Varg Veum
+Stompa|Stompa & Co
+Tre nøtter til Askepott
+Julekongen
+Snekker Andersen og julenissen|Snekker Andersen
+Doktor Proktor|Doktor Proktors prompepulver
+Emil i Lønneberget|Emil
+Pippi Langstrømpe|Pippi
+Millennium|Menn som hater kvinner;Millennium-trilogien
+Hundreåringen|Hundreåringen som klatret ut gjennom vinduet og forsvant
+Beck
+Selskapsreisen|Sällskapsresan
+Göta kanal
+Avdeling Q|Kvinnen i buret
+Pusher
+Before-trilogien|Before Sunrise;Before Sunset
+Trois couleurs|Tre farger;Blå, hvit og rød
+Dollar-trilogien|For en neve dollar;Den gode, den onde og den grusomme
+Den rosa panter|The Pink Panther;Pink Panther
+Crocodile Dundee
+Psycho
+The Ring|Ringu
+The Grudge
+Trolls
+Lego-filmen|The Lego Movie;Legofilmen
+Bill & Ted|Bill and Ted
+Wayne's World
+Clerks
+Jackass
+Sharknado
+Hocus Pocus
+Enola Holmes
+To All the Boys I've Loved Before|To All the Boys
+The Kissing Booth|Kissing Booth
+After
+Bad Moms
+Sister Act|Nonnen som laget liv
+Homeward Bound|På vei hjem
+Babe
+Stuart Little|Lille Stuart
+Garfield|Pusur
+Scooby-Doo|Scooby Doo
+Peter Rabbit|Petter Kanin
+Bambi
+Lady og Landstrykeren
+101 dalmatinere
+Mulan
+Alice i Eventyrland
+Maleficent
+Trainspotting
+28 dager senere|28 Days Later
+Zombieland
+Sicario
+Has Fallen|Olympus Has Fallen;London Has Fallen
+The Transporter|Transporter
+xXx|Triple X
+Speed
+Da Vinci-koden|The Da Vinci Code;Robert Langdon
+National Treasure
+City Slickers
+The Strangers
+Wicked
+Joker
+Spy Kids
+Agent Cody Banks|Cody Banks
+Cheaper by the Dozen|Dusinet fullt
+Big Mommas hus|Big Momma's House
+Look Who's Talking|Se hvem som snakker
+
+## barnetv|film|verk|barnetv|Nevn et barneprogram på TV|Tittelen på programmet|Norske og utenlandske serier og programmer laget for barn godkjennes, også tegneserier på TV og YouTube-serier, ikke filmer som aldri har vært serie.
+Fantorangen
+Karsten og Petra
+Pippi Langstrømpe|Pippi
+Teletubbies|Teletubbiene
+Byggmester Bob|Bob the Builder;Byggmester Bobb
+Peppa Gris|Peppa Pig;Peppa
+Pelle Politibil
+Postmann Pat
+Brannmann Sam|Brannman Sam;Fireman Sam
+Sesam Stasjon
+SvampeBob Firkant|Svampebob;SpongeBob;Spongebob Squarepants
+Kaptein Sabeltann
+Paw Patrol|Valpepatruljen
+Elias|Den lille redningsskøyta Elias;Redningsskøyta Elias
+Barne-TV|Barnetimen
+Newton
+Ole Brumm|Nye eventyr med Ole Brumm
+Emil i Lønneberget|Emil
+Mummitrollet|Mummidalen;Mummi;Mumintrollene
+Thomas-toget|Thomas og vennene hans;Thomas the Tank Engine;Lokomotivet Thomas
+Brødrene Dal
+Sauen Shaun|Shaun the Sheep
+Teskjekjerringa
+Kråkeklubben
+Timmy-tid|Timmy Time;Timmy
+Pingu
+Drømmehagen|In the Night Garden
+Bluey|Blåveis-hunden Bluey
+Julekongen
+Jul i Skomakergata|Skomakergata
+Jul i Blåfjell|Blåfjell
+Jul i Svingen
+Linus i Svingen|Barna i Svingen
+Snøfall
+Månetoppen
+Portveien 2|Portveien to
+Vikingskool
+Dora utforskeren|Dora the Explorer;Dora
+LazyTown|Lazy Town;Latabær;Sporty og Robbie Rotten
+Tom og Jerry|Tom and Jerry
+Scooby-Doo|Scooby Doo
+Pokémon|Pokemon
+Phineas og Ferb|Phineas and Ferb
+Hannah Montana
+Barbapapa
+Bien Maja|Maya the Bee;Maja;Biene Maja
+Bamse|Bamse – verdens sterkeste bjørn
+Alfons Åberg|Albert Åberg
+Lillebror og Karlsson på taket|Karlsson på taket
+Vi på Saltkråkan|Saltkråkan
+Alle vi barna i Bakkebygrenda|Barna i Bakkebygrenda;Bakkebygrenda
+Lotta fra Bråkmakergata|Barna i Bråkmakergata;Lotta
+Ronja Røverdatter|Ronja
+Kometkameratene
+Superbarna
+MGPjr|Melodi Grand Prix Junior;MGP Junior
+Trio
+MK-X
+Lik meg
+Jenter
+ZombieLars
+17
+Klassen
+Energikampen
+Supernytt
+Superkviss
+Mánáid-TV|Manaid-tv;Samisk barne-TV
+Halvsju|Halv sju
+Lekestue|Lekestua
+Titten Tei
+Colargol
+Pompel og Pilt
+Televimsen
+Flode
+Flåklypa
+Jon Blund
+Den lille muldvarpen|Muldvarpen
+Linus på linjen|La Linea
+Gråtass|Lille grå traktor Gråtass
+Knerten
+Mikke Mus' klubbhus|Mikkes klubbhus;Mickey Mouse Clubhouse
+Doktor McStuffins|Doc McStuffins
+Sofia den første|Sofia the First
+Jake og piratene på Aldriland|Jake og piratene
+DuckTales|Ducktales;Donald og nevøene
+Chip og Dale|Snipp og Snapp;Chip 'n Dale Rescue Rangers;Nøtteknekkerne Snipp og Snapp
+Gummibjørnene|Gummi Bears;Gummi-bjørnene
+Smurfene|The Smurfs
+Turtles|Ninja Turtles;Teenage Mutant Ninja Turtles
+Transformers
+My Little Pony
+Bratz
+Winx Club
+Totally Spies!|Totally Spies
+Kim Possible
+Danny Phantom
+Rugrats
+Hei Arnold!|Hey Arnold;Hey Arnold!
+Avatar: The Last Airbender|Avatar;Avatar: Den siste luftbetvinger
+Ben 10
+Powerpuffjentene|Powerpuff Girls
+Dexters laboratorium|Dexter's Laboratory
+Johnny Bravo
+Ed, Edd og Eddy|Ed, Edd n Eddy
+Feige hunden Courage|Courage the Cowardly Dog
+Adventure Time
+Gumball|Gumballs fantastiske verden;The Amazing World of Gumball
+Teen Titans|Teen Titans Go
+Miraculous|Ladybug;Miraculous Ladybug
+Pysjheltene|PJ Masks;Pyjamasheltene
+Bing|Bing kanin
+Masha og bjørnen|Masha and the Bear;Mascha og bjørnen
+CoComelon|Cocomelon
+Babblarna
+Ninjago
+Lego Friends
+Lego City
+Octonautene|Octonauts
+Ben og Hollys lille kongerike|Ben og Holly;Ben and Holly's Little Kingdom
+Hey Duggee|Duggee
+Rasmus Klump
+Bjørnen Paddington|Paddington
+Caillou
+Barney|Barney & Friends
+Sesame Street
+Muppet Show|The Muppet Show;Muppetene
+Fraggle Rock|Fraggle;Fragglene
+Muppet Babies
+Bananas in Pyjamas|Bananer i pysjamas
+Noddy|Trilletom-Noddy
+Dragetreneren|Dragons;Drageryttere
+Beyblade
+Yu-Gi-Oh!|Yu-Gi-Oh
+Digimon
+Bakugan
+Power Rangers
+iCarly
+Drake & Josh|Drake og Josh
+Victorious
+Henry Danger
+Sam & Cat|Sam og Cat
+Zack og Codys søte hotelliv|Zack og Cody;The Suite Life of Zack & Cody;Suite Life
+Magikerne på Waverly Place|Wizards of Waverly Place;Magikerne fra Waverly Place
+Lizzie McGuire
+That's So Raven
+Violetta
+Soy Luna
+Jessie
+Austin & Ally|Austin og Ally
+Liv og Maddie|Liv and Maddie
+Good Luck Charlie|Lykke til, Charlie
+Gravity Falls
+Fantomet 2040
+Garfield og vennene hans|Garfield
+Snorkene|Snorks
+Skippy|Skippy, bushkenguruen
+Lassie
+Flipper
+Heidi
+Nils Holgersson
+Alfred J. Kwak
+Det var en gang ... Mennesket|Det var en gang et menneske;Det var en gang;Det var en gang livet
+Alvin og gjengen|Alvin and the Chipmunks;Alvinnn
+Inspektør Gadget|Inspector Gadget
+Tintin
+Asterix
+Arthur
+Franklin
+Curious George|Nysgjerrige Nils;Nysgjerrige George
+Blues Clues|Blue's Clues
+Mister Maker|Mr. Maker
+Art Attack
+Ms. Rachel
+Gabbys dukkehus|Gabby's Dollhouse
+Blaze og monstermaskinene|Blaze and the Monster Machines
+Robocar Poli
+Super Wings
+Tayo
+Chuggington
+Theodor Slepebåt|Theodore Tugboat
+Angelina Ballerina
+Little Einsteins
+Handy Manny|Hendige Manny
+Bolibompa
+Björnes magasin|Bjørnes magasin
+
+## barnetvfigur|film|figur|barnetv|Nevn en figur fra barne-TV|Navnet på figuren|Figurer fra barneprogrammer, barneserier og tegneserier på TV godkjennes, både norske og utenlandske, ikke programledere som er seg selv.
+Fantorangen
+Pippi Langstrømpe|Pippi
+Karsten
+Petra
+Svampebob|SvampeBob Firkant;SpongeBob
+Peppa Gris|Peppa Pig;Peppa
+Kaptein Sabeltann|Sabeltann
+Ole Brumm|Brumm;Winnie the Pooh
+Byggmester Bob|Bob the Builder
+Postmann Pat
+Brannmann Sam
+Pelle Politibil
+Elias|Redningsskøyta Elias
+Bjarne Betjent
+Mikke Mus|Mikke;Mickey Mouse
+Donald Duck|Donald
+Mummitrollet|Mummi
+Emil i Lønneberget|Emil
+Tinky Winky|Tinky-Winky
+Dipsy
+Laa-Laa|Laa Laa
+Po
+Pusekatten Bamsefar|Bamsefar
+Max Mekker
+Labbetuss
+Pompel
+Pilt
+Titten Tei
+Televimsen
+Flode
+Teskjekjerringa
+Mannen til Teskjekjerringa
+Sauen Shaun|Shaun the Sheep;Shaun
+Pingu
+Timmy|Timmy fra Timmy-tid
+Thomas-toget|Lokomotivet Thomas;Thomas
+Patrick Stjerne|Patrick Star;Patrick
+Blekkvard|Blekkvard Tentakkel;Squidward
+Herr Krabbe|Mr. Krabs;Mr Krabs
+Sandy
+Plankton
+Gary
+Nasse Nøff|Nasse;Piglet
+Tigergutt|Tigger
+Tussi|Eeyore;Eselet Tussi
+Petter Sprett|Sprett;Rabbit
+Kristoffer Robin|Christopher Robin
+Ugla
+Kengu|Kanga
+Jon Blund
+Barbapapa
+Barbamamma
+Bien Maja|Maja;Biene Maja
+Willy|Willy fra Bien Maja
+Bamse|Bamse – verdens sterkeste bjørn
+Lille Skutt
+Skalman
+Alfons Åberg|Albert Åberg
+Karlsson på taket|Karlsson
+Lillebror
+Ronja Røverdatter|Ronja
+Birk
+Lotta
+Tommy
+Annika
+Herr Nilsson
+Lille Gubben|Lilla Gubben
+Ida|Ida i Lønneberget
+Alfred
+Tjorven
+Båtsmann
+Dora|Dora utforskeren
+Boots
+Swiper
+Diego
+Chase
+Marshall
+Skye
+Rubble
+Rocky
+Zuma
+Everest
+Ryder
+Bluey
+Bingo
+Bandit
+Chilli
+Georg Gris|George Pig;Georg
+Mamma Gris
+Pappa Gris
+Bing
+Flop
+Masha
+Bjørnen i Masha og bjørnen
+Catboy
+Owlette
+Gekko
+Romeo
+Ladybug|Marinette
+Cat Noir|Adrien
+Tom|Tom i Tom og Jerry
+Jerry|Jerry i Tom og Jerry
+Scooby-Doo|Scooby Doo;Scooby
+Shaggy
+Velma
+Daphne
+Fred
+Snurre Sprett|Bugs Bunny
+Daffy Duck
+Pip|Tweety
+Sylvester|Pusur Sylvester
+Coyote|Wile E. Coyote
+Bippe Stankelbein|Road Runner
+Rosa Panteren|Den rosa panter;The Pink Panther
+Pusur|Garfield
+Odie
+Pikachu
+Ash|Ash Ketchum
+Misty
+Brock
+Phineas
+Ferb
+Perry|Perry the Platypus;Nebbdyret Perry;Agent P
+Candace
+Dr. Doofenshmirtz|Doofenshmirtz
+Kim Possible
+Ron Stoppable
+Rufus
+Hannah Montana|Miley Stewart
+Sporty|Sportacus
+Robbie Rotten
+Stephanie
+Blossom
+Bubbles
+Buttercup
+Ben 10|Ben Tennyson
+Aang
+Katara
+Sokka
+Zuko|Prins Zuko
+Gumball
+Darwin
+Finn|Finn the Human
+Jake|Jake the Dog
+Johnny Bravo
+Dexter
+Dee Dee
+Courage|Feige hunden Courage
+Tommy Pickles
+Angelica|Angelica Pickles
+Arnold
+Danny Phantom
+Timmy Turner
+Cosmo
+Wanda
+Smurfeline|Smurfette
+Gammelsmurf|Papa Smurf
+Gargamel
+Azrael
+Kermit|Kermit the Frog;Frosken Kermit
+Frøken Piggy|Miss Piggy
+Fozzie|Fozzie Bear;Fossibjørn
+Gonzo
+Animal
+Elmo
+Kakemonsteret|Cookie Monster
+Bert|Bernt
+Ernie|Erling
+Big Bird
+Oscar|Oscar the Grouch
+Barney|Dinosauren Barney
+Igglepiggle|Iggle Piggle
+Upsy Daisy
+Makka Pakka
+Den lille muldvarpen|Muldvarpen
+Colargol|Bjørnen Colargol
+Gråtass
+Paddington|Bjørnen Paddington
+Rasmus Klump
+Bolibompadraken|Bolibompa-dragen
+Heidi
+Peter|Geitepeter
+Nils Holgersson
+Linus|Linus i Svingen
+Leonardo
+Raphael
+Michelangelo
+Donatello
+Splinter
+Optimus Prime
+Twilight Sparkle
+Rainbow Dash
+Pinkie Pie
+Fluttershy
+Rarity
+Applejack
+Bloom
+Snorkfrøken|Snorkefrøken
+Mummimamma
+Mummipappa
+Snusmumrikken
+Lille My
+Sniff
+Hemulen
+Hufsa
+Doktor McStuffins|Doc McStuffins
+Sofia den første|Sofia
+Prinsesse Elena|Elena av Avalor
+Doffen|Louie
+Dole|Dewey
+Ole|Huey
+Snipp|Chip
+Snapp|Dale
+Musti
+Miffy
+Noddy
+Pocoyo
+Dirk Dassen
+Alvin
+Simon
+Theodor
+Inspektør Gadget|Inspector Gadget
+Mr. Bean
+Lassie
+Skippy
+Flipper
+Solan Gundersen|Solan
+Ludvig
+Reodor Felgen
+Snekker Andersen
+Skomaker Andersen|Skomakeren
+Blånissefar|Fjellnissefar
+Turte
+Langemann
+Pysa
+Pinky
+Skilpadden Franklin|Franklin
+Arthur
+Curious George|Nysgjerrige George;Nysgjerrige Nils
+Mikkel Rev
+Klatremus
+
+## norskkjendis|film|person|kjendis|Nevn en kjent person fra norsk TV eller underholdning|Navn på personen|Programledere, komikere, skuespillere, artister og andre som er kjent fra norsk TV, scene eller underholdning godkjennes, ikke politikere eller privatpersoner.
+Harald Eia
+Bård Tufte Johansen
+Dorthe Skappel
+Otto Jespersen
+Atle Antonsen
+Fredrik Skavlan
+Petter Stordalen
+Thomas Numme
+Harald Rønneberg
+Vegard Ylvisåker
+Bård Ylvisåker
+Ylvis|Ylvis-brødrene
+Lars Monsen
+Erik Solbakken
+Trond Kirkvaag
+Knut Lystad
+Lars Mjøen
+KLM|Kirkvaag, Lystad og Mjøen
+Anne-Kat. Hærland|Anne-Kat Hærland;Anne Kath Hærland
+Linn Skåber
+Kristian Valen
+Aksel Hennie
+Kristofer Hivju
+Trond Espen Seim
+Jon Almaas
+Thomas Giertsen
+Pernille Sørensen
+Calle Hellevang-Larsen
+Sturla Berg-Johansen
+Espen Thoresen|Espen Thoresen Hværsaagod
+Are Kalvø
+Nils Brenna
+Knut Nærum
+Ingrid Gjessing Linhave
+Kåre Magnus Bergh
+Solveig Kloppen
+Guri Solberg
+Ivar Dyrhaug
+Dan Børge Akerø
+Davy Wathne
+Arne Hjeltnes
+Arne Scheie
+Jan Thomas
+Wenche Myhre
+Wenche Foss
+Leif Juster
+Rolv Wesenlund
+Harald Heide-Steen Jr.|Harald Heide Steen jr
+Per Christian Ellefsen
+Sven Nordin
+Nils Vogt
+Arve Opsahl
+Nora Mørk
+Petter Northug
+Therese Johaug
+Marit Bjørgen
+Aksel Lund Svindal
+Kjetil André Aamodt
+Else Kåss Furuseth
+Tore Strømøy
+Truls Svendsen
+Mikkel Niva
+Leo Ajkic
+Ragnhild Mowinckel
+Sigrid Bonde Tusvik|Sigrid Bonde-Tusvik
+Lisa Tønne
+Live Nelvik
+Ronny Brede Aase
+Markus Neby
+Mads Hansen
+Kjetil Rekdal
+Morten Ramm
+Rune Bjerga
+Sigrid Raabe|Sigrid
+Astrid S|Astrid Smeplass
+Marcus & Martinus|Marcus og Martinus
+Alan Walker
+Kygo|Kyrre Gørvell-Dahll
+Alexander Rybak
+Lene Marlin
+Maria Mena
+Sissel Kyrkjebø|Sissel
+Morten Harket
+Magne Furuholmen
+Jahn Teigen
+Halvdan Sivertsen
+Bjørn Eidsvåg
+Kurt Nilsen
+Espen Lind
+Yosef Wolde-Mariam|Yosef
+Tshawe Baqwa|Tshawe
+Tix|Andreas Haukeland
+Keiino|KEiiNO
+Agnete Saba|Agnete
+Ulrikke Brandstorp|Ulrikke
+Trine Rein
+Hanne Krogh
+Elisabeth Andreassen|Bettan
+Anita Skorgan
+Åge Aleksandersen
+Ole Paus
+Odd Nordstoga
+Vidar Villa
+Vidar Johnsen
+Vinni|Øyvind Sauvik
+OnklP
+Lars Vaular
+Karpe
+Chirag Patel|Chirag
+Magdi Omar Ytreeide Abdelmaguid|Magdi
+Stian Blipp
+Stian Thorbjørnsen|Staysman
+Lasse Jensen
+Katarina Flatland
+Jenny Skavlan
+Jenny Hval
+Herborg Kråkevik
+Vidar Magnussen
+Bjarte Tjøstheim
+Espen Eckbo
+Kristopher Schau
+Øystein Karlsen
+Pia Tjelta
+Pål Sverre Hagen
+Ane Dahl Torp
+Tobias Santelmann
+Kristoffer Joner
+Anders Baasmo
+Anders Danielsen Lie
+Renate Reinsve
+Jakob Oftebro
+Nicolai Cleve Broch
+Simon J. Berger
+Jon Øigarden
+Agnes Kittelsen
+Ine Marie Wilmann
+Ida Elise Broch
+Henriette Steenstrup
+Josefine Frida Pettersen
+Tarjei Sandvik Moe
+Henrik Holm
+Ulrikke Falch
+Lisa Teige
+Iman Meskini
+Thomas Hayes
+Thorbjørn Harr
+Fridtjov Såheim
+Mads Ousdal
+Bjørn Sundquist
+Liv Ullmann
+Dennis Storhøi
+Gard B. Eidsvold
+Andrea Bræin Hovig
+Maria Bonnevie
+Trine Wiggen
+Synnøve Macody Lund
+Kyrre Haugen Sydness
+Kyrre Hellum
+Steinar Sagen
+Bjarte Hjelmeland
+Roar Brekke
+Henrik Elvestad|Erik Elvestad
+Steinar Klouman Hallert
+Thomas Seltzer
+Christer Falck
+Tom Stiansen
+Finn Bjelke
+Finn Schjøll
+Ingrid Espelid Hovig
+Eyvind Hellstrøm
+Trond Moi
+Lise Finckenhagen
+Tore Sagen
+Dagfinn Lyngbø
+Ørjan Burøe
+Sigurd Sollien
+Martha Leivestad
+Yasmin Syed
+Jonis Josef
+Zahid Ali
+Shabana Rehman
+Adil Khan
+Cengiz Al
+Rune Andersen
+Jonas Rønning
+Vegard Harm
+Herman Flesvig
+Mikkel Gaup
+Nils Gaup
+Nils Ole Oftebro
+Mari Boine
+Ella Marie Hætta Isaksen
+Kevin Vågenes
+Håkon Haugsbø
+Ida Fladen
+Selda Ekiz
+Eldar Vågan
+Helene Olafsen
+Nicolay Ramm
+Olli Wermskog
+Tete Lidbom
+Niklas Baarli
+Silje Nordnes
+Christine Dancke
+Øyvind Mund
+Rita Eriksen
+Marion Ravn
+Marit Larsen
+Christine Guldbrandsen
+Didrik Solli-Tangen
+Emil Solli-Tangen
+Tone Damli
+Aleksander With
+Margaret Berger
+Venke Knutson
+Adelén
+Chris Holsten
+Matoma
+Aurora|Aurora Aksnes
+Dagny
+Susanne Sundfør
+Girl in Red|Marie Ulven
+Unge Ferrari
+Emma Steinbakken
+Gåte
+Alessandra Mele|Alessandra
+Øystein Sunde
+Lillebjørn Nilsen
+Erik Bye
+Odd Børretzen
+Lars Martin Myhre
+Kari Bremnes
+Lars Bremnes
+Jan Eggum
+Arne Næss jr.
+Cecilie Skog
+Børge Ousland
+Vebjørn Sand
+Aune Sand
+Ari Behn
+Marna Haugen Burøe
+Marte Bratberg
+Tooji|Tooji Keshtkar
+Mia Gundersen
+Hege Schøyen
+Øivind Blunck
+Tom Mathisen
+Herodes Falsk
+Trond-Viggo Torgersen
+Vazelina Bilopphøggers
+D.D.E.|DDE
+Dum Dum Boys
+Terje Sporsem
+Hallvard Flatland
+Brita Møystad Engseth
+Tore Petterson
+Triana Iglesias
+Vendela Kirsebom
+Jørn Hoel
+Ole Edvard Antonsen
+Leif Ove Andsnes
+Ingrid Olava
+Mona Berntsen
+Silya Nymoen|Silya
+Nate Kahungunu
+Merete Lingjærde
+Trude Mostue
+
+## disneyfigur|film|figur|disney|Nevn en Disney-figur|Navnet på figuren|Figurer fra Disneys og Pixars filmer, serier og Donald-blader godkjennes, ikke figurer fra andre studioer.
+Mikke Mus|Mikke;Mickey Mouse
+Donald Duck|Donald;Donald
+Elsa|Elsa fra Frost
+Minni Mus|Minnie Mouse;Minni
+Langbein|Goofy
+Pluto
+Anna|Anna fra Frost
+Askepott|Cinderella
+Ariel|Den lille havfruen
+Olaf
+Skrue McDuck|Onkel Skrue;Skrue;Scrooge McDuck
+Snøhvit|Snow White
+Simba
+Dolly Duck|Dolly;Dolly
+Ole Brumm|Brumm;Winnie the Pooh
+Rapunzel
+Belle
+Aladdin
+Stitch
+Bambi
+Dumbo
+Peter Pan
+Tornerose|Aurora
+Jasmin|Jasmine;Prinsesse Jasmin
+Vaiana|Moana
+Lynet McQueen|Lightning McQueen
+Buzz Lightyear|Buzz
+Woody
+Nemo
+Dory
+Ole
+Dole
+Doffen
+Ole, Dole og Doffen
+B-gjengen|Beagle Boys
+Magica fra Tryll|Magica
+Svarte-Petter|Svarte Petter
+Petter Smart|Gyro Gearloose
+Fetter Anton|Anton;Gladstone Gander
+Bestemor Duck
+Guffen Gås|Guffen
+Lillehjelperen|Lille Hjelper
+Klara Ku
+Klaus Hest|Horace Horsecollar
+Spøkelseskladden|Kladden
+Lilleulv
+Storeulv|Store Stygge Ulv
+Snipp
+Snapp
+Snipp og Snapp|Chip og Dale;Chip 'n' Dale
+José Carioca
+Panchito
+Fantonald
+Rikerud
+Gulbrand Gråstein|Flintheart Glomgold
+Ludwig von Drake|Professor Ludwig von Drake
+Tingeling|Tinker Bell
+Pocahontas
+Mulan
+Mushu
+Tiana
+Merida
+Mufasa
+Scar
+Nala
+Timon
+Pumbaa
+Rafiki
+Zazu
+Sebastian
+Fabian|Flounder
+Ursula
+Kong Triton|Triton
+Prins Erik|Prins Eric
+Jafar
+Ånden|Genie;Lampens ånd;Ånden i lampen
+Abu
+Iago|Jago
+Sultanen
+Udyret|The Beast
+Gaston
+Lumière|Lumiere
+Cogsworth
+Koppen Chip|Chip
+Mrs. Potts
+Kaptein Krok|Captain Hook
+Wendy
+Smee|Smisk
+Krokodillen i Peter Pan|Tikk-takk
+Cruella de Vil|Cruella
+Pongo
+Perdita
+Alice|Alice i Eventyrland
+Den gale hattemakeren|Hattemakeren;Mad Hatter
+Filurkatten|Cheshire Cat
+Hjerterdronningen|Hjerter Dronning
+Den hvite kaninen|Hvit kanin
+Pinocchio|Pinokkio
+Timmy Gresshoppe|Jiminy Cricket
+Gepetto|Geppetto
+Mowgli
+Baloo
+Bagheera
+Shere Khan
+Kaa
+Kong Louie|King Louie
+Trampe|Thumper;Stampe
+Sinnataggen
+Gløgg
+Lystig
+Trøtting
+Minsten
+Blygen
+Prosit
+Den onde dronningen|Den onde stemoren til Snøhvit
+Lady
+Landstrykeren|Tramp
+Robin Hood
+Lille John
+Lady Marian
+Prins John
+Hertuginnen|Duchess
+Thomas O'Malley
+Marie
+Berlioz
+Toulouse
+Bernard
+Bianca
+Maleficent
+Fauna
+Flora
+Merryweather
+Lady Tremaine
+Gudmoren|Den gode feen i Askepott
+Gus
+Jaq
+Lucifer
+Quasimodo
+Esmeralda
+Frollo
+Herkules|Hercules
+Hades
+Megara|Meg
+Pegasus
+Filoktetes|Phil
+Tarzan
+Jane
+Terk
+Kerchak
+Lilo
+Kuzco
+Kronk
+Yzma
+Milo
+Kenai
+Koda
+Kristoffer|Kristoff
+Svein|Sven
+Hans|Prins Hans
+Marshmallow
+Flynn Rider|Eugene
+Pascal
+Maximus
+Mor Gothel|Gothel
+Maui
+Heihei|Hei Hei
+Pua
+Tamatoa
+Te Fiti
+Bruno
+Mirabel
+Isabela
+Luisa
+Abuela
+Judy Hopps
+Nick Wilde
+Flash
+Baymax
+Hiro
+Rive-Rolf|Wreck-It Ralph;Ralph
+Vanellope
+Tristhet|Sadness
+Glede|Joy
+Sinne|Anger
+Frykt|Fear
+Avsky|Disgust
+Angst|Anxiety
+Bing Bong
+Sulley|James P. Sullivan
+Mike Wazowski|Mike;Mikke Wazowski
+Boo
+Randall
+Bill|Mater
+Rex
+Hamm
+Jessie
+Herr Potethode|Mr. Potato Head;Potethode
+Fru Potethode
+Slinky
+Bo Peep
+Lotso
+Forky|Gaffi
+Zurg
+Marlin
+Crush
+Bruce
+Mr. Incredible
+Elastigirl
+Dash
+Violet
+Jack-Jack
+Edna Mode|Edna
+Frozone
+Rémy|Remy
+Linguini
+WALL-E|WALL·E
+EVE|Eva
+Carl Fredricksen|Carl
+Russell
+Dug
+Kevin
+Miguel
+Hector
+Mamá Coco
+Luca
+Alberto
+Mei|Meilin
+Joe Gardner
+Ian Lightfoot
+Raya
+Sisu
+Asha
+Tussi|Eeyore;Eselet Tussi
+Tigergutt
+Nasse Nøff|Nasse
+Petter Sprett
+Kristoffer Robin
+Perry the Platypus|Perry
+Phineas
+Ferb
+Kim Possible
+Max|Max Langbein
+Mary Poppins
+Jack Sparrow
+Hexia de Trix|Madam Mim
+Merlin
+Kong Arthur|Arthur
+Oswald|Oswald the Lucky Rabbit
+Ferdinand
+Elliott
+Taran
+Basil
+Oliver
+Dodger
+Figaro
+Cleo
+Lampwick
+
+## disneyfilm|film|verk|disney|Nevn en film fra Disney eller Pixar|Tittelen på filmen|Animerte filmer og spillefilmer laget av Disney eller Pixar godkjennes, ikke filmer fra andre studioer som DreamWorks.
+Løvenes konge|The Lion King
+Frost|Frozen
+Toy Story
+Vaiana|Moana
+Askepott|Cinderella
+Den lille havfruen|The Little Mermaid
+Snøhvit og de syv dvergene|Snøhvit;Snow White
+Aladdin
+Oppdrag Nemo|Finding Nemo;Nemo
+Bambi
+Biler|Cars
+Skjønnheten og udyret|Beauty and the Beast
+To på rømmen|Tangled;Rapunzel
+Jungelboken|The Jungle Book
+Peter Pan
+Dumbo
+Lilo & Stitch|Lilo og Stitch;Stitch
+Frost 2|Frozen 2
+Zootropolis|Zootopia
+Innsiden ut|Inside Out
+De utrolige|The Incredibles
+Monsterbedriften|Monsters, Inc.;Monsters Inc
+101 dalmatinere|Hundre og en dalmatinere;101 Dalmatians;Hundre og én dalmatinere
+Mulan
+Tornerose|Sleeping Beauty
+Coco
+Encanto
+Tarzan
+Lady og Landstrykeren|Lady and the Tramp
+Ratatouille
+Se opp|Up
+WALL-E|WALL·E
+Pinocchio|Pinokkio
+Alice i Eventyrland|Alice in Wonderland
+Pocahontas
+Robin Hood
+Aristokattene|The Aristocats
+Hercules|Herkules
+Pirates of the Caribbean
+Prinsessen og frosken|The Princess and the Frog
+Modig|Brave
+Big Hero 6
+Rive-Rolf|Wreck-It Ralph;Riv-Ralf
+Ole Brumm|Winnie the Pooh;Ole Brumms nye eventyr
+High School Musical
+Mary Poppins
+Toy Story 2
+Toy Story 3
+Toy Story 4
+Oppdrag Dory|Finding Dory
+Innsiden ut 2|Inside Out 2
+De utrolige 2|Incredibles 2
+Monsteruniversitetet|Monsters University
+Vaiana 2|Moana 2
+Zootropolis 2|Zootopia 2
+Biler 2|Cars 2
+Biler 3|Cars 3
+Luca
+Sjel|Soul
+Rød|Turning Red
+Elementært|Elemental
+Fremad|Onward
+Lightyear|Buzz Lightyear
+Småkryp|A Bug's Life;Et småkryps liv
+Den gode dinosauren|The Good Dinosaur
+Elio
+Bernard og Bianca|The Rescuers;Redningspatruljen
+Bernard og Bianca i Australia|The Rescuers Down Under
+Ringeren i Notre Dame|The Hunchback of Notre Dame;Klokkeren fra Notre Dame
+Keiserens nye stil|The Emperor's New Groove
+Bjørnebrødre|Brother Bear
+Bolt
+Chicken Little|Lille Kylling
+Meet the Robinsons
+Atlantis|Atlantis: En forsvunnet verden;Atlantis: The Lost Empire
+Skatteplaneten|Treasure Planet
+Dinosaur
+Sverdet i steinen|The Sword in the Stone
+Oliver & Co.|Oliver og gjengen;Oliver & Company;Oliver og Co
+Mesterdetektiven Basil Mus|The Great Mouse Detective;Basil Mus
+Todd og Copper|The Fox and the Hound;Mikkel og Toby
+Taran og den magiske gryten|The Black Cauldron;Taran og den sorte gryte
+Fantasia
+Fantasia 2000
+Raya og den siste dragen|Raya and the Last Dragon;Raya
+Ønsket|Wish
+Merkelig verden|Strange World
+Rive-Rolf knuser internettet|Ralph Breaks the Internet
+Løvenes konge 2|The Lion King 2;Løvenes konge 2: Simbas stolthet
+Hakuna Matata|Løvenes konge 3
+Mufasa|Mufasa: The Lion King;Mufasa: Løvenes konge
+Langbein-filmen|A Goofy Movie;Langbein og sønn
+DuckTales-filmen|DuckTales the Movie
+Tigergutts film|The Tigger Movie
+Nasse Nøffs store film|Piglet's Big Movie
+Fly|Planes
+Tingeling|Tinker Bell
+Maleficent
+Maleficent 2|Maleficent: Mistress of Evil
+Cruella
+Christopher Robin
+Jungle Cruise
+Fortryllet|Enchanted
+Disenchanted
+En prinsesses dagbok|The Princess Diaries;Princess Diaries
+Herbie|Den elskelige bobla;The Love Bug;Folkevogna Herbie
+Foreldrefellen|The Parent Trap;Foreldrefella
+Freaky Friday
+Freakier Friday
+Hocus Pocus
+Hocus Pocus 2
+Santa Clause|The Santa Clause
+Camp Rock
+High School Musical 2
+High School Musical 3
+Descendants
+Nattkatten og madam|Bedknobs and Broomsticks;Sengeknopper og kosteskaft
+Mary Poppins vender tilbake|Mary Poppins Returns
+Den lille havfruen 2|The Little Mermaid 2
+Askepott 2|Cinderella 2
+Peter Pan & Wendy|Peter Pan og Wendy
+Pets Dragon|Pete's Dragon;Elliott – den usynlige dragen
+Saludos Amigos
+Caballeros|The Three Caballeros;Tre caballeros
+Song of the South
+En verden under havet|20 000 Leagues Under the Sea;En verdensomseiling under havet
+Tron
+Tron: Legacy|Tron Legacy
+Tron: Ares
+Hjelp, vi krympet barna|Honey, I Shrunk the Kids;Hjelp! Jeg har krympet barna
+Cool Runnings
+The Mighty Ducks|Mighty Ducks
+National Treasure
+Saving Mr. Banks
+Nøtteknekkeren og de fire kongerikene|The Nutcracker and the Four Realms
+A Wrinkle in Time
+Trollmannen Oz|Oz the Great and Powerful
+The Sorcerer's Apprentice
+Prince of Persia
+John Carter
+The Lone Ranger
+Tomorrowland
+The Haunted Mansion|Haunted Mansion;Herregården
+BFG|The BFG;Den store vennlige kjempen;Store vennlige kjempe
+Dette er Mikkes julefortelling|Mikkes julefortelling;Mickey's Christmas Carol
+En julefortelling|A Christmas Carol
+Snehunder|Snow Dogs;Eight Below
+102 dalmatinere|102 Dalmatians
+Togo
+Young Woman and the Sea
+Noelle
+Magic Camp
+Den ene og eneste Ivan|The One and Only Ivan
+Newsies
+The Rocketeer
+Olafs frosne eventyr|Olaf's Frozen Adventure
+Narnia|Legenden om Narnia
+Hannah Montana: Filmen|Hannah Montana: The Movie;Hannah Montana
+Teen Beach Movie
+Halloweentown
+Muppets|The Muppets;Muppetene
+Skattøya|Treasure Island
+Den fraværende professoren|The Absent-Minded Professor;Flubber
+Pollyanna
+Old Yeller
+
+## harrypotter|bok|figur|harrypotter|Nevn en figur, ting eller et sted fra Harry Potter|Ett navn eller én ting|Personer, skapninger, trylleformler, gjenstander og steder fra Harry Potter-bøkene og filmene godkjennes, med norsk eller engelsk navn, ikke skuespillere.
+Harry Potter|Harry
+Hermine|Hermione;Hermine Grang;Hermione Granger
+Ronny|Ron;Ronny Wiltersen;Ron Weasley
+Galtvort|Hogwarts;Galtvort høyere skole for hekseri og trolldom
+Humlesnurr|Dumbledore;Albus Humlesnurr;Albus Dumbledore;Professor Humlesnurr
+Voldemort|Voldemort Venster;Tom Venster;Tom Riddle;Lord Voldemort;Han-som-ikke-må-nevnes;Du-vet-hvem
+Tryllestav
+Snape|Slur;Severus Slur;Severus Snape;Professor Slur
+Gygrid|Hagrid;Rubeus Gygrid;Rubeus Hagrid
+Malfang|Draco Malfang;Draco Malfoy;Draco;Malfoy;Fjodor Draco Malfang
+Griffing|Gryffindor
+Smygard|Slytherin
+Rumpeldunk|Quidditch
+Hedvig|Hedwig
+Noldus|Dobby
+Sirius Svaart|Sirius Black;Sirius
+Valgthatten|Sorting Hat;The Sorting Hat
+Ravnklo|Ravenclaw
+Håsblås|Hufflepuff
+Usynlighetskappe|Usynlighetskappen;Invisibility Cloak
+Sopelime|Flygende sopelime
+Gullsnoppen|Snitch;The Golden Snitch;Golden Snitch;Den gylne snoppen
+McGonagall|McSnurp;Minerva McSnurp;Minerva McGonagall;Professor McSnurp
+Gulla|Ginny;Gulla Wiltersen;Ginny Weasley
+Nilus|Neville;Nilus Langballe;Neville Longbottom;Nilus Langbottom
+Fred|Fred Wiltersen;Fred Weasley
+Frank Wiltersen|George;George Weasley;Frank
+Lulla|Luna;Lulla Lovegood;Luna Lovegood;Luna Lovegodt
+Azkaban
+Desperant|Dementor;Desperanter
+Basilisk|Basilisken
+De vises stein|Philosopher's Stone;Vises stein
+Mysteriekammeret|Chamber of Secrets
+Fawkes|Vulkan;Fønixen Fawkes;Føniksen
+Perrong 9 3/4|Perrong ni og trekvart;Platform 9 3/4;Perrong 9 og 3/4
+Galtvortekspressen|Hogwarts Express
+Diagonallmenningen|Diagon Alley;Vinkelgaten
+Galtvang|Hogsmeade
+Smørøl|Ingefærøl fra Tre kvaster;Butterbeer
+Gringotts|Flirgott;Gringotts trollmannsbank
+Den forbudte skogen|Den forbudte skog;Forbidden Forest
+Gygrids hytte|Hagrid's hut
+Storsalen|The Great Hall
+Nimbus 2000
+Lynkilen|Firebolt;Ildpilen
+Horcrux|Malacrux;Horcruxer
+Dødstalismanene|Deathly Hallows;Dødstalisman
+Oldstaven|Elder Wand;Den eldste staven
+Oppstandelsessteinen|Resurrection Stone
+Dødseter|Dødsetere;Death Eater;Dødseterne
+Ildbegeret|Goblet of Fire;Flammebegeret
+Føniksordenen|Fønix-ordenen;Order of the Phoenix
+Mørkets merke|Dark Mark
+Avada Kedavra
+Expelliarmus
+Wingardium Leviosa
+Expecto Patronum
+Lumos
+Nox
+Accio
+Crucio
+Imperio
+Alohomora
+Stupefy
+Sectumsempra
+Riddikulus
+Obliviate
+Petrificus Totalus
+Reparo
+Protego
+Expulso
+Levicorpus
+Skytsverge|Patronus
+Polyksirdrikk|Polyjuice Potion;Polyjuice
+Felix Felicis|Flytende hell
+Amortentia|Kjærlighetsdrikk
+Veritaserum|Sannhetsserum
+Trylledrikk
+Marodørkartet|The Marauder's Map;Røverkartet
+Speilet Mørt|Mirror of Erised;Mirror
+Tidsvender|Time-Turner;Time Turner
+Tanketanken|Pensieve;Tankekaret
+Hyler|Howler;Hyleren
+Godrics sverd|Griffings sverd;Sword of Gryffindor
+Smygards medaljong|Medaljongen
+Dagboken til Tom Venster|Tom Riddles dagbok
+Slyngelunden|Whomping Willow;Pryleselja
+Flyvende Ford Anglia|Den flygende bilen;Ford Anglia
+Remus Lupus|Lupin;Remus Lupin;Lupus;Professor Lupin
+Petter Pittelin|Peter Pettigrew;Ormsvans;Wormtail
+Tonks|Nymfadora Tonks;Nymphadora Tonks
+Galøye Bister|Mad-Eye Moody;Alastor Moody
+Bellatrix DeMons|Bellatrix;Bellatrix Lestrange
+Lucifus Malfang|Lucius Malfoy
+Narcissa Malfang|Narcissa Malfoy
+Krabbe|Crabbe;Vincent Crabbe
+Goyle|Gurgel;Gregory Goyle
+Uffert|Umbridge;Dolores Umbridge;Dolores Uffert
+Gyldeprinz Gulmedal|Gilderoy Lockhart;Lockhart
+Krengle|Quirrell;Professor Krengle;Professor Quirrell
+Snilebrok|Slughorn;Horace Slughorn
+Professor Stikling|Professor Sprout;Stikling
+Professor Pirrevimp|Flitwick;Professor Flitwick
+Rummelfiold|Trelawney;Sybill Trelawney
+Madam Hooch
+Madam Pomfrey|Madam Pomfritt
+Filch|Argus Nask;Argus Filch;Nask
+Fru Hansen|Mrs. Norris;Mrs Norris
+Dudleif|Dudley;Dudley Dursley;Dudleif Dumling
+Onkel Wiktor|Vernon Dursley;Onkel Vernon
+Tante Petunia|Petunia;Petunia Dursley
+Familien Dumling|The Dursleys;Dursley
+Arthur Wiltersen|Arthur Weasley
+Molly Wiltersen|Molly Weasley;Fru Wiltersen
+Perry Wiltersen|Percy;Percy Weasley
+Rulle Wiltersen|Bill Weasley;Bill
+Kalle Wiltersen|Charlie Weasley
+James Potter|Jakob Potter
+Lilly Potter|Lily Potter;Lily
+Cho Chang
+Fredrik Djervell|Cedric Diggory;Cedric
+Viktor Krumm|Viktor Krum;Krum
+Fleur Delacour|Fleur
+Dean Thomas
+Jokum Finnimann|Seamus Finnigan;Seamus
+Lavendel|Lavender Brown
+Parvati Patil
+Padma Patil
+Olav Kvist|Oliver Wood
+Pansy Parkinson
+Kåre Bartemius Kroek|Barty Crouch
+Barty Crouch jr.|Barty Crouch Junior
+Kornelius Bloeuf|Cornelius Fudge
+Rita Slita|Rita Skeeter
+Igor Karkaroff|Karkaroff
+Madame Maxime
+Gellert Grindelwald|Grindelwald
+Newt Scamander|Newt;Salmander Fisle
+Nicolas Flamel|Flamel
+Krøllskorpe|Krumskank;Crookshanks;Skeivskank
+Skorpus|Scabbers;Skabbers
+Bukknebb|Buckbeak;Hippogriffen Bukknebb
+Nagini
+Fluffy|Trehodet hund;Nussi
+Hogg|Fang
+Aragog
+Norbert|Dragen Norbert
+Nesten Hodeløse Nikk|Nearly Headless Nick
+Stønne-Stine|Moaning Myrtle
+Gnav|Peeves
+Den blodige baronen|Den blodige baron;Bloody Baron
+Krake|Kreacher;Krekling
+Vinky|Winky
+Griphook
+Hippogriff
+Thestral|Thestraler
+Husnisse|Husalf;House elf
+Drage
+Kentaur
+Firenze
+Troll|Trollet på jentedoen
+Varulv
+Enhjørning
+Føniks|Fugl Føniks
+Edderkopp
+Mandragora|Alrune;Alruner;Mandrake
+Gomp|Muggle;Gomper
+Grums|Mudblood;Grumsblod
+Halvblods|Halvblodsprinsen
+Fullblods
+Animagus
+Auror
+Trolldomsdepartementet|Magidepartementet;Ministry of Magic
+Hiet|The Burrow
+Grimmoldplassen 12|Grimmauld Place;Grimmoldplass 12
+Hylende hus|Shrieking Shack;Hylehuset
+Nattmørksmuget|Knockturn Alley
+Den lekke heksekjel|The Leaky Cauldron;Den lekke heksekjelen
+De tre kvaster|Three Broomsticks;Tre kvaster
+Ollivander
+Honeydukes|Godtebutikken Honeydukes
+Nødvendighetsrommet|Room of Requirement
+Godric's Hollow|Godrics dal
+Privet Drive|Hekkveien 4;Hekkveien
+Skapet under trappen|Kottet under trappa;Skapet under trappa
+King's Cross|Kings Cross
+Durmstrang
+Beauxbatons
+Nurmengard
+Astronomitårnet
+Biblioteket
+Fangehullet
+St. Mungos hospital|St. Mungo's
+Magisk trollmannssjakk|Trollmannssjakk;Wizard's Chess
+Sjokoladefrosk|Sjokoladefrosker;Chocolate Frog
+Bertram Botts allsmaksbønner|Allsmaksbønner;Bertie Bott's
+Gresskarjuice
+Klunker|Bludger
+Sluffen|Quaffle
+Speider|Seeker
+Vokter|Keeper
+Galleon|Galleoner
+Aftenprofeten|Daily Prophet
+Klyngeren|The Quibbler
+Flammepulver|Floo Powder;Flupulver
+Flyttnøkkel|Portkey
+Transferering|Apparere
+Huskeglas|Remembrall;Huskekule
+Kosteskap
+Kjele|Heksekjele
+Ugle|Ugler;Ugleposten;Uglepost
+Lynarr|Arr formet som et lyn;Lyn-arret;Arret
+Runde briller|Harrys briller
+Forsvar mot svartekunster|Forsvar mot svartkunster
+Eliksirer|Trylledrikker
+Tryllekunst med urter|Urtologi
+Hemmelighetsvokter
+Halvblodsprinsens bok|Halvblodsprinsens lærebok
+Treturneringen|Triwizard Tournament;Tretrollmannsturneringen
+
+## simpsons|film|figur|tegneserie|Nevn en figur fra en animert TV-serie for familien eller voksne|Navnet på figuren|Figurer fra serier som Simpsons, Family Guy, South Park, Futurama, Rick and Morty og lignende animerte serier godkjennes, ikke figurer fra småbarnsserier.
+Homer Simpson|Homer
+Bart Simpson|Bart
+Peter Griffin
+Marge Simpson|Marge
+Lisa Simpson|Lisa
+Cartman|Eric Cartman
+Stewie|Stewie Griffin
+Maggie Simpson|Maggie
+Kenny|Kenny McCormick
+Brian|Brian Griffin
+Rick|Rick Sanchez
+Morty|Morty Smith
+Mr. Burns|Montgomery Burns
+Ned Flanders|Flanders
+Lois|Lois Griffin
+Meg|Meg Griffin
+Chris|Chris Griffin
+Kyle|Kyle Broflovski
+Stan Marsh|Stan
+Krusty|Krusty the Clown;Klovnen Krusty
+Moe|Moe Szyslak
+Milhouse
+Bestefar Simpson|Abe Simpson;Grampa Simpson;Grampa
+Apu
+Barney|Barney Gumble
+Bender
+Fry|Philip J. Fry
+Leela|Turanga Leela
+Smithers|Waylon Smithers
+Rektor Skinner|Seymour Skinner;Principal Skinner;Skinner
+Politimester Wiggum|Chief Wiggum;Wiggum
+Ralph Wiggum|Ralph
+Nelson|Nelson Muntz
+Sideshow Bob
+Itchy
+Scratchy
+Fred Flintstone|Fred
+Wilma Flintstone|Wilma
+Barney Rubble
+Betty Rubble|Betty
+Pebbles
+Bamm-Bamm
+Dino
+George Jetson
+Quagmire|Glenn Quagmire
+Cleveland|Cleveland Brown
+Joe Swanson
+Bonnie Swanson
+Butters
+Token|Tolkien Black
+Randy Marsh|Randy
+Chef
+Mr. Garrison|Mr Garrison
+Mr. Mackey
+Jimmy
+Timmy
+Wendy|Wendy Testaburger
+Towelie
+Terrance
+Phillip
+Zoidberg|Dr. Zoidberg;Doktor Zoidberg
+Professor Farnsworth|Farnsworth
+Amy|Amy Wong
+Hermes
+Nibbler
+Zapp Brannigan
+Kif
+Beth|Beth Smith
+Jerry|Jerry Smith
+Summer|Summer Smith
+Mr. Poopybutthole
+Mr. Meeseeks
+Birdperson
+Pickle Rick
+Squanchy
+Roger
+Stan Smith
+Francine|Francine Smith
+Steve|Steve Smith
+Hayley|Hayley Smith
+Klaus
+Bob Belcher|Bob
+Linda Belcher|Linda
+Tina|Tina Belcher
+Gene|Gene Belcher
+Louise|Louise Belcher
+Teddy
+Jimmy Pesto
+Patty
+Selma
+Santas Little Helper|Santa's Little Helper;Hunden til Simpsons
+Snowball|Snowball II
+Lenny
+Carl
+Edna Krabappel|Krabappel;Mrs. Krabappel
+Martin Prince
+Jimbo
+Kearney
+Dolph
+Otto
+Groundskeeper Willie|Willie
+Troy McClure
+Dr. Hibbert
+Dr. Nick
+Kent Brockman
+Fat Tony
+Snake
+Cletus
+Comic Book Guy|Tegneseriefyren
+Lionel Hutz
+Pastor Lovejoy|Reverend Lovejoy
+Ordfører Quimby|Mayor Quimby
+Rod
+Todd
+Sideshow Mel
+Kang
+Kodos
+Agnes Skinner
+Bumblebee Man
+Professor Frink
+Rainier Wolfcastle|McBain
+Duffman
+Mona Simpson
+Superintendent Chalmers|Chalmers
+Lunchlady Doris
+Bleeding Gums Murphy
+Gil
+Hans Moleman
+Disco Stu
+Sea Captain
+Hank Hill
+Peggy Hill
+Bobby Hill
+Dale Gribble
+Boomhauer
+Bill Dauterive
+Beavis
+Butt-Head|Butthead
+Daria
+BoJack Horseman|BoJack;Bojack
+Diane Nguyen|Diane
+Princess Carolyn
+Todd Chavez
+Mr. Peanutbutter
+Sterling Archer|Archer
+Lana Kane
+Malory Archer
+Pam Poovey
+Nick Birch
+Andrew Glouberman
+Jessi Glaser
+Bean|Prinsesse Bean;Tiabeanie
+Elfo
+Luci
+Vi|Violet
+Jinx
+Jayce
+Viktor
+Caitlyn
+Ekko
+Mark Grayson|Invincible
+Omni-Man
+Charlie Morningstar
+Alastor
+Angel Dust
+Korvo
+Duncan Harris
+Dr. Hartman
+Mort Goldman
+Tom Tucker
+Consuela
+Herbert
+Ernie the Giant Chicken|Den gigantiske kyllingen;Giant Chicken
+Jillian
+Tricia Takanawa
+Donna
+Rallo
+Finn
+Jake
+Master Shake
+Frylock
+Meatwad
+Space Ghost
+Marceline
+Frank Murphy
+
+## starwarsfigur|film|figur|starwars|Nevn en figur fra Star Wars|Navnet på figuren|Personer, droider, romvesener og andre figurer fra Star Wars-filmene, seriene og spillene godkjennes, også grupper som stormtropper, ikke skuespillere.
+Darth Vader|Vader
+Luke Skywalker|Luke
+Yoda|Mester Yoda
+Han Solo
+Leia|Prinsesse Leia;Leia Organa
+Chewbacca|Chewie
+R2-D2|R2D2;Artoo
+Obi-Wan Kenobi|Obi-Wan;Obi Wan;Ben Kenobi
+Anakin Skywalker|Anakin
+C-3PO|C3PO
+Baby Yoda|Grogu;The Child
+Jar Jar Binks|Jar Jar
+Boba Fett
+Darth Maul|Maul
+Palpatine|Keiseren;Darth Sidious;Emperor Palpatine;Sheev Palpatine
+Mandalorianeren|The Mandalorian;Din Djarin;Mando
+Kylo Ren|Ben Solo
+Rey|Rey Skywalker
+Padmé Amidala|Padme;Padmé;Dronning Amidala
+Jabba the Hutt|Jabba
+Lando Calrissian|Lando
+BB-8|BB8
+Finn
+Stormtrooper|Stormtropper
+Mace Windu
+Qui-Gon Jinn|Qui Gon Jinn;Qui-Gon
+Ewok|Ewoker
+Wicket|Wicket W. Warrick
+Ahsoka Tano|Ahsoka
+General Grievous|Grievous
+Grev Dooku|Count Dooku;Darth Tyranus
+Poe Dameron|Poe
+Snoke|Supreme Leader Snoke
+Jango Fett
+Captain Phasma|Phasma
+General Hux|Hux
+Klonetrooper|Clone Trooper;Klonetropper
+Captain Rex|Kaptein Rex
+Commander Cody|Cody
+Greedo
+Admiral Ackbar|Ackbar
+Uncle Owen|Onkel Owen;Owen Lars
+Tante Beru|Beru
+Shmi Skywalker
+Grand Moff Tarkin|Tarkin
+Rose Tico
+Maz Kanata
+Porg
+Watto
+Sebulba
+Bail Organa
+Jyn Erso
+Cassian Andor|Andor
+K-2SO|K2SO
+Chirrut Îmwe|Chirrut Imwe
+Baze Malbus
+Orson Krennic|Krennic
+Saw Gerrera
+Bodhi Rook
+Galen Erso
+Ki-Adi-Mundi|Kiadi Mundi
+Plo Koon
+Kit Fisto
+Aayla Secura
+Shaak Ti
+Luminara Unduli
+Yaddle
+Asajj Ventress|Ventress
+Cad Bane
+Savage Opress
+Grand Admiral Thrawn|Thrawn
+Ezra Bridger|Ezra
+Kanan Jarrus|Kanan
+Hera Syndulla|Hera
+Sabine Wren|Sabine
+Zeb Orrelios|Zeb
+Chopper
+Bo-Katan Kryze|Bo-Katan
+Satine Kryze
+Moff Gideon
+Cara Dune
+Greef Karga
+Kuiil
+IG-11
+IG-88
+The Armorer
+Fennec Shand
+Peli Motto
+Cobb Vanth
+Bossk
+Dengar
+Zam Wesell
+Nute Gunray
+Bib Fortuna
+Salacious Crumb|Salacious B. Crumb
+Max Rebo
+Sy Snootles
+Rancor
+Sarlacc
+Wampa
+Tauntaun
+Bantha
+Wookiee|Wookie
+Jawa|Jawaer
+Tusken Raider|Sandfolk;Sand People
+Gungan
+Boss Nass
+Captain Panaka
+Kaptein Typho|Captain Typho
+Nien Nunb
+Wedge Antilles
+Biggs Darklighter|Biggs
+Jek Porkins|Porkins
+Lobot
+Admiral Piett
+Mon Mothma
+General Veers
+Admiral Holdo|Holdo;Amilyn Holdo
+DJ
+D-O
+Babu Frik
+Zorii Bliss
+Jannah
+Unkar Plutt
+Lor San Tekka
+L3-37
+Qi'ra|Qira
+Tobias Beckett
+Dryden Vos
+Enfys Nest
+Dexter Jettster
+Jocasta Nu
+Lama Su
+Kampdroide|Battle Droid
+Destroyer droid|Droideka
+HK-47
+Darth Revan|Revan
+Darth Bane
+Darth Plagueis|Plagueis
+Darth Malak
+Bastila Shan
+Kyle Katarn
+Starkiller
+Mara Jade
+Cal Kestis
+BD-1
+Cere Junda
+Merrin
+Greez Dritus|Greez
+Omega
+Hunter
+Wrecker
+Tech
+Crosshair
+Echo
+Fives
+Luthen Rael
+Syril Karn
+Dedra Meero
+Bix Caleen
+Maarva Andor
+Kino Loy
+Reva|Third Sister;Tredje søster
+Storinkvisitoren|Grand Inquisitor
+Baylan Skoll
+Shin Hati
+Osha
+Mae
+Qimir
+Sol|Mester Sol
+Hondo Ohnaka
+Barriss Offee
+Pre Vizsla
+Gonk-droiden|Gonk
+Gamorreanervakt|Gamorrean
+Imperial Guard|Røde vakter
+
+## norskfilmer|film|verk|norskfilm|Nevn en norsk film|Tittelen på filmen|Norske spillefilmer, barnefilmer, animasjonsfilmer og dokumentarfilmer godkjennes, også norske samproduksjoner, ikke TV-serier.
+Flåklypa Grand Prix|Flåklypa
+Olsenbanden
+Max Manus
+Kon-Tiki|Kontiki
+Troll
+Bølgen
+Børning
+Reisen til julestjernen|Julestjernen
+Fritt vilt
+Den 12. mann|Den tolvte mann;12. mann
+Verdens verste menneske
+Kaptein Sabeltann|Kaptein Sabeltann og skatten i Lama Rama;Kaptein Sabeltann og den magiske diamant
+Trolljegeren
+Skjelvet
+Elling
+Knerten
+Karsten og Petra
+Buddy
+Død snø
+Nr. 24|Nummer 24;Nr 24
+Kongens nei
+Tunnelen
+Nordsjøen
+Den største forbrytelsen
+Askeladden – I Dovregubbens hall|Askeladden;Askeladden i Dovregubbens hall
+Askeladden – I Soria Moria slott|Askeladden i Soria Moria slott;Soria Moria slott
+Jul i Flåklypa|Solan og Ludvig: Jul i Flåklypa;Solan og Ludvig
+Herfra til Flåklypa|Solan og Ludvig: Herfra til Flåklypa
+Månelyst i Flåklypa
+Hodejegerne|Headhunters
+Sønner av Norge
+Kampen om tungtvannet
+Snekker Andersen og julenissen|Snekker Andersen
+Mannen som elsket Yngve
+Ni liv
+Gåten Ragnarok
+Orions belte
+Veiviseren|Ofelas
+Børning 2
+Børning 3|Børning 3: Asphalt Burning
+Fritt vilt 2
+Fritt vilt 3
+Død snø 2
+Troll 2
+Krigsseileren
+Fjols til fjells
+Tante Pose
+Bør Børson jr.|Bør Børson
+Støv på hjernen
+Olsenbanden jr.|Olsenbanden junior;Olsenbanden jr. på rocker'n
+Hjelp, vi er i filmbransjen
+Kill Buljo
+Hawaii, Oslo
+Oslo, 31. august|Oslo 31. august
+Reprise
+Louder Than Bombs
+Thelma
+Affeksjonsverdi|Sentimental Value
+Birkebeinerne
+Utøya 22. juli
+22. juli
+Håp
+Mot naturen
+En ganske snill mann
+Kraftidioten
+Ut og stjæle hester
+Hva vil folk si
+Kong Curling
+De nærmeste
+Syk pike
+Drømmer|Drømmer – Oslo-trilogien
+Sex|Sex – Oslo-trilogien
+Kjærlighet
+Barn
+Motforestilling
+Som du ser meg
+Uro
+De uskyldige
+Budbringeren
+Insomnia
+Eggs
+Salmer fra kjøkkenet
+O' Horten
+1001 gram
+Factotum
+Mongoland
+Mannen som ikke kunne le
+Upperdog
+Tyven, tyven
+Fomlesen i kattepine
+Himmelfall
+Kristin Lavransdatter
+Telegrafisten
+Søndagsengler
+Hamsun
+Sofies verden
+Det største i verden
+Zero Kelvin|Kjærlighetens kjøtere
+Pakten
+Villmark
+Villmark 2
+Skjult
+Manhunt|Rovdyr
+Naboer
+Mørke sjeler
+Snømannen
+Varg Veum – Bitre blomster|Varg Veum;Bitre blomster
+Tomme tønner
+Tomme tønner 2
+Izzat
+Blodsbånd
+Rett Vest
+Mars & Venus
+Jakten på nyresteinen
+Gurin med reverompa
+Trio – Jakten på Olavsskrinet|Jakten på Olavsskrinet
+Doktor Proktors prompepulver|Doktor Proktor
+Doktor Proktors tidsbadekar
+Knerten gifter seg
+Knerten i knipe
+Karsten og Petras vidunderlige jul
+Karsten og Petra på vinterferie
+Karsten og Petra på safari
+Dyrene i Hakkebakkeskogen
+Elias og kongeskipet|Elias
+Elias og Storegaps hemmelighet
+Elias og jakten på havets gull
+Slipp Jimmy fri
+Kurt blir grusom|Kurt
+Pelle Politibil går i vannet|Pelle Politibil
+Pelle Politibil på sporet
+Karius og Baktus
+Julenatt i Blåfjell
+Julekongen – Full rustning|Julekongen
+Olsenbandens siste stikk|Olsenbanden – siste skrik!
+Olsenbanden og Dynamitt-Harry
+Olsenbanden for full musikk
+Olsenbanden tar gull
+Stompa & Co|Stompa
+Døden på Oslo S
+Svampen
+Lasse & Geir|Lasse og Geir
+De blå ulvene
+Brent av frost
+Ti kniver i hjertet
+Drømspel
+Landstrykere
+Over grensen
+Den siste revejakta
+Den siste fleksnes|Den siste Fleksnes
+Norske byggeklosser
+Operasjon Løvsprett
+Den farlige leken
+Ungen
+De dødes tjern
+Fant
+Gategutter
+Vi gifter oss
+Skøytekongen
+Tørres Snørtevold
+Vi seiler
+Himmel og helvete
+Line
+Exit
+Hud
+Is-slottet
+Hustruer
+Marie
+Kautokeino-opprøret
+La elva leve
+Heftig og begeistret
+Dirk Ohm – Illusjonisten som forsvant
+Blind
+Kompani Orheim
+Pionér
+Kvinner i for store herreskjorter
+Jeg reiser alene
+Mannen som elsket Haugesund
+Søsken til evig tid
+Gunda
+Magnus
+Kunstneren og tyven
+Ibelin|Ibelins merkverdige liv
+Fedrelandet|Songs of Earth
+Gulltransporten
+Quislings siste dager|Quisling
+Munch
+Amundsen
+Sonja
+En affære
+Beatles
+Askeladden og de gode hjelperne
+Tre nøtter til Askepott
+Spionen
+Drib
+Eventyrland
+Rosemari
+Harajuku
+Mannskoret
+Alle hater Johan
+Tatt av kvinnen
+Lange flate ballær
+Lange flate ballær 2
+Kule kidz gråter ikke
+Mormor og de åtte ungene
+Bare Bea
+Yohan – barnevandreren|Yohan
+Vegas
+I et speil, i en gåte
+SOS – En spennende sommerferie|SOS
+Switch
+Rottenetter
+Hjem til jul
+Natural Born Star
+Appelsinpiken
+Jernanger
+Radiopiratene
+Vinterkyss
+Den brysomme mannen
+Når nettene blir lange
+Kunsten å tenke negativt
+Lønsj
+Nord
+Engelen
+Limbo
+Fatso
+Nokas
+Skumringslandet
+Arme riddere
+Kongen av Bastøy
+Jag etter vind
+Escape|Flukt
+Vikingulven
+Leave
+Project Z
+Christmas Blood|Juleblod
+Cadaver|Kadaver
+Good Boy
+Den stygge stesøsteren
+Håndtering av udøde
+Psychobitch
+Battle
+Tottori! Sommeren vi var alene
+Los Bando
+Operasjon Mumie
+Titina
+Kvitebjørn kong Valemon
+Kampen om Narvik|Narvik
+Englandsfarere
+Shetlandsgjengen
+Under en steinhimmel
+Det grodde fram
+Kontakt!
+To liv
+Tusen ganger god natt
+Hvem eier Tyssedal?
+Oskars Amerika
+Halvdan Viking
+Teddybjørnens jul
+Snøsøsteren
+Glassdukkene
+
+## quizprogram|film|verk|tvprogram|Nevn et underholdningsprogram på TV|Tittelen på programmet|Talkshow, quiz, konkurranser, realityserier, humorprogram og livsstilsprogram fra norsk eller utenlandsk TV godkjennes, ikke dramaserier eller filmer.
+Nytt på nytt
+Kompani Lauritzen
+Farmen
+Paradise Hotel|Paradise
+Senkveld|Senkveld med Thomas og Harald
+Mesternes mester
+Skal vi danse
+Idol|Norske Idol
+Beat for beat
+Lindmo|Lindmo på NRK
+Norske talenter
+71 grader nord|71° nord
+Ex on the Beach
+Stjernekamp
+Maskorama
+Gladiatorene
+Hver gang vi møtes
+The Voice|The Voice Norge
+Skavlan|Først & sist;Først og sist
+Kvitt eller dobbelt
+Brille
+Farmen kjendis|Farmen Kjendis
+Melodi Grand Prix|MGP
+Eurovision|Eurovision Song Contest;ESC
+Forræder|The Traitors;Forræderne
+Kongen befaler|Taskmaster
+Alle mot 1|Alle mot en
+Norge rundt
+Camp Kulinaris
+Love Island
+Jakten på kjærligheten
+Fangene på fortet|Fort Boyard
+Robinsonekspedisjonen|Robinson;Expedition Robinson
+Luksusfellen
+Big Brother
+4-stjerners middag|Fire stjerners middag;4 stjerners middag
+Hellstrøm rydder opp
+Masterchef|MasterChef Norge
+Hele Norge baker
+Den store bakekonkurransen
+Tid for hjem
+Sommerhytta
+Eventyrlig oppussing
+Hvem vil bli millionær?|Vil du bli millionær;Hvem vil bli millionær
+Jeopardy!|Jeopardy
+Lykkehjulet|Wheel of Fortune
+Smartere enn en femteklassing|Er du smartere enn en femteklassing;Er du smartere enn en tiåring
+Da Ali G Show
+Zebra Grand Prix|Zebra
+Torsdag kveld fra Nydalen|Torsdag kveld
+Praktisk info med Jon Almaas
+Helt Ramm
+Helt Harald
+God kveld Norge
+Tore på sporet
+Sommeråpent
+Allsang på Grensen
+Allsang på Skansen
+Trygdekontoret
+Rikets røst
+I kveld med Ylvis|Ylvis
+Ylvis møter veggen
+Monsens hytteliv
+The X Factor|X Factor
+America's Got Talent|Britain's Got Talent;Got Talent
+American Idol
+Survivor
+The Bachelor|Ungkaren
+The Bachelorette
+Temptation Island
+Love Is Blind
+Gift ved første blikk
+Dancing with the Stars|Strictly Come Dancing
+RuPaul's Drag Race
+America's Next Top Model|Top Model
+Norges neste toppmodell|Top Model Norge
+Project Runway
+Hell's Kitchen
+Kitchen Nightmares|Ramsays kjøkkenmareritt
+Top Gear
+The Grand Tour
+MythBusters|Mythbusters
+Squid Game: The Challenge
+Beast Games
+The Tonight Show|The Tonight Show Starring Jimmy Fallon;Jimmy Fallon
+Jimmy Kimmel Live|Jimmy Kimmel
+The Late Show
+Saturday Night Live|SNL
+The Daily Show
+The Graham Norton Show|Graham Norton
+Oprah|The Oprah Winfrey Show
+Ellen|The Ellen DeGeneres Show
+QI
+The Price Is Right|Prisen er riktig
+Deal or No Deal
+Family Feud|Familieduellen
+The Weakest Link|Det svakeste ledd
+Takeshi's Castle
+Wipeout
+Ninja Warrior|Norges Ninja Warrior;American Ninja Warrior
+Keeping Up with the Kardashians|Kardashians;The Kardashians
+Pimp My Ride
+Jackass
+Cribs|MTV Cribs
+Extreme Makeover: Home Edition|Extreme Makeover
+Queer Eye
+Say Yes to the Dress
+Cake Boss
+Nailed It!|Nailed It
+Storage Wars
+Pawn Stars
+The Amazing Race
+The Masked Singer
+The Apprentice
+Dragon's Den|Løvens hule;Shark Tank
+Skjult kamera|Candid Camera
+Team Bachstad
+Team Pølsa
+Ingen grenser
+Petter Uteligger
+Norges herligste
+Drømmen om Norge
+Sofa|Gogglebox
+Anno
+Det store korslaget|Korslaget
+Melodi Grand Prix Junior|MGPjr;MGP Junior
+Superkviss
+Energikampen
+Klisterhjerne
+Folkeopplysningen
+Åpen post
+Gutta på tur
+Mandagsklubben
+Wesenstund
+Holmgang
+Rondo
+Husker du?|Husker du
+Halvsju
+God morgen Norge
+Grønn glede
+Førkveld
+Forbrukerinspektørene|FBI
+Fjernsynskjøkkenet
+Autofil
+Broom
+Spårtsklubben
+Underholdningsavdelingen
+The Great British Bake Off|Great British Bake Off
+Come Dine with Me
+Pointless
+Mastermind
+University Challenge
+
+## fiksjonsdyr|film|figur|fiksjonsdyr|Nevn et kjent dyr fra film, TV, bøker eller tegneserier|Navnet på dyret|Navngitte dyr og dyrefigurer fra fortellinger godkjennes, også snakkende dyr og fabeldyr med navn, ikke bare dyrearten alene.
+Simba
+Nemo
+Mikke Mus|Mikke;Mickey Mouse
+Bambi
+Donald Duck|Donald
+Ole Brumm|Brumm;Winnie the Pooh
+Dumbo
+Lassie
+Pusur|Garfield
+Scooby-Doo|Scooby Doo;Scooby
+Pluto
+Rudolf|Rudolf med rød nese;Rudolf med den røde nesen;Rudolph
+Terry|Terry i Tintin;Milou;Snowy
+Langbein|Goofy
+Lille Gubben|Lilla Gubben
+Herr Nilsson
+Free Willy|Willy;Frigi Willy
+Hedvig|Hedwig
+King Kong
+Haien i Haisommer|Jaws;Haisommer
+Beethoven
+Mufasa
+Scar
+Nala
+Timon
+Pumbaa
+Dory
+Baloo
+Bagheera
+Shere Khan
+Kaa
+Esel|Eselet i Shrek;Donkey
+Pus i støvler|Puss in Boots;Den støvlete katt;Katten med støvler
+Bamsefar i Hakkebakkeskogen|Bamsefar
+Mikkel Rev
+Klatremus
+Morten Skogmus
+Bamse|Bamse – verdens sterkeste bjørn
+Paddington|Bjørnen Paddington
+Colargol
+Rasmus Klump
+Snurre Sprett|Bugs Bunny
+Daffy Duck
+Pip|Tweety
+Sylvester
+Tom|Tom i Tom og Jerry;Katten Tom
+Jerry|Jerry i Tom og Jerry;Musa Jerry
+Rosa Panteren|Den rosa panter;The Pink Panther;Pink Panther
+Bippe Stankelbein|Road Runner
+Coyote|Wile E. Coyote
+Snoopy|Snoopy i Knøttene
+Odie
+Idefiks|Idéfix;Dogmatix
+Ratata|Rantanplan
+Jolly Jumper
+Hobbes|Tommy og Tigern;Tigeren
+Tigergutt|Tigger
+Nasse Nøff|Nasse;Piglet
+Tussi|Eeyore
+Petter Sprett
+Ugla|Ugla i Ole Brumm
+Kengu
+Peppa Gris|Peppa Pig;Peppa
+Bluey
+Bingo
+Chase
+Marshall
+Skye
+Sauen Shaun|Shaun the Sheep;Shaun
+Pingu
+Petter Kanin|Peter Rabbit
+Babe
+Stuart Little
+Remy|Rémy
+Judy Hopps
+Nick Wilde
+Pongo
+Perdita
+Lady
+Landstrykeren|Tramp
+Marie|Marie i Aristokattene
+Thomas O'Malley
+Hertuginnen|Duchess
+Bernard
+Bianca
+Rafiki
+Zazu
+Rajah
+Abu
+Iago|Jago
+Mushu
+Khan|Hesten Khan
+Sebastian
+Fabian|Flounder
+Max
+Tannløs|Toothless
+Alex|Løven Alex
+Marty
+Gloria
+Melman
+Kong Julien|King Julien
+Skipper
+Po|Pandaen Po;Kung Fu Panda
+Mester Shifu|Shifu
+Tigress
+Sid|Dovendyret Sid
+Manny|Mammuten Manny
+Diego|Tigeren Diego
+Scrat
+Svein|Reinsdyret Svein;Sven
+Heihei
+Pua
+Maximus
+Pascal
+Dug
+Marlin
+Crush
+Bruce
+Hank
+Copper
+Todd
+Balto
+Hachi|Hachiko
+Marley|Marley fra Marley & meg
+Toto
+Aslan
+Nagini
+Fawkes|Føniksen Fawkes;Fønixen
+Bukknebb|Buckbeak
+Aragog
+Krøllskorpe|Skeivskank;Crookshanks
+Skorpus|Skabbers;Scabbers
+Fluffy
+Hogg|Hunden Hogg;Fang
+Smaug
+Shadowfax|Skyggfaks
+Godzilla
+Black Beauty|Den svarte hesten
+Moby Dick
+Bukefalos
+Sleipner|Sleipnir
+Fenrisulven
+Midgardsormen
+Hugin
+Munin
+Pegasus
+Kerberos|Cerberus
+Tanngrisne
+Skippy
+Flipper
+Mister Ed|Mr. Ed
+Rin Tin Tin
+Båtsmann
+K-9|K9
+Seabiscuit
+War Horse|Joey
+Spirit|Hingsten Spirit
+Pikachu
+Sonic
+Tails
+Knuckles
+Crash Bandicoot
+Donkey Kong
+Diddy Kong
+Yoshi
+Perry|Perry the Platypus;Nebbdyret Perry
+Brian|Brian Griffin
+Santa's Little Helper|Santas Little Helper
+Snowball
+Mr. Peanutbutter
+BoJack Horseman|BoJack
+Splinter|Mester Splinter
+Kermit|Kermit the Frog
+Frøken Piggy|Miss Piggy
+Fozzie
+Charlotte|Edderkoppen Charlotte
+Wilbur
+Bjørnen Yogi|Yogi Bear;Yogi
+Boo-Boo
+Felix the Cat|Katten Felix
+Tony the Tiger|Tony Tiger
+Alvin
+Simon
+Theodor
+Salem
+Mr. Bigglesworth
+Fantorangen
+Bolibompadraken
+Pelle Haleløs|Pelle Svansløs
+Måns|Måns i Pelle Haleløs
+Findus
+Katten i hatten|The Cat in the Hat
+Gromit
+Clifford|Clifford the Big Red Dog
+Timmy|Timmy fra Fem-bøkene
+Miffy
+Snipp|Chip
+Snapp|Dale
+B-gjengen
+Klara Ku
+Ferdinand|Oksen Ferdinand
+Basil Mus|Basil
+Robin Hood
+Lille John
+Alvin og gjengen
+Cocaine Bear
+White Fang|Ulvehunden
+Buck
+Richard Parker
+Old Yeller
+Benji
+Air Bud|Buddy
+Bolt
+Gus
+Lucifer
+Figaro
+Kleo|Cleo
+Kala
+Terk
+Kerchak
+Kenai
+Koda
+Dodger
+Oliver
+Fantastic Mr. Fox|Fantastiske Mikkel Rev;Mr. Fox
+Blu
+Jewel
+Bandit
+Ghost|Skrømt
+Nymeria
+Drogon
+Rhaegal
+Viserion
+Solan Gundersen|Solan
+Ludvig
+Emanuel Desperados
+Bestemor Skogmus
+Totoro
+Jiji
+Appa
+Momo
+Rocket Raccoon|Rocket
+Howard the Duck
+Krypto
+Skilpadden Franklin|Franklin
+Arthur
+Mumle|Mumble
+Master Oogway|Oogway
+Raksha
+Akela
+Rikki-Tikki-Tavi|Rikki Tikki Tavi
+Den stygge andungen
+Bukkene Bruse|Store Bukken Bruse
+Ulven i Rødhette
+De tre små griser
+Kvitebjørn kong Valemon
+Hello Kitty
+Filurkatten|Cheshire Cat
+Baby Shark
+Mester Mantis|Mantis
+
+## magisk|bok|ting|magi|Nevn en magisk gjenstand eller evne fra film, bøker eller spill|Én ting eller evne|Magiske og overnaturlige ting, våpen, drikker, krefter og evner fra fortellinger godkjennes, også allment kjente typer som flygende teppe, ikke personer eller vesener.
+Tryllestav|Harry Potters tryllestav
+Å fly|Flyging;Fly uten vinger;Flygeevne
+Usynlighet|Bli usynlig;Å være usynlig
+Usynlighetskappe|Usynlighetskappen
+Superstyrke|Overnaturlig styrke;Superkrefter
+Ringen|Den ene ringen;Ringen i Ringenes herre;The One Ring
+Flygende teppe|Flyvende teppe;Magisk teppe
+Lampen til Aladdin|Aladdins lampe;Oljelampe;Magisk lampe;Vidunderlampen
+Sopelime|Flygende sopelime;Magisk kost
+Tankelesing|Lese tanker;Telepati
+Teleportering|Teleportasjon;Teleportere
+Thors hammer|Mjølner;Mjolnir;Hammeren til Thor
+Lyssabel|Lyssverd;Lightsaber
+Kraften|The Force;Kraften i Star Wars
+Tidsreise|Reise i tid;Tidsreiser;Kontrollere tid
+Magisk speil|Speilet i Snøhvit;Speil, speil på veggen der;Trollspeil
+Trylledrikk|Magisk drikk;Eliksir
+Excalibur|Sverdet i steinen;Kong Arthurs sverd
+Ønskebrønn
+De vises stein|Philosopher's Stone
+Glassko|Glasskoen;Askepotts sko
+Trylleformel|Formel;Besvergelse
+Gå gjennom vegger
+Laserblikk|Røntgenlaser;Laserøyne;Skyte laser med øynene
+Røntgensyn|X-ray vision
+Superfart|Superhastighet;Løpe superfort
+Isforming|Iskrefter;Elsas iskrefter;Kontrollere is
+Telekinese|Flytte ting med tankene
+Snakke med dyr
+Formskifting|Shapeshifting;Forvandling;Skifte form
+Udødelighet|Bli udødelig
+Se inn i fremtiden|Spådomskunst;Synskhet;Spå fremtiden;Forutse fremtiden
+Krystallkule|Spåkule
+Helbredelse|Helbrede;Healing;Helende krefter
+Kontrollere ild|Ildkrefter;Pusteild;Skyte ild
+Kontrollere vann|Vannkrefter
+Kontrollere vinden|Vindkrefter
+Kontrollere været|Værkontroll
+Kontrollere lyn|Lynkrefter
+Spindelvev|Spinne nett;Skyte nett
+Klatre på vegger
+Uendelighetssteinene|Infinity Stones;Evighetssteinene
+Uendelighetshansken|Infinity Gauntlet;Thanos' hanske
+Captain Americas skjold
+Drageegg
+Drageild
+Magisk bønne|Magiske bønner;Bønnestengelen
+Enhjørningshorn
+Tryllehatt|Trollmannshatt
+Trollstav|Stav;Gandalfs stav
+Klesskapet til Narnia|Klesskapet i Narnia;Magisk klesskap
+Kaninhullet
+Rubinskoene|Røde sko;Dorothys sko
+Mestersverdet|Master Sword
+Supersopp|Magisk sopp;Super Mushroom;Soppen i Super Mario
+Superstjerne|Stjernen i Super Mario;Super Star;Invincibility Star
+Ildblomst|Fire Flower
+Triforce
+Ender pearl|Enderperle
+Totem of Undying|Totem
+Fortrylling|Enchantment;Enchanting
+Nether-portal|Netherportal
+Potion|Health potion;Helsedrikk
+Mana
+Poké Ball|Pokeball;Pokéball
+Mega Evolution
+Marodørkartet|The Marauder's Map
+Tidsvender|Time-Turner
+Oldstaven|Elder Wand
+Oppstandelsessteinen|Resurrection Stone
+Malacrux|Horcrux
+Ildbegeret|Goblet of Fire
+Valgthatten|Sorting Hat
+Speilet i Harry Potter|Mirror of Erised
+Hyler|Howler
+Polyksirdrikk|Polyjuice Potion
+Felix Felicis
+Kjærlighetsdrikk|Kjærlighetseliksir;Love potion;Amortentia
+Sannhetsserum|Veritaserum
+Gullsnoppen|Golden Snitch;Snitch
+Flammepulver|Floo Powder
+Flyttnøkkel|Portkey
+Tanketanken|Pensieve
+Nimbus 2000
+Skytsverge|Patronus;Expecto Patronum
+Wingardium Leviosa
+Avada Kedavra
+Expelliarmus
+Lumos
+Accio
+Alohomora
+Gullkompasset|Alethiometer;Det gylne kompass
+Den magiske kniven|Den skarpe eggen;Subtle Knife
+Palantír|Palantir
+Brodd|Stikk;Sting
+Andúril|Narsil
+Mithril-brynje|Mithril
+Galadriels lys|Galadriels flakong
+Gungne|Gungnir;Odins spyd
+Draupne|Draupnir;Odins ring
+Skibladner|Skidbladnir
+Megingjord|Styrkebelte;Thors belte
+Idunns epler|Ungdomsepler;Iduns epler
+Frøyas falkeham|Falkeham
+Brisingamen|Brisingamenet
+Gjallarhorn
+Fenrisulvens lenke|Gleipne;Gleipnir
+Kvernen som maler på havsens bunn|Kverna som sto og malte på havsens bunn;Magisk kvern
+Duk dekk deg|Duken som dekker seg selv;Duk, dekk deg
+Trefoldige ønsker|Tre ønsker
+Syvmilsstøvler|Sjumilsstøvler
+Gullegg|Høna som la gullegg;Gås som legger gullegg
+Forgiftet eple|Snøhvits eple;Forgiftet eple i Snøhvit
+Magisk rokk|Rokken i Tornerose;Rokk
+Rapunzels hår|Magisk hår
+Alvestøv|Feestøv;Pixie Dust;Tryllestøv
+Feenes tryllestav|Feens tryllestav
+Magisk fløyte|Tryllefløyten
+Askepotts gresskarvogn|Gresskarvogn
+Forheksede rosen|Den fortryllede rosen;Rosen i Skjønnheten og udyret
+Treforken til Triton|Trefork;Poseidons trefork
+Te Fitis hjerte|Hjertet til Te Fiti
+Mauis fiskekrok|Mauis krok;Fiskekrok
+Lyset i Encanto|Miraklet i Encanto
+Pandoras eske|Pandoras krukke
+Hermes' vingesko|Vingesko;Bevingede sandaler
+Medusas hode|Medusas blikk
+Midas-berøringen|Midas' berøring;Gjøre alt til gull
+Den hellige gral|Gral;Gralen
+Ungdomskilden|Fountain of Youth
+Paktens ark
+Trollbok|Magisk bok;Grimoire;Trylleformelbok
+Necronomicon
+Death Note
+Jumanji-spillet|Jumanji
+Masken|Masken i The Mask
+Vibranium
+Black Panthers drakt
+Iron Man-drakt|Iron Man-drakten
+Doctor Stranges kappe|Svevekappen;Cloak of Levitation
+Agamottos øye|Eye of Agamotto
+Tesseract|Tesserakten
+Sannhetslassoen|Lasso of Truth;Wonder Womans lasso
+Green Lanterns ring|Grønn ring
+Kryptonitt
+Wolverines klør|Adamantiumklør
+Regenerering|Selvhelbredelse;Hurtig helbredelse
+Elastisk kropp|Strekke seg;Gummikropp
+Bli liten|Krympe;Krympedrikk
+Bli kjempestor|Vokse;Bli gigantisk
+Kontrollere tanker|Tankekontroll;Hypnose
+Lage kraftfelt|Kraftfelt;Usynlig skjold
+Puste under vann
+Nattsyn
+Kontrollere jord|Jordkrefter;Earthbending
+Kontrollere metall|Magnetisme
+Kontrollere planter
+Vekke de døde|Nekromanti;Snakke med de døde
+Dobbeltgjengere|Kopiere seg selv;Kloning
+Stoppe tiden|Fryse tiden
+Luftbetvingelse|Airbending
+Djevelfrukt|Devil Fruit
+Dragekuler|Dragonballer;Dragon Balls
+Kamehameha
+Sharingan
+Rasengan
+Kaosemeraldene|Chaos Emeralds;Kaosemerald
+Portalpistol|Portal gun
+Gravity Gun
+Blåskjellet i Mario Kart|Blått skall;Blue Shell
+Ocarina of Time
+Runer|Runestein
+Amulett|Magisk amulett
+Talisman
+Magisk sverd
+Magisk ring
+Portal|Magisk portal
+Varulvforvandling|Bli varulv
+Vampyrbitt
+Sølvkule
+Voodoo-dukke|Voodoodukke
+Magisk kompass|Jack Sparrows kompass
+Davy Jones' hjerte|Davy Jones' kiste
+Bunnløs veske|Hermines veske;Bag of Holding;Mary Poppins' veske
+Mary Poppins' paraply|Flygende paraply
+Trylleringen til Sabeltann|Tryllering;Den magiske diamant
+Doktor Proktors prompepulver|Prompepulver
+Teskjekjerringas krymping|Bli liten som en teskje
+Sovedrikk
+Livets vann
+Livets tre
+Karlssons propell|Propell på ryggen
+
+## tvkanal|film|merke|tvkanal|Nevn en TV-kanal|Navnet på kanalen|Norske og utenlandske TV-kanaler, også nedlagte, godkjennes, og strømmetjenester regnes ikke med.
+NRK1|NRK 1;NRK;NRK en
+TV 2|TV2
+TVNorge|TV Norge;TVN
+NRK2|NRK 2;NRK to
+TV3|TV 3
+NRK3|NRK 3
+NRK Super
+Disney Channel
+Discovery Channel|Discovery
+FEM
+MAX
+TV 2 Zebra|Zebra;TV2 Zebra
+TV 2 Nyheter|TV 2 Nyhetskanalen;Nyhetskanalen;TV2 Nyheter
+TV 2 Livsstil|TV2 Livsstil
+TV 2 Sport|TV2 Sport;TV 2 Sportskanalen;TV 2 Sport 1
+TV 2 Direkte
+Viasat 4|V4
+TV3 Pluss
+TV6
+VOX
+REX
+National Geographic|Nat Geo;National Geographic Channel
+Animal Planet
+TLC
+MTV
+Eurosport|Eurosport 1;Eurosport Norge
+V Sport|Viasat Sport;V Sport 1;V Sport +
+V Sport Premier League
+V Sport Golf|Viasat Golf
+V Sport Fotball|Viasat Fotball
+BBC One|BBC;BBC 1;BBC1
+CNN
+Cartoon Network
+Nickelodeon|Nick
+Nick Jr.|Nick Junior
+Disney Junior|Playhouse Disney
+Disney XD|Jetix
+SVT1|SVT;SVT 1
+SVT2|SVT 2
+TV4|TV 4
+DR1|DR;DR 1
+DR2|DR 2
+BBC Nordic|BBC Brit
+BBC Earth
+BBC World News|BBC News;BBC World
+Al Jazeera
+Sky News
+Fox News
+CNBC
+Euronews
+Bloomberg|Bloomberg Television
+Matkanalen
+Visjon Norge
+History Channel|History;The History Channel
+Viasat History
+Viasat Nature
+Viasat Explore|Viasat Explorer
+V Film|Viasat Film;TV1000;V Film Premiere;TV 1000
+C More|C More First;Canal+;Canal Pluss
+Discovery Science|Science Channel
+Investigation Discovery|ID;ID Investigation Discovery
+Nat Geo Wild|National Geographic Wild
+Kanal 5
+Kanal 9
+SVT Barn|Barnkanalen
+Kunskapskanalen
+SVT24
+TV8
+Sjuan|TV4 Plus
+TV12
+TV4 Fakta|TV4 Facta
+DR Ramasjang|Ramasjang
+DR Ultra
+TV 2 Danmark
+TV 2 Charlie|TV2 Charlie
+Kanal 4
+Boomerang
+E!|E! Entertainment
+Comedy Central
+Paramount Network|Paramount Channel;Spike
+VH1
+MTV Hits
+MTV Rocks
+MTV Dance
+The Voice TV|The Voice
+Fox|FOX;Fox Broadcasting Company
+NBC
+ABC
+CBS
+HBO
+AMC
+FX
+Showtime
+The CW|CW
+PBS
+USA Network
+TBS
+TNT
+ESPN
+MSNBC|MS NOW
+Syfy|Sci Fi Channel
+Food Network
+HGTV
+Bravo
+A&E
+Lifetime
+Hallmark Channel|Hallmark
+Travel Channel
+Golf Channel
+NFL Network
+Adult Swim
+BET
+Telemundo
+Univision
+BBC Two|BBC 2;BBC2
+BBC Three|BBC 3
+BBC Four|BBC 4
+CBBC
+CBeebies
+ITV|ITV1
+Channel 4
+Channel 5
+E4
+Dave
+Sky Sports
+Sky Cinema
+Sky One
+Das Erste|ARD
+ZDF
+RTL
+ProSieben
+Sat.1
+KiKA
+Arte
+3sat
+Deutsche Welle|DW
+TF1
+France 2
+France 24
+TV5Monde|TV5
+Rai 1|Rai;Rai Uno
+Canale 5
+TVE|La 1;TVE 1
+Antena 3
+RTP
+Yle TV1|Yle
+MTV3
+RÚV|RUV
+Stöð 2
+TVP|TVP1;TVP Polonia
+Polsat
+TVN 24|TVN24
+NHK
+Zee TV
+Star Plus
+CGTN|CCTV
+RT|Russia Today
+TRT 1|TRT
+Kanal D
+Globo|TV Globo
+ZTV
+TV Vest
+TV Haugaland
+TV Nord
+TV Øst
+TV Telemark
+TV Nordvest
+TV BRA
+Frikanalen
+Mezzo
+Travel XP|TravelXP
+Extreme Sports Channel
+SportsN
+SF-kanalen
+Silver
+Kanal 10
+Gospel Channel
+God TV|GOD TV
+VGTV
+
+## podkast|film|verk|podkast|Nevn en podkast|Tittelen på podkasten|Norske og utenlandske podkaster godkjennes, også radioprogrammer som gis ut som podkast, ikke strømmetjenester som Spotify.
+Tore og Haralds podkast|Tore og Harald;Tore & Haralds podkast
+Friminutt med Herman og Mikkel|Friminutt
+Harm og Hegseth|Harm & Hegseth
+Misjonen|Misjonen med Antonsen og Golden;Antonsen og Golden
+Synnøve og Vanessa
+G-punktet
+Krimpodden
+Topp 3
+4-4-2|Fire fire to
+Hele historien
+Verdibørsen
+Aftenpodden
+Forklart
+Radioresepsjonen
+Lørdagsrådet
+Konspirasjonspodden
+Berrum & Beyer snakker om historie|Berrum og Beyer snakker om historie;Berrum og Beyer
+P3morgen|P3 Morgen
+Abels tårn
+Ekko
+Oppdatert
+Drivkraft
+Giæver og gjengen|Giæver og Joffen
+Stormkast med Valebrokk & Stordalen|Stormkast
+Pengepodden
+Leger om livet
+Sinnsyn
+Mamarazzi
+Foreldrerådet
+Foreldrekoden
+Ida med hjertet i hånden
+Wolfgang Wee Uncut|Wolfgang Wee
+Pia og psyken
+Juntafil|Juntafil P3
+Heia Fotball|Heia fotball
+Fotballklubben
+Fantasy Premier League-podden|FPL-podden
+Åsted Norge
+198 Land med Einar Tørnquist|198 land
+Tusvik & Tønne|Tusvik og Tønne
+Henlagt-podden|Henlagt
+Politisk kvarter
+Dagsnytt 18
+Urix på lørdag|Urix
+Studio 2
+Språkteigen
+P2-dokumentaren|Dokumentar fra NRK;Radiodokumentaren
+Salongen
+Kongerekka
+Historier som endret Norge
+Museum
+Nitimen
+Hallo i uken
+Svarttrosten
+E24-podden
+Finansredaksjonen
+Det store bildet
+Investeringspodden
+Børspodden
+Serial
+The Joe Rogan Experience|Joe Rogan;Joe Rogan Experience
+This American Life
+Call Her Daddy
+Crime Junkie
+My Favorite Murder
+The Daily
+Stuff You Should Know
+Radiolab
+TED Talks Daily|TED Talks;TED
+Conan O'Brien Needs a Friend|Conan
+SmartLess
+Armchair Expert
+The Diary of a CEO|Diary of a CEO
+Huberman Lab|Huberman
+Lex Fridman Podcast|Lex Fridman
+The Rest Is History
+The Rest Is Politics
+The Rest Is Football
+The Rest Is Entertainment
+Hardcore History|Dan Carlin's Hardcore History
+Freakonomics Radio|Freakonomics
+Planet Money
+Invisibilia
+99% Invisible
+S-Town
+Dirty John
+Casefile
+Last Podcast on the Left
+Morbid
+Up First
+Pod Save America
+How I Built This
+The Tim Ferriss Show|Tim Ferriss
+On Purpose with Jay Shetty|Jay Shetty;On Purpose
+WTF with Marc Maron|WTF
+No Such Thing as a Fish
+Off Menu
+That Peter Crouch Podcast|Peter Crouch Podcast
+The Adventure Zone
+My Brother, My Brother and Me
+Welcome to Night Vale
+Critical Role
+Distractible
+Impaulsive
+New Heights
+Good Hang with Amy Poehler|Good Hang
+Club Shay Shay
+Theo Von|This Past Weekend
+Kill Tony
+Bad Friends
+2 Bears, 1 Cave
+Song Exploder
+Revisionist History
+Hidden Brain
+Science Vs
+Ologies
+Global News Podcast
+You're Wrong About
+Maintenance Phase
+Normal Gossip
+We Can Do Hard Things
+Unlocking Us
+Where Should We Begin?
+Modern Love
+The Moth
+Heavyweight
+Reply All
+Hard Fork
+Acquired
+All-In|All-In Podcast
+Darknet Diaries
+Dr. Death
+The Dropout
+Men in Blazers
+Football Weekly|The Guardian Football Weekly
+The Totally Football Show
+P3 Dokumentär|P3 Dokumentar Sverige
+Alex & Sigges podcast|Alex og Sigges podcast;Alex & Sigge
+Filip & Fredrik podcast|Filip och Fredriks podcast
+Sommar i P1
+Mørklagt|Mørklagt podcast
+
+## familiefilm|film|verk|familiefilm|Det er filmkveld med hele familien. Hvilken film ser dere?|Tittelen på filmen|Filmer som passer for barn og voksne sammen, både tegnefilmer og spillefilmer, godkjennes, ikke skrekkfilmer eller filmer med høy aldersgrense.
+Harry Potter|Harry Potter og de vises stein
+Shrek
+Alene hjemme|Home Alone;Hjemme alene
+Løvenes konge|The Lion King
+Frost|Frozen
+Toy Story
+Flåklypa Grand Prix|Flåklypa
+Grusomme meg|Despicable Me
+Minions
+Oppdrag Nemo|Finding Nemo;Nemo
+Vaiana|Moana
+Paddington
+Istid|Ice Age
+Madagaskar|Madagascar
+Biler|Cars
+Innsiden ut|Inside Out
+Kung Fu Panda
+Dragetreneren|How to Train Your Dragon
+Super Mario Bros.-filmen|Super Mario;The Super Mario Bros. Movie;Super Mario Bros.
+Pippi Langstrømpe|Pippi
+Olsenbanden
+De utrolige|The Incredibles
+Zootropolis|Zootopia
+Monsterbedriften|Monsters, Inc.;Monsters Inc
+Jumanji
+Tre nøtter til Askepott
+Kaptein Sabeltann
+Star Wars
+Spider-Man|Spiderman
+Mamma Mia!|Mamma Mia
+Charlie og sjokoladefabrikken|Charlie and the Chocolate Factory;Sjokoladefabrikken
+Wonka
+Narnia|Legenden om Narnia;Løven, heksa og klesskapet
+E.T.|ET;E.T. the Extra-Terrestrial
+Tilbake til fremtiden|Back to the Future
+Ringenes herre|Lord of the Rings
+Hobbiten|The Hobbit
+Pirates of the Caribbean
+Jurassic Park
+Reisen til julestjernen
+Skjønnheten og udyret|Beauty and the Beast
+Aladdin
+Den lille havfruen|The Little Mermaid
+Askepott|Cinderella
+Snøhvit og de syv dvergene|Snøhvit;Snow White
+Jungelboken|The Jungle Book
+Mulan
+Encanto
+Coco
+Lilo & Stitch|Lilo og Stitch
+Ratatouille
+Se opp|Up
+WALL-E
+101 dalmatinere
+Lady og Landstrykeren
+Bambi
+Peter Pan
+Mary Poppins
+The Sound of Music|Sound of Music
+Trollmannen fra Oz|The Wizard of Oz
+Wicked
+Knerten
+Karsten og Petra
+Børning
+Askeladden – I Dovregubbens hall|Askeladden;Askeladden i Dovregubbens hall
+Jul i Flåklypa|Solan og Ludvig;Solan og Ludvig: Jul i Flåklypa
+Dyrene i Hakkebakkeskogen|Hakkebakkeskogen
+Doktor Proktors prompepulver|Doktor Proktor
+Pelle Politibil
+Elias|Elias og kongeskipet
+Emil i Lønneberget|Emil
+Ronja Røverdatter|Ronja
+Brødrene Løvehjerte
+Mio, min Mio
+Vi på Saltkråkan
+Alle vi barna i Bakkebygrenda|Barna i Bakkebygrenda
+Karius og Baktus
+Snekker Andersen og julenissen
+Trolls
+Sing|Syng
+Kjæledyrenes hemmelige liv|The Secret Life of Pets
+Hotel Transylvania
+Croods|The Croods
+Smurfene|The Smurfs
+Alvin og gjengen|Alvin and the Chipmunks
+Garfield|Pusur
+Sonic|Sonic the Hedgehog
+Pokémon Detective Pikachu|Detective Pikachu
+Minecraft-filmen|A Minecraft Movie;Minecraft
+Barbie
+Lego-filmen|The Lego Movie;Legofilmen
+Lego Batman-filmen|The Lego Batman Movie
+Megamind
+Chicken Run|Flukten fra hønsegården
+Wallace & Gromit|Wallace og Gromit;Varulvkaninens forbannelse
+Sauen Shaun|Shaun the Sheep
+Petter Kanin|Peter Rabbit
+Babe
+Stuart Little
+Free Willy
+Beethoven
+Lassie
+Marley & meg|Marley og meg;Marley and Me
+Hachiko|Hachi: A Dog's Tale;Hachi
+Natt på museet|Night at the Museum
+Hjelp, vi krympet barna|Honey, I Shrunk the Kids;Hjelp! Jeg har krympet barna
+Mrs. Doubtfire
+Matilda
+Nanny McPhee
+BFG|Store vennlige kjempe;The BFG;SVK
+Heksene|The Witches
+Hook
+Karate Kid|The Karate Kid
+Ghostbusters
+Goonies|The Goonies
+Den uendelige historien|The NeverEnding Story
+Prinsessebruden|The Princess Bride
+Labyrint|Labyrinth
+Percy Jackson
+Freaky Friday
+Foreldrefellen|The Parent Trap
+En prinsesses dagbok|The Princess Diaries
+High School Musical
+School of Rock
+Fortryllet|Enchanted
+Elf
+Grinchen|The Grinch
+Polarekspressen|The Polar Express
+Klaus
+Yes Day
+Enola Holmes
+The Greatest Showman|Greatest Showman
+Grease
+Hairspray
+Annie
+Cats
+Avatar
+Indiana Jones
+Hugo Cabret|Hugo
+Stardust
+Eragon
+Det gylne kompass|The Golden Compass
+En rekke uheldige hendelser|Lemony Snicket
+Space Jam
+Spy Kids
+Mr. Bean på ferie|Mr. Bean
+Johnny English
+Cool Runnings
+Free Guy
+IF
+Dolittle|Dr. Dolittle;Doktor Dolittle
+Luca
+Elementært|Elemental
+Rød|Turning Red
+Sjel|Soul
+Den ville roboten|The Wild Robot
+KPop Demon Hunters|K-Pop Demon Hunters
+Leo
+Orion og mørket|Orion and the Dark
+Robotene mot Mitchells|The Mitchells vs. the Machines
+Over the Moon
+Spider-Man: Into the Spider-Verse|Into the Spider-Verse
+Boss Baby|The Boss Baby
+Rio
+Ferdinand
+Happy Feet
+Robots|Roboter
+Bee Movie
+Haien som fortalte alt|Shark Tale
+Over hekken|Over the Hedge
+Prinsen av Egypt|The Prince of Egypt
+Spirit|Spirit: Hingsten fra Cimarron
+Anastasia
+Balto
+Min nabo Totoro|My Neighbor Totoro;Totoro
+Chihiro og heksene|Spirited Away
+Kikis budservice|Kiki's Delivery Service
+Ponyo
+Emoji-filmen|The Emoji Movie
+Angry Birds|The Angry Birds Movie
+Paw Patrol: The Movie|Paw Patrol
+Asterix og Obelix|Asterix
+Tintin
+Los Bando
+Trio – Jakten på Olavsskrinet|Jakten på Olavsskrinet
+Titina
+Troll
+
+## sitcom|film|verk|humorserie|Nevn en humorserie|Tittelen på serien|Norske og utenlandske komiserier, sketsjserier, dramakomedier og animerte humorserier godkjennes, ikke humorfilmer eller talkshow.
+Friends|Venner for livet
+The Big Bang Theory|Big Bang Theory;Big Bang
+The Office|The Office US
+Mot i brøstet
+How I Met Your Mother|HIMYM
+Brooklyn Nine-Nine|Brooklyn 99
+Simpsons|The Simpsons
+Vikingane|Norsemen
+Modern Family
+Seinfeld
+Two and a Half Men|To og en halv mann;2 1/2 men
+Side om side
+Fleksnes|Fleksnes fataliteter;Marve Fleksnes
+Helt perfekt
+Pørni
+Førstegangstjenesten
+Family Guy
+South Park
+Nissene på låven
+Dag
+Team Antonsen
+Mr. Bean
+Karl & Co|Karl og Co
+Rådebank
+Fawlty Towers|Hotell i særklasse
+'Allo 'Allo!|Allo Allo
+Klovn|Klown
+Frasier
+Full House|Under samme tak
+Fuller House
+Young Sheldon
+Tre brødre som ikke er brødre
+Åpen post
+Lille lørdag
+Uti vår hage
+Borettslaget
+Kollektivet
+Parks and Recreation|Parks and Rec
+Scrubs
+Malcolm i midten|Malcolm in the Middle
+Community
+New Girl
+Arrested Development
+30 Rock
+Curb Your Enthusiasm
+It's Always Sunny in Philadelphia|Always Sunny
+Superstore
+Schitt's Creek
+The Good Place
+Ted Lasso
+Abbott Elementary
+Silicon Valley
+Veep
+Black-ish
+Fresh Prince i Bel-Air|The Fresh Prince of Bel-Air;Fresh Prince
+Cosby Show|The Cosby Show
+Alf|ALF
+Cheers
+Married... with Children|Bundy;Married with Children
+Home Improvement|Hammer og latter
+That '70s Show|That 70s Show;70s Show
+That '90s Show|That 90s Show
+Will & Grace|Will og Grace
+The King of Queens|Kongen av Queens;King of Queens
+Everybody Loves Raymond|Alle elsker Raymond
+Sabrina|Tenåringsheksa Sabrina;Sabrina the Teenage Witch
+The Nanny
+Golden Girls|The Golden Girls;Pantertanter
+2 Broke Girls
+Mike & Molly
+Mom
+Rules of Engagement
+Last Man Standing
+The Middle
+The Goldbergs
+Fresh Off the Boat
+Kim's Convenience
+Unbreakable Kimmy Schmidt|Kimmy Schmidt
+Emily in Paris
+Sex and the City|Sex og singelliv
+Grace and Frankie
+The Ranch
+Space Force
+What We Do in the Shadows
+Only Murders in the Building
+Hacks
+The Bear
+Nobody Wants This
+Ghosts
+Monk
+Psych
+Glee
+M*A*S*H|MASH
+Monty Python's Flying Circus|Monty Python
+Blackadder|Den sorte orm
+Svenssons
+Keeping Up Appearances|Høy på pæra
+Only Fools and Horses|Wonderful World of Del Boy
+Dad's Army
+Last of the Summer Wine|I sommervinens siste dråper
+Coupling
+Little Britain
+Extras
+The IT Crowd|IT Crowd
+Black Books
+Father Ted
+Peep Show
+The Inbetweeners|Inbetweeners
+Gavin & Stacey
+Derry Girls
+Fleabag
+Miranda
+Outnumbered
+Red Dwarf
+Yes Minister|Yes, Minister;Javel, statsråd
+Yes, Prime Minister|Yes Prime Minister;Javel, statsminister
+Friday Night Dinner
+Plebs
+Motherland
+Absolutely Fabulous|Ab Fab;Helt fabelaktig
+Men Behaving Badly
+Smack the Pony
+The Fast Show
+Harry Enfield
+After Life
+Sex Education
+Futurama
+American Dad!|American Dad
+Rick and Morty
+King of the Hill
+Bob's Burgers
+BoJack Horseman|Bojack
+Archer
+Big Mouth
+Beavis and Butt-Head|Beavis og Butt-Head
+Svensson, Svensson
+Hipp Hipp!|Hipp Hipp
+Bonusfamilien
+Solsidan
+Casper & Mandrilaftalen
+Rytteriet
+Langt fra Las Vegas
+Hannah Montana
+iCarly
+Drake & Josh|Drake og Josh
+Victorious
+Zack og Codys søte hotelliv|Zack og Cody;Suite Life
+Wizards of Waverly Place|Magikerne på Waverly Place
+Kenan & Kel|Kenan og Kel
+Family Matters
+Tredje klode fra solen|3rd Rock from the Sun
+Dharma & Greg
+Spin City
+Ellen
+Roseanne
+The Conners
+Taxi
+Happy Days|Gode gamle dager
+Mork & Mindy
+I Love Lucy
+Bewitched|Forhekset
+I Dream of Jeannie
+The Munsters
+The Addams Family|Familien Addams
+Gilligan's Island
+Police Squad!
+Better Off Ted
+Happy Endings
+Episodes
+Entourage
+Eastbound & Down
+Flight of the Conchords
+Louie
+Atlanta
+Master of None
+Barry
+Never Have I Ever
+Girls
+Insecure
+Nissene over skog og hei
+Hos Martin
+Melonas
+Manshow
+Raske menn
+Underholdningsavdelingen
+Rikets røst
+Koselig med peis
+Kampen for tilværelsen|Struggle for Life
+Norsk-ish
+ZombieLars
+Unge lovende
+Hvite gutter
+Dama til
+Golden Goal
+D'ække bare, bare Bernt
+Holms
+Schmokk
+Rubenmann
+Storbynatt
+Seks som oss
+Verdens rikeste land
+Martin og Mikkelsen
+Etaten
+Halvveis til Haugesund
+
+## dokumentar|film|verk|dokumentar|Nevn en dokumentar eller et naturprogram|Tittelen|Dokumentarfilmer, dokumentarserier og faktabaserte naturprogrammer godkjennes, ikke spillefilmer basert på sanne historier eller rene nyhetssendinger.
+Planet Earth
+Our Planet|Vår planet
+Ut i naturen
+Tiger King
+Blue Planet|The Blue Planet
+Norge rundt
+Brennpunkt
+My Octopus Teacher|Min lærer, blekkspruten
+Der ingen skulle tru at nokon kunne bu|Der ingen skulle tru;Der ingen skulle tro at noen kunne bo
+Lars Monsen på villspor|Lars Monsen;På villspor
+Nordkalotten 365
+Folkeopplysningen
+Schrödingers katt
+Hurtigruten minutt for minutt|Hurtigruten
+Bergensbanen minutt for minutt|Bergensbanen
+Monsen, Monsen og Mattisen
+Canada på tvers med Lars Monsen|Canada på tvers
+Innafor
+Hjernevask
+The Last Dance
+Making a Murderer
+Drive to Survive|Formula 1: Drive to Survive;F1 Drive to Survive
+Blackfish
+Super Size Me
+Planet Earth II|Planet Earth 2
+Planet Earth III|Planet Earth 3
+Blue Planet II|Blue Planet 2
+Frozen Planet|Den frosne planeten
+Life
+Cosmos
+An Inconvenient Truth|En ubehagelig sannhet
+Seaspiracy
+Cowspiracy
+The Social Dilemma
+Free Solo
+March of the Penguins|Pingvinenes marsj
+Fyre|Fyre Festival;FYRE: The Greatest Party That Never Happened
+The Tinder Swindler|Tindersvindleren
+Don't F**k with Cats|Don't F with Cats
+Abducted in Plain Sight
+The Jinx
+Wild Wild Country
+Conversations with a Killer
+Night Stalker
+American Murder|American Murder: The Family Next Door
+Bowling for Columbine
+Fahrenheit 9/11
+Sicko
+Blackpink: Light Up the Sky|Light Up the Sky
+Miss Americana
+Beckham
+Homecoming
+Senna
+Diego Maradona|Maradona
+Amy
+Sunderland 'Til I Die
+All or Nothing
+Welcome to Wrexham
+Cheer
+Icarus
+The Game Changers|Game Changers
+What the Health
+Chasing Ice
+Chasing Coral
+Grizzly Man
+Man on Wire
+Searching for Sugar Man
+Inside Job
+Citizenfour
+13th
+I Am Not Your Negro
+Jiro Dreams of Sushi
+Chef's Table
+Salt Fat Acid Heat
+Street Food
+Apollo 11
+March of the Dinosaurs
+Walking with Dinosaurs|Dinosaurenes verden
+Prehistoric Planet
+Dynasties
+Seven Worlds, One Planet|Sju verdener, én planet
+The Hunt
+Africa
+Green Planet|The Green Planet
+A Life on Our Planet|David Attenborough: A Life on Our Planet
+Night on Earth
+Dancing with the Birds
+Tiny Creatures
+Meerkat Manor
+Shark Week
+Deadliest Catch
+MythBusters|Mythbusters
+How It's Made
+Air Crash Investigation|Mayday;Flyhavarikommisjonen
+Gold Rush
+Man vs. Wild|Bear Grylls;Man vs Wild
+Survivorman
+Ice Road Truckers
+Crocodile Hunter|The Crocodile Hunter
+River Monsters
+World War II in Colour|World War II in HD Colour
+Shoah
+Night and Fog|Natt og tåke
+Civil War|The Civil War
+The Vietnam War
+They Shall Not Grow Old
+Going Clear
+The Act of Killing
+The Cove
+Baraka
+Koyaanisqatsi
+Woodstock
+Gimme Shelter
+The Beatles: Get Back|Get Back
+Moonwalk One
+Hoop Dreams
+Leaving Neverland
+Framing Britney Spears
+Pamela, a Love Story|Pamela
+Wham!
+The Greatest Night in Pop
+Untold
+Our Father
+Girl in the Picture
+Bad Vegan
+Trainwreck: Woodstock '99|Trainwreck
+Mr. McMahon
+Quarterback
+The Deepest Breath
+14 Peaks|14 Peaks: Nothing Is Impossible
+The Alpinist
+The Dawn Wall
+Meru
+Touching the Void
+Sherpa
+Flee|Flukt
+Navalnyj|Navalny
+Collective
+Honeyland
+20 Days in Mariupol
+No Other Land
+Kon-Tiki
+Heftig og begeistret
+Gunda
+Ibelin|Ibelins merkverdige liv
+Kunstneren og tyven
+Magnus
+Søsken til evig tid
+Ballettguttene
+Brødre|Brothers
+Leo Ajkic Uro|Uro
+Rus
+Petter Uteligger
+Team Ingebrigtsen
+Sånn er Norge
+Gutta på tur
+Monsens hytteliv
+Fjellfolk
+Oppdrag Nansen
+Tour de France: Unchained|Tour de France Unchained
+Life on Our Planet
+Earthlings
+Dominion
+Forks Over Knives
+Fed Up
+Food, Inc.|Food Inc
+Exit Through the Gift Shop
+Bill Cunningham New York
+Won't You Be My Neighbor?
+RBG
+Becoming
+Minimalism
+Ancient Apocalypse
+Ancient Aliens
+Secrets of the Whales
+Secrets of the Dead
+Panorama
+Horizon
+Dokument 2
+Dokument inifrån
+Universet|The Universe
+The Ascent of Money
+Civilisation
+Connected
+Explained
+Abstract
+The Bleeding Edge
+Winged Migration|Migrerende fugler;Le peuple migrateur
+Microcosmos|Mikrokosmos
+
+## tegnefilm|film|verk|tegnefilm|Nevn en tegnefilm eller animasjonsserie|Tittelen|Alle animerte filmer og serier godkjennes, også dukkefilm, dataanimasjon og anime, ikke spillefilmer med ekte skuespillere.
+Løvenes konge|The Lion King
+Shrek
+Frost|Frozen
+Tom og Jerry|Tom and Jerry
+Simpsons|The Simpsons
+Svampebob Firkant|SpongeBob;Svampebob;Spongebob Squarepants
+Donald Duck
+Toy Story
+Oppdrag Nemo|Finding Nemo;Nemo
+Peppa Gris|Peppa Pig
+Vaiana|Moana
+Family Guy
+Scooby-Doo|Scooby Doo
+Pokémon|Pokemon
+Flåklypa Grand Prix|Flåklypa
+Mikke Mus|Mickey Mouse
+Den lille havfruen|The Little Mermaid
+Askepott|Cinderella
+Snøhvit og de syv dvergene|Snøhvit;Snow White
+Aladdin
+Bambi
+Grusomme meg|Despicable Me
+Minions
+Biler|Cars
+Istid|Ice Age
+South Park
+Paw Patrol
+Jungelboken|The Jungle Book
+Madagaskar|Madagascar
+Kung Fu Panda
+Skjønnheten og udyret|Beauty and the Beast
+Innsiden ut|Inside Out
+De utrolige|The Incredibles
+To på rømmen|Tangled;Rapunzel
+Tornerose|Sleeping Beauty
+Peter Pan
+Dumbo
+Mulan
+Lady og Landstrykeren
+101 dalmatinere
+Ole Brumm|Winnie the Pooh
+Dragetreneren|How to Train Your Dragon
+Zootropolis|Zootopia
+Monsterbedriften|Monsters, Inc.;Monsters Inc
+Rick and Morty
+Phineas og Ferb|Phineas and Ferb
+Smurfene|The Smurfs
+Flintstones|The Flintstones;Familien Flint
+Bluey
+Naruto
+One Piece
+Dragon Ball|Dragon Ball Z;Dragonball
+Mummidalen|Mummitrollet;Mummi
+Sauen Shaun|Shaun the Sheep
+Wallace & Gromit|Wallace og Gromit
+Coco
+Encanto
+Ratatouille
+Se opp|Up
+WALL-E
+Lilo & Stitch|Lilo og Stitch
+Pinocchio|Pinokkio
+Pocahontas
+Tarzan
+Hercules|Herkules
+Robin Hood
+Aristokattene
+Alice i Eventyrland
+Luca
+Sjel|Soul
+Rød|Turning Red
+Elementært|Elemental
+Big Hero 6
+Rive-Rolf|Wreck-It Ralph
+Modig|Brave
+Bolt
+Sing|Syng
+Trolls
+Kjæledyrenes hemmelige liv|The Secret Life of Pets
+Hotel Transylvania
+Croods|The Croods
+Megamind
+Boss Baby|The Boss Baby
+Rio
+Happy Feet
+Bee Movie
+Super Mario Bros.-filmen|The Super Mario Bros. Movie
+Lego-filmen|The Lego Movie
+Spider-Man: Into the Spider-Verse|Into the Spider-Verse;Spider-Verse
+Puss in Boots|Pus i støvler;Den støvlete katten
+KPop Demon Hunters
+Den ville roboten|The Wild Robot
+Chicken Run
+Coraline
+The Nightmare Before Christmas|Nightmare Before Christmas
+Corpse Bride
+Polarekspressen|The Polar Express
+Klaus
+Anastasia
+Prinsen av Egypt|The Prince of Egypt
+Spirit
+Barbapapa
+Pingu
+Bien Maja
+Bamse
+Alfons Åberg|Albert Åberg
+Karius og Baktus
+Dyrene i Hakkebakkeskogen
+Slipp Jimmy fri
+Kurt blir grusom
+Elias|Elias og kongeskipet
+Titina
+Kaptein Sabeltann
+Snurre Sprett|Looney Tunes
+DuckTales
+Chip og Dale|Snipp og Snapp
+Gummibjørnene|Gummi Bears
+Darkwing Duck
+Turtles|Teenage Mutant Ninja Turtles;Ninja Turtles
+Transformers
+He-Man
+My Little Pony
+Powerpuffjentene|Powerpuff Girls
+Dexters laboratorium|Dexter's Laboratory
+Johnny Bravo
+Ed, Edd og Eddy|Ed, Edd n Eddy
+Adventure Time
+Gumball|The Amazing World of Gumball
+Regular Show
+Ben 10
+Teen Titans
+Avatar: The Last Airbender|Avatar: Den siste luftbetvinger
+The Legend of Korra|Legend of Korra
+Kim Possible
+Danny Phantom
+Fairly OddParents|The Fairly OddParents
+Rugrats
+Hey Arnold!|Hei Arnold
+Totally Spies!|Totally Spies
+Winx Club
+Miraculous|Ladybug
+Pysjheltene|PJ Masks
+Dora utforskeren|Dora the Explorer;Dora
+Masha og bjørnen|Masha and the Bear
+Gravity Falls
+Steven Universe
+Futurama
+American Dad!|American Dad
+King of the Hill
+Bob's Burgers
+BoJack Horseman|Bojack
+Beavis and Butt-Head|Beavis og Butt-Head
+Archer
+Arcane
+Invincible
+Hazbin Hotel
+Batman: The Animated Series
+X-Men '97|X-Men: The Animated Series
+What If...?
+Star Wars: The Clone Wars|The Clone Wars
+Castlevania
+Min nabo Totoro|My Neighbor Totoro;Totoro
+Chihiro og heksene|Spirited Away
+Det levende slottet|Howl's Moving Castle
+Prinsesse Mononoke|Princess Mononoke
+Kikis budservice|Kiki's Delivery Service
+Ponyo
+Gutten og hegren|The Boy and the Heron
+Akira
+Your Name
+Attack on Titan
+Demon Slayer
+Death Note
+Jujutsu Kaisen
+My Hero Academia
+One Punch Man
+Spy x Family
+Fullmetal Alchemist
+Sailor Moon
+Bleach
+Hunter x Hunter
+Haikyuu!!|Haikyuu
+Digimon
+Yu-Gi-Oh!|Yu-Gi-Oh
+Cowboy Bebop
+Neon Genesis Evangelion|Evangelion
+Chainsaw Man
+Beyblade
+Asterix
+Tintin
+Lucky Luke
+Persepolis
+Flow
+Den lille muldvarpen|Muldvarpen
+Linus på linjen|La Linea
+Rosa Panteren|Den rosa panter
+Popeye|Skipper'n;Skipperen
+Betty Boop
+Felix the Cat|Katten Felix
+Garfield|Pusur;Garfield og vennene hans
+Snoopy|Knøttene;The Peanuts Movie
+Hakkespetten|Woody Woodpecker;Hakke Hakkespett
+Fantasia
+Skatteplaneten|Treasure Planet
+Atlantis
+Keiserens nye stil|The Emperor's New Groove
+Bjørnebrødre|Brother Bear
+Balto
+Småkryp|A Bug's Life
+Antz|Maur
+Haien som fortalte alt|Shark Tale
+Over hekken|Over the Hedge
+Robots
+Rango
+Emoji-filmen|The Emoji Movie
+Angry Birds|The Angry Birds Movie
+Jetsons|The Jetsons
+Inspektør Gadget|Inspector Gadget
+Captain Planet
+Thundercats|ThunderCats
+Alfred J. Kwak
+Nils Holgersson
+Heidi
+Det var en gang ... Livet|Det var en gang livet;Det var en gang
+
+## filmting|film|ting|kino|Du er på kino. Hva ser du rundt deg?|Én ting|Ting, mat, rom, utstyr og folk som er vanlige på en kino godkjennes, både i foajeen og i salen, ikke navn på bestemte filmer.
+Popkorn|Popcorn
+Lerret|Kinolerret;Filmlerret;Storskjerm;Skjerm
+Seter|Sete;Stol;Kinosete;Kinostol;Stoler
+Brus|Cola
+Godteri|Smågodt;Snop;Godis
+Billett|Kinobillett
+Folk|Mennesker;Publikum;Tilskuere;Kinogjengere
+Film|En film
+3D-briller|3d briller
+Filmplakat|Plakat;Plakater
+Kiosk|Snackskiosk;Kinokiosk
+Kinosal|Sal
+Høyttaler|Høyttalere;Lydanlegg;Surround
+Mørke|Mørkt
+Koppholder|Kopholder;Glassholder
+Projektor|Filmprojektor;Prosjektor
+Reklame|Kinoreklame
+Trailer|Filmtrailer
+Popkornbeger|Popcornbeger;Popkornboks;Popcorn-bøtte;Popkornbøtte
+Sugerør
+Popkornmaskin|Popcornmaskin
+Trapp|Trappetrinn
+Nødutgangsskilt|Exit-skilt;Nødutgang
+Billettkontrollør|Billettør;Kontrollør
+Sjokolade
+Seterad|Rad;Stolrad;Rader
+Setenummer|Radnummer;Seteskilt
+Toalett|Do;Dass;WC
+Søppelbøtte|Søppelkasse;Søppel;Søppeldunk
+Mobil|Mobiltelefon;Telefon
+Billettautomat|Billettmaskin
+Kinoansatt|Ansatte;Kinovert;Kinobetjent
+Gardin|Sceneteppe;Forheng;Teppe
+Gulvteppe|Teppegulv
+Foajé|Foaje;Lobby;Vestibyle
+Kø
+Popkorn på gulvet|Popkornrester;Søl
+Venner|Vennegjeng
+Kjærestepar|Par på date;Kjærester
+Familie|Barnefamilie
+Barn|Unger
+Vann|Vannflaske
+Slush|Slushmaskin;Slushie
+Nachos|Nacho
+Pølse|Pølse i brød
+Is|Iskrem
+Chips|Potetgull
+Kaffe
+Kaffemaskin
+Jakker|Jakke;Yttertøy
+Veske|Sekk
+Dør|Dører
+Gang|Korridor
+Lamper|Lampe;Lys;Belysning
+Gulvlys|Trappelys;Ledelys
+Armlene
+Sofasete|Dobbeltsete;Sofa;Lovesac
+Barnepute|Barnesete;Pute til barn;Setepute
+Pappfigur|Pappfigurer;Filmfigur i papp
+Brusmaskin|Brusautomat;Dispenser
+Pappkrus|Beger;Pappbeger;Kopp;Brusbeger
+Lokk
+Servietter|Serviett
+Smågodtstativ|Smågodthylle;Løsgodt
+Godteripose|Smågodtpose
+Godteriskje|Smågodtskje;Skuffe til smågodt
+Kasse|Kassaapparat;Kasseapparat
+Betalingsterminal|Bankterminal;Kortterminal
+Kinoprogram|Program;Filmprogram
+Infoskjerm|Skjerm med filmtider;Digital skjerm
+Skilt
+Salnummer|Skilt med salnummer
+Rullestolplass
+Heis
+Rulletrapp
+Benk|Sofaer i foajeen
+Bord
+Garderobe
+Speil
+Undertekster|Teksting;Tekst
+Rulletekst
+Logo|Kinologo
+Odeon-skilt|ODEON
+Rød løper
+Gavekort|Kinogavekort
+Kvittering
+Strekkode|QR-kode
+Håndsprit
+Brannslukkingsapparat|Brannslukker
+Brannalarm|Røykvarsler
+Støvsuger
+Kost|Feiebrett
+Renholder|Vasker;Vaskehjelp
+Filmrull
+Projektorrom|Maskinrom;Prosjektorrom
+Maskinist|Kinomaskinist
+Vegger|Vegg;Lydvegger;Lydisolerte vegger
+Tak
+Ventilasjonsanlegg|Aircondition
+Popkornsalt|Salt
+Smør til popkorn|Smør
+Baconkrisp|Baconcrisp;Bacon Crisp
+Peanøtter|Nøtter
+Tyggis|Tyggegummi
+Drops|Pastiller
+Selfievegg|Fotovegg
+Klappstol|Klappsete;Nedfellbart sete
+Lenestol|Recliner;Luksussete
+Fotskammel
+IMAX-lerret|IMAX
+Hørselshjelp|Teleslynge
+Snorkende mann|Noen som sover;En som snorker
+Høy person foran|En som sitter foran
+Hysjende person|Hysj
+Briller
+Klokke
+Arkadespill|Spillautomat;Spillmaskin
+Brussøl
+Utgang
+Inngang
+
+## filmyrke|film|begrep|filmyrke|Nevn noen som jobber med film eller teater|Tittelen på yrket|Yrker og roller foran og bak kamera, på scenen, i salen og i bransjen godkjennes, ikke navn på bestemte personer.
+Skuespiller
+Regissør|Filmregissør;Instruktør;Sceneinstruktør
+Produsent|Filmprodusent;Producer
+Kameramann|Kameraoperatør;Kameramenn;Kamerakvinne
+Manusforfatter|Manusskriver;Filmmanusforfatter
+Statist
+Stuntmann|Stuntperson;Stuntkvinne;Stunt;Stuntmenn
+Sminkør|Makeupartist;Sminkedame;Makeup-artist
+Lydmann|Lydtekniker;Lydoperatør
+Lysmester|Lystekniker;Lysmann
+Kostymedesigner|Kostymetegner
+Fotograf|Filmfotograf;Sjefsfotograf;Cinematograf
+Klipper|Filmklipper;Redigerer
+Komponist|Filmkomponist
+Danser|Ballettdanser;Danserinne
+Sanger|Musikalartist
+Koreograf
+Scenograf|Produksjonsdesigner
+Rekvisitør|Rekvisittansvarlig
+Sufflør
+Inspisient
+Sceneassistent|Scenearbeider;Scenetekniker
+Dramatiker|Teaterforfatter
+Teatersjef
+Regiassistent|Innspillingsleder
+Animatør
+Stemmeskuespiller|Dubber;Dubbeskuespiller
+Musiker|Orkestermusiker
+Dirigent
+Parykkmaker|Hårdesigner;Frisør
+Maskør
+Castingansvarlig|Caster;Rollebesetter;Casting director
+Agent|Skuespilleragent
+Komiker|Standupkomiker
+Dukkefører|Marionettefører;Dukketeaterspiller
+Mimer|Mimeartist
+Klovn
+Operasanger
+Billettselger|Billettør
+Kinomaskinist|Maskinist
+Kinovert|Kinomedarbeider
+Garderobevakt|Garderobebetjent
+Filmkritiker|Anmelder;Filmanmelder;Teateranmelder
+Spesialeffektansvarlig|Spesialeffekter;Effektmaker;VFX-artist;Visuell effektkunstner
+Stuntkoordinator
+Intimitetskoordinator
+Dramaturg
+Lysdesigner
+Lyddesigner
+Bomoperatør|Bomsvinger;Boom-operatør
+Klapper|Klapperassistent
+Script|Scriptansvarlig;Kontinuitetsansvarlig;Scripter
+Fokustrekker|B-foto
+Kameraassistent
+Gaffer
+Grip|Gripper
+Foleyartist|Foley-artist
+Location scout|Location manager;Innspillingsstedsansvarlig
+Produksjonsleder|Line producer
+Produksjonsassistent|Runner;Løpegutt
+Executive producer|Utøvende produsent
+Dokumentarfilmskaper|Dokumentarist
+Filmskaper
+Kortfilmskaper
+Kolorist|Fargelegger
+Dialogtrener|Språkcoach;Dialektcoach;Stemmecoach
+Skuespillercoach|Acting coach
+Stedfortreder|Body double;Stand-in
+Understudy|Reserveskuespiller;Vikar for skuespiller
+Barneskuespiller
+Hovedrolleinnehaver|Hovedrolle;Stjerne
+Birolleinnehaver|Birolle
+Syerske|Kostymesyer;Skredder;Sydame
+Påkleder
+Kostymeansvarlig|Kostymør
+Snekker|Scenesnekker
+Maler|Teatermaler;Kulissemaler
+Kulissebygger|Dekorbygger
+Smed
+Elektriker
+Dronepilot|Dronefører
+Dyretrener|Dyretemmer
+Sjåfør
+Kokk|Catering;Cateringansvarlig
+Sikkerhetsvakt|Vakt
+Pyrotekniker|Eksplosjonsekspert
+Våpenansvarlig|Våpenmester
+Kampkoreograf|Fektemester
+Storyboardtegner|Storyboardartist;Storyboard-tegner
+Konseptkunstner|Konsepttegner
+3D-modellerer|3D-artist
+Modellbygger|Dukkemaker
+Undertekster|Tekster;Oversetter;Undertekstoversetter
+Synstolk
+Tegnspråktolk
+Distributør|Filmdistributør
+Kinosjef|Kinodirektør
+Festivalsjef|Filmfestivalsjef
+Filmkonsulent
+Pressefotograf|Stillfotograf;Stillsfotograf
+Presseansvarlig|PR-ansvarlig;Pressesjef
+Markedsfører|Markedssjef
+Plakatdesigner|Grafisk designer
+Filmviter
+Teaterviter
+Dramalærer|Teaterlærer;Dramapedagog
+Teaterpedagog
+Revyartist|Revyskuespiller
+Revyforfatter
+Musikalregissør
+Musikalsk leder|Kapellmester
+Repetitør
+Orkesterleder
+Pianist
+Lydmikser|Mikser;Lydmixer
+Musikkansvarlig|Music supervisor;Musikkonsulent
+Improskuespiller|Improvisatør
+Teaterprodusent
+Scenemester
+Sceneansvarlig|Stage manager
+Scenekunstner|Performancekunstner
+Tryllekunstner|Magiker
+Akrobat|Sirkusartist
+Buktaler
+Forteller|Fortellerstemme;Voice-over
+Programleder
+TV-produsent
+Filmarkivar
+Filminvestor|Investor
+Showrunner
+Filmstudent
+Motion capture-skuespiller|Mocap-skuespiller
+Steadicam-operatør
+Digital imaging technician|DIT
+Bildetekniker
+Publikumsvert|Teatervert;Plassanviser
+Dørvakt
+Renholder|Vaskehjelp
+
