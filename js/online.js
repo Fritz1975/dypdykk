@@ -19,7 +19,13 @@ async function netInit(){
   sb.auth.onAuthStateChange((ev,s)=>{const was=me?.id;me=s?.user||null;
     if(ev==='PASSWORD_RECOVERY')setTimeout(()=>acct('nytt'),0);
     if(me&&me.id!==was&&!me.is_anonymous)setTimeout(()=>syncProg().catch(console.warn),0);drawAcct()});
-  if(isAcct())syncProg().catch(console.warn);drawAcct()}
+  if(isAcct())syncProg().catch(console.warn);drawAcct();
+  countVisit();document.addEventListener('visibilitychange',countVisit)}
+// Besøksteller: serveren får bare datoen for forrige besøk, aldri hvem det er. Ikke fra testkjøring på egen maskin.
+let visiting=false;
+async function countVisit(){if(visiting||document.hidden||navigator.webdriver||/^(localhost|127\.)/.test(location.hostname))return;
+  const last=ld('visit',null);if(last===new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Oslo'}))return;
+  visiting=true;try{const{data,error}=await sb.schema('public').rpc('visit',{p_site:'dypdykk',p_last:last});if(error)throw error;sv('visit',data)}catch(e){console.warn('Besøket ble ikke talt',e)}visiting=false}
 const snow=()=>Date.now()+NET.off;
 function isAcct(){return!!me&&!me.is_anonymous}
 async function ensureUser(){if(me)return me;const{data,error}=await sb.auth.signInAnonymously();if(error)throw error;me=data.user;return me}
