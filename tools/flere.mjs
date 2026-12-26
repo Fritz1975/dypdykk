@@ -34,7 +34,6 @@ filmbritisk|film|Nevn en britisk film|Tittelen på filmen|F:c=Q145|min=14
 filmdisney|film|Nevn en film fra Disney|Tittelen på filmen|F:p=Q191224,Q1047410,Q7414,Q127552|min=2
 filmwarner|film|Nevn en film fra Warner Bros.|Tittelen på filmen|F:p=Q126399|min=8
 filmuniversal|film|Nevn en film fra Universal|Tittelen på filmen|F:p=Q168383|min=6
-filmnetflix|film|Nevn en film eller serie fra Netflix|Tittelen|R:{ ?i wdt:P449 wd:Q907311 } UNION { ?i wdt:P750 wd:Q907311; wdt:P272 wd:Q907311 } UNION { ?i wdt:P31 wd:Q11424; wdt:P750 wd:Q907311; wdt:P577 ?d. FILTER(YEAR(?d) >= 2015) }|min=4
 serieus|film|Nevn en amerikansk TV-serie|Tittelen på serien|S:c=Q30|min=10
 serieuk|film|Nevn en britisk TV-serie|Tittelen på serien|S:c=Q145|min=3
 serieskandi|film|Nevn en svensk eller dansk TV-serie|Tittelen på serien|S:c=Q34,Q35
@@ -132,7 +131,6 @@ starwars|bok|Nevn noe eller noen fra Star Wars-universet|Figur, planet, skip …
 figur|bok|Nevn en oppdiktet person eller figur|Navnet på figuren|C:Q95074|min=22;kun31
 tvfigur|film|Nevn en figur fra en TV-serie|Navnet på figuren|C:Q15773317|min=6;kun31
 filmfigur|film|Nevn en figur fra en film|Navnet på figuren|C:Q15773347,Q15711870|min=6;kun31
-animefigur|bok|Nevn en figur fra anime eller manga|Navnet på figuren|C:Q63998451,Q80447738,Q87576284|min=2
 tegneseriefigur|bok|Nevn en tegneseriefigur|Navnet på figuren|C:Q1114461|min=9;kun31
 tolkien|bok|Nevn noe eller noen fra Ringenes herre-universet|Figur, sted, folk …|R:?i wdt:P1080 wd:Q81738.|min=2
 bok|bok|Nevn en bok|Tittelen på boka|R:VALUES ?t { wd:Q7725634 wd:Q571 wd:Q8261 wd:Q277759 wd:Q47461344 } ?i wdt:P31 ?t.|min=28
@@ -191,8 +189,6 @@ fornoyelse|kultur|Nevn en fornøyelsespark eller dyrepark|Navnet på parken|C:Q1
 kunstner|kultur|Nevn en kunstmaler|Navnet på kunstneren|P:Q1028181|min=48
 arkitekt|kultur|Nevn en arkitekt|Navnet på arkitekten|P:Q42973|min=20
 fotograf|kultur|Nevn en fotograf|Navnet på fotografen|P:Q33231|min=15
-modell|kultur|Nevn en modell|Navnet på modellen|P:Q4610556|min=16
-influenser|kultur|Nevn en youtuber eller influenser|Navn eller brukernavn|P:Q17125263,Q2906862,Q15077007,Q2045208,Q50279140,Q94791573|min=4
 motedesigner|kultur|Nevn et mote- eller klesmerke eller en motedesigner|Navnet|R:{ ?i wdt:P31 wd:Q5; wdt:P106 wd:Q3501317 } UNION { ?i wdt:P31/wdt:P279* wd:Q1618899 } UNION { ?i wdt:P31/wdt:P279* wd:Q3661311 } UNION { ?i wdt:P452 wd:Q11828862 } UNION { ?i wdt:P31/wdt:P279* wd:Q1941779 }|min=4;person
 dans|kultur|Nevn en dans|Navnet på dansen|C:Q107357104,Q11639|min=2;klasse
 gud|kultur|Nevn en gud eller gudinne|Navnet på guden|C:Q178885|min=12
@@ -200,13 +196,11 @@ mytologi|kultur|Nevn en skikkelse fra mytologien|Gud, helt, monster …|C:Q22988
 gresk|kultur|Nevn en skikkelse fra gresk mytologi|Gud, helt, monster …|R:{ ?i wdt:P31/wdt:P279* wd:Q22988604 } UNION { ?i wdt:P31/wdt:P279* wd:Q22989102 }|min=8
 bibel|kultur|Nevn en person fra Bibelen|Navnet på personen|C:Q20643955,Q14943515|min=8
 religion|kultur|Nevn en religion eller trosretning|Navnet på religionen|C:Q9174,Q13414953,Q5390013,Q879146x|min=8
-folkeslag|kultur|Nevn et folkeslag|Navnet på folket|C:Q41710,Q33829|min=26
 pris|kultur|Nevn en pris, medalje eller utmerkelse|Navnet på prisen|C:Q618779|min=18
 guttenavn|hverdag|Nevn et guttenavn|Fornavn|C:Q12308941|min=8
 jentenavn|hverdag|Nevn et jentenavn|Fornavn|C:Q11879590|min=6
 etternavn|hverdag|Nevn et etternavn|Etternavn|C:Q101352|min=16
 mobler|hverdag|Nevn et møbel eller noe man innreder med|Navnet på tingen|C:Q14745,Q31807746,Q2424752x|min=3;klasse;nb
-beholder|hverdag|Nevn noe man kan oppbevare noe i|Boks, flaske, sekk …|C:Q987767|min=2;klasse;nb
 kjoretoy|hverdag|Nevn et kjøretøy|Type kjøretøy|C:Q42889|min=4;klasse;nb
 bygning|hverdag|Nevn en type bygning eller rom|Hus, skole, kjeller …|C:Q41176,Q180516|min=6;klasse;nb
 redskap|hverdag|Nevn et apparat eller en maskin|Navnet på tingen|C:Q11019,Q1183543|min=8;klasse;nb
@@ -295,7 +289,6 @@ brusmerke|mat|Nevn en brus, energidrikk eller et vannmerke|Navnet på merket|C:Q
 dessert|mat|Nevn en dessert eller kake|Navnet på desserten|C:Q182940,Q13276|min=4
 suppe|mat|Nevn en suppe, saus eller gryterett|Navnet på retten|C:Q41415,Q178359,Q1455909x,Q2920963|min=4
 brod|mat|Nevn et brød, en sandwich eller en pai|Navnet på bakverket|C:Q7802,Q28803,Q13360264|min=2
-ingrediens|mat|Nevn noe du kan ha i maten når du lager middag|Ingrediens eller råvare|C:Q10675206,Q25403900|min=14;klasse;nb
 restaurant|mat|Nevn en restaurantkjede eller kafékjede|Navnet på kjeden|C:Q18534542,Q18509232,Q1192284,Q11707
 matasia|mat|Nevn en rett fra Asia|Navnet på retten|R:?i wdt:P31/wdt:P279* wd:Q2095; wdt:P495 ?c. ?c wdt:P30 wd:Q48.|min=5
 mateuropa|mat|Nevn en matrett fra Europa|Navnet på retten|R:?i wdt:P31/wdt:P279* wd:Q2095; wdt:P495 ?c. ?c wdt:P30 wd:Q46.|min=8
@@ -317,14 +310,12 @@ oppfinner|tek|Nevn en oppfinner eller ingeniør|Navnet på personen|P:Q205375,Q8
 romfart|tek|Nevn en astronaut, rakett eller romferge|Navnet|R:{ ?i wdt:P31 wd:Q5; wdt:P106 wd:Q11631 } UNION { ?i wdt:P31/wdt:P279* wd:Q697175 } UNION { ?i wdt:P31/wdt:P279* wd:Q752783 }|min=8;person
 grunder|tek|Nevn en gründer eller næringslivstopp|Navnet på personen|P:Q43845,Q131524,Q557880|min=22
 medisin|vit|Nevn en medisin eller et legemiddel|Virkestoff eller merke|C:Q12140,Q35456|min=12
-kropp|vit|Nevn en del av kroppen|Kroppsdel, organ, muskel eller knokkel|C:Q4936952,Q712378,Q103812529|min=12;nb;klasse
 stoff|vit|Nevn et kjemisk stoff|Navnet på stoffet|C:Q11173,Q11344|min=30;nb
 stjerne|vit|Nevn en stjerne, planet, måne eller galakse|Navnet på himmellegemet|C:Q523,Q634,Q2537,Q318,Q2199|min=10
 fag|vit|Nevn et fag eller en vitenskap|Navnet på faget|C:Q11862829,Q336,Q2465832|min=14;nb
 filosof|vit|Nevn en filosof|Navnet på filosofen|P:Q4964182|min=48
 matematiker|vit|Nevn en matematiker eller fysiker|Navnet på personen|P:Q170790,Q169470|min=38
 nobelbred|vit|Nevn en lege, biolog eller kjemiker|Navnet på personen|P:Q39631,Q864503,Q593644|min=34
-psyk|vit|Nevn et symptom eller en psykisk lidelse|Navnet på tilstanden|C:Q169872,Q12135,Q1441305|min=5;nb
 enhet|vit|Nevn en måleenhet|Navnet på enheten|C:Q47574|min=5
 bakterie|vit|Nevn en bakterie eller et virus|Navnet|R:{ ?i wdt:P171+ wd:Q10876 } UNION { ?i wdt:P171+ wd:Q808 }|min=12
 vaer|vit|Nevn et naturfenomen eller en naturkatastrofe|Fenomen eller hendelse|C:Q8065,Q1322005,Q11663,Q7944,Q8092|min=8
@@ -333,19 +324,16 @@ konge|hist|Nevn en konge, dronning, keiser eller fyrste|Navnet på personen|P:Q1
 kongelig|hist|Nevn en kongelig eller adelig|Navnet på personen|P:Q2478141,Q116x,Q1097498y|min=8
 president|hist|Nevn en president eller statsminister|Navnet på personen|R:VALUES ?r { wd:Q48352 wd:Q2285706 } ?i wdt:P31 wd:Q5; wdt:P39/wdt:P279+ ?r.|min=48;person
 general|hist|Nevn en general, admiral eller militær leder|Navnet på personen|P:Q189290,Q47064,Q1402561|min=32
-forbryter|hist|Nevn en forbryter, seriemorder eller gangster|Navnet på personen|P:Q2159907,Q484188,Q931260,Q11676804x,Q1690874x,Q10384029x|min=6
 rike|hist|Nevn et rike eller land som ikke finnes lenger|Navnet på riket|C:Q3024240|min=20
 helgen|hist|Nevn en helgen, pave eller religiøs leder|Navnet på personen|R:{ ?i wdt:P31 wd:Q5; wdt:P411 wd:Q43115 } UNION { ?i wdt:P31 wd:Q5; wdt:P39 wd:Q19546 } UNION { ?i wdt:P31 wd:Q5; wdt:P106 wd:Q15995642 }|min=22;person
 middelalder|hist|Nevn en person som levde i middelalderen|Navnet på personen|R:?i wdt:P31 wd:Q5; wdt:P570 ?d. FILTER(YEAR(?d) > 500 && YEAR(?d) < 1500)|min=42;person
 antikken|hist|Nevn en person som levde for over 1500 år siden|Navnet på personen|R:?i wdt:P31 wd:Q5; wdt:P570 ?d. FILTER(YEAR(?d) < 500)|min=42;person
 person1800|hist|Nevn en kjent person som levde på 1800-tallet|Navnet på personen|R:?i wdt:P31 wd:Q5; wdt:P569 ?f; wdt:P570 ?d. FILTER(YEAR(?f) >= 1780 && YEAR(?d) < 1901)|min=62;person
 ulykke|hist|Nevn en ulykke, katastrofe eller terrorhandling|Navnet på hendelsen|C:Q3839081,Q2223653,Q744913,Q171558|min=11
-arkeologi|hist|Nevn en ruin eller et arkeologisk funnsted|Navnet på stedet|C:Q839954|min=18
 ww2|hist|Nevn en person som deltok i andre verdenskrig|Navnet på personen|R:?i wdt:P31 wd:Q5; wdt:P607 wd:Q362.|min=32;person
 slag1900|hist|Nevn et slag eller en militær operasjon|Navnet på slaget|C:Q178561,Q645883|min=16
 revolusjonaer|hist|Nevn en revolusjonær, aktivist eller frihetskjemper|Navnet på personen|P:Q3242115,Q15253558,Q11499147|min=16
 diplomat|hist|Nevn en kvinne fra historien (født før 1900)|Navnet på personen|R:?i wdt:P31 wd:Q5; wdt:P21 wd:Q6581072; wdt:P569 ?f. FILTER(YEAR(?f) < 1900)|min=40;person
-parti|hist|Nevn et politisk parti eller en organisasjon|Navnet på partiet|C:Q7278,Q484652|min=24
 `;
 const ids = s => s.split(',').filter(x => /^Q\d+$/.test(x)).map(x => 'wd:' + x);   // «Q123x» er lagt på is
 const vals = (v, s) => `VALUES ?${v} { ${ids(s).join(' ')} }`;
@@ -373,6 +361,7 @@ function where(spec, valg) {
 // Norsk tillegg: de samme temaene avgrenset til Norge, så kjente norske svar er med selv om de er lite kjent ute i verden
 const norsk = spec => { const t = spec[0]; if (/@|[ :]c=|VALUES \?l|wdt:P27|wdt:P19|wdt:P17|wdt:P131/.test(spec)) return '';
   return /^[PBN]/.test(t) || /^R:[\s\S]*wd:Q5[ ;.]/.test(spec) ? '?i wdt:P27 wd:Q20.' : /[FSVM]/.test(t) ? '?i wdt:P495 wd:Q20.' : t === 'C' ? '?i wdt:P17 wd:Q20.' : '' };
+export const SPEC = Object.fromEntries(L.trim().split('\n').map(l => { const [id, , , , spec, valg = ''] = l.split('|'); return [id, { spec, valg }] }));
 export const FLERE = Object.fromEntries(L.trim().split('\n').map(l => {
   const [id, cat, q, hint, spec, valg = ''] = l.split('|'), T = spec[0] === 'T';
   return [id, { cat, lvl: 1, q, hint, where: where(spec, valg), min: +(valg.match(/min=(\d+)/)?.[1] || 1), cap: 1500, why: hint === 'Navnet på personen' ? 'Person' : q.replace(/^Nevn (en|et|ei|noe|noen) /, '').replace(/^./, c => c.toUpperCase()),

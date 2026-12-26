@@ -235,21 +235,27 @@ function buildOwn(id) {
   fs.writeFileSync(ROOT + `banks/${id}.json`, JSON.stringify({ id, cat: b.cat, lvl: b.lvl, q: b.q, hint: b.hint, def: b.def, made: new Date().toISOString().slice(0, 10), kilde: 'Redaksjonell liste', n: a.length, amb: {}, a }));
   console.log(id, 'lagret', a.length, 'svar');
 }
+const PORSJON = process.env.NAVN_QLEVER ? 1000 : 300, NAVN = new Map();   // navn hentet tidligere i samme kjøring
+// NAVNFIL: navn hentet på forhånd, én [Q-kode, navn] per linje
+if (process.env.NAVNFIL) for (const l of fs.readFileSync(process.env.NAVNFIL, 'utf8').split('\n')) if (l) NAVN.set(...JSON.parse(l));
 async function build(id) {
   if (EGNE[id]) return buildOwn(id);
   const b = B[id];
   const nbf = b.nb ? `?i rdfs:label ?nbl. FILTER(LANG(?nbl) = 'nb' || LANG(?nbl) = 'nn')` : '';
   // add: kjente svar som kriteriespørringen bommer på (f.eks. husdyr uten overordnet takson); drop: dubletter som «Kongeriket Danmark»
   const where = (b.add ? `{ ${b.where} } UNION { VALUES ?i { ${b.add.map(x => 'wd:' + x).join(' ')} } }` : b.ny ? `{ ${b.where} }` : b.where) + (b.drop ? ` FILTER(?i NOT IN (${b.drop.map(x => 'wd:' + x).join(',')}))` : '');
+  // RADER: mappe med ferdig utvalgte svar per bank (Q-kode og kjenthet), laget fra et samlet uttrekk av Wikidata
+  const ferdig = b.ny && process.env.RADER && fs.existsSync(`${process.env.RADER}/${id}.json`) && JSON.parse(fs.readFileSync(`${process.env.RADER}/${id}.json`));
   let min = b.min, q, rows;
   // For få treff? Senk kravet til hvor kjent svaret må være, til lista er full eller grensen er nådd
   for (;;) {
     q = `SELECT ?i (MAX(?sl) AS ?s) WHERE { ${where} ${nbf} ?i wikibase:sitelinks ?sl. FILTER(?sl >= ${min}) } GROUP BY ?i ORDER BY DESC(?s) LIMIT ${b.cap}`;
-    rows = ((b.ny && await wd1(q)) || await sparql(q)).results.bindings.map(r => ({ q: r.i.value.split('/').pop(), s: +r.s.value }));
+    if (ferdig) { rows = ferdig.map(([q, s]) => ({ q, s })); break }
+    rows = ((b.ny && !process.env.BARE_QLEVER && await wd1(q)) || (process.env.BARE_WDQS ? (() => { throw new Error('wdqs ga opp') })() : await sparql(q))).results.bindings.map(r => ({ q: r.i.value.split('/').pop(), s: +r.s.value }));
     if (!b.ny || rows.length >= 1200 || min <= 1) break;
     min = Math.max(1, Math.floor(min / 4));
   }
-  if (b.norsk) { const seen = new Set(rows.map(r => r.q)), x = await wd1(`SELECT ?i (MAX(?sl) AS ?s) WHERE { { ${b.where} } ${b.norsk} ?i wikibase:sitelinks ?sl. FILTER(?sl >= 1) } GROUP BY ?i ORDER BY DESC(?s) LIMIT 1000`);
+  if (b.norsk && !ferdig) { const seen = new Set(rows.map(r => r.q)), x = await wd1(`SELECT ?i (MAX(?sl) AS ?s) WHERE { { ${b.where} } ${b.norsk} ?i wikibase:sitelinks ?sl. FILTER(?sl >= 1) } GROUP BY ?i ORDER BY DESC(?s) LIMIT 1000`);
     for (const r of x?.results.bindings || []) { const qq = r.i.value.split('/').pop(); if (!seen.has(qq)) { seen.add(qq); rows.push({ q: qq, s: +r.s.value }) } } console.log(id, 'norsk tillegg', x ? rows.length : 'feilet') }
   // Tillegg uten krav om mange Wikipedia-språk (f.eks. hele LEGO-spillserien)
   if (b.also) { const seen = new Set(rows.map(r => r.q));
@@ -261,11 +267,14 @@ async function build(id) {
   const ent = {};
   // Nye banker: navn på færre språk, i større porsjoner. «mul» er Wikidatas felles navnefelt, der mange personnavn nå ligger.
   const NYL = ['mul', 'nb', 'nn', 'en', 'da', 'sv'], N1 = b.ny ? NYL : LANGS, N2 = b.ny ? NYL : ALANGS;
-  if (b.ny) for (let k = 0; k < rows.length; k += 300) {
-    await sleep(1000); const j = await wdqs(`SELECT ?i ?p ?v WHERE { VALUES ?i { ${rows.slice(k, k + 300).map(r => 'wd:' + r.q).join(' ')} } VALUES ?p { rdfs:label skos:altLabel schema:description${b.taxon ? ' wdt:P225' : ''} } ?i ?p ?v. FILTER(LANG(?v) IN ('', ${NYL.map(l => `'${l}'`).join(',')})) }`);
+  if (b.ny) { for (const r of rows) if (NAVN.has(r.q)) ent[r.q] = NAVN.get(r.q) }
+  const mangler = b.ny && !b.taxon ? rows.filter(r => !NAVN.has(r.q)) : rows;
+  if (b.ny) for (let k = 0; k < mangler.length; k += PORSJON) {
+    await sleep(700); const j = await (process.env.NAVN_QLEVER ? sparql : wdqs)(`SELECT ?i ?p ?v WHERE { VALUES ?i { ${mangler.slice(k, k + PORSJON).map(r => 'wd:' + r.q).join(' ')} } VALUES ?p { rdfs:label skos:altLabel schema:description${b.taxon ? ' wdt:P225' : ''} } ?i ?p ?v. FILTER(LANG(?v) IN ('', ${NYL.map(l => `'${l}'`).join(',')})) }`);
     for (const r of j.results.bindings) { const q = r.i.value.split('/').pop(), l = r.v['xml:lang'], v = r.v.value, p = r.p.value.split(/[#/]/).pop(), e = ent[q] ||= { L: {}, A: {}, D: {}, y: null, t: [] };
       if (p === 'label') e.L[l] = v; else if (p === 'altLabel') (e.A[l] ||= []).push(v); else if (p === 'description') e.D[l] = v; else if (p === 'P225') e.t.push(v) }
   }
+  if (b.ny) { if (!b.taxon) for (const r of mangler) if (ent[r.q]) NAVN.set(r.q, ent[r.q]) }
   else for (let k = 0; k < rows.length; k += 100) {
     const vals = rows.slice(k, k + 100).map(r => 'wd:' + r.q).join(' ');
     const yq = b.y ? ` UNION { ?i wdt:${b.y} ?v. BIND("y" AS ?p) }` : '';
@@ -299,7 +308,8 @@ async function build(id) {
     for (const k of [...keys]) if (k.length < 3 && k !== norm(name)) keys.delete(k);
     const desc = e.D.nb || e.D.nn || b.why;
     const yr = e.y == null ? '' : e.y <= 0 ? `${1 - e.y} f.Kr.` : String(e.y);
-    const cap = s => s[0].toUpperCase() + s.slice(1);
+    const cap = s => s && s[0].toUpperCase() + s.slice(1);
+    if (!name.replace(/\s*\(.*?\)\s*$/, '')) continue;   // hele navnet står i parentes
     A.push({ q: r.q, name: cap(name.replace(/\s*\(.*?\)\s*$/, '')), keys: [...keys], sk: new Set(b.short ? [...keys].filter(k => !full.has(k)) : []), ak, why: cap([desc, yr && `${b.yl} ${yr}`].filter(Boolean).join(', ')), s: r.s });
   }
   // Uklare navn: én nøkkel for flere svar. Er ett svar minst 2,5 ganger så kjent, er det det spillere mener.
