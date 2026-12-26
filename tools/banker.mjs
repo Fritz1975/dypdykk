@@ -6,6 +6,8 @@
 import fs from 'node:fs';
 import { createRequire } from 'node:module';
 import { EGNE } from './egne.mjs';
+import { FLERE } from './flere.mjs';
+import { leggTil } from './tillegg.mjs';
 const ROOT = new URL('..', import.meta.url).pathname;
 const { norm } = createRequire(import.meta.url)(ROOT + 'norm.js');
 
@@ -186,14 +188,15 @@ const B = {
     where: `?i wdt:P31/wdt:P279* wd:Q178561. OPTIONAL { ?i wdt:P585 ?d1 } OPTIONAL { ?i wdt:P580 ?d2 } FILTER(YEAR(COALESCE(?d1, ?d2)) < 1900)` },
 };
 
+Object.assign(B, FLERE);
 const LANGS = ['nb', 'nn', 'da', 'sv', 'en', 'de', 'fr', 'es', 'it', 'pt'], ALANGS = ['nb', 'nn', 'en', 'da', 'sv'];
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function get(url, opt = {}) {
   for (let k = 0; k < 6; k++) {
-    try { const r = await fetch(url, { ...opt, signal: AbortSignal.timeout(120000), headers: { 'User-Agent': UA, ...(opt.headers || {}) } }); if (r.ok) return r.json(); console.warn(r.status, url.slice(0, 60));
+    try { const r = await fetch(url, { ...opt, signal: AbortSignal.timeout(120000), headers: { 'User-Agent': UA, ...(opt.headers || {}) } }); if (r.ok) return r.json(); console.warn(r.status, url.slice(0, 60)); if (r.status === 400) throw new Error('ugyldig spørring');
       // QLever har en tidskvote per time og sier hvor lenge vi må vente
       if (r.status === 429) { const m = (await r.text()).match(/retry in (\d+)s/); if (m) { await sleep((+m[1] + 5) * 1000); k--; continue } } }
-    catch (e) { console.warn(e.message) }
+    catch (e) { console.warn(e.message); if (/ugyldig/.test(e.message)) throw e }
     await sleep(4000 * (k + 1));
   }
   throw new Error('Wikidata svarte ikke');
@@ -203,6 +206,7 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX skos: <http://www.w3
 // Utvalget går mot QLever (tåler store spørringer), navneoppslagene mot Wikidatas egen tjeneste
 const wdqs = q => get('https://query.wikidata.org/sparql', { method: 'POST', body: new URLSearchParams({ query: q }), headers: { Accept: 'application/sparql-results+json' } });
 // Når QLevers timekvote er brukt opp, prøves Wikidatas egen tjeneste først (klarer de lettere spørringene innen 60 s)
+async function wd1(q, ms = 40000) { try { const r = await fetch('https://query.wikidata.org/sparql', { method: 'POST', signal: AbortSignal.timeout(ms), body: new URLSearchParams({ query: PFX + q }), headers: { Accept: 'application/sparql-results+json', 'User-Agent': UA } }); if (r.ok) return await r.json(); console.warn('wdqs', r.status) } catch (e) { console.warn('wdqs', e.message.slice(0, 60)) } return null }
 async function sparql(q) {
   const opt = { method: 'POST', body: new URLSearchParams({ query: PFX + q }), headers: { Accept: 'application/sparql-results+json', 'User-Agent': UA } };
   try { const r = await fetch('https://qlever.dev/api/wikidata', { ...opt, signal: AbortSignal.timeout(120000) }); if (r.ok) return r.json(); console.warn('qlever', r.status) } catch (e) { console.warn(e.message) }
@@ -236,9 +240,17 @@ async function build(id) {
   const b = B[id];
   const nbf = b.nb ? `?i rdfs:label ?nbl. FILTER(LANG(?nbl) = 'nb' || LANG(?nbl) = 'nn')` : '';
   // add: kjente svar som kriteriespørringen bommer på (f.eks. husdyr uten overordnet takson); drop: dubletter som «Kongeriket Danmark»
-  const where = (b.add ? `{ ${b.where} } UNION { VALUES ?i { ${b.add.map(x => 'wd:' + x).join(' ')} } }` : b.where) + (b.drop ? ` FILTER(?i NOT IN (${b.drop.map(x => 'wd:' + x).join(',')}))` : '');
-  const q = `SELECT ?i (MAX(?sl) AS ?s) WHERE { ${where} ${nbf} ?i wikibase:sitelinks ?sl. FILTER(?sl >= ${b.min}) } GROUP BY ?i ORDER BY DESC(?s) LIMIT ${b.cap}`;
-  const rows = (await sparql(q)).results.bindings.map(r => ({ q: r.i.value.split('/').pop(), s: +r.s.value }));
+  const where = (b.add ? `{ ${b.where} } UNION { VALUES ?i { ${b.add.map(x => 'wd:' + x).join(' ')} } }` : b.ny ? `{ ${b.where} }` : b.where) + (b.drop ? ` FILTER(?i NOT IN (${b.drop.map(x => 'wd:' + x).join(',')}))` : '');
+  let min = b.min, q, rows;
+  // For få treff? Senk kravet til hvor kjent svaret må være, til lista er full eller grensen er nådd
+  for (;;) {
+    q = `SELECT ?i (MAX(?sl) AS ?s) WHERE { ${where} ${nbf} ?i wikibase:sitelinks ?sl. FILTER(?sl >= ${min}) } GROUP BY ?i ORDER BY DESC(?s) LIMIT ${b.cap}`;
+    rows = ((b.ny && await wd1(q)) || await sparql(q)).results.bindings.map(r => ({ q: r.i.value.split('/').pop(), s: +r.s.value }));
+    if (!b.ny || rows.length >= 1200 || min <= 1) break;
+    min = Math.max(1, Math.floor(min / 4));
+  }
+  if (b.norsk) { const seen = new Set(rows.map(r => r.q)), x = await wd1(`SELECT ?i (MAX(?sl) AS ?s) WHERE { { ${b.where} } ${b.norsk} ?i wikibase:sitelinks ?sl. FILTER(?sl >= 1) } GROUP BY ?i ORDER BY DESC(?s) LIMIT 1000`);
+    for (const r of x?.results.bindings || []) { const qq = r.i.value.split('/').pop(); if (!seen.has(qq)) { seen.add(qq); rows.push({ q: qq, s: +r.s.value }) } } console.log(id, 'norsk tillegg', x ? rows.length : 'feilet') }
   // Tillegg uten krav om mange Wikipedia-språk (f.eks. hele LEGO-spillserien)
   if (b.also) { const seen = new Set(rows.map(r => r.q));
     for (const r of (await sparql(`SELECT ?i (MAX(?sl) AS ?s) WHERE { ${b.also} ?i wikibase:sitelinks ?sl. } GROUP BY ?i`)).results.bindings) { const qq = r.i.value.split('/').pop(); if (!seen.has(qq)) { seen.add(qq); rows.push({ q: qq, s: +r.s.value }) } } }
@@ -247,7 +259,14 @@ async function build(id) {
     if (miss.length) for (const r of (await sparql(`SELECT ?i (MAX(?sl) AS ?s) WHERE { VALUES ?i { ${miss.map(q => 'wd:' + q).join(' ')} } ?i wikibase:sitelinks ?sl. } GROUP BY ?i`)).results.bindings) rows.push({ q: r.i.value.split('/').pop(), s: +r.s.value }) }
   console.log(id, rows.length, 'treff');
   const ent = {};
-  for (let k = 0; k < rows.length; k += 100) {
+  // Nye banker: navn på færre språk, i større porsjoner. «mul» er Wikidatas felles navnefelt, der mange personnavn nå ligger.
+  const NYL = ['mul', 'nb', 'nn', 'en', 'da', 'sv'], N1 = b.ny ? NYL : LANGS, N2 = b.ny ? NYL : ALANGS;
+  if (b.ny) for (let k = 0; k < rows.length; k += 300) {
+    await sleep(1000); const j = await wdqs(`SELECT ?i ?p ?v WHERE { VALUES ?i { ${rows.slice(k, k + 300).map(r => 'wd:' + r.q).join(' ')} } VALUES ?p { rdfs:label skos:altLabel schema:description${b.taxon ? ' wdt:P225' : ''} } ?i ?p ?v. FILTER(LANG(?v) IN ('', ${NYL.map(l => `'${l}'`).join(',')})) }`);
+    for (const r of j.results.bindings) { const q = r.i.value.split('/').pop(), l = r.v['xml:lang'], v = r.v.value, p = r.p.value.split(/[#/]/).pop(), e = ent[q] ||= { L: {}, A: {}, D: {}, y: null, t: [] };
+      if (p === 'label') e.L[l] = v; else if (p === 'altLabel') (e.A[l] ||= []).push(v); else if (p === 'description') e.D[l] = v; else if (p === 'P225') e.t.push(v) }
+  }
+  else for (let k = 0; k < rows.length; k += 100) {
     const vals = rows.slice(k, k + 100).map(r => 'wd:' + r.q).join(' ');
     const yq = b.y ? ` UNION { ?i wdt:${b.y} ?v. BIND("y" AS ?p) }` : '';
     const tq = b.taxon ? ` UNION { ?i <http://www.wikidata.org/prop/direct/P225> ?v. BIND("t" AS ?p) }` : '';
@@ -265,15 +284,17 @@ async function build(id) {
   for (const r of rows) {
     const e = ent[r.q]; if (!e) continue;
     const al = b.alias?.[r.q] || [];
-    const name = (e.L.nb && !/^[A-Z][a-z]+ [a-z]+$/.test(e.L.nb) ? e.L.nb : al[0]) || e.L.nb || e.L.nn || e.L.en || e.L.da || e.L.sv || e.L.de; if (!name || /^Q\d+$/.test(name)) continue;
+    const name = (e.L.nb && !/^[A-Z][a-z]+ [a-z]+$/.test(e.L.nb) ? e.L.nb : al[0]) || e.L.nb || e.L.nn || e.L.mul || e.L.en || e.L.da || e.L.sv || e.L.de; if (!name || /^Q\d+$|^(Modul|Module|Mal|Template|Wikipedia|Kategori|Category|Portal|Hjelp|Help|Bruker|MediaWiki):/.test(name)) continue;
     const keys = new Set();
-    for (const l of LANGS) if (e.L[l]) variants(e.L[l], b.person, ['nb', 'en'].includes(l), b.short).forEach(k => keys.add(k));
-    for (const l of ALANGS) for (const a of e.A[l] || []) if (a.length <= 60) variants(a, b.person, false, b.short).forEach(k => keys.add(k));
+    for (const l of N1) if (e.L[l]) variants(e.L[l], b.person, ['nb', 'en', 'mul'].includes(l), b.short).forEach(k => keys.add(k));
+    for (const l of N2) for (const a of e.A[l] || []) if (a.length <= 60) variants(a, b.person, false, b.short).forEach(k => keys.add(k));
     for (const t of e.t) variants(t).forEach(k => keys.add(k));
+    // Klubber: «SK Brann» godtas også som «Brann»
+    if (/klubb/.test(id)) for (const k of [...keys]) { const x = k.split(' ').filter(w => !/^(fc|fk|sk|il|if|bk|tf|tif|ik|ff|cf|afc|ac|as|ssc|ss|sc|sv|vfb|vfl|tsg|cd|ud|sd|rcd|rc|us|ca|fotball|fotballklubb|football|club|idrettslag|idrettsforening|sportsklubb|ballklubb|ballklubben|toppfotball)$/.test(w)).join(' '); if (x.length >= 3) keys.add(x) }
     const ak = new Set(); for (const a of al) variants(a).forEach(k => { keys.add(k); ak.add(k) });
     // Nøkler som bare finnes som tittel uten undertittel
-    const full = new Set();if (b.short) { for (const l of LANGS) if (e.L[l]) variants(e.L[l], b.person, ['nb', 'en'].includes(l)).forEach(k => full.add(k));
-      for (const l of ALANGS) for (const a of e.A[l] || []) if (a.length <= 60) variants(a, b.person).forEach(k => full.add(k)); for (const t of e.t) variants(t).forEach(k => full.add(k)) }
+    const full = new Set();if (b.short) { for (const l of N1) if (e.L[l]) variants(e.L[l], b.person, ['nb', 'en'].includes(l)).forEach(k => full.add(k));
+      for (const l of N2) for (const a of e.A[l] || []) if (a.length <= 60) variants(a, b.person).forEach(k => full.add(k)); for (const t of e.t) variants(t).forEach(k => full.add(k)) }
     // Ett-tegns og to-tegns forkortelser («Au», «UK») er for tvetydige som svar, unntatt hele navn som «Ra»
     for (const k of [...keys]) if (k.length < 3 && k !== norm(name)) keys.delete(k);
     const desc = e.D.nb || e.D.nn || b.why;
@@ -314,5 +335,5 @@ function writeIndex() {
 }
 // --index: bare skriv oversikten på nytt fra bankene som finnes
 const args = process.argv.slice(2), which = args[0] === '--index' ? [] : args.length ? args : [...Object.keys(B), ...Object.keys(EGNE)];
-for (const id of which) { if (!B[id] && !EGNE[id]) { console.error('ukjent bank', id); continue } try { await build(id) } catch (e) { console.error(id, 'feilet:', e.message) } }
+for (const id of which) { if (!B[id] && !EGNE[id]) { console.error('ukjent bank', id); continue } try { await build(id); leggTil(id) } catch (e) { console.error(id, 'feilet:', e.message) } }
 writeIndex();

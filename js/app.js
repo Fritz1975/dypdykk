@@ -72,7 +72,9 @@ let IDX=[];const BANK={};
 const MINN=30,live=()=>IDX.filter(b=>b.n>=MINN);
 const TIER={vanlig:{n:'Vanlig svar',p:50},mindre:{n:'Mindre vanlig',p:150},sjelden:{n:'Sjeldent svar',p:300},gull:{n:'Gullsvar',p:500},ingen:{n:'Ingen poeng',p:0}};
 // Redaksjonelt anslag: rangert etter hvor kjent svaret er (antall Wikipedia-språk). Fast for hver bankversjon.
-function tierOf(r,n){return r<Math.min(25,n*.25)?'vanlig':r<Math.min(100,n*.5)?'mindre':'sjelden'}
+// Fra 27. desember 2026: større lister, så flere kjente svar regnes som vanlige (4 %) og mindre vanlige (20 %)
+function tierOf(r,n){if(n>=500&&today()>='2026-12-27')return r<Math.max(60,n*.04)?'vanlig':r<Math.max(150,n*.2)?'mindre':'sjelden';
+  return r<Math.min(25,n*.25)?'vanlig':r<Math.min(100,n*.5)?'mindre':'sjelden'}
 // Ett skjult gullsvar per spørsmål og dag, likt for alle spillere. Trekkes blant middels kjente svar, så det går an å treffe det.
 function goldOf(id,n,day){const lo=Math.floor(n*.1),hi=Math.max(lo+1,Math.floor(n*.5));return lo+Math.floor(rng('gull:'+id+':'+day)()*(hi-lo))}
 async function loadIdx(){if(IDX.length)return IDX;const r=await fetch('banks/index.json',{cache:'no-cache'});if(!r.ok)throw new Error('index');IDX=await r.json();return IDX}
@@ -83,6 +85,8 @@ async function loadBank(id){
   const g=goldOf(id,j.a.length,today()),a=j.a.map(([q,name,keys,why,s],i)=>({q,name,keys:keys.split(';'),why,s,rank:i,tier:i===g?'gull':tierOf(i,j.a.length)}));
   const map=new Map(),st=new Map(),amb=new Map(Object.entries(j.amb||{}));
   for(const x of a)for(const k of x.keys){if(!map.has(k))map.set(k,x);const s=stem(k);if(!st.has(s))st.set(s,x)}
+  // Dyr og planter: «løvetann» kan være både slekten og arten. Da godtas det mest kjente med en gang, uten valg
+  for(const[k,names]of amb)if(j.cat==='dyr'||names.length===1){const x=a.find(y=>names.includes(y.name));if(x){map.set(k,x);amb.delete(k)}}
   for(const k of amb.keys()){const s=stem(k);if(!st.has(s))st.set(s,null)}
   return BANK[id]={...j,a,map,st,amb};
 }
@@ -92,8 +96,8 @@ function lev(a,b){const m=a.length,n=b.length;let p=[...Array(n+1).keys()];for(l
 function judge(b,input){
   const n=norm(input);if(!n)return null;
   if(b.map.has(n))return{a:b.map.get(n),kind:'exact'};
-  // Et uklart navn som er hovednavnet til nøyaktig ett svar («Bergen»), betyr det svaret
-  if(b.amb.has(n)){const own=b.a.filter(x=>norm(x.name)===n);return own.length===1?{a:own[0],kind:'exact'}:{amb:b.amb.get(n)}}
+  // Et uklart navn som er hovednavnet til et svar («Bergen»), betyr det svaret. Heter flere det samme, menes det mest kjente
+  if(b.amb.has(n)){const own=b.a.filter(x=>norm(x.name)===n);return own.length?{a:own[0],kind:'exact'}:{amb:b.amb.get(n)}}
   // Bøyde former: «løven», «løver», «eplene» → grunnformen
   for(const f of forms(n))if(b.map.has(f))return{a:b.map.get(f),kind:'exact'};
   const s=stem(n);if(b.st.has(s)){const a=b.st.get(s);return a?{a,kind:'exact'}:{amb:b.amb.get(n)||['flere svar']}}
@@ -192,17 +196,15 @@ const trailOf=p=>(COS.find(c=>c.t==='trail'&&c.id===p.trail)||COS[6]).v;
 // som fantes før dagen, så runden er lik hele dagen. Frøet er uendret fra Tankespor, så tidligere runder er de samme.
 // Fra DAILY2: bankene som har ventet lengst velges først (ingen gjentas så lenge det finnes ubrukte), og ingen kategori
 // fra gårsdagens dykk så lenge det går. Dagene før DAILY2 er uendret.
-// Fra DAILY3: bare spørsmålene i POOL, der alle kommer på noe og det finnes nisjesvar. Ett per kategori, lengst ventetid først.
-// Resten av bankene finnes fortsatt under Kategorier. Endres POOL, må det gjelde fra en ny dato, ellers endres rundene bakover.
-const DAILY2='2026-12-21',DAILY3='2026-12-27',DMEMO={};
-const POOL=new Set(('sekk kiosk skuff glemt bad yrke klaer verktoy hoytid palegg godteri cocktail frukt bakverk rett ost italiensk pattedyr fugl fisk insekt '+
-  'land hovedstad byeuropa kommune tvserie animasjon artist band instrument sjanger idrett fotballspiller vinter app bilmerke konsoll dataspill brettspill sykdom sprak').split(' '));
-function dailyIds(d){if(d<DAILY2)return dailyV1(d);if(DMEMO[d])return DMEMO[d];
+// Fra 27. desember 2026 følger dagens dykk en fast plan (js/plan.js, laget av tools/plan.mjs): bare brede spørsmål med minst
+// 500 svar, og samme spørsmål tidligst igjen etter 60 dager. Resten av bankene finnes fortsatt under Kategorier.
+const DAILY2='2026-12-21',DMEMO={};
+const planned=d=>PLAN.ids[Math.round((Date.parse(d)-Date.parse(PLAN.start))/864e5)];
+function dailyIds(d){if(d<DAILY2)return dailyV1(d);const pl=planned(d);if(pl&&pl.every(meta))return pl;if(DMEMO[d])return DMEMO[d];
   const back=n=>{const t=new Date(d+'T12:00:00');t.setDate(t.getDate()-n);return dstr(t)};
   const age={},yCats=new Set();for(let n=40;n>=1;n--)for(const x of dailyIds(back(n)))age[x]=n;   // dager siden sist brukt
   for(const x of dailyIds(back(1)))yCats.add(meta(x).cat);
-  const r=rng('tankespor:'+d),ny=d>=DAILY3,ok=IDX.filter(b=>b.n>=100&&(b.since||'')<d&&(!ny||POOL.has(b.id))).map(b=>({b,a:age[b.id]??99,j:r()}));
-  if(ny){const out=[],c=new Set();for(const o of ok.sort((x,y)=>y.a-x.a||x.j-y.j))if(out.length<5&&!c.has(o.b.cat)){c.add(o.b.cat);out.push(o.b.id)}return DMEMO[d]=out}
+  const r=rng('tankespor:'+d),ok=IDX.filter(b=>b.n>=100&&(b.since||'')<d).map(b=>({b,a:age[b.id]??99,j:r()}));
   const best=c=>ok.filter(o=>o.b.cat===c).sort((x,y)=>y.a-x.a||x.j-y.j)[0];
   const cats=[...new Set(ok.map(o=>o.b.cat))].map(c=>({c,o:best(c),j:r()})).sort((x,y)=>yCats.has(x.c)-yCats.has(y.c)||y.o.a-x.o.a||x.j-y.j);
   const out=cats.slice(0,5).map(x=>x.o.b.id);
@@ -515,7 +517,7 @@ V.regler=()=>{app.innerHTML=`<section class="sec"><div class="wrap" style="max-w
 V.redaktor=()=>{
   const p=P();
   app.innerHTML=`<section class="sec"><div class="wrap"><h1>Redaktør</h1>
-  <p class="muted">Faktiske tall fra svarbankene. Svarene er hentet fordi de oppfyller spørsmålets kriterier i Wikidata, med Wikidata-ID som kilde. Hverdagsbankene er håndskrevne lister uten ekstern kilde. Faktasjekkstatus: automatisk kontrollert, ingen svar er lest gjennom manuelt ennå. Spørsmål med færre enn 30 svar står som «under arbeid» og brukes ikke; dagens dykk bruker et utvalg brede banker med minst 100 svar.</p>
+  <p class="muted">Faktiske tall fra svarbankene. Svarene er hentet fordi de oppfyller spørsmålets kriterier i Wikidata, med Wikidata-ID som kilde. Hverdagsbankene er håndskrevne lister uten ekstern kilde. Faktasjekkstatus: automatisk kontrollert, ingen svar er lest gjennom manuelt ennå. Spørsmål med færre enn 30 svar står som «under arbeid» og brukes ikke; dagens dykk følger en fast plan med brede banker på minst 500 svar.</p>
   <div class="kpi"><div><span class="small muted">Spørsmål</span><b>${IDX.length}</b></div><div><span class="small muted">Godkjente svar</span><b>${fmt(IDX.reduce((s,b)=>s+b.n,0))}</b></div><div><span class="small muted">Kandidater</span><b>0</b></div><div><span class="small muted">Forslag fra deg</span><b>${p.reports.length}</b></div></div>
   <p><button class="btn teal" id="all">Last alle banker for varianter og uklare navn</button></p>
   <div class="scroll"><table><thead><tr><th>Spørsmål</th><th>Kategori</th><th>Nivå</th><th>Status</th><th>Godkjente</th><th>Varianter</th><th>Uklare navn</th><th>Bygget</th></tr></thead><tbody id="tb"></tbody></table></div>
