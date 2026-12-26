@@ -7,19 +7,22 @@ var NET={ok:false,off:0};let sb=null,me=null;
 async function netInit(){
   if(!window.supabase)return;
   try{sb=supabase.createClient(SB_URL,SB_KEY,{auth:{persistSession:true,detectSessionInUrl:true},db:{schema:'dyp'}});
-    const t0=Date.now(),{data,error}=await sb.rpc('server_now');if(error)throw error;NET.off=new Date(data)-(t0+Date.now())/2;NET.ok=true}
+    const t0=Date.now(),{data,error}=await sb.rpc('server_now');if(error)throw error;NET.off=new Date(data)-(t0+Date.now())/2}
   catch(e){console.warn('Spillserveren svarer ikke',e);NET.ok=false;drawAcct();return}
   // Søsterlenken fra Tidsdykk har med en engangsnøkkel (#sso=nøkkel.bruker-id) som logger inn samme konto her
   const sso=location.hash.match(/sso=(\w+)\.([\w-]+)/);if(sso)history.replaceState(null,'',location.pathname+location.search);
-  let s=(await sb.auth.getSession()).data.session;
+  const restored=await sb.auth.getSession();
+  if(restored.error){console.warn('Økten kunne ikke hentes',restored.error);return}
+  let s=restored.data.session;
   // Logget ut i ett av spillene = logget ut overalt: en økt som ikke finnes på serveren lenger, glemmes her også
-  if(s){const e=(await sb.auth.getUser()).error;if(e&&e.status>=400&&e.status<500){await sb.auth.signOut({scope:'local'});s=null}}
+  if(s){const e=(await sb.auth.getUser()).error;if(e&&['session_not_found','user_not_found','refresh_token_not_found'].includes(e.code)){await sb.auth.signOut({scope:'local'});s=null}}
   if(sso&&s?.user?.id!==sso[2]){const{data,error}=await sb.auth.verifyOtp({token_hash:sso[1],type:'magiclink'});if(error)console.warn('Engangsnøkkelen virket ikke',error);else s=data.session}
-  me=s?.user||null;
+  me=s?.user||null;NET.ok=true;
   sb.auth.onAuthStateChange((ev,s)=>{const was=me?.id;me=s?.user||null;
     if(ev==='PASSWORD_RECOVERY')setTimeout(()=>acct('nytt'),0);
     if(me&&me.id!==was&&!me.is_anonymous)setTimeout(()=>syncProg().catch(console.warn),0);drawAcct()});
   if(isAcct())syncProg().catch(console.warn);drawAcct();
+  if(isAcct()&&ld('guest-upgrade','')===me.id)setTimeout(()=>acct('nytt'),0);
   countVisit();document.addEventListener('visibilitychange',countVisit)}
 // Besøksteller: serveren får bare datoen for forrige besøk, aldri hvem det er. Ikke fra testkjøring på egen maskin.
 let visiting=false;
@@ -28,7 +31,25 @@ async function countVisit(){if(visiting||document.hidden||navigator.webdriver||/
   visiting=true;try{const{data,error}=await sb.schema('public').rpc('visit',{p_site:'dypdykk',p_last:last});if(error)throw error;sv('visit',data)}catch(e){console.warn('Besøket ble ikke talt',e)}visiting=false}
 const snow=()=>Date.now()+NET.off;
 function isAcct(){return!!me&&!me.is_anonymous}
-async function ensureUser(){if(me)return me;const{data,error}=await sb.auth.signInAnonymously();if(error)throw error;me=data.user;return me}
+let pendingGuest;
+async function restoreOrCreate(){
+  const current=await sb.auth.getSession();
+  if(current.error)throw current.error;
+  if(current.data.session)return me=current.data.session.user;
+  const {data,error}=await sb.auth.signInAnonymously();
+  if(error)throw error;
+  return me=data.user;
+}
+async function ensureUser(){
+  if(me)return me;
+  if(!pendingGuest){
+    const task=navigator.locks?.request
+      ? navigator.locks.request('dyp-guest-init',restoreOrCreate)
+      : restoreOrCreate();
+    pendingGuest=task.finally(()=>{pendingGuest=null});
+  }
+  return pendingGuest;
+}
 async function rpc(f,a){const{data,error}=await sb.rpc(f,a);if(error)throw new Error(error.message);return data}
 const OFF=`<div class="card"><h3>Ikke tilgjengelig i denne visningen</h3><p>Her får ikke Dypdykk kontakt med spillserveren, for eksempel i forhåndsvisningen i Claude, som blokkerer eksterne servere. Alt annet virker, og dykkene dine lagres på denne enheten.</p></div>`;
 const SUITK=Object.keys(SUITS);
@@ -90,7 +111,7 @@ function acct(mode=isAcct()?'meg':'inn'){
     pw=nw=>`<label for="ap" class="small">Passord${nw?' (minst 6 tegn)':''}</label><div class="pwrow"><input id="ap" class="f" type="password" autocomplete="${nw?'new-password':'current-password'}" minlength="6" required><button type="button" class="btn ghost sm" id="eye" aria-pressed="false">Vis</button></div>`;
   const body={
     inn:`<h2>Logg inn</h2><form id="af" class="aform">${em}${pw(0)}<button class="btn cta">Logg inn</button></form><p class="small"><button class="lnk" data-m="glemt">Glemt passord?</button></p><p>Ny her? <button class="lnk" data-m="ny">Opprett konto</button></p>`,
-    ny:`<h2>Opprett konto</h2><p class="small muted">Med konto følger dykkerjournalen, streaken og samlingen deg mellom enheter, du får ditt eget navn på topplisten, og du kan bli med i vennegrupper.</p><form id="af" class="aform"><label for="an2" class="small">Brukernavn</label><input id="an2" class="f" type="text" minlength="2" maxlength="24" required value="${esc(p.name)}" autocomplete="nickname">${em}${pw(1)}<button class="btn cta">Opprett konto</button></form><p>Har du konto? <button class="lnk" data-m="inn">Logg inn</button></p>`,
+    ny:`<h2>Opprett konto</h2><p class="small muted">Med konto følger dykkerjournalen, streaken og samlingen deg mellom enheter, du får ditt eget navn på topplisten, og du kan bli med i vennegrupper.</p><form id="af" class="aform"><label for="an2" class="small">Brukernavn</label><input id="an2" class="f" type="text" minlength="2" maxlength="24" required value="${esc(p.name)}" autocomplete="nickname">${em}${me?.is_anonymous?'<p class="small">Du beholder resultatene dine. Velg passord etter at e-postadressen er bekreftet.</p>':pw(1)}<button class="btn cta">Opprett konto</button></form><p>Har du konto? <button class="lnk" data-m="inn">Logg inn</button></p>`,
     glemt:`<h2>Glemt passord</h2><p class="small muted">Du får en e-post med en lenke for å velge nytt passord.</p><form id="af" class="aform">${em}<button class="btn cta">Send lenke</button></form><p><button class="lnk" data-m="inn">Tilbake</button></p>`,
     nytt:`<h2>Velg nytt passord</h2><form id="af" class="aform">${pw(1)}<button class="btn cta">Lagre passord</button></form>`,
     meg:`<div class="who">${avatar(coatOf(p),56)}<div><h2 style="margin:0">${esc(p.name||'Min konto')}</h2><p class="small muted" style="margin:0">Innlogget som ${esc(me?.email||'')}</p></div></div>
@@ -107,13 +128,30 @@ function acct(mode=isAcct()?'meg':'inn'){
     const v=i=>$(i)?.value.trim();
     try{if(mode==='inn'){const{error}=await sb.auth.signInWithPassword({email:v('#ae'),password:$('#ap').value});if(error)throw error;close();toast('Du er logget inn.')}
       else if(mode==='ny'){const q=P();q.name=v('#an2').slice(0,24);sv('prof',q);
-        // En gjest som har fullført dagens dykk, telles bare én gang i dag: gjesteresultatet flyttes til kontoen
-        if(me?.is_anonymous)await rpc('drop_guest_day',{p_day:today()}).catch(()=>{});
+        // Behold samme ID og alle resultater. Passord velges etter bekreftet e-post.
+        const current=await sb.auth.getSession();
+        if(current.error)throw current.error;
+        const guest=current.data.session?.user;
+        if(guest?.is_anonymous){
+          sv('guest-upgrade',guest.id);
+          const linked=await sb.auth.updateUser({email:v('#ae'),data:{name:q.name}},
+            {emailRedirectTo:location.origin+location.pathname});
+          if(linked.error){localStorage.removeItem('ts-guest-upgrade');throw linked.error}
+          me=linked.data.user;
+          if(me.is_anonymous){
+            msg('Bekreft e-postadressen i samme nettleser. Velg deretter passord. Du beholder gjesteresultatene.');
+          }else{
+            await syncProg();close();acct('nytt');
+          }
+          btn.disabled=false;return;
+        }
+        if(!$('#ap')){msg('Økten har endret seg. Åpne skjemaet på nytt.');btn.disabled=false;return}
+        if(guest)throw Error('Du er allerede logget inn. Last siden på nytt.');
         const{data,error}=await sb.auth.signUp({email:v('#ae'),password:$('#ap').value,options:{data:{name:q.name}}});if(error)throw error;
         if(!data.session){msg('Kontoen er opprettet. Sjekk e-posten din for å bekrefte den, og logg så inn.');btn.disabled=false;return}
         me=data.user;await syncProg();close();toast('Kontoen er opprettet. Dykkerjournalen din er lagret på den.')}
       else if(mode==='glemt'){const{error}=await sb.auth.resetPasswordForEmail(v('#ae'),{redirectTo:location.href.split('#')[0]});if(error)throw error;msg('Hvis det finnes en konto med den adressen, er lenken sendt nå.')}
-      else if(mode==='nytt'){const{error}=await sb.auth.updateUser({password:$('#ap').value});if(error)throw error;close();toast('Passordet er endret.')}
+      else if(mode==='nytt'){const{error}=await sb.auth.updateUser({password:$('#ap').value});if(error)throw error;localStorage.removeItem('ts-guest-upgrade');close();toast('Passordet er lagret.')}
       else{const q=P();q.name=shName(v('#an2'));sv('prof',q);const pubOn=$('#apub').checked;
         const[a,b]=await Promise.all([sb.from('profiles').upsert({id:me.id,name:q.name,public:pubOn,progress:q,updated_at:new Date().toISOString()}),pub().upsert({id:me.id,name:q.name,hidden:!pubOn,updated_at:new Date().toISOString()})]);
         if(a.error||b.error)throw a.error||b.error;drawAcct();close();toast('Lagret. Navnet gjelder også i Tidsdykk.')}}
@@ -164,8 +202,18 @@ V.besok=async()=>{
   const of=p=>all.filter(x=>x.period===p),n=(p,d)=>of(p).find(x=>x.start===d)?.n||0,mon=back((T(oslo).getDay()+6)%7),
     dag=d=>T(d).toLocaleDateString('nb-NO',{weekday:'short',day:'numeric',month:'short'}),
     tab=(t,h,rows)=>`<h2 style="margin-top:28px">${t}</h2><div class="scroll"><table><thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  const summary=await Promise.resolve(sb.rpc('player_summary')).catch(()=>null);
+  if(!here()||!isAcct())return;
+  const stats=summary?.data;
+  const players=stats?`<h2>Unike spillere</h2>
+    <p>${fmt(+stats.players)} totalt · ${fmt(+stats.guests)} gjester · ${fmt(stats.players-stats.guests)} med konto</p>
+    <p class="small muted">Én spiller per bruker-ID med resultat i dagens dykk eller kategorier. Ny betyr første registrerte spilledag. Samme person kan ha flere ID-er.</p>
+    ${tab('Spillere per dag',['Dag','Aktive','Nye','Tilbake','Andel tilbake'],
+      stats.days.map(x=>[dag(x.day),fmt(+x.active),fmt(+x.fresh),fmt(+x.returning_players),x.active?Math.round(100*x.returning_players/x.active)+' %':'–']))}`:
+    '<p>Spillerstatistikken er ikke tilgjengelig ennå.</p>';
   app.innerHTML=wrap(`<p>Bare du ser dette.</p>
    <div class="steps vis">${[['I dag',n('day',oslo)],['Denne uken',n('week',mon)],['Denne måneden',n('month',oslo.slice(0,8)+'01')]].map(([t,v])=>`<div class="card"><p class="small" style="margin:0">${t}</p><b>${fmt(v)}</b><p class="small muted" style="margin:0">besøkende</p></div>`).join('')}</div>
+   ${players}
    ${tab('Per dag',['Dag','Besøkende','Fullførte dagens dykk'],days.map((d,i)=>[dag(d),d<VISIT0?'–':fmt(n('day',d)),fmt(done[i])]))}
    ${tab('Per uke',['Uke fra','Besøkende'],of('week').map(x=>[dag(x.start),fmt(x.n)]))}
    ${tab('Per måned',['Måned','Besøkende'],of('month').map(x=>[T(x.start).toLocaleDateString('nb-NO',{month:'long',year:'numeric'}),fmt(x.n)]))}
