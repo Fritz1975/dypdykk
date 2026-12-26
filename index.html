@@ -326,7 +326,7 @@ footer .btn{min-height:36px}.frow{display:flex;gap:14px;align-items:center;flex-
 .sea .swim{animation:swim var(--t) linear infinite;animation-delay:var(--dl)}
 @keyframes swim{0%{transform:translateX(0) scaleX(1)}49.9%{transform:translateX(var(--d)) scaleX(1)}50%{transform:translateX(var(--d)) scaleX(-1)}99.9%{transform:translateX(0) scaleX(-1)}}
 .sea .tail{transform-box:fill-box;transform-origin:right center;animation:tail .5s ease-in-out infinite alternate}@keyframes tail{to{transform:scaleY(.6) rotate(6deg)}}
-.sea .school{animation:school var(--t) ease-in-out infinite alternate}@keyframes school{to{transform:translate(var(--d),18px)}}
+.sea .school{animation:school calc(2 * var(--t)) ease-in-out infinite}@keyframes school{0%,100%{transform:translate(0,0) scaleX(1)}49.99%{transform:translate(var(--d),18px) scaleX(1)}50%{transform:translate(var(--d),18px) scaleX(-1)}99.99%{transform:translate(0,0) scaleX(-1)}}
 .sea .kelp,.sea .tent{transform-box:fill-box;transform-origin:bottom center;animation:sway 6s ease-in-out infinite;animation-delay:var(--dl)}@keyframes sway{50%{transform:rotate(4deg)}}
 .sea .jelly{animation:jelly 7s ease-in-out infinite;animation-delay:var(--dl)}@keyframes jelly{50%{transform:translateY(-26px)}}
 .sea .jt{animation:jt 2.4s ease-in-out infinite;animation-delay:var(--dl);transform-box:fill-box;transform-origin:top}@keyframes jt{50%{transform:skewX(8deg)}}
@@ -370,7 +370,7 @@ new ResizeObserver(hh).observe(h);addEventListener('scroll',()=>h.classList.togg
 </nav>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.js"></script>
 <script src="norm.js?v=30"></script><script src="js/motor.js?v=30"></script>
-<script src="js/art.js?v=30"></script>
+<script src="js/art.js?v=31"></script>
 <script>
 document.getElementById('lg').innerHTML=LOGO;
 
