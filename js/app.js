@@ -192,12 +192,17 @@ const trailOf=p=>(COS.find(c=>c.t==='trail'&&c.id===p.trail)||COS[6]).v;
 // som fantes før dagen, så runden er lik hele dagen. Frøet er uendret fra Tankespor, så tidligere runder er de samme.
 // Fra DAILY2: bankene som har ventet lengst velges først (ingen gjentas så lenge det finnes ubrukte), og ingen kategori
 // fra gårsdagens dykk så lenge det går. Dagene før DAILY2 er uendret.
-const DAILY2='2026-12-21',DMEMO={};
+// Fra DAILY3: bare spørsmålene i POOL, der alle kommer på noe og det finnes nisjesvar. Ett per kategori, lengst ventetid først.
+// Resten av bankene finnes fortsatt under Kategorier. Endres POOL, må det gjelde fra en ny dato, ellers endres rundene bakover.
+const DAILY2='2026-12-21',DAILY3='2026-12-27',DMEMO={};
+const POOL=new Set(('sekk kiosk skuff glemt bad yrke klaer verktoy hoytid palegg godteri cocktail frukt bakverk rett ost italiensk pattedyr fugl fisk insekt '+
+  'land hovedstad byeuropa kommune tvserie animasjon artist band instrument sjanger idrett fotballspiller vinter app bilmerke konsoll dataspill brettspill sykdom sprak').split(' '));
 function dailyIds(d){if(d<DAILY2)return dailyV1(d);if(DMEMO[d])return DMEMO[d];
   const back=n=>{const t=new Date(d+'T12:00:00');t.setDate(t.getDate()-n);return dstr(t)};
   const age={},yCats=new Set();for(let n=40;n>=1;n--)for(const x of dailyIds(back(n)))age[x]=n;   // dager siden sist brukt
   for(const x of dailyIds(back(1)))yCats.add(meta(x).cat);
-  const r=rng('tankespor:'+d),ok=IDX.filter(b=>b.n>=100&&(b.since||'')<d).map(b=>({b,a:age[b.id]??99,j:r()}));
+  const r=rng('tankespor:'+d),ny=d>=DAILY3,ok=IDX.filter(b=>b.n>=100&&(b.since||'')<d&&(!ny||POOL.has(b.id))).map(b=>({b,a:age[b.id]??99,j:r()}));
+  if(ny){const out=[],c=new Set();for(const o of ok.sort((x,y)=>y.a-x.a||x.j-y.j))if(out.length<5&&!c.has(o.b.cat)){c.add(o.b.cat);out.push(o.b.id)}return DMEMO[d]=out}
   const best=c=>ok.filter(o=>o.b.cat===c).sort((x,y)=>y.a-x.a||x.j-y.j)[0];
   const cats=[...new Set(ok.map(o=>o.b.cat))].map(c=>({c,o:best(c),j:r()})).sort((x,y)=>yCats.has(x.c)-yCats.has(y.c)||y.o.a-x.o.a||x.j-y.j);
   const out=cats.slice(0,5).map(x=>x.o.b.id);
@@ -401,7 +406,7 @@ V.resultat=()=>{
     if(!$('#seq'))return;S.skip=false;show();snd(r.record?'rekord':'slutt')})()};
 function drawCard(r){
   const p=P(),z=zoneOf(r.pts),st=streak(p),next=MILES.find(n=>n>st),rare=r.ans.filter(a=>a.a).sort((a,b)=>b.pts-a.pts)[0],rec=bestDaily(p);
-  const fact=rare&&rare.a.why;
+  const fact=rare&&/^Q\d/.test(rare.a.q)&&rare.a.why;   // håndskrevne svar har ingen beskrivelse
   $('#rc').innerHTML=`<div class="rtop"><div><p class="muted" style="margin:0">${esc(r.label)}${r.practice?' · øvingsdykk':''}</p>
     <div class="bigd"><b>${fmt(r.pts)}</b> m</div><p class="zone-n">${z[0]} · ${fmt(r.pts)} poeng</p></div>
     <div class="gauge-mini" aria-hidden="true"><i style="height:${r.pts/25}%"></i></div></div>
@@ -503,14 +508,14 @@ V.regler=()=>{app.innerHTML=`<section class="sec"><div class="wrap" style="max-w
   <h3>Gyldighet og sjeldenhet</h3><p>Gyldig betyr at svaret oppfyller kriteriene i spørsmålet. Sjeldenhet sier hvor få som kommer på det. Vanlig svar 50 m, mindre vanlig 150 m, sjeldent 300 m. Hvert spørsmål har dessuten ett skjult gullsvar som gir 500 m. Gullsvaret byttes hver dag og er det samme for alle. Ett poeng er én meter, og 2 500 meter er maks. Inntil det finnes nok svar fra ekte spillere, er sjeldenheten et redaksjonelt anslag ut fra hvor kjent svaret er (antall språk med Wikipedia-artikkel). Verdiene er faste for hver versjon av en svarbank og endres aldri midt i en runde. Ingen prosentandeler vises før de bygger på ekte spillerdata.</p>
   <h3>Toppliste</h3><p>Et dykk på nøyaktig 2 500 meter (500 poeng på alle fem) vises ikke på den offentlige topplisten. Det lagres i journalen din og merkes som utelatt etter spillregelen. Poengsummen alene sier ikke at noen har jukset.</p>
   <h3>Foreslå svar</h3><p>Etter dykket kan du foreslå svar som mangler. Et forslag gir aldri poeng i et dykk som er spilt. Godkjente forslag legges inn i neste versjon av svarbanken, likt for alle.</p>
-  <h3>Svarbankene</h3><p>Svarene er hentet fra Wikidata fordi de oppfyller kriteriene, og navnevarianter på flere språk teller som samme svar. De er kontrollert automatisk, ikke lest gjennom av et menneske ett for ett, så feil i Wikidata kan slippe gjennom.</p></div></section>`};
+  <h3>Svarbankene</h3><p>De fleste svarene er hentet fra Wikidata fordi de oppfyller kriteriene. Hverdagsspørsmål som «skolesekk» og «kiosk» har egne lister vi har skrevet selv. I Wikidata-bankene er svarene valgt automatisk, og navnevarianter på flere språk teller som samme svar. De er kontrollert automatisk, ikke lest gjennom av et menneske ett for ett, så feil i Wikidata kan slippe gjennom.</p></div></section>`};
 
 /* Dykkerduell: se js/duell.js */
 /* ---------- redaktør ---------- */
 V.redaktor=()=>{
   const p=P();
   app.innerHTML=`<section class="sec"><div class="wrap"><h1>Redaktør</h1>
-  <p class="muted">Faktiske tall fra svarbankene. Alle svar i en bank er hentet fordi de oppfyller spørsmålets kriterier i Wikidata, og hvert har Wikidata-ID som kilde. Faktasjekkstatus: automatisk kontrollert, ingen svar er lest gjennom manuelt ennå. Spørsmål med færre enn 30 svar står som «under arbeid» og brukes ikke; dagens dykk bruker bare banker med minst 100 svar.</p>
+  <p class="muted">Faktiske tall fra svarbankene. Svarene er hentet fordi de oppfyller spørsmålets kriterier i Wikidata, med Wikidata-ID som kilde. Hverdagsbankene er håndskrevne lister uten ekstern kilde. Faktasjekkstatus: automatisk kontrollert, ingen svar er lest gjennom manuelt ennå. Spørsmål med færre enn 30 svar står som «under arbeid» og brukes ikke; dagens dykk bruker et utvalg brede banker med minst 100 svar.</p>
   <div class="kpi"><div><span class="small muted">Spørsmål</span><b>${IDX.length}</b></div><div><span class="small muted">Godkjente svar</span><b>${fmt(IDX.reduce((s,b)=>s+b.n,0))}</b></div><div><span class="small muted">Kandidater</span><b>0</b></div><div><span class="small muted">Forslag fra deg</span><b>${p.reports.length}</b></div></div>
   <p><button class="btn teal" id="all">Last alle banker for varianter og uklare navn</button></p>
   <div class="scroll"><table><thead><tr><th>Spørsmål</th><th>Kategori</th><th>Nivå</th><th>Status</th><th>Godkjente</th><th>Varianter</th><th>Uklare navn</th><th>Bygget</th></tr></thead><tbody id="tb"></tbody></table></div>

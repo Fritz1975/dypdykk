@@ -5,6 +5,7 @@
 // Navnevarianter som peker på flere svar i samme bank lagres som «uklare», så spillet kan be om et mer presist svar.
 import fs from 'node:fs';
 import { createRequire } from 'node:module';
+import { EGNE } from './egne.mjs';
 const ROOT = new URL('..', import.meta.url).pathname;
 const { norm } = createRequire(import.meta.url)(ROOT + 'norm.js');
 
@@ -169,8 +170,6 @@ const B = {
     def: 'Yrker og profesjoner med norsk navn i Wikidata.', where: `?i wdt:P31/wdt:P279* wd:Q28640.` },
   klaer: { cat: 'hverdag', lvl: 1, q: 'Nevn et klesplagg', hint: 'Navnet på plagget', nb: 1, min: 3, cap: 1000, why: 'Klesplagg',
     def: 'Klesplagg, sko og hodeplagg med norsk navn i Wikidata.', where: C('Q11460') },
-  verktoy: { cat: 'hverdag', lvl: 2, q: 'Nevn et verktøy', hint: 'Navnet på verktøyet', nb: 1, min: 3, cap: 1000, why: 'Verktøy',
-    def: 'Håndverktøy og annet verktøy med norsk navn i Wikidata.', where: C('Q39546') },
   hoytid: { cat: 'hverdag', lvl: 2, q: 'Nevn en høytid eller merkedag', hint: 'Navnet på dagen', nb: 1, min: 3, cap: 1000, why: 'Høytid',
     def: 'Høytider, helligdager og merkedager fra hele verden med norsk navn i Wikidata.', where: C('Q1445650', 'Q1197685') },
   // ---- Språk og ord
@@ -223,7 +222,17 @@ function variants(s, person, surname, short) {
   return [...out];
 }
 
+// Håndskrevet bank: rekkefølgen i lista er sjeldenheten. Samme navn på to svar er en feil i lista og stopper byggingen.
+function buildOwn(id) {
+  const b = EGNE[id], own = new Map(), a = b.t.trim().split('\n').map(l => {
+    const [name, al = ''] = l.split('|'), keys = [...new Set([name, ...al.split(';')].map(norm).filter(Boolean))];
+    for (const k of keys) { if (own.has(k)) throw new Error(`«${k}» står både på ${own.get(k)} og ${name}`); own.set(k, name) }
+    return [`${id}:${norm(name).replace(/ /g, '-')}`, name, keys.join(';'), b.why, 0] });
+  fs.writeFileSync(ROOT + `banks/${id}.json`, JSON.stringify({ id, cat: b.cat, lvl: b.lvl, q: b.q, hint: b.hint, def: b.def, made: new Date().toISOString().slice(0, 10), kilde: 'Redaksjonell liste', n: a.length, amb: {}, a }));
+  console.log(id, 'lagret', a.length, 'svar');
+}
 async function build(id) {
+  if (EGNE[id]) return buildOwn(id);
   const b = B[id];
   const nbf = b.nb ? `?i rdfs:label ?nbl. FILTER(LANG(?nbl) = 'nb' || LANG(?nbl) = 'nn')` : '';
   // add: kjente svar som kriteriespørringen bommer på (f.eks. husdyr uten overordnet takson); drop: dubletter som «Kongeriket Danmark»
@@ -296,12 +305,14 @@ async function build(id) {
 // since: første dag banken fantes. Den beholdes ved ombygging, så dagsrunden for en gitt dato aldri endres.
 function writeIndex() {
   let old = []; try { old = JSON.parse(fs.readFileSync(ROOT + 'banks/index.json')) } catch {}
-  const list = Object.keys(B).filter(id => fs.existsSync(ROOT + `banks/${id}.json`)).map(id => {
+  const list = [...Object.keys(B), ...Object.keys(EGNE)].filter(id => fs.existsSync(ROOT + `banks/${id}.json`)).map(id => {
     const j = JSON.parse(fs.readFileSync(ROOT + `banks/${id}.json`)); return { id, cat: j.cat, lvl: j.lvl, q: j.q, hint: j.hint, def: j.def, n: j.n, made: j.made, since: old.find(o => o.id === id)?.since || j.made } });
+  // Rekkefølgen styrer trekningen av dagens dykk: gamle banker beholder plassen, nye legges sist
+  const pos = id => { const i = old.findIndex(o => o.id === id); return i < 0 ? 1e9 : i }; list.sort((x, y) => pos(x.id) - pos(y.id));
   fs.writeFileSync(ROOT + 'banks/index.json', JSON.stringify(list, null, 0).replace(/},{/g, '},\n{'));
   console.log('indeks:', list.length, 'banker,', list.reduce((s, x) => s + x.n, 0), 'svar');
 }
 // --index: bare skriv oversikten på nytt fra bankene som finnes
-const args = process.argv.slice(2), which = args[0] === '--index' ? [] : args.length ? args : Object.keys(B);
-for (const id of which) { if (!B[id]) { console.error('ukjent bank', id); continue } try { await build(id) } catch (e) { console.error(id, 'feilet:', e.message) } }
+const args = process.argv.slice(2), which = args[0] === '--index' ? [] : args.length ? args : [...Object.keys(B), ...Object.keys(EGNE)];
+for (const id of which) { if (!B[id] && !EGNE[id]) { console.error('ukjent bank', id); continue } try { await build(id) } catch (e) { console.error(id, 'feilet:', e.message) } }
 writeIndex();
