@@ -404,6 +404,15 @@ footer .btn{min-height:36px}.frow{display:flex;gap:14px;align-items:center;flex-
 .contact-item{overflow-wrap:anywhere;margin:15px 0}
 .contact-item p{white-space:pre-wrap}
 @media(max-width:560px){.contact-form .half{grid-column:1/-1}.contact-form button{width:100%}}
+.btn.mail-link{position:relative;overflow:visible}
+.mail-count{position:absolute;right:-11px;top:-12px;min-width:28px;height:28px;padding:0 4px;display:grid;place-items:center;border-radius:99px;background:#d72848;color:white;font:800 13px/1 Figtree,sans-serif;border:2px solid #093453;box-shadow:0 3px 9px #00152f55}
+.mail-count:empty{display:none}
+.mail-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.contact-item summary{cursor:pointer;font-size:18px;font-weight:800}
+.contact-item summary small{display:block;font-size:14px;font-weight:500;margin:4px 0}
+.contact-item.fresh{border-color:#28d7c6}
+.contact-item.fresh summary:before{content:'Ulest';font-size:12px;padding:3px 8px;color:#06233b;background:#66ead8;border-radius:20px;margin-right:8px}
+.contact-item .danger{color:#ffb6bd}
 </style>
 </head>
 <body>
@@ -799,24 +808,76 @@ const visits=V.besok;
 V.besok=async()=>{
  await visits();
  const heading=app.querySelector('h1');
- if(location.hash==='#besok'&&heading&&isAcct()&&(await sb.schema('public').rpc('is_admin')).data)
- heading.insertAdjacentHTML('afterend','<a class="btn teal sm" href="#meldinger">Meldinger fra spillere</a>')
+ if(location.hash!=='#besok'||!heading||!isAcct()||!(await sb.schema('public').rpc('is_admin')).data||!heading.isConnected)return;
+ heading.insertAdjacentHTML('afterend','<a class="btn teal sm mail-link" href="#meldinger">Meldinger fra spillere<span class="mail-count" aria-hidden="true"></span></a>');
+ const link=heading.nextElementSibling;
+ async function refresh(){
+  if(!link.isConnected)return;
+  try{
+   const n=await rpc('contact_unread',{});
+   link.querySelector('.mail-count').textContent=n>99?'99+':n>1?n+'+':n===1?'1':'';
+   link.setAttribute('aria-label','Meldinger fra spillere, '+n+' ulest'+(n===1?'':'e'))
+  }catch{}
+  if(link.isConnected)setTimeout(refresh,30000)
+ }
+ refresh()
 };
 V.meldinger=()=>{
- app.innerHTML='<section class="sec"><div class="wrap contact-wrap"><h1>Meldinger fra spillere</h1><div id="inbox"></div></div></section>';
- const box=app.querySelector('#inbox');
- let offset=0;
+ app.innerHTML='<section class="sec"><div class="wrap contact-wrap"><a href="#besok">← Besøkende</a><h1 style="margin-top:18px">Meldinger fra spillere</h1><div class="mail-tabs"></div><div id="inbox"></div></div></section>';
+ const box=app.querySelector('#inbox'),tabs=app.querySelector('.mail-tabs');
+ let offset=0,folder='inbox',seq=0;
+ const folders={inbox:'Innboks',archive:'Arkiv',trash:'Papirkurv'};
+ function button(parent,label,action,extra='ghost'){
+  const b=document.createElement('button');b.className='btn sm '+extra;b.textContent=label;b.onclick=action;parent.append(b);return b
+ }
+ function draw(r){
+  const card=document.createElement('details');card.className='card contact-item'+(r.opened?'':' fresh');
+  card.innerHTML=`<summary>${esc(r.subject)}<small class="muted">${esc(r.category)} · ${new Date(r.created_at).toLocaleString('nb-NO',{timeZone:'Europe/Oslo'})}</small></summary><p>${esc(r.body)}</p><b>${esc(r.sender)}</b> · <a href="mailto:${encodeURIComponent(r.email).replace('%40','@')}">${esc(r.email)}</a><div class="mail-tabs"></div>`;
+  const actions=card.lastElementChild;
+  let busy=false;
+  async function change(op){
+   if(busy||!card.isConnected)return;
+   if(op==='purge'&&!confirm('Slette meldingen permanent? Dette kan ikke angres.'))return;
+   busy=true;actions.querySelectorAll('button').forEach(b=>b.disabled=true);
+   try{
+    if(!await rpc('contact_change',{mid:r.id,op}))throw Error();
+    if(!card.isConnected)return;
+    if(op==='read'||op==='unread'){
+     r.opened=op==='read';card.classList.toggle('fresh',!r.opened);
+     if(!r.opened)card.open=false;
+     controls()
+    }else{toast(({archive:'Arkivert',trash:'Flyttet til papirkurven',inbox:'Flyttet til innboksen',purge:'Slettet permanent'})[op]);load()}
+   }catch{toast('Kunne ikke lagre endringen. Prøv igjen.')}
+   finally{busy=false;actions.querySelectorAll('button').forEach(b=>b.disabled=false)}
+  }
+  function controls(){
+   actions.replaceChildren();
+   if(folder==='inbox')button(actions,r.opened?'Merk som ulest':'Merk som lest',()=>change(r.opened?'unread':'read'));
+   if(!r.opened)return;
+   if(folder==='inbox')button(actions,'Arkiver',()=>change('archive'),'teal');
+   else button(actions,'Til innboksen',()=>change('inbox'),'teal');
+   button(actions,folder==='trash'?'Slett permanent':'Slett',()=>change(folder==='trash'?'purge':'trash'),'ghost danger')
+  }
+  card.ontoggle=()=>{if(card.open&&!r.opened)change('read')};
+  controls();box.append(card)
+ }
  async function load(){
+  const token=++seq;
+  tabs.replaceChildren();
+  for(const [k,v] of Object.entries(folders))button(tabs,v,()=>{folder=k;offset=0;load()},folder===k?'teal':'ghost').setAttribute('aria-pressed',String(folder===k));
   box.textContent='Henter meldinger …';
   try{
-   const rows=await rpc('contact_inbox',{skip_rows:offset});
-   box.innerHTML=rows.map(r=>`<article class="card contact-item"><small class="muted">${esc(r.category)} · ${new Date(r.created_at).toLocaleString('nb-NO',{timeZone:'Europe/Oslo'})}</small><h3>${esc(r.subject)}</h3><p>${esc(r.body)}</p><b>${esc(r.sender)}</b> · <a href="mailto:${encodeURIComponent(r.email).replace('%40','@')}">${esc(r.email)}</a></article>`).join('')||'<p>Ingen meldinger her ennå.</p>';
-   for(const [label,step] of [['Nyere',-20],['Eldre',20]])if(step<0?offset>0:rows.length===20){const b=document.createElement('button');b.className='btn ghost sm';b.textContent=label;b.onclick=()=>{offset+=step;load()};box.append(b)}
-  }catch{box.textContent='Kun administrator kan lese meldinger. Logg inn og prøv igjen.'}
+   const rows=await rpc('contact_list',{bucket:folder,skip_rows:offset});
+   if(token!==seq||!box.isConnected)return;
+   if(!rows.length&&offset){offset-=20;return load()}
+   box.textContent=rows.length?'':({inbox:'Ingen meldinger her ennå.',archive:'Arkivet er tomt.',trash:'Papirkurven er tom.'})[folder];
+   rows.slice(0,20).forEach(draw);
+   if(offset)button(box,'Nyere',()=>{offset-=20;load()});
+   if(rows.length>20)button(box,'Eldre',()=>{offset+=20;load()})
+  }catch{if(token===seq)box.textContent='Kunne ikke hente meldingene. Sjekk at du er logget inn som administrator.'}
  }
  load()
 };
-
 function install(){
  document.querySelectorAll(".card.mode").forEach(card=>card.setAttribute("data-nosnippet",""));
  const head=document.querySelector('.jhead .wrap');
