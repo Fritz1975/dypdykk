@@ -158,7 +158,7 @@ V.besok=async()=>{
   const adm=isAcct()&&(await sb.schema('public').rpc('is_admin')).data;if(!here())return;
   if(!adm){app.innerHTML=wrap(`<p>Denne siden er bare for administratoren av Dypdykk.</p>${isAcct()?'':'<button class="btn cta" id="bi">Logg inn</button>'}`);$('#bi')&&($('#bi').onclick=()=>acct('inn'));return}
   const oslo=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Oslo'}),T=d=>new Date(d+'T12:00:00'),back=n=>{const t=T(oslo);t.setDate(t.getDate()-n);return dstr(t)},days=[...Array(14).keys()].map(back).filter(d=>d>='2026-12-19');   // resultater finnes fra 19. desember
-  let all,done;try{const[r,...c]=await Promise.all([sb.schema('public').rpc('visit_stats'),...days.map(d=>rpc('day_count',{p_day:d}))]);if(r.error)throw r.error;all=r.data.filter(x=>x.site==='dypdykk');done=c}
+  let all,done,sted;try{const[r,m,...c]=await Promise.all([sb.schema('public').rpc('visit_stats'),sb.schema('public').rpc('visit_map'),...days.map(d=>rpc('day_count',{p_day:d}))]);if(r.error||m.error)throw r.error||m.error;sted=m.data.filter(x=>x.site==='dypdykk');all=r.data.filter(x=>x.site==='dypdykk');done=c}
   catch(e){console.warn(e);if(here())app.innerHTML=wrap('<p>Tallene kunne ikke hentes akkurat nå. Last siden på nytt.</p>');return}
   if(!here())return;
   const of=p=>all.filter(x=>x.period===p),n=(p,d)=>of(p).find(x=>x.start===d)?.n||0,mon=back((T(oslo).getDay()+6)%7),
@@ -166,6 +166,7 @@ V.besok=async()=>{
     tab=(t,h,rows)=>`<h2 style="margin-top:28px">${t}</h2><div class="scroll"><table><thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
   app.innerHTML=wrap(`<p>Bare du ser dette.</p>
    <div class="steps vis">${[['I dag',n('day',oslo)],['Denne uken',n('week',mon)],['Denne måneden',n('month',oslo.slice(0,8)+'01')]].map(([t,v])=>`<div class="card"><p class="small" style="margin:0">${t}</p><b>${fmt(v)}</b><p class="small muted" style="margin:0">besøkende</p></div>`).join('')}</div>
+   <h2 style="margin-top:28px">Hvor besøkene kommer fra</h2>${stedskart(sted)}
    ${tab('Per dag',['Dag','Besøkende','Fullførte dagens dykk'],days.map((d,i)=>[dag(d),d<VISIT0?'–':fmt(n('day',d)),fmt(done[i])]))}
    ${tab('Per uke',['Uke fra','Besøkende'],of('week').map(x=>[dag(x.start),fmt(x.n)]))}
    ${tab('Per måned',['Måned','Besøkende'],of('month').map(x=>[T(x.start).toLocaleDateString('nb-NO',{month:'long',year:'numeric'}),fmt(x.n)]))}
