@@ -407,9 +407,6 @@ footer .btn{min-height:36px}.frow{display:flex;gap:14px;align-items:center;flex-
 .contact-item{overflow-wrap:anywhere;margin:15px 0}
 .contact-item p{white-space:pre-wrap}
 @media(max-width:560px){.contact-form .half{grid-column:1/-1}.contact-form button{width:100%}}
-.btn.mail-link{position:relative;overflow:visible}
-.mail-count{position:absolute;right:-11px;top:-12px;min-width:28px;height:28px;padding:0 4px;display:grid;place-items:center;border-radius:99px;background:#d72848;color:white;font:800 13px/1 Figtree,sans-serif;border:2px solid #093453;box-shadow:0 3px 9px #00152f55}
-.mail-count:empty{display:none}
 .mail-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
 .contact-item summary{cursor:pointer;font-size:18px;font-weight:800}
 .contact-item summary small{display:block;font-size:14px;font-weight:500;margin:4px 0}
@@ -484,9 +481,8 @@ document.getElementById('lg').innerHTML=LOGO;
 
 </script>
 <script src="js/plan.js?v=32"></script>
-<script src="js/app.js?v=34"></script>
-<script src="js/kart.js?v=33"></script>
-<script src="js/online.js?v=33"></script>
+<script src="js/app.js?v=35"></script>
+<script src="js/online.js?v=34"></script>
 <script src="js/duell.js?v=32"></script>
 <script>
 /* Dypdykk – havliv. Bare i forsiden, egne solodykk og journalen. */
@@ -835,27 +831,9 @@ V.kontakt=()=>{
   finally{btn.disabled=false;btn.textContent='Send melding'}
  };
 };
-const visits=V.besok;
-V.besok=async()=>{
- await visits();
- const heading=app.querySelector('h1');
- if(location.hash!=='#besok'||!heading||!isAcct()||!(await sb.schema('public').rpc('is_admin')).data||!heading.isConnected)return;
- heading.insertAdjacentHTML('afterend','<a class="btn teal sm mail-link" href="#meldinger">Meldinger fra spillere<span class="mail-count" aria-hidden="true"></span></a>');
- const link=heading.nextElementSibling;
- async function refresh(){
-  if(!link.isConnected)return;
-  try{
-   const n=await rpc('contact_unread',{});
-   link.querySelector('.mail-count').textContent=n>99?'99+':n>1?n+'+':n===1?'1':'';
-   link.setAttribute('aria-label','Meldinger fra spillere, '+n+' ulest'+(n===1?'':'e'))
-  }catch{}
-  if(link.isConnected)setTimeout(refresh,30000)
- }
- refresh()
-};
-V.meldinger=()=>{
- app.innerHTML='<section class="sec"><div class="wrap contact-wrap"><a href="#besok">← Besøkende</a><h1 style="margin-top:18px">Meldinger fra spillere</h1><div class="mail-tabs"></div><div id="inbox"></div></div></section>';
- const box=app.querySelector('#inbox'),tabs=app.querySelector('.mail-tabs');
+window.adminInbox=root=>{
+ root.innerHTML='<div class="contact-wrap"><div class="mail-tabs"></div><div id="inbox"></div></div>';
+ const box=root.querySelector('#inbox'),tabs=root.querySelector('.mail-tabs');
  let offset=0,folder='inbox',seq=0;
  const folders={inbox:'Innboks',archive:'Arkiv',trash:'Papirkurv'};
  function button(parent,label,action,extra='ghost'){
@@ -1362,5 +1340,6 @@ function install(){
 new MutationObserver(install).observe(app,{childList:true});install();
 })();
 </script>
+<script src="js/admin.js?v=1"></script>
 </body>
 </html>

@@ -507,5 +507,5 @@ async function boot(d){
   const net=window.netInit?.()||Promise.resolve(),h=location.hash.slice(1);
   if(/^(gd|duell|gruppe)-/.test(h))await net;
   render();await net;
-  if(window.NET?.ok&&['','hjem','toppliste','journal','venner','gruppedykk','lagspill','profil','besok'].includes(h))render()}
+  if(window.NET?.ok&&/^(hjem|toppliste|journal|venner|gruppedykk|lagspill|profil|besok|meldinger|admin.*)?$/.test(h))render()}
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});

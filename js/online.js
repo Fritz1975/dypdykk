@@ -65,7 +65,7 @@ async function syncProg(){
   if(!pp)await pub().upsert({id:me.id,name:shName(m.name)}).then(r=>r.error&&console.warn(r.error));
   // Dagens dykk spilt før innlogging kommer med på topplisten
   if(m.done[today()])await rpc('submit_daily',{p_day:today(),p_pts:m.done[today()].pts,p_answers:[]}).catch(()=>{});
-  if(['hjem','journal','profil','toppliste','venner','besok'].includes(location.hash.slice(1)||'hjem'))render();
+  if(/^(hjem|journal|profil|toppliste|venner|admin.*)?$/.test(location.hash.slice(1)))render();
   legacyAsk()}
 const pub=()=>sb.schema('public').from('profiles'),shName=n=>((n||'').trim().length>=2?n.trim():'Dykker').slice(0,24);
 function mergeProg(p,s){
@@ -115,7 +115,7 @@ function acct(mode=isAcct()?'meg':'inn'){
     glemt:`<h2>Glemt passord</h2><p class="small muted">Du får en e-post med en lenke for å velge nytt passord.</p><form id="af" class="aform">${em}<button class="btn cta">Send lenke</button></form><p><button class="lnk" data-m="inn">Tilbake</button></p>`,
     nytt:`<h2>Velg nytt passord</h2><form id="af" class="aform">${pw(1)}<button class="btn cta">Lagre passord</button></form>`,
     meg:`<div class="who">${avatar(coatOf(p),56)}<div><h2 style="margin:0">${esc(p.name||'Min konto')}</h2><p class="small muted" style="margin:0">Innlogget som ${esc(me?.email||'')}</p></div></div>
-      <p class="row"><a class="btn ghost sm" href="#journal">Dykkerjournal</a><a class="btn ghost sm" href="#venner">Vennegrupper</a><a class="btn ghost sm" href="#toppliste">Toppliste</a><a class="btn ghost sm" id="avis" href="#besok" hidden>Besøkende</a></p>
+      <p class="row"><a class="btn ghost sm" href="#journal">Dykkerjournal</a><a class="btn ghost sm" href="#venner">Vennegrupper</a><a class="btn ghost sm" href="#toppliste">Toppliste</a><a class="btn ghost sm" id="avis" href="#admin" hidden>Adminpanel</a></p>
       <form id="af" class="aform"><label for="an2" class="small">Brukernavn</label><input id="an2" class="f" type="text" minlength="2" maxlength="24" required value="${esc(p.name)}"><label class="chk"><input type="checkbox" id="apub"> Vis meg på de offentlige topplistene</label><p class="small muted" style="margin:0">Navnet og synligheten gjelder både Dypdykk og Tidsdykk.</p><button class="btn">Lagre</button></form><p><button class="btn ghost" id="out">Logg ut</button></p>`}[mode];
   const{el,close}=dialog(body+'<p class="msg" id="amsg" aria-live="polite"></p>',{inn:'Logg inn',ny:'Opprett konto',glemt:'Glemt passord',nytt:'Nytt passord',meg:'Min konto'}[mode]);
   el.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>acct(b.dataset.m));el.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));
@@ -199,37 +199,6 @@ async function catBoardBox(el,cat,lvl,per){if(!el)return;if(!NET.ok){el.innerHTM
     boardMore(box,rows,`${CATS[cat]?.n||cat} · ${nv} · ${per==='dag'?'i dag':'denne uka'}`)}
   catch{const box=el.querySelector('.cbl');box&&(box.innerHTML='<p class="warn small">Topplisten kunne ikke hentes nå.</p>')}}
 
-// Besøkende: bare for administrator. Serveren avgjør tilgangen (visit_stats), siden her er bare visningen.
-const VISIT0='2026-12-26';   // første dag med teller
-V.besok=async()=>{
-  const wrap=h=>`<section class="sec"><div class="wrap" style="max-width:760px"><h1>Besøkende</h1>${h}</div></section>`,here=()=>location.hash==='#besok';
-  app.innerHTML=wrap('<p>Henter tallene …</p>');if(!NET.ok)return;
-  const adm=isAcct()&&(await sb.schema('public').rpc('is_admin')).data;if(!here())return;
-  if(!adm){app.innerHTML=wrap(`<p>Denne siden er bare for administratoren av Dypdykk.</p>${isAcct()?'':'<button class="btn cta" id="bi">Logg inn</button>'}`);$('#bi')&&($('#bi').onclick=()=>acct('inn'));return}
-  const oslo=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Oslo'}),T=d=>new Date(d+'T12:00:00'),back=n=>{const t=T(oslo);t.setDate(t.getDate()-n);return dstr(t)},days=[...Array(14).keys()].map(back).filter(d=>d>='2026-12-19');   // resultater finnes fra 19. desember
-  let all,done,sted;try{const[r,m,...c]=await Promise.all([sb.schema('public').rpc('visit_stats'),sb.schema('public').rpc('visit_map'),...days.map(d=>rpc('day_count',{p_day:d}))]);if(r.error||m.error)throw r.error||m.error;sted=m.data.filter(x=>x.site==='dypdykk');all=r.data.filter(x=>x.site==='dypdykk');done=c}
-  catch(e){console.warn(e);if(here())app.innerHTML=wrap('<p>Tallene kunne ikke hentes akkurat nå. Last siden på nytt.</p>');return}
-  if(!here())return;
-  const of=p=>all.filter(x=>x.period===p),n=(p,d)=>of(p).find(x=>x.start===d)?.n||0,mon=back((T(oslo).getDay()+6)%7),
-    dag=d=>T(d).toLocaleDateString('nb-NO',{weekday:'short',day:'numeric',month:'short'}),
-    tab=(t,h,rows)=>`<h2 style="margin-top:28px">${t}</h2><div class="scroll"><table><thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-  const summary=await Promise.resolve(sb.rpc('player_summary')).catch(()=>null);
-  if(!here()||!isAcct())return;
-  const stats=summary?.data;
-  const players=stats?`<h2>Unike spillere</h2>
-    <p>${fmt(+stats.players)} totalt · ${fmt(+stats.guests)} gjester · ${fmt(stats.players-stats.guests)} med konto</p>
-    <p class="small muted">Én spiller per bruker-ID med resultat i dagens dykk eller kategorier. Ny betyr første registrerte spilledag. Samme person kan ha flere ID-er.</p>
-    ${tab('Spillere per dag',['Dag','Aktive','Nye','Tilbake','Andel tilbake'],
-      stats.days.map(x=>[dag(x.day),fmt(+x.active),fmt(+x.fresh),fmt(+x.returning_players),x.active?Math.round(100*x.returning_players/x.active)+' %':'–']))}`:
-    '<p>Spillerstatistikken er ikke tilgjengelig ennå.</p>';
-  app.innerHTML=wrap(`<p>Bare du ser dette.</p>
-   <div class="steps vis">${[['I dag',n('day',oslo)],['Denne uken',n('week',mon)],['Denne måneden',n('month',oslo.slice(0,8)+'01')]].map(([t,v])=>`<div class="card"><p class="small" style="margin:0">${t}</p><b>${fmt(v)}</b><p class="small muted" style="margin:0">besøkende</p></div>`).join('')}</div>
-   ${players}
-   <h2 style="margin-top:28px">Hvor besøkene kommer fra</h2>${stedskart(sted)}
-   ${tab('Per dag',['Dag','Besøkende','Fullførte dagens dykk'],days.map((d,i)=>[dag(d),d<VISIT0?'–':fmt(n('day',d)),fmt(done[i])]))}
-   ${tab('Per uke',['Uke fra','Besøkende'],of('week').map(x=>[dag(x.start),fmt(x.n)]))}
-   ${tab('Per måned',['Måned','Besøkende'],of('month').map(x=>[T(x.start).toLocaleDateString('nb-NO',{month:'long',year:'numeric'}),fmt(x.n)]))}
-   <p class="small muted" style="margin-top:20px">Besøk telles fra 26. desember 2026. Hver nettleser telles én gang per dag, uke og måned, så samme person på mobil og Mac blir to.</p>`)};
 V.toppliste=()=>{const p=P();let day=today();
   app.innerHTML=`<section class="sec"><div class="wrap" style="max-width:820px"><h1>Dagens dypeste dykk</h1>
   <div class="lvls" style="grid-template-columns:repeat(2,minmax(0,1fr))"><button data-day="${today()}" aria-pressed="true">I dag</button><button data-day="${addDays(today(),-1)}" aria-pressed="false">I går</button></div>
