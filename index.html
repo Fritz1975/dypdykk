@@ -38,7 +38,11 @@ header .wrap{display:flex;align-items:center;gap:14px;min-height:64px}
 nav.top{display:flex;gap:2px;margin-left:12px}
 nav.top a{white-space:nowrap;padding:9px 12px;border-radius:999px;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;transition:background var(--t-card)}
 nav.top a:hover{background:var(--card)}nav.top a.sister{margin-left:6px;box-shadow:inset 0 0 0 1.5px rgba(255,209,102,.55);color:var(--gul)}.sister-m{display:none}@media(max-width:1080px){.sister-m{display:inline-flex;align-items:center;min-height:38px;padding:0 12px;border-radius:12px;white-space:nowrap;text-decoration:none;font-weight:800;font-size:14px;color:var(--gul);box-shadow:inset 0 0 0 1.5px rgba(255,209,102,.55)}#acct[hidden]+.sister-m{margin-left:auto}header .wrap{gap:8px}}@media(max-width:420px){.logo{font-size:18px}.logo svg{width:32px;height:32px}#acct .btn.cta{padding:0 10px;font-size:14px}}.sisterline{font-size:16px;color:var(--ink)}.sisterline a{color:var(--gul)}nav.top a[aria-current]{background:var(--card2);color:var(--lysbla)}
-#acct{margin-left:auto;display:flex;gap:8px;align-items:center}#acct .btn{white-space:nowrap}.hero .zl,.hero .tick{display:none}
+#acct{margin-left:auto;display:flex;gap:8px;align-items:center}#acct .btn{white-space:nowrap}
+/* smal mobil, ikke innlogget: bare logoikonet, så både Logg inn og Opprett konto får plass */
+@media(max-width:540px){body:not(:has(#app :is(#in,.play,.duel.live,.gd.live))) .wrap:has(#ai) .logo{font-size:0!important;gap:0}#acct:has(#ai){gap:6px}#acct:has(#ai) .btn{padding:0 9px;font-size:14px}.wrap:has(#ai) .sister-m{padding:0 9px}}
+@media(max-width:350px){.wrap:has(#ai) .sister-m{display:none}}
+.hero .zl,.hero .tick{display:none}
 .me{display:flex;align-items:center;gap:8px;border:0;background:var(--card);padding:4px 12px 4px 4px;border-radius:999px;font-weight:700}
 @media(max-width:1080px){nav.top{display:none}}
 /* toppraden kan skjules: håndtaket midt under raden */
@@ -72,8 +76,7 @@ nav.top a{padding:8px 14px;opacity:.88}nav.top a:hover{opacity:1;background:rgba
   .tabbar a{display:grid;justify-items:center;gap:2px;padding:6px 0;min-height:52px;text-decoration:none;color:var(--soft);font-size:12px;font-weight:700;border-radius:14px}
   .tabbar a svg{width:24px;height:24px}.tabbar a[aria-current]{color:var(--turkis);background:var(--card)}
   .tabbar a.play svg{width:30px;height:30px;color:var(--korall)}
-  body{padding-bottom:78px}
-  #acct .btn.ghost{display:none}}
+  body{padding-bottom:78px}}
 /* knapper og merkelapper */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:16px;border:0;background:var(--lys);color:var(--mork);font-weight:800;font-size:17px;text-decoration:none;transition:transform var(--t-press),filter var(--t-press)}
 .btn:hover{filter:brightness(1.06)}.btn:active{transform:scale(.97)}
