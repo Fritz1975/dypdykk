@@ -413,6 +413,34 @@ footer .btn{min-height:36px}.frow{display:flex;gap:14px;align-items:center;flex-
 .contact-item.fresh{border-color:#28d7c6}
 .contact-item.fresh summary:before{content:'Ulest';font-size:12px;padding:3px 8px;color:#06233b;background:#66ead8;border-radius:20px;margin-right:8px}
 .contact-item .danger{color:#ffb6bd}
+.flow-box{margin:16px 0;padding:18px 20px;background:linear-gradient(118deg,#11475e,#102e4d);border:1px solid #54d4cb55;border-radius:20px}
+.flow-box strong{color:#91ffea;font-size:1.15em}
+.flow-box p{margin:.35em 0}
+.flow-box:empty{display:none}
+.flow-actions{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:14px 0}
+.flow-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin:14px 0}
+.flow-stats div{padding:15px;background:#ffffff0b;border:1px solid var(--line);border-radius:15px}
+.flow-stats b{display:block;color:#92ffea;font-size:21px}
+.flow-stats small{color:var(--soft);font-size:14px}
+.flow-week{padding:12px 0;border-top:1px solid var(--line);margin-top:12px}
+.flow-week li{padding:9px 0;display:flex;gap:12px;align-items:center}
+.flow-week li b{flex:1;overflow-wrap:anywhere}
+.flow-week ol{padding:0}
+.flow-week summary,.flow-box summary{cursor:pointer;font-weight:800}
+.flow-week summary{color:var(--lys)}
+.flow-week p{overflow-wrap:anywhere}
+.board li.me{outline:2px solid #30dfc9;outline-offset:-2px;background:#10606b66}
+.flow-count{font-variant-numeric:tabular-nums}
+.flow-warn{color:#ffae93}
+.flow-clock{color:#ff8979}
+@media(prefers-reduced-motion:no-preference){
+ body:not(.nofx) .flow-clock{animation:flow-pulse 1s ease-in-out infinite}
+ body:not(.nofx) .flow-box{animation:flow-up .28s ease-out}
+}
+@keyframes flow-pulse{50%{scale:1.09}}
+@keyframes flow-up{from{opacity:0;translate:0 8px}}
+.flow-float{position:fixed;pointer-events:none;z-index:90;color:#9fffee;text-shadow:0 2px 5px #03213b;font-weight:900;font-size:20px}
+.flow-review input,.flow-review select{width:100%;margin:6px 0}
 </style>
 </head>
 <body>
@@ -453,7 +481,7 @@ document.getElementById('lg').innerHTML=LOGO;
 
 </script>
 <script src="js/plan.js?v=32"></script>
-<script src="js/app.js?v=33"></script>
+<script src="js/app.js?v=34"></script>
 <script src="js/kart.js?v=33"></script>
 <script src="js/online.js?v=32"></script>
 <script src="js/duell.js?v=32"></script>
@@ -521,7 +549,7 @@ function thoughts(p,h){
  if(p.done[today()])out.push(['Jeg øver til','i morgen.']);
  if(st>=7)out.push([st+' dager','på rad!']);
  if(y&&y.pts<300)out.push(['I går? Vi går','videre …']);
- if(p.hist.length)out.push(['Der er du','jo igjen!']);
+ if(p.hist.length&&p.hist[0].d<addDays(today(),-2))out.unshift(['Der var','du jo!']);if(p.hist.length)out.push(['Der er du','jo igjen!']);
  return [...out,['Tenk smalt.','Dykk dypt.'],['Hmm …','nebbdyr?'],['Vent litt …','kassettspiller!'],['Hva med …','krumkakejern?']];
 }
 const osloClock=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Oslo',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
@@ -878,16 +906,455 @@ V.meldinger=()=>{
  }
  load()
 };
+/* Solo play, journal and friend groups */
+const motion=(el,frames,ms=400)=>{if(el?.animate&&!calm())return el.animate(frames,{duration:ms,easing:'cubic-bezier(.2,.75,.25,1)'})};
+function action(parent,text,fn,style='ghost'){
+ const b=document.createElement('button');b.type='button';b.className='btn sm '+style;b.textContent=text;b.onclick=fn;parent.append(b);return b
+}
+const pendingBanks=new Map(),loadBase=loadBank;
+loadBank=function(id){
+ const k=today()+':'+id;
+ if(!pendingBanks.has(k))pendingBanks.set(k,loadBase(id).finally(()=>pendingBanks.delete(k)));
+ return pendingBanks.get(k)
+};
+const vocab=[
+ 'hund|dog','katt|cat','elefant|elephant','løve|lion','sjiraff|giraffe','flodhest|hippopotamus|hippo','neshorn|rhinoceros|rhino','isbjørn|polar bear','blåhval|blue whale','sjøhest|seahorse','spekkhogger|killer whale|orca','blekksprut|octopus','skilpadde|turtle','delfin|dolphin','pingvin|penguin','grevling|badger','pinnsvin|hedgehog','kanin|rabbit','sommerfugl|butterfly','papegøye|parrot','krokodille|crocodile','kenguru|kangaroo','sjøløve|sea lion','ekorn|squirrel','villsvin|wild boar','maursluker|anteater','sebra|zebra','sjøstjerne|starfish','hakkespett|woodpecker','påfugl|peacock','ugle|owl','spurv|sparrow','ørret|trout','laks|salmon','torsk|cod','steinbit|wolffish','hvit hai|hvithai|great white shark',
+ 'gulrot|carrot','blomkål|cauliflower','agurk|cucumber','potet|potato','aubergine|eggplant','hvitløk|garlic','vannmelon|watermelon','eple|apple','pære|pear','appelsin|orange','fersken|peach','jordbær|strawberry','bringebær|raspberry','ananas|pineapple','kirsebær|cherry','plomme|plum','druer|grapes','pasjonsfrukt|passion fruit',
+ 'trompet|trumpet','fiolin|violin','gitar|guitar','trombone|trekkbasun','tverrfløyte|transverse flute','trekkspill|accordion','sekkepipe|bagpipes','saksofon|saxophone|sax','munnspill|harmonica','kontrabass|double bass','klarinett|clarinet','ukulele|ukelele','flygel|grand piano','bratsj|viola',
+ 'brannkonstabel|brannmann|firefighter','lærer|teacher','lege|doctor','sykepleier|nurse','advokat|lawyer','rørlegger|plumber','snekker|carpenter','elektriker|electrician','arkitekt|architect','tannlege|dentist','kokk|chef','frisør|hairdresser','veterinær|veterinarian','psykolog|psychologist','regnskapsfører|accountant','bussjåfør|bus driver','søppeltømmer|renovatør','flyger|pilot','fotograf|photographer','bonde|farmer',
+ 'USA|United States of America|United States|De forente stater','Storbritannia|UK|United Kingdom','Sør-Korea|South Korea','De forente arabiske emirater|UAE|United Arab Emirates','Tsjekkia|Czechia|Czech Republic','Elfenbenskysten|Ivory Coast','Nederland|Netherlands','New Zealand|NZ','Sør-Afrika|South Africa','Tyskland|Germany','Hellas|Greece','Sveits|Switzerland','Østerrike|Austria','Kina|China','Ungarn|Hungary','Filippinene|Philippines','Spania|Spain','Italia|Italy','Frankrike|France','Sverige|Sweden','Danmark|Denmark','Norge|Norway','København|Copenhagen','Wien|Vienna','Roma|Rome','Aten|Athens','Lisboa|Lisbon','Warszawa|Warsaw','Beograd|Belgrade','Brussel|Brussels',
+ 'Cristiano Ronaldo|CR7','Lionel Messi|Leo Messi','Erling Braut Haaland|Erling Haaland','Manchester United|Man Utd|Man United','Paris Saint-Germain|PSG','Bayern München|Bayern Munich','FC Barcelona|Barca','Volkswagen|VW','Mercedes-Benz|Mercedes Benz','BMW|Bayerische Motoren Werke','Grand Theft Auto V|GTA 5|GTA V','Counter-Strike 2|CS2','League of Legends|LoL','World of Warcraft|WoW','Red Dead Redemption 2|RDR2','The Legend of Zelda: Breath of the Wild|BOTW','PlayStation 5|PS5','PlayStation 4|PS4'
+].map(s=>s.split('|').map(norm));
+const extraKeys=new WeakMap(),baseJudge=judge;
+function extraFor(b){
+ if(extraKeys.has(b))return extraKeys.get(b);
+ const map=new Map();
+ if(!/^(dyr|pattedyr|fugl|smafugl|vannfugl|fisk|insekt|norskdyr|rovdyr|havdyra|kjaledyr|land|hovedstad|byverden|byeuropa|bynorden|frukt|gronnsak|yrke|filmyrke|instrument|fotballspiller|fotballklubb|bilmerke|dataspill.*|spill(rolle|action|10|00|90|strategi|plattform|skyte)|mobilspill)$/.test(b.id)){extraKeys.set(b,map);return map}
+ for(const group of vocab){
+  const candidates=new Set(group.map(k=>b.navn.get(k)||b.map.get(k)).filter(Boolean));
+  if(candidates.size!==1||group.some(k=>b.amb.has(k)))continue;
+  const a=[...candidates][0];
+  if(group[0]!==norm(a.name))continue;
+  for(const k of group)if(!b.map.has(k)&&!b.amb.has(k))map.set(k,map.has(k)&&map.get(k)!==a?null:a)
+ }
+ extraKeys.set(b,map);return map
+}
+judge=function(b,input){
+ const n=norm(input);if(!n)return null;
+ if(b.map.has(n)||b.amb.has(n))return baseJudge(b,input);
+ if(n.length>200)return null;
+ const a=extraFor(b).get(n);
+ if(a)return {a,kind:'exact'};
+ const j=baseJudge(b,input);if(j||n.length<7||/\d/.test(n)||EKTE.has(n))return j;
+ const repeated=n.replace(/([a-z])\1{2,}/g,'$1$1');
+ if(repeated!==n){
+  const matches=new Set([repeated,n.replace(/([a-z])\1{2,}/g,'$1')].map(k=>b.map.get(k)).filter(Boolean));
+  if(matches.size===1)return {a:[...matches][0],kind:'fuzzy'}
+ }
+ return j
+};
+const oldAsk=ask,baseFeedback=feedback;
+ask=function(){
+ const r=S.run;S.vent=null;oldAsk();
+ const tm=$('#tm'),input=$('#in'),form=$('#f');if(!form||!input)return;
+ input.maxLength=150;
+ if(tm&&!r.notime){
+  const left=r.dl-Date.now(),i=r.i;
+  const warn=()=>{if(tm.isConnected&&r.i===i&&!r.ans[i])tm.classList.add('flow-clock')};
+  if(left<=5000)warn();else setTimeout(warn,left-5000)
+ }
+ const submit=form.onsubmit;
+ const previous=r.draft;
+ if(previous?.i===r.i&&r.dl>Date.now())input.value=previous.v;
+ input.addEventListener('input',()=>{r.draft={i:r.i,v:input.value};clearTimeout(rDraft);rDraft=setTimeout(()=>{if(S.run===r&&!r.saved)saveRun()},180)});
+ let rDraft;
+ form.onsubmit=e=>{
+  if(!r.notime&&Date.now()>=r.dl&&!S.vent){e.preventDefault();if(!r.ans[r.i])lock(null,'',false);return}
+  submit(e);const undo=$('#undo');if(undo)motion(undo.parentElement,[{opacity:.3,translate:'0 -5px'},{opacity:1,translate:'0 0'}],240)
+ };
+ motion($('.play .qcard'),[{opacity:.42,translate:'0 15px'},{opacity:1,translate:'0 0'}],240)
+};
+feedback=function(fresh){
+ const r=S.run,a=r.ans[r.i],task=baseFeedback(fresh);if(r.draft){delete r.draft;saveRun()}
+ $('#tm')?.classList.remove('flow-clock');
+ if(!fresh)return task;
+ const next=$('#next'),go=next?.onclick;
+ if(next&&go)next.onclick=()=>{
+  if(next.disabled)return;next.disabled=true;
+  const leave=motion($('.play .qcard'),[{opacity:1,translate:'0 0'},{opacity:.2,translate:'0 -16px'}],145);
+  const advance=()=>{if(next.isConnected&&S.run===r)go()};
+  if(leave)leave.finished.then(advance,advance);else advance()
+ };
+ if(calm())return task;
+ const diver=$('.play .dvb'),gain=$('.gain'),total=$('#ptot');
+ if(a.tier==='gull')motion(diver,[{rotate:'0deg'},{rotate:'360deg'}],980);
+ if(!a.a)motion($('.play .arm'),[{rotate:'0deg'},{rotate:'-36deg'},{rotate:'0deg'}],750);
+ if(gain&&total&&a.pts){
+  const f=gain.getBoundingClientRect(),t=total.getBoundingClientRect(),spark=document.createElement('span');
+  spark.className='flow-float';spark.textContent='+'+a.pts+' m';spark.setAttribute('aria-hidden','true');spark.style.left=f.left+'px';spark.style.top=f.top+'px';document.body.append(spark);
+  const flight=motion(spark,[{opacity:0},{opacity:1,offset:.22},{opacity:0,transform:'translate('+(t.left-f.left)+'px,'+(t.top-f.top)+'px) scale(.7)'}],730);
+  if(flight)flight.finished.then(()=>spark.remove(),()=>spark.remove());else spark.remove();
+  const start=performance.now();function count(now){if(!total.isConnected)return;const f=Math.min(1,(now-start)/620);total.textContent=fmt(r.pts-a.pts*(1-f)**3)+' m';if(f<1)requestAnimationFrame(count)}requestAnimationFrame(count)
+ }
+ return task
+};
+const rawFinish=finish;
+finish=function(){
+ const r=S.run;if(!r||r.saved)return;
+ rawFinish();
+ const p=P(),rec=p.hist[0];
+ if(rec&&rec.key===r.key&&!r.notime){
+  rec.ans.forEach((a,i)=>{if(a.name)a.ms=Math.max(0,ROUNDT-r.ans[i].left)});
+  saveP(p)
+ }
+};
+const weeklyDay=d=>addDays(d,-((new Date(d+'T12:00:00Z').getUTCDay()+6)%7));
+const uniqueCount=r=>r?.answers?.filter(a=>a.name&&a.total>1&&a.n===1).length||0;
+const pctBeat=r=>r.players>1?Math.round(100*r.beaten/(r.players-1)):null;
+const sessionMoves=new Set();
+function summary(host,day,record){
+ if(!host)return;
+ const block=document.createElement('div');block.className='flow-box';host.after(block);
+ const p=P(),y=p.done[addDays(day,-1)],score=p.done[day]?.pts;
+ const diff=y&&score!=null?score-y.pts:null;
+ const relative=diff==null?'':diff===0?'Like dypt som i går':fmt(Math.abs(diff))+' m '+(diff>0?'dypere':'grunnere')+' enn i går';
+ if(record){
+  block.innerHTML='<strong>Ny personlig rekord!</strong>';
+  if(!sessionMoves.has(day)){sessionMoves.add(day);motion($('#seq .dvb'),[{rotate:'0deg'},{rotate:'-22deg'},{rotate:'14deg'},{rotate:'0deg'}],950);motion(block,[{scale:'.94'},{scale:'1.02'},{scale:'1'}],600)}
+ }
+ const text=document.createElement('div');text.textContent=relative;block.append(text);
+ async function refresh(){
+  if(!block.isConnected)return;
+  const [data,ranked]=await Promise.all([stats(day,day).catch(()=>[]),rpc('dive_places',{from_day:day,to_day:day}).catch(()=>[])]);
+  const r=data[0],rank=ranked?.[0];
+  if(!block.isConnected||!r)return;
+  const beat=pctBeat(r),unique=uniqueCount(r);
+  const lines=[];
+  if(beat!=null)lines.push('<strong>Du dykket dypere enn '+beat+' % av de andre.</strong>');
+  if(rank?.place)lines.push(fmt(rank.place)+'. plass av '+fmt(rank.total)+' på topplisten'+(rank.gap?' · '+fmt(rank.gap)+' m til neste plassering':''));
+  if(unique)lines.push('Bare du svarte slik på '+unique+' av '+r.answers.length+' spørsmål.');
+  if(relative)lines.push(relative);
+  text.innerHTML=lines.map(s=>'<p>'+s+'</p>').join('')+(day===today()&&lines.length?'<small class="muted">Så langt i dag</small>':'');
+  block.hidden=!lines.length&&!record;
+  if(day===today()&&block.isConnected)setTimeout(refresh,60000)
+ }
+ Promise.resolve(S.sub).then(refresh,()=>{})
+}
+const boardBase=boardBox;
+boardBox=async function(el,day,max){
+ await boardBase(el,day,max);
+ const mine=el?.querySelector('.board li.me');
+ if(!mine||!el.isConnected)return;
+ mine.setAttribute('aria-current','true');
+ if([...el.querySelectorAll('li')].indexOf(mine)>3){
+  const btn=action(el,'Finn min plass',()=>mine.scrollIntoView({behavior:calm()?'instant':'smooth',block:'center'}),'teal');
+  el.querySelector('ol').before(btn)
+ }
+};
+function showInsights(){
+ const p=P(),days=Object.keys(p.done).sort(),end=today(),start=addDays(end,-364);
+ const {el}=dialog('<h2>Mine dykk</h2><div class="flow-stats"></div><div class="small muted" id="scope"></div>','Mine dykk');
+ const statsGrid=el.querySelector('.flow-stats'),scope=el.querySelector('#scope');
+ function metric(val,label){
+  const cell=document.createElement('div');cell.innerHTML='<b>'+esc(val)+'</b><small>'+esc(label)+'</small>';statsGrid.append(cell)
+ }
+ if(!days.length){scope.textContent='Fullfør et dagsdykk for å se statistikken din.';return}
+ const sum=days.reduce((s,d)=>s+p.done[d].pts,0),timed=p.hist.filter(h=>h.kind==='daily'&&!h.practice).flatMap(h=>h.ans||[]).filter(a=>Number.isFinite(a.ms));
+ const week=Array.from({length:7},()=>[0,0]);days.forEach(d=>{const w=week[new Date(d+'T12:00Z').getUTCDay()];w[0]+=p.done[d].pts;w[1]++});
+ const top=week.map(([sum,n],i)=>({i,n,avg:n?sum/n:-1})).sort((a,b)=>b.avg-a.avg)[0];
+ metric(fmt(sum)+' m','Samlet dybde');metric(fmt(sum/days.length)+' m','Snitt per dagsdykk');metric(longest(p)+' dager','Lengste rekke');
+ metric(['Søndag','Mandag','Tirsdag','Onsdag','Torsdag','Fredag','Lørdag'][top.i],'Høyest snitt · '+fmt(top.avg)+' m');
+ if(timed.length)metric((timed.reduce((s,a)=>s+a.ms,0)/timed.length/1000).toLocaleString('nb-NO',{maximumFractionDigits:1})+' s','Svartid · '+timed.length+' godkjente svar med tid');
+ if(sum>=11000)metric((sum/11000).toFixed(1).replace('.',',')+' ×','Omtrent dybden av Marianergropen');
+ scope.textContent='Basert på '+days.length+' dagsdykk. Svartid måles fra denne oppdateringen.';
+ Promise.all([stats(start,end),rpc('dive_places',{from_day:start,to_day:end})]).then(([rows,ranks])=>{
+  if(!el.isConnected||!rows.length)return;
+  metric(fmt(rows.reduce((n,r)=>n+uniqueCount(r),0)),'Svar du var alene om');
+  const valid=ranks.filter(x=>x.place);
+  if(valid.length)metric(valid.filter(x=>x.place<=10).length+' av '+valid.length,'Topp 10 på offentlig liste');
+  scope.textContent+=' Unike svar og plasseringer gjelder siste 365 dager. Dagens tall kan endre seg.'
+ }).catch(()=>{})
+}
+function splitCompare(root,day,rows){
+ if(!rows?.length)return;
+ const history=P().hist.find(h=>h.key===day&&h.kind==='daily'&&!h.practice);
+ const previous=P().hist.find(h=>h.key===addDays(day,-1)&&h.kind==='daily'&&!h.practice);
+ const actions=document.createElement('div');actions.className='flow-actions';root.after(actions);
+ if(previous&&history)action(actions,'Sammenlign med i går',()=>{
+  const parts=[previous,history].map(h=>[fmt(h.pts)+' m',h.ans.filter(a=>a.name).length+' riktige',h.ans.filter(tierRare).length+' sjeldne eller gull']);
+  dialog('<h2>To dagsdykk</h2><div class="flow-stats">'+parts.map((a,i)=>'<div><small>'+dshort(i?day:previous.key)+'</small><b>'+a.join('</b><b>')+'</b></div>').join('')+'</div>','Sammenlign dykk')
+ });
+ if(history&&!root.closest('#rc'))action(actions,'Del resultatbilde',()=>shareCard(history).catch(()=>toast('Kunne ikke lage bildet. Prøv igjen.')),'teal');
+ const friends=document.createElement('a');friends.className='btn sm ghost';friends.href='#venner';friends.textContent='Vennegrupper';actions.append(friends)
+}
+const showBase=showToday;
+showToday=function(){
+ showBase();const board=$('.panel #tb'),list=$('.panel .qlist');
+ if(!board)return;
+ summary(board.previousElementSibling,today(),false);
+ if(list)splitCompare(list,today(),list.children)
+};
+const drawBase=drawCard;
+drawCard=function(r){
+ drawBase(r);
+ if(r.kind==='daily'&&!r.practice){
+  summary($('#rc .rtop'),r.key,r.record);
+  splitCompare($('#rc #ql'),r.key,r.ans);
+  reviewButtons(r)
+ }
+};
+const loadingStats=new Map(),fetchStats=stats;
+stats=function(a,b){
+ const k=[me?.id,a,b].join('|');
+ if(!loadingStats.has(k))loadingStats.set(k,fetchStats(a,b).finally(()=>loadingStats.delete(k)));
+ return loadingStats.get(k)
+};
+const friendsBase=V.venner;
+V.venner=async()=>{
+ await friendsBase();
+ document.querySelectorAll('#gl [data-gb]').forEach(ol=>{
+  if(ol.nextElementSibling?.classList.contains('flow-week'))return;
+  const code=ol.dataset.gb,week=document.createElement('details');week.className='flow-week';
+  week.innerHTML='<summary>Ukeskamp og sammenligning</summary><div></div>';ol.after(week);
+  const box=week.lastElementChild;
+  async function reload(share=null){
+   box.textContent='Henter ukeskampen …';
+   try{
+    const rows=await rpc('dive_friends',{group_code:code,opt_in:share});
+    if(!box.isConnected||!week.open)return;
+    const mine=rows.find(x=>x.mine);
+    if(!mine){box.textContent='Ingen gruppe å vise.';return}
+    const day=mine.day;
+    box.innerHTML='<p class="small muted">Fra mandag '+dshort(weeklyDay(day))+' · ny konkurranse hver mandag kl. 00 norsk tid.</p><ol></ol>';
+    const list=box.querySelector('ol');
+    for(const row of rows){
+     const li=document.createElement('li');li.innerHTML='<span>'+row.place+'.</span><b>'+esc(row.player||'Dykker')+(row.mine?' (deg)':'')+'</b><span>'+fmt(row.meters)+' m · '+row.dives+' dykk</span>';list.append(li);
+     if(!row.mine&&row.shared_answers&&mine.shared_answers){
+      action(li,'Sammenlign',()=>{
+       const their=row.shared_answers;
+       dialog('<h2>Sammenlign svar</h2><p class="muted">Du og '+esc(row.player)+'</p>'+mine.shared_answers.map(a=>{
+        const b=their.find(x=>x.id===a.id);
+        return '<div class="flow-box"><b>'+esc(meta(a.id)?.q||'Spørsmål')+'</b><p>Du · '+esc(a.name||'Ingen svar')+'</p><p>'+esc(row.player)+' · '+esc(b?.name||'Ingen svar')+'</p></div>'
+       }).join(''),'Sammenlign svar')
+      })
+     }
+    }
+    const note=document.createElement('p');note.className='small muted';box.append(note);
+    note.textContent=mine.played?'Når begge velger å dele, kan dere sammenligne godkjente svar i denne gruppen ut dagen.':'Fullfør dagens dykk for å dele svar i gruppen.';
+    if(mine.played)action(box,mine.sharing?'Slutt å dele svar':'Del dagens svar i gruppen',()=>reload(!mine.sharing),mine.sharing?'ghost':'teal')
+   }catch{box.textContent='Kunne ikke hente gruppen. Lukk og åpne igjen for å prøve på nytt.'}
+  }
+  week.ontoggle=()=>{if(week.open)reload()}
+ })
+};
+function reviewButtons(r){
+ document.querySelectorAll('#ql .qrow').forEach((row,i)=>{
+  const a=r.ans[i],bank=r.ids[i];if(a.a||!a.misses?.length||r.key!==today())return;
+  const target=row.querySelector('.miss');if(!target)return;
+  target.replaceChildren();
+  target.append('Avvist svar · Velg ett forsøk for vurdering. Bare administratoren får se forslaget. ');
+  for(const guess of a.misses.filter(x=>x&&x.length<=80).slice(-8)){
+   action(target,'Vurder «'+guess+'»',async()=>{
+    if(!confirm('Send «'+guess+'» til vurdering? Hvis svaret godkjennes, oppdateres poengene dine og topplisten.'))return;
+    target.querySelectorAll('button').forEach(b=>b.disabled=true);
+    try{
+     await S.sub;
+     const ok=await rpc('dive_appeal',{bank_id:bank,guess});
+     target.textContent=ok?'Sendt til vurdering.':'Et svar er allerede sendt inn for dette spørsmålet.'
+    }catch{toast('Kunne ikke sende forslaget. Prøv igjen.');target.querySelectorAll('button').forEach(b=>b.disabled=false)}
+   })
+  }
+ })
+}
+const adminBase=adminKvalitet;
+adminKvalitet=async function(el){
+ await adminBase(el);if(!el.isConnected||!el.querySelector('table'))return;
+ const box=document.createElement('div');el.prepend(box);
+ const risks=[...el.querySelectorAll('table')].at(-1).querySelectorAll('tbody tr');
+ let n=0;for(const row of risks){
+  const shown=Number(row.cells[1]?.textContent.replace(/\s/g,'')),correct=parseInt(row.cells[2]?.textContent);
+  if(shown>=10&&correct<50){row.classList.add('flow-warn');n++}
+ }
+ box.innerHTML='<h2>Til vurdering</h2><p class="small muted">'+n+' spørsmål med minst 10 forsøk har under 50 % godkjente svar. De er markert i tabellen.</p>';
+ try{
+  const rows=await rpc('dive_cases',{});
+  if(!rows.length)box.append('Ingen åpne saker.');
+  for(const x of rows){
+   const c=document.createElement('div');c.className='flow-review flow-box';
+   c.innerHTML='<small>'+esc(x.day)+'</small><h3>'+esc(meta(x.bank)?.q||x.bank)+'</h3><p>Forslag · '+esc(x.guess)+'</p><label>Godkjent skrivemåte<input class="f" maxlength="100" value="'+esc(x.guess)+'"></label><label>Poeng<select class="f"><option value="">Velg nivå</option>'+Object.entries(TIER).filter(([k,v])=>v.p).map(([k,v])=>'<option value="'+k+'">'+v.n+' · '+v.p+' m</option>').join('')+'</select></label>';
+   const decide=async approve=>{
+    const name=c.querySelector('input').value.trim(),tier=c.querySelector('select').value;
+    if(approve&&(!name||!tier)){toast('Velg riktig navn og poengnivå.');return}
+    if(!confirm(approve?'Gi '+TIER[tier].p+' m for «'+name+'» og oppdater topplisten?':'Avvis forslaget?'))return;
+    try{const ok=await rpc('dive_decide',{case_id:x.id,canonical:approve?name:null,level:approve?tier:null});if(!ok)throw Error();c.remove();toast(approve?'Resultatet er oppdatert.':'Forslaget er avvist.')}catch{toast('Saken kunne ikke endres. Last inn på nytt.')}
+   };
+   action(c,'Godkjenn',()=>decide(true),'teal');action(c,'Avvis',()=>decide(false));box.append(c)
+  }
+ }catch{box.append('Kunne ikke hente saker.')}
+};
+async function revisedScores(){
+ if(!me||!NET.ok)return;
+ const id=me.id;
+ try{
+  const rows=await rpc('dive_revisions',{});if(id!==me?.id||!rows.length)return;
+  const p=P();let changed=false;
+  for(const x of rows){
+   const h=p.hist.find(r=>r.kind==='daily'&&!r.practice&&r.key===x.day),a=h?.ans.find(a=>a.id===x.bank);
+   if(p.done[x.day]?.pts!==x.pts){p.done[x.day]={pts:x.pts};changed=true}
+   if(a&&a.name!==x.canonical){Object.assign(a,{name:x.canonical,tier:x.level,pts:TIER[x.level].p});h.pts=x.pts;changed=true}
+   const r=S.run;
+   if(r?.saved&&!r.practice&&r.key===x.day){
+    const slot=r.ans[r.ids.indexOf(x.bank)];
+    if(slot&&!slot.a){Object.assign(slot,{a:{name:x.canonical,why:'Ettergodkjent'},tier:x.level,pts:TIER[x.level].p,misses:[]});r.pts=x.pts;saveRun()}
+   }
+  }
+  if(changed){saveP(p);toast('Et svar er ettergodkjent. Poeng og plassering er oppdatert.');if(['hjem','journal'].includes(document.body.dataset.view)&&!$('.panel'))render()}
+ }catch{}
+}
+const netBase=netInit;
+netInit=async function(){const result=await netBase();revisedScores();return result};
+let currentDay=today(),lastCheck=0;
+function clockTick(){
+ if(document.hidden)return;
+ const d=today();
+ if(currentDay!==d){
+  currentDay=d;
+  if(['hjem','arkiv','toppliste','venner'].includes(document.body.dataset.view)&&!$('.panel'))render();
+  else if($('.panel #tb'))toast('Et nytt dagsdykk er klart. Lukk resultatet for å spille.')
+ }
+ const el=$('.flow-count');if(!el)return;
+ const now=Date.now();
+ if(el.dataset.day!==d){
+  let lo=now,hi=now+26*3600000;
+  while(hi-lo>300){const mid=Math.floor((lo+hi)/2);if(OSLO.format(new Date(mid))===d)lo=mid;else hi=mid}
+  el.dataset.end=Math.round(hi/1000)*1000;el.dataset.day=d
+ }
+ const left=Math.max(0,Math.ceil((Number(el.dataset.end)-now)/1000));
+ el.textContent='Neste dykk om '+[Math.floor(left/3600),Math.floor(left/60)%60,left%60].map(pad).join(':')
+}
+setInterval(clockTick,1000);
+document.addEventListener('visibilitychange',()=>{clockTick();if(!document.hidden&&Date.now()-lastCheck>60000){lastCheck=Date.now();revisedScores()}});
+function isEaster(d){
+ const y=+d.slice(0,4),a=y%19,b=Math.floor(y/100),c=y%100,k=Math.floor((b+8)/25);
+ const h=(19*a+b-Math.floor(b/4)-Math.floor((b-k+1)/3)+15)%30;
+ const l=(32+2*(b%4)+2*Math.floor(c/4)-h-c%4)%7;
+ const n=h+l-7*Math.floor((a+11*h+22*l)/451)+114;
+ const sunday=y+'-'+pad(Math.floor(n/31))+'-'+pad(n%31+1);
+ return d>=addDays(sunday,-3)&&d<=addDays(sunday,1)
+}
+function homeLife(){
+ const hero=$('.hero');if(!hero||hero.dataset.life)return;hero.dataset.life='1';
+ const go=$('#go'),r=S.run,d=today();
+ if(go){
+  const orig=go.onclick;
+  go.onclick=()=>{if(d!==today()){render();return}if(!go.disabled){go.disabled=true;orig();setTimeout(()=>go.disabled=false,400)}};
+  if(r&&r.phase!=='end'&&(r.kind!=='daily'||r.key===d)&&!P().done[d])go.textContent='Fortsett dykket';
+  if(P().done[d]){hero.querySelector('.status')?.insertAdjacentHTML('beforeend','<span class="pill flow-count"></span>');clockTick()}
+ }
+ if(calm())return;
+ const svg=hero.querySelector('.sea'),head=svg?.querySelector('.dv .hd');if(!head)return;
+ const date=d.slice(5);
+ if(date==='12-19'||date==='01-01')head.insertAdjacentHTML('beforeend','<path d="M32 -24l6-24 12 21Z" fill="#ff7995"/><circle cx="38" cy="-48" r="3" fill="#ffe392"/>');
+ if(date>='12-20'&&date<='12-26')head.insertAdjacentHTML('beforeend','<path d="M30 -24q-6-22 20-4Z" fill="#f04a51"/><path d="M30 -24l20-4" stroke="white" stroke-width="4"/><circle cx="28" cy="-33" r="3" fill="white"/>');
+ if(isEaster(d))head.insertAdjacentHTML('beforeend','<path d="M34 -24q-10-24 -2-24q6 0 7 23m2 0q2-25 8-23q7 3-3 23" fill="#fff1c7" stroke="#ebadb2" stroke-width="2"/>');
+ if(date==='10-31')head.insertAdjacentHTML('beforeend','<path d="M27 -23l30 -3 -12 -3 -12 -17 -1 18Z" fill="#553781" stroke="#ffae68"/>');
+ if(hour()<6||hour()>=23)setTimeout(()=>{
+  if(!head.isConnected||calm())return;
+  motion(head,[{rotate:'0deg'},{rotate:'11deg'},{rotate:'0deg'}],1900);
+  motion(head.querySelector('.eye'),[{scale:'1 1'},{scale:'1 .08'},{scale:'1 .08'},{scale:'1 1'}],1800);
+  const mouth=document.createElementNS('http://www.w3.org/2000/svg','circle');
+  mouth.setAttribute('cx','56');mouth.setAttribute('cy','-2');mouth.setAttribute('r','2');mouth.setAttribute('fill','#07243a');head.append(mouth);
+  motion(mouth,[{scale:'.2'},{scale:'1.6'},{scale:'.2'}],1800);mouth.style.transformBox='fill-box';mouth.style.transformOrigin='center';setTimeout(()=>mouth.remove(),1800)
+ },6200);
+ if(Math.random()<.04){
+  const whale=document.createElementNS('http://www.w3.org/2000/svg','g');
+  whale.setAttribute('opacity','.22');whale.setAttribute('pointer-events','none');whale.innerHTML='<g transform="scale(4)">'+seaLife[3][2]+'</g>';
+  svg.querySelector('.rays')?.after(whale);
+  const swim=motion(whale,[{transform:'translate(-420px,300px)'},{transform:'translate(1500px,205px)'}],24000);
+  swim?.finished.then(()=>whale.remove(),()=>whale.remove())
+ }
+}
+$('.logo')?.addEventListener('click',e=>{
+ if(calm())return;
+ const pos=e.currentTarget.getBoundingClientRect();
+ for(let i=0;i<6;i++){
+  const b=document.createElement('span');b.className='flow-float';b.style.cssText='border:2px solid #99edff;border-radius:50%;width:9px;height:9px;left:'+(pos.left+20)+'px;top:'+pos.bottom+'px';document.body.append(b);
+  motion(b,[{opacity:1},{opacity:0,transform:'translate('+(Math.random()*60-30)+'px,-65px) scale(1.5)'}],400+i*85);setTimeout(()=>b.remove(),1000)
+ }
+});
+const playFlow=V.spill;
+V.spill=()=>{
+ const r=S.run;
+ if(r?.kind==='daily'&&!r.practice&&r.key!==today()&&r.phase!=='end'){S.run=null;saveRun();location.hash='hjem';toast('Et nytt dagsdykk er klart.');return}
+ playFlow();
+ const body=$('.play .dvb');
+ if(body&&r&&r.i>0&&!calm()&&r.encounter===0)body.insertAdjacentHTML('afterbegin','<g pointer-events="none">'+fish(-125,10,.45,'klovn',['#ff894b','#ff894b'])+'</g>')
+};
+const copyToast=toast;
+toast=function(t){
+ copyToast(t);
+ if(/kopiert/i.test(t))motion($('.toast'),[{scale:'.86'},{scale:'1.06'},{scale:'1'}],380)
+};
+const soloHome=V.hjem;
+V.hjem=()=>{
+ soloHome();
+ const sub=$('.hero .sub');
+ if(sub)sub.insertAdjacentHTML('beforeend',' · <a href="#venner">Vennegrupper</a>');
+ const todayBtn=$('#go');
+ if(todayBtn&&!P().done[today()]){
+  const warm=()=>{if(navigator.connection?.saveData)return;const first=dailyIds(today())[0];if(first)loadBank(first).catch(()=>{})};
+  todayBtn.addEventListener('pointerenter',warm,{once:true});todayBtn.addEventListener('focus',warm,{once:true})
+ }
+};
+const beforeStart=start;
+let starting=false;
+start=async function(...args){if(starting)return;starting=true;try{return await beforeStart(...args)}finally{starting=false}};
+const beforeRecap=V.journal;
+V.journal=()=>{
+ beforeRecap();
+ const prefs=$('#nm')?.closest('.card');
+ if(prefs){
+  const label=document.createElement('label');label.className='chk';
+  label.innerHTML='<input type="checkbox"> Send automatisk det siste avviste svaret på ubesvarte dagsspørsmål til administrator for vurdering. Ikke skriv personopplysninger.';
+  const opt=label.firstChild;opt.checked=!!P().autoReview;
+  opt.onchange=()=>{const p=P();p.autoReview=opt.checked;saveP(p)};prefs.append(label)
+ }
+};
+const sendDailyBase=submitDaily;
+submitDaily=function(r){
+ const sent=sendDailyBase(r);
+ if(!r.practice&&r.kind==='daily'&&P().autoReview)Promise.resolve(sent).then(async()=>{
+  for(const [i,a] of r.ans.entries()){
+   const guess=a.misses?.at(-1);
+   if(!a.a&&guess&&guess.length<=80&&r.key===today())await rpc('dive_appeal',{bank_id:r.ids[i],guess}).catch(()=>{})
+  }
+ }).catch(()=>{});
+ return sent
+};
+const showLoading=diveIn;
+diveIn=function(){
+ const overlay=showLoading(),text=overlay.querySelector('p');
+ if(text){text.insertAdjacentHTML('afterbegin',avatar(coatOf(P()),45)+' ');motion(text.firstElementChild,[{translate:'0 -9px'},{translate:'0 4px'},{translate:'0 0'}],900)}
+ return overlay
+};
+addEventListener('pagehide',()=>{if(S.run?.draft&&!S.run.saved&&$('#in'))saveRun()});
+const firstPlay=playNow;
+playNow=function(){
+ const r=S.run;
+ if(r?.kind==='daily'&&!r.practice&&r.key===today()&&!P().done[today()]&&r.phase!=='end'){location.hash='spill';return}
+ firstPlay()
+};
+
 function install(){
  document.querySelectorAll(".card.mode").forEach(card=>card.setAttribute("data-nosnippet",""));
  const head=document.querySelector('.jhead .wrap');
  if(head&&!head.querySelector('.reef-entry')){
   const bar=document.createElement('div');bar.className='reef-entry';head.append(bar);
-  for(const [name,act]of [['Havfunn',finds],['Titler',titles],['Dypdykk Wrapped',recap]]){
+  for(const [name,act]of [['Mine dykk',showInsights],['Havfunn',finds],['Titler',titles],['Dypdykk Wrapped',recap]]){
    const btn=document.createElement('button');btn.className='btn ghost sm';btn.textContent=name;btn.onclick=act;bar.append(btn)
   }
  }
- mascot()
+ mascot();homeLife()
 }
 new MutationObserver(install).observe(app,{childList:true});install();
 })();
