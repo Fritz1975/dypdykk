@@ -259,7 +259,7 @@ V.hjem=()=>{
     <div class="card mode sister"><h3>Prøv også Tidsdykk</h3><p>Søsterspillet om historie: grav deg ned gjennom jordlagene og finn de sjeldneste svarene fra fortiden.</p><a class="btn ghost" href="https://tidsdykk.no/">Gå til Tidsdykk ↗</a></div></div></div></section>`;
   const stg=$('#st'),wide=()=>innerWidth>=860;
   curMap=makeSea(stg,{hero:true,figs:[['me',coatOf(p)]],x:wide()?720:540,camAt:wide()?72:62,camK:.5,rope:false,trail:trailOf(p)});curMap.place('me',58,-10);
-  $('#go').onclick=done?showToday:playNow;if(done)$('#inv').onclick=()=>invite(done.pts);$('#cats').innerHTML=catCards(8);bindCats();
+  $('#go').onclick=done?showToday:playNow;if(done)$('#inv').onclick=invite;$('#cats').innerHTML=catCards(8);bindCats();
   window.dayCount?.($('#cnt'));
   if(!p.seen)intro()};
 const bubbles=n=>`<span class="bubs3" aria-hidden="true">${'<i></i>'.repeat(Math.min(3,n))}</span>`;
@@ -408,7 +408,7 @@ function drawCard(r){
       ${(a.misses||[]).length?`<div class="small miss">Ikke godkjent fordi svaret ikke står i svarbanken for dette spørsmålet: ${a.misses.map(m=>`<button class="btn ghost sm" data-rep="${i}" data-t="${esc(m)}">Foreslå «${esc(m)}»</button>`).join(' ')}</div>`:''}</div><span class="p">+${a.pts} m</span></div>`}).join('');
   document.querySelectorAll('[data-rep]').forEach(x=>x.onclick=()=>{const p=P(),id=r.ids[+x.dataset.rep],rep={id,q:BANK[id].q,t:x.dataset.t,d:today()};p.reports.push(rep);saveP(p);window.sendReport?.(rep);x.disabled=true;x.textContent='Foreslått';
     toast('Forslaget er registrert. Det gir ikke poeng i dette dykket. Godkjente forslag legges inn i neste versjon av svarbanken, likt for alle.')});
-  $('#inv')&&($('#inv').onclick=()=>invite(r.pts));
+  $('#inv')&&($('#inv').onclick=invite);
   $('#share').onclick=()=>shareCard(r);
   $('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(shareText(r));toast('Resultatet er kopiert, uten svar og spørsmål.')}catch{toast('Kopiering ble ikke tillatt her.')}};
   $('#mk')&&($('#mk').onclick=()=>acct('ny'));
@@ -419,10 +419,11 @@ function drawCard(r){
   if($('#cbr')){const[c,l]=r.key.split('-');Promise.resolve(S.sub).then(()=>window.catBoardBox?.($('#cbr'),c,+l))}}
 const TS={vanlig:'●',mindre:'◆',sjelden:'★',gull:'✦',ingen:'○'};
 function shareText(r){const p=P(),st=streak(p);return `Dypdykk ${r.kind==='daily'?dshort(r.key):r.label}\n${fmt(r.pts)} meter · ${zoneOf(r.pts)[0]}\n${r.ans.map(a=>TS[a.tier]).join(' ')}${st&&!r.practice?`\n${st} ${st===1?'dag':'dager'} på rad`:''}`}
-async function invite(pts){
-  const text=`Jeg kom ${fmt(pts)} meter ned i dagens Dypdykk. Kommer du dypere?`,url='https://dypdykk.no/';
-  try{if(navigator.share){await navigator.share({text,url});return}}catch(e){if(e.name==='AbortError')return}
-  try{await navigator.clipboard.writeText(`${text}\n${url}`);toast('Invitasjonen er kopiert. Lim den inn i en melding til en venn.')}catch{toast('Del denne adressen: dypdykk.no')}}
+async function invite(e){
+  const b=e.currentTarget;
+  try{await navigator.clipboard.writeText('https://dypdykk.no/')}catch{toast('Kopiering ble ikke tillatt her. Adressen er dypdykk.no');return}
+  b.style.minWidth=b.offsetWidth+'px';b.textContent='Lenke kopiert';b.setAttribute('aria-live','polite');
+  clearTimeout(b.t);b.t=setTimeout(()=>{b.textContent='Inviter en venn'},3000)}
 async function shareCard(r){
   const p=P(),st=streak(p),z=zoneOf(r.pts),c=document.createElement('canvas');c.width=1080;c.height=1350;const g=c.getContext('2d');
   await document.fonts?.ready;
