@@ -575,13 +575,20 @@ function mascot(){
  light();after(2800,loop);after(7200,ambient);after(1500,blinks);
  const chestX=innerWidth>=860?862:Math.min(710,svg.viewBox.baseVal.x+svg.viewBox.baseVal.width-56);
  const chestY=svg.viewBox.baseVal.y+svg.viewBox.baseVal.height-36;
- svg.insertAdjacentHTML('beforeend','<g class="loot" transform="translate('+chestX+' '+chestY+')"><rect x="-23" y="-12" width="46" height="26" rx="4" fill="#8d5234" stroke="#ffbf62" stroke-width="2"/><path class="lid" fill="#b46739" stroke="#ffbf62" stroke-width="2" d="M-23 -5v-6q0 -11 10 -11h26q10 0 10 11v6Z"/><path stroke="#ffc862" stroke-width="5" d="M-15 -20v33M15 -20v33"/><rect x="-4" y="-8" width="8" height="10" rx="2" fill="#fcda79"/></g>');
+ if(!p.havLog?.chest)svg.insertAdjacentHTML('beforeend','<g class="loot" transform="translate('+chestX+' '+chestY+')"><rect x="-23" y="-12" width="46" height="26" rx="4" fill="#8d5234" stroke="#ffbf62" stroke-width="2"/><path class="lid" fill="#b46739" stroke="#ffbf62" stroke-width="2" d="M-23 -5v-6q0 -11 10 -11h26q10 0 10 11v6Z"/><path stroke="#ffc862" stroke-width="5" d="M-15 -20v33M15 -20v33"/><rect x="-4" y="-8" width="8" height="10" rx="2" fill="#fcda79"/></g>');
  svg.addEventListener('click',e=>{
    const t=e.target;
-   if(t.closest('.loot')){
-    const q=P();q.havLog??={};const old=q.havLog.chest;q.havLog.chest??=today();saveP(q);
-    move(svg.querySelector('.lid'),[{transform:'translateY(0)'},{transform:'translateY(-13px)'},{transform:'translateY(0)'}],1100);
-    toast(old?'Kista er tom. Du har allerede funnet perlen!':'Du fant en skjult perle! Se Havfunn i journalen.');return;
+   const chest=t.closest('.loot');
+   if(chest){
+    if(chest.dataset.open)return;
+    chest.dataset.open='1';chest.style.pointerEvents='none';
+    const q=P();q.havLog??={};q.havLog.chest??=today();saveP(q);
+    if(calm()||!chest.animate)chest.remove();
+    else{
+     move(chest.querySelector('.lid'),[{transform:'translateY(0)'},{transform:'translateY(-13px)'}],580);
+     move(chest,[{opacity:1},{opacity:1,offset:.4},{opacity:0}],580).finished.then(()=>chest.remove(),()=>chest.remove());
+    }
+    toast('Du fant en skjult perle! Se Havfunn i journalen.');return;
    }
    const bub=t.closest('.bb');
    if(bub){
