@@ -246,7 +246,7 @@ V.hjem=()=>{
     <p class="sub"><a href="#gruppedykk">Dykk med venner</a> · <a href="#duell">Dykkerduell</a></p>
     <div class="status"><span class="pill" id="cnt" hidden></span>${st?`<span class="pill">${bubbles(st)} ${st} ${st===1?'dag':'dager'} på rad</span>`:''}${rec?`<span class="pill">Dykkerrekord ${fmt(rec)} m</span>`:''}${done?`<span class="pill">I dag: ${fmt(done.pts)} m</span>`:''}</div>
   </div></div></section>
-  <section class="sec"><div class="wrap"><ul class="tall" aria-label="Dypdykk i tall">${[['2 mill.+','svar og skrivemåter'],['375 000+','ulike svar'],[fmt(live().length),'spørsmål']].map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('')}</ul><h2>Slik dykker du</h2><div class="steps">
+  <section class="sec"><div class="wrap"><ul class="tall" aria-label="Dypdykk i tall">${[['2 mill.+','mulige svar og skrivemåter'],['375 000+','ulike svar'],[fmt(live().length),'ulike spørsmål']].map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('')}</ul><h2>Slik dykker du</h2><div class="steps">
     <div class="card step"><span class="n">1</span><b>Skriv ett svar</b>Fem spørsmål med hundrevis av riktige svar hver. Du har 25 sekunder. Står svaret ikke i svarbanken, prøver du bare igjen så mange ganger du vil.</div>
     <div class="card step"><span class="n">2</span><b>Sjeldent gir dybde</b>Vanlig svar gir 50 meter, mindre vanlig 150 og sjeldent 300. Hvert spørsmål har ett skjult gullsvar som gir 500. Et vanlig svar er like riktig – det er bare flere som kommer på det.</div>
     <div class="card step"><span class="n">3</span><b>Se hvor dypt du kom</b>Etter hvert svar ser du hvor sjeldent det var, og dykkeren går ned. 2 500 meter er havets dypeste punkt.</div></div></div></section>
