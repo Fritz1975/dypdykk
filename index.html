@@ -389,6 +389,21 @@ footer .btn{min-height:36px}.frow{display:flex;gap:14px;align-items:center;flex-
 .qrow .reef-count{display:block;margin-top:5px;font-size:14px;line-height:1.35;color:var(--soft);font-weight:500}
 .qrow .reef-count.solo{color:#86efdd}
 .qrow .reef-count+br{display:none}
+.contact-wrap{max-width:760px}
+.contact-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding:clamp(18px,4vw,32px);background:#102d48;border:1px solid var(--line);border-radius:24px;margin-top:24px}
+.contact-form>*{grid-column:1/-1;margin:0}
+.contact-form .half{grid-column:auto}
+.contact-form label>span:first-child{display:block;text-transform:uppercase;font-size:12px;letter-spacing:.12em;color:#b6d1e5;font-weight:800;margin-bottom:7px}
+.contact-form :is(input:not([type=checkbox]),select,textarea){display:block;width:100%;background:#081e35;color:var(--ink);border:1px solid #385673;border-radius:13px;padding:12px 14px;font:inherit;min-height:50px}
+.contact-form textarea{resize:vertical;min-height:155px}
+.contact-form :focus-visible{outline:2px solid var(--turkis);outline-offset:2px}
+.contact-form .chk{align-items:flex-start;display:flex;gap:10px;font-size:15px}
+.contact-form [type=checkbox]{flex:none;width:20px;height:20px;accent-color:var(--turkis)}
+.contact-form button{justify-self:start}
+.contact-form [role=status]:empty{display:none}
+.contact-item{overflow-wrap:anywhere;margin:15px 0}
+.contact-item p{white-space:pre-wrap}
+@media(max-width:560px){.contact-form .half{grid-column:1/-1}.contact-form button{width:100%}}
 </style>
 </head>
 <body>
@@ -407,7 +422,7 @@ new ResizeObserver(hh).observe(h);addEventListener('scroll',()=>h.classList.togg
 
 <footer><div class="wrap small muted">
   <p class="sisterline">Prøv også <a href="https://tidsdykk.no/"><b>Tidsdykk</b></a> – grav deg ned gjennom historien, ett jordlag om gangen.</p>
-  <div class="frow"><button class="btn ghost sm" id="sndf"></button><label class="chk" style="margin:0"><input type="checkbox" id="fx"> Skru av dekorative effekter</label>
+  <div class="frow"><a class="btn ghost sm" href="#kontakt">Kontakt oss</a><button class="btn ghost sm" id="sndf"></button><label class="chk" style="margin:0"><input type="checkbox" id="fx"> Skru av dekorative effekter</label>
    <details class="more"><summary aria-label="Vis mer informasjon og lenker"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v6M12 7.2v.1" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg> Mer</summary>
     <p>Dypdykk bruker svarbanker hentet fra <a href="https://www.wikidata.org">Wikidata</a> (fri lisens, CC0), og egne lister for hverdagsspørsmål. Wikidata-svarene er kontrollert automatisk mot kriteriene i hvert spørsmål, ikke lest gjennom av et menneske hvert for seg. Sjeldenheten er et redaksjonelt anslag til det finnes nok spillerdata.</p>
     <p>Vi teller besøk og omtrentlig sted (by eller land) ut fra nettadressen din. IP-adressen lagres ikke i tellingen, og tallene kobles ikke til deg.</p>
@@ -706,7 +721,7 @@ drawCard=function(r){
  if(messages.length)top.insertAdjacentHTML('afterend','<div class="reef-note">'+messages.join('<br>')+' · <a href="#journal">Se journalen</a></div>');
  if(r.kind==='daily'&&!r.practice)answerCounts(document.querySelector('#rc #ql'),r.key,r.ans.map((a,i)=>({id:r.ids[i],name:a.a?.name})))
 };
-showToday=function(){again();const day=today(),h=P().hist.find(x=>x.kind==='daily'&&x.key===day&&!x.practice);answerCounts(document.querySelector('.panel #tb')?.previousElementSibling,day,h?.ans)};
+showToday=function(){again();const day=today(),h=P().hist.find(x=>x.kind==='daily'&&x.key===day&&!x.practice);const board=document.querySelector('.panel #tb'),list=board?.previousElementSibling;if(list?.matches('.qlist')){list.before(board);list.style.marginTop='24px';answerCounts(list,day,h?.ans)}};
 function recap(){
  const p=P(),days=Object.keys(p.done).sort().reverse(),keys=[...new Set([today(),...days].flatMap(d=>[d.slice(0,7),d.slice(0,4)]))];
  const label=k=>k.length===4?k:new Date(k+'-01T12:00:00').toLocaleString('nb-NO',{month:'long',year:'numeric'});
@@ -748,6 +763,57 @@ function recap(){
   }
  };sel.onchange()
 }
+V.kontakt=()=>{
+ app.innerHTML=`<section class="sec"><div class="wrap contact-wrap"><h1>Skriv til oss</h1>
+ <p class="muted">Har du en idé, funnet en feil eller fått et svar avvist? Fortell oss hva som skjedde. Vi kan svare deg på e-post.</p>
+ <form class="contact-form">
+ <label class="half"><span>Navn</span><input required maxlength="80" autocomplete="name" name="sender"></label>
+ <label class="half"><span>E-post</span><input required type="email" maxlength="254" autocomplete="email" name="email"></label>
+ <label><span>Hva gjelder det?</span><select required name="topic"><option value="">Velg tema</option><option>Forbedringsforslag</option><option>Teknisk feil</option><option>Spørsmål og svarbank</option><option>Konto og toppliste</option><option>Annet</option></select></label>
+ <label><span>Emne</span><input required maxlength="140" name="subject"></label>
+ <label><span>Melding</span><textarea name="message" required maxlength="4000" rows="6" placeholder="Hva vil du fortelle oss?"></textarea></label>
+ <label class="chk"><input type="checkbox" required name="consent"><span>Jeg godtar at Dypdykk lagrer navnet mitt, e-postadressen og meldingen for å behandle henvendelsen og svare meg.</span></label>
+ <details class="small muted"><summary>Personvern</summary>Henvendelsen lagres i Supabase sammen med tidspunkt og bruker-ID. Bare administratoren har tilgang i spillet. Ikke send passord eller sensitive opplysninger. Du kan be om sletting via dette skjemaet.</details>
+ <button class="btn cta" type="submit">Send melding</button><p role="status"></p></form></div></section>`;
+ const form=app.querySelector('form'),btn=form.querySelector('button'),status=form.querySelector('[role=status]');
+ form.elements.topic.onchange=e=>form.elements.message.placeholder=({'Teknisk feil':'Hva skjedde? Hvilken enhet og nettleser brukte du?','Spørsmål og svarbank':'Hvilket spørsmål fikk du, og hva svarte du?','Forbedringsforslag':'Hva ville gjort Dypdykk enda bedre?'})[e.target.value]||'Hva vil du fortelle oss?';
+ form.onsubmit=async e=>{
+  e.preventDefault();if(btn.disabled)return;
+  const data=Object.fromEntries([...new FormData(form)].map(([k,v])=>[k,v.trim()]));
+  if(Object.values(data).some(v=>!v)){status.textContent='Fyll ut alle feltene.';return}
+  btn.disabled=true;btn.textContent='Sender …';
+  try{
+   if(!NET.ok)throw Error();
+   await ensureUser();
+   const ok=await rpc('contact_send',{sender:data.sender,email:data.email,topic:data.topic,subject:data.subject,message:data.message,consent:data.consent==='on'});
+   if(ok!==true){status.textContent='Du har sendt flere meldinger på kort tid. Prøv igjen om litt.';return}
+   form.innerHTML='<div role="status" tabindex="-1"><h2>Takk for meldingen!</h2><p>Vi har mottatt henvendelsen din.</p><a class="btn teal" href="#hjem">Til forsiden</a></div>';form.firstChild.focus()
+  }catch{status.textContent='Vi kunne ikke bekrefte at meldingen kom fram. Sjekk e-postadressen og forbindelsen, og prøv igjen.'}
+  finally{btn.disabled=false;btn.textContent='Send melding'}
+ };
+};
+const visits=V.besok;
+V.besok=async()=>{
+ await visits();
+ const heading=app.querySelector('h1');
+ if(location.hash==='#besok'&&heading&&isAcct()&&(await sb.schema('public').rpc('is_admin')).data)
+ heading.insertAdjacentHTML('afterend','<a class="btn teal sm" href="#meldinger">Meldinger fra spillere</a>')
+};
+V.meldinger=()=>{
+ app.innerHTML='<section class="sec"><div class="wrap contact-wrap"><h1>Meldinger fra spillere</h1><div id="inbox"></div></div></section>';
+ const box=app.querySelector('#inbox');
+ let offset=0;
+ async function load(){
+  box.textContent='Henter meldinger …';
+  try{
+   const rows=await rpc('contact_inbox',{skip_rows:offset});
+   box.innerHTML=rows.map(r=>`<article class="card contact-item"><small class="muted">${esc(r.category)} · ${new Date(r.created_at).toLocaleString('nb-NO',{timeZone:'Europe/Oslo'})}</small><h3>${esc(r.subject)}</h3><p>${esc(r.body)}</p><b>${esc(r.sender)}</b> · <a href="mailto:${encodeURIComponent(r.email).replace('%40','@')}">${esc(r.email)}</a></article>`).join('')||'<p>Ingen meldinger her ennå.</p>';
+   for(const [label,step] of [['Nyere',-20],['Eldre',20]])if(step<0?offset>0:rows.length===20){const b=document.createElement('button');b.className='btn ghost sm';b.textContent=label;b.onclick=()=>{offset+=step;load()};box.append(b)}
+  }catch{box.textContent='Kun administrator kan lese meldinger. Logg inn og prøv igjen.'}
+ }
+ load()
+};
+
 function install(){
  document.querySelectorAll(".card.mode").forEach(card=>card.setAttribute("data-nosnippet",""));
  const head=document.querySelector('.jhead .wrap');
