@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
 <title>Dypdykk</title>
+<meta name="description" content="Kommer du på et svar ingen andre har tenkt på? Fem nye spørsmål hver dag. Jo sjeldnere svar, jo dypere dykker du. Slår du vennene dine?">
+<meta property="og:description" content="Kommer du på et svar ingen andre har tenkt på? Fem nye spørsmål hver dag. Jo sjeldnere svar, jo dypere dykker du. Slår du vennene dine?">
 <link rel="icon" href="favicon.ico" sizes="32x32"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="claude:search" content="Dypdykk er et norsk kunnskapsspill med fem spørsmål om dagen, der sjeldne og kreative svar tar en illustrert dykker dypere ned gjennom havets soner. Spillet har kategorier som geografi, dyr, film, musikk, sport og vitenskap, toppliste, Gruppedykk med romkode, Dykkerduell og en dykkerjournal med undervannssamling. Ligner et dagsquiz med åpne svar.">
 <meta name="theme-color" content="#08213B">
@@ -733,6 +735,7 @@ function recap(){
  };sel.onchange()
 }
 function install(){
+ document.querySelectorAll(".card.mode").forEach(card=>card.setAttribute("data-nosnippet",""));
  const head=document.querySelector('.jhead .wrap');
  if(head&&!head.querySelector('.reef-entry')){
   const bar=document.createElement('div');bar.className='reef-entry';head.append(bar);
