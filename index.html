@@ -342,19 +342,48 @@ footer .btn{min-height:36px}.frow{display:flex;gap:14px;align-items:center;flex-
 </style>
 <style>
 .hero .thought{pointer-events:none;fill:#f6fdff}
-.hero .thought text{fill:#102b42;font:800 20px Figtree,sans-serif;text-anchor:middle}
-.hero .thought .pop{opacity:0;transform-origin:44px -65px;animation:thoughtPop 18s cubic-bezier(.22,.8,.32,1) 3s infinite}
-.hero .thought .dot{opacity:0;transform-box:fill-box;transform-origin:center;animation:thoughtDot 18s ease 2.5s infinite}
-.hero .thought .dot.second{animation-delay:2.74s}
-@keyframes thoughtDot{0%,29%,100%{opacity:0;transform:scale(.2)}2%,26%{opacity:.94;transform:scale(1)}}
-@keyframes thoughtPop{
-  0%,29%,100%{opacity:0;transform:translateY(6px) scale(.72)}
-  3%{opacity:1;transform:scale(1.035)}
-  4.5%{opacity:1;transform:scale(1)}
-  25%{opacity:1;transform:translateY(-4px)}
-  29%{opacity:0;transform:translateY(-12px) scale(.96)}
-}
+.hero .thought text{fill:#102b42;font:800 19px Figtree,sans-serif;text-anchor:middle}
+.hero .thought .pop,.hero .thought .dot{opacity:0;transform-origin:44px -65px}
+.hero .thought .dot{transform-box:fill-box;transform-origin:center}
+.hero .dv,.hero .swim,.hero .school,.hero .bb,.hero .loot{cursor:pointer}
+.hero .bb{pointer-events:all;stroke-width:2.5}
+.hero .eye,.hero .hd,.hero .fog{transform-box:fill-box;transform-origin:center}
+.hero .dv .beam,.hero .thought *,.hero .stowaway{pointer-events:none}
+.hero .dv .arm{transform-origin:22px 2px}
+.hero .watch{transform-origin:24px 4px}
+.hero .fog{opacity:0}
+.hero .loot{transition:filter .3s}
+.hero .loot:hover,.hero .loot:focus{filter:drop-shadow(0 0 6px #ffe887)}
+.reef-entry{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0}
+.reef-entry button{flex:1 1 150px}
+.reef-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr));gap:10px}
+.reef-tile{padding:14px 10px;border:1px solid #87d9f244;border-radius:18px;text-align:center;background:linear-gradient(#0d5175,#0b2948)}
+.reef-tile svg{display:block;max-width:100%;height:75px;margin:auto}
+.reef-tile small,.reef-title,.reef-stat small{display:block;color:#9bede6;font-size:14px}
+.reef-tile.locked svg{filter:brightness(.1);opacity:.6}
+.reef-tile.locked{background:#122c47}
+.reef-tile.locked small{color:#bdd6e5}
+.reef-note{border-radius:16px;background:linear-gradient(110deg,#094a5e,#113959);padding:14px 16px;border:1px solid #64e8db55;margin:14px 0;overflow-wrap:anywhere}
+.reef-note strong{color:#86ffde}
+.reef-note:empty{display:none}
+.reef-summary{position:relative;overflow:hidden;border-radius:24px;background:radial-gradient(ellipse at 90% 0,#29babc70,transparent 55%),linear-gradient(#125b78,#0b2545 80%);padding:20px;margin-top:16px;border:1px solid #89d9ef40}
+.reef-summary h3{font-size:clamp(19px,4vw,26px);color:#fff;margin:12px 0}
+.reef-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px;margin:18px 0}
+.reef-stat{font-size:19px;font-weight:800;overflow-wrap:anywhere}
+.reef-stat small{font-weight:600}
+.reef-summary .crest{width:95px;height:62px;float:right}
+.reef-summary p{overflow-wrap:anywhere}
+.reef-sign{letter-spacing:.08em;font-size:12px;font-weight:800;color:#ffda91;text-transform:uppercase}
+.reef-choice{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid #c4efff25}
+.reef-choice small{display:block;color:#c1ddeb}
+.reef-choice button{flex:none}
+.reef-visitor{position:absolute;top:12%;left:0;width:clamp(110px,23%,250px);pointer-events:none;z-index:1}
+.reef-visitor.large{width:clamp(185px,40%,450px)}
+.reef-visitor svg{display:block;width:100%}
+.reef-moon{filter:drop-shadow(0 0 12px #e4ffffaa)}
 @media(max-height:470px){.hero .thought{display:none}}
+@media(prefers-reduced-motion:reduce){.hero .thought{display:none}}
+.nofx .thought{display:none}
 </style>
 </head>
 <body>
@@ -369,31 +398,7 @@ const set=(hid,anim)=>{hh();if(!anim)document.body.classList.add('noanim');docum
 set(localStorage.getItem(K)==='1',false);b.onclick=()=>{const hid=!document.body.classList.contains('navhid');set(hid,true);try{localStorage.setItem(K,hid?'1':'0')}catch(e){}};
 new ResizeObserver(hh).observe(h);addEventListener('scroll',()=>h.classList.toggle('up',scrollY>8),{passive:true})})()</script>
 <main id="app"><p class="wrap sec">Gjør klar dykket …</p></main>
-<script>
-(()=>{
-  const lines=[['Tenk smalt.','Dykk dypt.'],['Hmm …','nebbdyr?'],['Vent litt …','kassettspiller!'],['Hva med …','krumkakejern?']];
-  const main=document.getElementById('app');
-  function addThought(){
-    const diver=main.querySelector('.hero .hstage .divers .dv');
-    if(!diver||diver.querySelector('.thought'))return;
-    diver.insertAdjacentHTML('beforeend',`<g class="thought" aria-hidden="true">
-      <circle class="dot" cx="52" cy="-42" r="3.5"/>
-      <circle class="dot second" cx="46" cy="-54" r="5.6"/>
-      <g class="pop">
-        <rect x="-51" y="-126" width="178" height="65" rx="32" fill="#09516c" opacity=".16"/>
-        <rect x="-51" y="-130" width="178" height="65" rx="32" stroke="#fff" stroke-width="2"/>
-        <text x="38" y="-103"></text><text x="38" y="-80"></text>
-      </g></g>`);
-    const bubble=diver.querySelector('.thought'),texts=bubble.querySelectorAll('text');
-    let i=0;
-    function next(){texts.forEach((t,j)=>t.textContent=lines[i][j]);i=(i+1)%lines.length}
-    next();
-    bubble.querySelector('.pop').addEventListener('animationiteration',next);
-  }
-  new MutationObserver(addThought).observe(main,{childList:true});
-  addThought();
-})();
-</script>
+
 
 <footer><div class="wrap small muted">
   <p class="sisterline">Prøv også <a href="https://tidsdykk.no/"><b>Tidsdykk</b></a> – grav deg ned gjennom historien, ett jordlag om gangen.</p>
@@ -419,9 +424,295 @@ document.getElementById('lg').innerHTML=LOGO;
 
 </script>
 <script src="js/plan.js?v=32"></script>
-<script src="js/app.js?v=32"></script>
+<script src="js/app.js?v=33"></script>
 <script src="js/kart.js?v=32"></script>
 <script src="js/online.js?v=32"></script>
 <script src="js/duell.js?v=32"></script>
+<script>
+/* Dypdykk – havliv. Bare i forsiden, egne solodykk og journalen. */
+(()=>{
+'use strict';
+const seaLife=[
+ ['Havskilpadde',.15,'<path fill="#47cdb0" d="M-21 0Q-42 -21 -46 -12L-32 2Q-48 23 -30 17L-13 8Q11 36 11 18L4 6Q38 -20 9 -16Z"/><ellipse rx="29" ry="17" fill="#126761" stroke="#80e8b7" stroke-width="3"/><path fill="none" stroke="#43ac90" stroke-width="2" d="M-12 -14L-5 -5L-10 7L-21 11M-5 -5L9 -7L17 3L11 14M9 -7L16 -14M-10 7L5 11"/><ellipse cx="34" cy="-2" rx="11" ry="8" fill="#77e5b2"/><circle cx="38" cy="-4" r="2" fill="#062943"/>'],
+ ['Delfin',.08,'<path fill="#77c5ef" d="M-34 1Q-15 -15 -10 -13L-14 -24Q-1 -22 3 -14Q32 -16 38 -1L49 3Q49 9 33 7Q7 13 -28 3L-45 13L-41 2L-49 -8Z"/><path fill="#defaff" d="M-24 2Q0 5 33 2L47 5Q36 13 8 9Z"/><path fill="#4098c9" d="M9 3Q-8 21 -10 14L-2 2"/><circle cx="28" cy="-3" r="2" fill="#103250"/>'],
+ ['Hai',.05,'<path fill="#5a91ae" d="M-30 0L-48 -19L-42 0L-49 14L-32 5Q12 19 49 0Q30 -12 1 -10L-9 -26L-12 -9Z"/><path fill="#c0e7f0" d="M-30 3L47 1Q11 21 -30 3"/><path fill="#3b7697" d="M13 3L-5 18L-2 2"/><path stroke="#174566" d="M19 -4l-1 6M15 -5l-1 7M11 -5l-1 7"/><circle cx="34" cy="-3" r="1.6"/>'],
+ ['Blåhval',.02,'<path fill="#497bb4" d="M-35 2Q-10 -20 33 -14Q53 -11 46 7Q40 23 -13 10L-34 6Q-47 18 -49 15L-44 3L-50 -7Q-45 -10 -35 2"/><path fill="#b2deea" d="M-23 6Q-1 12 46 1Q49 21 3 15Z"/><path fill="#2e6298" d="M13 4Q-17 28 -21 20L-4 6"/><circle cx="31" cy="-2" r="2" fill="#072543"/><path d="M27 7l-3 7M33 6l-3 7M39 5l-3 6" stroke="#68a8cb"/>'],
+ ['Kongegullfisk',.005,'<path fill="#ff9842" d="M-22 1L-44 -15Q-39 0 -44 17Z"/><ellipse rx="27" ry="17" fill="#ffb435"/><path d="M-20 5Q0 19 23 5Q14 25 -12 15" fill="#ffe58b"/><path fill="#ffdf55" stroke="#ffad2e" d="M-4 -15L-9 -28L0 -22L6 -30L12 -22L21 -29L17 -14Z"/><circle cx="16" cy="-4" r="5" fill="white"/><circle cx="17" cy="-4" r="2.5"/>'],
+ ['Kjempeblekksprut',.001,'<g fill="none" stroke="#c590f7" stroke-linecap="round" stroke-width="4">'+Array.from({length:8},(_,i)=>'<path d="M9 0 Q-12 '+(i*8-29)+' -25 '+(i*5-17)+' T-47 '+(i*7-25)+'"/>').join('')+'</g><path fill="#aa72dd" d="M-3 -12Q7 -25 46 0Q11 22 -4 12Z"/><circle cx="5" cy="-4" r="7" fill="#e7fffc"/><circle cx="7" cy="-4" r="4"/>'],
+ ['Undervanns-UFO',.0001,'<path fill="#88ffe6" opacity=".45" d="M-13 4L-32 29H32L13 4"/><circle cy="-4" r="19" fill="#7bf8d6"/><ellipse cy="-1" rx="42" ry="11" fill="#8770d5"/><ellipse cy="-5" rx="38" ry="7" fill="#c0a3ff"/><path d="M-28 0h56" stroke="#fff49a" stroke-dasharray="2 8" stroke-width="4" stroke-linecap="round"/>']
+];
+const illustration=i=>'<svg aria-hidden="true" viewBox="-53 -33 106 66">'+seaLife[i][2]+'</svg>';
+const roll=x=>{for(let i=0;i<seaLife.length;i++){x-=seaLife[i][1];if(x<0)return i}return -1};
+const titleNames=['Snorkleren','Nisjeeksperten','Gullgraveren','Dyphavsveteranen','Vanedyret','Overtenkeren','Den utvalgte','OG'];
+const requirements=['Fullfør ditt første dykk','Fem sjeldne svar eller gull på rad','Finn ti gullsvar','Fullfør 100 dykk','30 dagsdykk på rad','Svar riktig med under et halvt sekund igjen','Nå 2 500 meter','Spill i 2026'];
+const tierRare=a=>['sjelden','gull'].includes(a.tier);
+function earned(p){
+ const h=p.hist,d=Object.keys(p.done),log=h.flatMap(r=>r.ans||[]);
+ const flags=[h.length||d.length,h.slice().reverse().flatMap(r=>r.ans||[]).map(a=>tierRare(a)?'1':'0').join('').includes('11111'),log.filter(a=>a.tier==='gull').length>=10,Math.max(h.length,d.length)>=100,longest(p)>=30,p.lastMoment,h.some(r=>r.pts===2500)||d.some(k=>p.done[k].pts===2500),d.some(k=>k.startsWith('2026-'))||h.some(r=>r.d?.startsWith('2026-'))];
+ return flags.map((yes,i)=>!!(yes||p.havTitles?.[i]));
+}
+const mergeBase=mergeProg;
+mergeProg=function(p,s){
+ const m=mergeBase(p,s);
+ for(const k of ['havTitles','havLog','havDays'])m[k]={...s[k],...p[k]};
+ return m;
+};
+const originalFinish=finish;
+finish=function(){
+ const r=S.run;if(!r||r.saved)return;
+ const before=earned(P());
+ originalFinish();
+ const p=P();
+ if(!r.notime&&r.ans.some(a=>a.a&&!a.corrected&&a.left>0&&a.left<500))p.lastMoment=true;
+ if(r.kind==='daily'&&!r.practice){
+  p.havDays??={};p.havDays[r.key]=r.ans.map((a,i)=>[meta(r.ids[i])?.cat,a.pts]);
+ }
+ const flags=earned(p);p.havTitles??={};r.newTitles=[];
+ flags.forEach((v,i)=>{if(v){p.havTitles[i]=true;if(!before[i])r.newTitles.push(i)}});
+ if(r.encounter>=0){p.havLog??={};p.havLog[r.encounter]??=today()}
+ saveP(p);saveRun();
+};
+const oldSpill=V.spill;
+V.spill=()=>{
+ oldSpill();const r=S.run,st=document.querySelector('.play #st');if(!st||!r)return;
+ if(!Number.isInteger(r.encounter)){
+  r.encounter=roll(Math.random());r.visitAt=Math.floor(Math.random()*r.ids.length);saveRun();
+ }
+ if(r.encounter<0||r.visitAt!==r.i||r.seenAnimal)return;
+ r.seenAnimal=true;saveRun();
+ const i=r.encounter,p=P();p.havLog??={};p.havLog[i]??=today();saveP(p);
+ const el=document.createElement('div');el.className='reef-visitor'+([3,5].includes(i)?' large':'');el.innerHTML=illustration(i);st.append(el);
+ if(calm()){el.style.left='5%';return}
+ el.animate([{transform:'translateX(-105%)'},{transform:'translateX('+st.clientWidth+'px)'}],{duration:i===3?11500:7700,easing:'linear',fill:'forwards'});
+ el.firstChild.animate([{transform:'translateY(-6px) rotate(-3deg)'},{transform:'translateY(7px) rotate(2deg)'}],{duration:1700,direction:'alternate',iterations:8});
+};
+function thoughts(p,h){
+ const st=streak(p),y=p.done[addDays(today(),-1)],out=[];
+ if(h<6||h>=23)out.push(['Burde ikke','vi sove?']);
+ if(p.done[today()])out.push(['Jeg øver til','i morgen.']);
+ if(st>=7)out.push([st+' dager','på rad!']);
+ if(y&&y.pts<300)out.push(['I går? Vi går','videre …']);
+ if(p.hist.length)out.push(['Der er du','jo igjen!']);
+ return [...out,['Tenk smalt.','Dykk dypt.'],['Hmm …','nebbdyr?'],['Vent litt …','kassettspiller!'],['Hva med …','krumkakejern?']];
+}
+const hour=()=>Number(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Oslo',hour:'2-digit',hourCycle:'h23'}).format(new Date()));
+function timeSea(svg,h){
+ const period=h<6||h>=22?'night':h<10?'dawn':h<18?'day':'dusk';
+ if(svg.dataset.light===period)return;
+ svg.dataset.light=period;
+ const stops=svg.querySelectorAll('linearGradient[id^="wat"] stop');
+ const palette={night:['#0a2248','#113463','#154c71'],dawn:['#ffd696','#62cfd4','#1183ab'],dusk:['#ff9d93','#a66596','#3e5892']}[period];
+ stops.forEach((s,i)=>{s.dataset.orig??=s.getAttribute('stop-color');s.style.transition='stop-color 2s';s.setAttribute('stop-color',palette?.[i]||s.dataset.orig)});
+ svg.querySelector('.reef-light')?.remove();
+ const rays=svg.querySelector('.rays');if(!rays)return;
+ rays.style.opacity=period==='night'?'.2':'.85';
+ if(period==='day')return;
+ const top=svg.viewBox.baseVal.y;
+ const glow=period==='night'?'#bdedff':period==='dawn'?'#ffe59d':'#ffb1a6';
+ const moon=period==='night'?'<path class="reef-moon" fill="#e1fbff" d="M-6 -17A18 18 0 1 0 17 7A20 20 0 0 1 -6 -17Z"/>':'<circle r="21" fill="'+glow+'"/>';
+ const jellies=period==='night'?[[-132,196],[155,235],[-70,305]].map(([x,y],i)=>'<g transform="translate('+x+' '+y+') scale('+(1-i*.16)+')"><g class="drift" stroke="#83fff1" stroke-width="2" fill="none"><path d="M-15 0A15 15 0 0 1 15 0Q0 6 -15 0" fill="#75e7f8" fill-opacity=".6"/><path d="M-8 1q-6 9 0 20t0 14M0 3q6 8 0 19M8 1q-5 6 0 13t0 13"/></g></g>').join(''):'';
+ rays.insertAdjacentHTML('afterend','<g class="reef-light" pointer-events="none" transform="translate('+(innerWidth>=860?805:575)+' '+(Math.max(85,top+62))+')"><g opacity=".85">'+moon+'</g>'+jellies+'</g>');
+ if(!calm())svg.querySelectorAll('.drift').forEach((e,i)=>e.animate([{transform:'translateY(0)'},{transform:'translateY(-21px)'}],{duration:3200+i*450,direction:'alternate',iterations:Infinity}));
+}
+let taps=0;
+function mascot(){
+ const svg=document.querySelector('.hero .sea'),g=svg?.querySelector('.divers .dv');if(!g||g.dataset.ready)return;
+ g.dataset.ready='yes';
+ const p=P(),hd=g.querySelector('.hd'),arm=g.querySelector('.arm'),eye=g.querySelector('.eye'),iris=eye.querySelector('circle');
+ const after=(ms,fn)=>setTimeout(()=>{if(g.isConnected)fn()},ms);
+ const move=(el,frames,ms)=>{if(el&&!calm())return el.animate(frames,{duration:ms,easing:'ease-in-out'})};
+ const turn=(el,degrees,ms)=>move(el,degrees.map(deg=>({transform:'rotate('+deg+'deg)'})),ms);
+ const wave=()=>turn(arm,[0,-57,-25,-59,-27,-54,0],1500);
+ const blink=()=>move(eye,[{transform:'scaleY(1)'},{transform:'scaleY(.08)'},{transform:'scaleY(1)'}],200);
+ arm.insertAdjacentHTML('beforeend','<g class="watch"><path d="M42 4l-2 12" stroke="#163449" stroke-width="5"/><circle cx="42" cy="9" r="4" fill="#74ffeb" stroke="#12374b" stroke-width="1.7"/><path d="M42 7v2l2 1" stroke="#144969" fill="none"/></g>');
+ hd.insertAdjacentHTML('beforeend','<rect class="fog" x="47" y="-19" width="19" height="14" rx="5" fill="#efffff"/>');
+ g.insertAdjacentHTML('beforeend','<g class="thought" aria-hidden="true"><circle class="dot" cx="52" cy="-42" r="3.5"/><circle class="dot second" cx="46" cy="-54" r="5.6"/><g class="pop"><rect x="-54" y="-126" width="184" height="65" rx="32" fill="#09516c" opacity=".16"/><rect x="-54" y="-130" width="184" height="65" rx="32" stroke="#fff" stroke-width="2"/><text x="38" y="-103"></text><text x="38" y="-80"></text></g></g>');
+ const thoughtsEl=g.querySelector('.thought');let cursor=0,busyUntil=0;
+ function think(words){
+  if(calm()){if(words)toast(words.join(' '));return}
+  if(!words&&performance.now()<busyUntil)return;
+  const pool=thoughts(P(),hour()),pair=words||pool[cursor++%pool.length];
+  busyUntil=performance.now()+5700;
+  thoughtsEl.querySelectorAll('text').forEach((e,i)=>e.textContent=pair[i]);
+  thoughtsEl.getAnimations({subtree:true}).forEach(a=>a.cancel());
+  thoughtsEl.querySelectorAll('.dot').forEach((dot,i)=>dot.animate([{opacity:0,transform:'scale(.1)'},{offset:.07,opacity:1,transform:'scale(1)'},{offset:.89,opacity:1},{opacity:0}],{duration:5300,delay:i*210}));
+  thoughtsEl.querySelector('.pop').animate([{opacity:0,transform:'translateY(7px) scale(.6)'},{offset:.1,opacity:1,transform:'scale(1.04)'},{offset:.15,opacity:1,transform:'scale(1)'},{offset:.86,opacity:1,transform:'translateY(-4px)'},{opacity:0,transform:'translateY(-14px) scale(.95)'}],{duration:5100,delay:420});
+ }
+ function look(x,y){
+  if(calm())return;
+  const b=eye.getBoundingClientRect(),dx=x-b.left-b.width/2,dy=y-b.top-b.height/2,k=1.45/Math.max(25,Math.hypot(dx,dy));
+  iris.setAttribute('cx',59+dx*k);iris.setAttribute('cy',-12+dy*k);
+ }
+ svg.onpointermove=e=>{if(e.pointerType==='mouse')look(e.clientX,e.clientY)};
+ svg.onpointerleave=()=>{iris.setAttribute('cx',60);iris.setAttribute('cy',-11.6)};
+ function peek(){
+  if(calm())return;
+  const body=g.querySelector('.dvb');
+  body.insertAdjacentHTML('afterbegin','<g class="stowaway">'+fish(-13,-25,.46,'klovn',['#ff894b','#ff894b'])+'</g>');
+  const f=body.firstElementChild;
+  move(f,[{transform:'translate(0,0)'},{transform:'translate(-9px,-27px)'},{transform:'translate(-5px,-29px)'},{transform:'translate(0,0)'}],3300);
+  after(3350,()=>f.remove());
+ }
+ function wipe(){
+  move(hd.querySelector('.fog'),[{opacity:0},{opacity:.93,offset:.24},{opacity:.88,offset:.48},{opacity:0}],2200);
+  turn(arm,[0,-19,-44,-24,-41,0],2180);
+ }
+ function ambient(){
+  if(!calm()&&!document.hidden){
+   const fishEl=svg.querySelector('.swim'),box=fishEl?.getBoundingClientRect();
+   [wave,peek,wipe,()=>{turn(hd,[0,20,20,0],1900);turn(arm,[0,-22,-22,0],1900)},()=>{if(box)look(box.left,box.top);turn(hd,[0,-12,0],1500)}][Math.floor(Math.random()*5)]();
+  }
+  after(10500+Math.random()*13000,ambient);
+ }
+ const blinks=()=>{if(!document.hidden)blink();after(2900+Math.random()*4700,blinks)};
+ const loop=()=>{if(!document.hidden&&!document.querySelector('.panel'))think();after(18000,loop)};
+ function light(){
+  const h=hour();timeSea(svg,h);
+  svg.querySelectorAll('.sky0,.surf-back').forEach(x=>x.setAttribute('fill',h<6||h>=22?'#10284d':h<10?'#ffe1a5':h>=18?'#ffa99a':'#BFF3FA'));
+  after(60000,light)
+ }
+ svg.querySelector('.sky0')?.nextElementSibling?.classList.add('surf-back');
+ light();after(2800,loop);after(7200,ambient);after(1500,blinks);
+ const chestX=innerWidth>=860?862:Math.min(710,svg.viewBox.baseVal.x+svg.viewBox.baseVal.width-56);
+ const chestY=svg.viewBox.baseVal.y+svg.viewBox.baseVal.height-36;
+ svg.insertAdjacentHTML('beforeend','<g class="loot" transform="translate('+chestX+' '+chestY+')"><rect x="-23" y="-12" width="46" height="26" rx="4" fill="#8d5234" stroke="#ffbf62" stroke-width="2"/><path class="lid" fill="#b46739" stroke="#ffbf62" stroke-width="2" d="M-23 -5v-6q0 -11 10 -11h26q10 0 10 11v6Z"/><path stroke="#ffc862" stroke-width="5" d="M-15 -20v33M15 -20v33"/><rect x="-4" y="-8" width="8" height="10" rx="2" fill="#fcda79"/></g>');
+ svg.addEventListener('click',e=>{
+   const t=e.target;
+   if(t.closest('.loot')){
+    const q=P();q.havLog??={};const old=q.havLog.chest;q.havLog.chest??=today();saveP(q);
+    move(svg.querySelector('.lid'),[{transform:'translateY(0)'},{transform:'translateY(-13px)'},{transform:'translateY(0)'}],1100);
+    toast(old?'Kista er tom. Du har allerede funnet perlen!':'Du fant en skjult perle! Se Havfunn i journalen.');return;
+   }
+   const bub=t.closest('.bb');
+   if(bub){
+    if(!calm()){bub.style.visibility='hidden';after(650,()=>bub.style.visibility='');snd('boble')}
+    return;
+   }
+   if(t.closest('.dv')){
+    taps++;
+    if(taps%20===0){think(['Kan du','slutte?']);turn(hd,[0,-12,12,0],650)}
+    else if(t.closest('.hd')&&taps%3===0)wipe();else wave();
+    return;
+   }
+   const swimmer=t.closest('.swim,.school');
+   if(swimmer&&!calm()){
+    const sign=(swimmer.querySelector('.tail')?.getScreenCTM()?.a||1)<0?-1:1;
+    swimmer.animate([{translate:'0px'},{translate:sign*85+'px -20px',offset:.2},{translate:'0px'}],{duration:1650,easing:'ease-out'});
+    look(e.clientX,e.clientY);
+   }
+ });
+}
+function finds(){
+ const log=P().havLog||{},count=seaLife.filter((_,i)=>log[i]).length;
+ dialog(`<h2>Havfunn</h2><p>${count} av 7 møter · ${log.chest?'Perlen er funnet':'Se etter en kiste på forsiden'}</p>
+ <p class="small muted">Du kan møte én av disse på et solodykk. Sjansen gjelder per runde. Et møte gir ingen ekstra meter.</p>
+ <div class="reef-grid">${seaLife.map(([name,chance],i)=>`<div class="reef-tile ${log[i]?'':'locked'}">${illustration(i)}<b>${name}</b><small>${(chance*100).toLocaleString('nb-NO')} % · ${log[i]?esc(log[i]):'Ikke sett'}</small></div>`).join('')}</div>`,'Havfunn')
+}
+function titles(){
+ const p=P(),got=earned(p);
+ const {el}=dialog('<h2>Dykkertitler</h2><p class="small muted">Velg én tittel under navnet ditt på dagens toppliste. Den følger profilens synlighet.</p>'+titleNames.map((name,i)=>`<div class="reef-choice"><div><b>${name}</b><small>${requirements[i]}</small></div>${got[i]?`<button class="btn sm ${p.havTitle===i?'teal':'ghost'}" data-title="${i}">${p.havTitle===i?'Ta av':'Velg'}</button>`:'<small>Låst</small>'}</div>`).join(''),'Dykkertitler');
+ el.querySelectorAll('[data-title]').forEach(btn=>btn.onclick=async()=>{
+   const q=P(),i=+btn.dataset.title,t=q.havTitle===i?-1:i;
+   if(!earned(q)[i])return;
+   try{
+    if(!NET.ok)throw Error('offline');
+    el.querySelectorAll('button[data-title]').forEach(b=>b.disabled=true);
+    const u=await ensureUser();await rpc('reef_set_title',{chosen:t});
+    if(me?.id!==u.id)return;
+    const latest=P();latest.havTitle=t;saveP(latest);titles();toast(t<0?'Tittelen er tatt av':titleNames[t]+' er valgt');
+   }catch{el.querySelectorAll('button[data-title]').forEach(b=>b.disabled=false);toast('Kunne ikke lagre tittelen. Prøv igjen.')}
+ });
+}
+const oldRpc=rpc,oldRows=boardRows;
+rpc=async function(f,a){
+ if(f==='day_board')try{return await oldRpc('reef_board',a)}catch{}
+ return oldRpc(f,a)
+};
+boardRows=function(rows,max){
+ const box=document.createElement('div');box.innerHTML=oldRows(rows,max);
+ box.querySelectorAll('li b').forEach((b,i)=>{const name=titleNames[rows[i]?.title];if(name){const s=document.createElement('small');s.className='reef-title';s.textContent=name;b.append(s)}});
+ return box.innerHTML;
+};
+async function stats(first_day,last_day){
+ if(!NET.ok||!me)return [];
+ const uid=me.id,rows=await rpc('reef_stats',{first_day,last_day});
+ return me?.id===uid?rows||[]:[];
+}
+function alone(node,day){
+ const line=document.createElement('div');line.className='reef-note';node.before(line);
+ async function update(){
+  if(!line.isConnected)return;
+  try{
+   const [r]=await stats(day,day);
+   const single=r?.answers?.filter(a=>a.n===1&&a.total>=2);
+   line.innerHTML=single?.length?'<strong>Helt alene om svaret</strong><br>'+single.map(a=>'«'+esc(a.name)+'» · 1 av '+a.total).join('<br>')+(day===today()?'<br><small>Så langt i dag · blant registrerte svar</small>':''):'';
+  }catch{}
+  if(day===today()&&line.isConnected)setTimeout(update,60000)
+ }
+ Promise.resolve(S.sub).then(update,()=>{});
+}
+const card=drawCard,again=showToday;
+drawCard=function(r){
+ card(r);const top=document.querySelector('#rc .rtop');if(!top)return;
+ const messages=(r.newTitles||[]).map(i=>'Ny tittel · '+titleNames[i]);
+ if(r.encounter>=0)messages.unshift('Du møtte '+seaLife[r.encounter][0].toLowerCase()+'!');
+ if(messages.length)top.insertAdjacentHTML('afterend','<div class="reef-note">'+messages.join('<br>')+' · <a href="#journal">Se journalen</a></div>');
+ if(r.kind==='daily'&&!r.practice)alone(top.nextElementSibling||top,r.key)
+};
+showToday=function(){again();const b=document.querySelector('.panel #tb');if(b)alone(b,today())};
+function recap(){
+ const p=P(),days=Object.keys(p.done).sort().reverse(),keys=[...new Set([today(),...days].flatMap(d=>[d.slice(0,7),d.slice(0,4)]))];
+ const label=k=>k.length===4?k:new Date(k+'-01T12:00:00').toLocaleString('nb-NO',{month:'long',year:'numeric'});
+ const {el}=dialog('<h2>Dypdykk Wrapped</h2><select aria-label="Periode" class="f">'+keys.filter(k=>/^\d{4}(-\d\d)?$/.test(k)).map(k=>'<option value="'+k+'">'+label(k)+'</option>').join('')+'</select><div class="reef-summary"></div>','Dypdykk Wrapped');
+ const sel=el.querySelector('select'),box=el.querySelector('.reef-summary');
+ sel.onchange=async()=>{
+  const k=sel.value,start=k+(k.length===4?'-01':'')+'-01',last=k.length===4?k+'-12-31':addDays(start,32).slice(0,7)+'-01';
+  box.textContent='Henter dykk …';
+  let rows=[];try{rows=await stats(start,k.length===4?last:addDays(last,-1))}catch{}
+  if(sel.value!==k||!box.isConnected)return;
+  const done=Object.fromEntries(days.filter(d=>d.startsWith(k)).map(d=>[d,p.done[d]]));
+  for(const r of rows)done[r.day]=r;
+  const count=Object.keys(done).length;
+  if(!count){box.textContent='Ingen dagsdykk i denne perioden ennå.';return}
+  let gold=0,won=0,others=0,rare=null,meters=0,details=0;const cats=new Map();
+  for(const [d,r]of Object.entries(done)){
+   meters+=r.pts;won+=r.beaten||0;others+=Math.max(0,(r.players||1)-1);
+   const ans=r.answers?.length?r.answers:p.hist.find(x=>x.kind==='daily'&&!x.practice&&x.key===d)?.ans||[];
+   if(ans.length)details++;
+   ans.forEach((a,i)=>{
+    if(a.tier==='gull')gold++;
+    if(a.name&&a.total>=2&&a.n>0&&(!rare||a.n/a.total<rare.n/rare.total))rare=a;
+    const c=meta(a.id)?.cat||p.havDays?.[d]?.[i]?.[0];if(!CATS[c])return;
+    const pair=cats.get(c)||[0,0];pair[0]+=Number(a.pts)||0;pair[1]++;cats.set(c,pair)
+   })
+  }
+  const order=[...cats].map(([c,[sum,n]])=>[CATS[c].n,Math.round(sum/n)]).sort((a,b)=>b[1]-a[1]);
+  const run=longest({done}),type=gold>=count?'Gullgraveren':run>=7?'Vanedyret':meters/count>=900?'Dyphavsjegeren':rare?.n===1?'Nisjedykkeren':'Havutforskeren';
+  const values=[[fmt(meters)+' m','totalt'],[count,'dagsdykk'],[details?gold:'–','gullsvar'],[run,'dager på rad']];
+  if(others)values.push([Math.round(100*won/others)+' %','av motspillernes dagsresultater slått']);
+  const cat=x=>esc(x[0])+' · '+x[1]+' m';
+  box.innerHTML='<div class="crest">'+illustration(gold?4:0)+'</div><span class="reef-sign">'+label(k)+'</span><h3>'+type+'</h3><div class="reef-stats">'+values.map(([n,l])=>'<div class="reef-stat">'+n+'<small>'+l+'</small></div>').join('')+'</div>'+
+   (rare?'<p>Sjeldneste svar<br><b>«'+esc(rare.name)+'»</b> · '+rare.n+' av '+rare.total+'</p>':'')+
+   (order.length>1&&order[0][1]!==order.at(-1)[1]?'<p>Snitt per spørsmål<br>Sterkest · '+cat(order[0])+'<br>Lavest · '+cat(order.at(-1))+'</p>':'')+
+   '<p class="small">Dagens dykk · '+details+' av '+count+' dykk med svardata. '+(rows.length?'Sammenligning fra '+rows.length+' registrerte dykk.':'Ingen sammenligning tilgjengelig.')+'</p><button class="btn teal sm">Del uten svar</button>';
+  box.querySelector('button').onclick=async()=>{
+   const text=['Dypdykk Wrapped · '+label(k),type,...values.map(x=>x.join(' ')),'https://dypdykk.no'].join('\n');
+   try{if(navigator.share)await navigator.share({text});else{await navigator.clipboard.writeText(text);toast('Oppsummering kopiert')}}catch(e){if(e.name!=='AbortError')toast('Kunne ikke dele')}
+  }
+ };sel.onchange()
+}
+function install(){
+ const head=document.querySelector('.jhead .wrap');
+ if(head&&!head.querySelector('.reef-entry')){
+  const bar=document.createElement('div');bar.className='reef-entry';head.append(bar);
+  for(const [name,act]of [['Havfunn',finds],['Titler',titles],['Dypdykk Wrapped',recap]]){
+   const btn=document.createElement('button');btn.className='btn ghost sm';btn.textContent=name;btn.onclick=act;bar.append(btn)
+  }
+ }
+ mascot()
+}
+new MutationObserver(install).observe(app,{childList:true});install();
+})();
+</script>
 </body>
 </html>
