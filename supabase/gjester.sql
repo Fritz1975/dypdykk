@@ -1,3 +1,4 @@
+-- Utdatert for guest_name: numrene er nå fortløpende, se gjestenummer.sql. Ikke kjør guest_name herfra på nytt.
 -- Dypdykk: alle som har spilt kommer på topplistene, også gjester uten konto.
 -- Gjester (anonym innlogging) har ingen profil og vises som «Gjest #1234». Kontoer som har skjult profilen, vises fortsatt ikke.
 create or replace function guest_name(u uuid) returns text language sql immutable as $$
