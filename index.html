@@ -384,6 +384,9 @@ footer .btn{min-height:36px}.frow{display:flex;gap:14px;align-items:center;flex-
 @media(max-height:470px){.hero .thought{display:none}}
 @media(prefers-reduced-motion:reduce){.hero .thought{display:none}}
 .nofx .thought{display:none}
+.qrow .reef-count{display:block;margin-top:5px;font-size:14px;line-height:1.35;color:var(--soft);font-weight:500}
+.qrow .reef-count.solo{color:#86efdd}
+.qrow .reef-count+br{display:none}
 </style>
 </head>
 <body>
@@ -645,16 +648,37 @@ async function stats(first_day,last_day){
  const uid=me.id,rows=await rpc('reef_stats',{first_day,last_day});
  return me?.id===uid?rows||[]:[];
 }
-function alone(node,day){
- const line=document.createElement('div');line.className='reef-note';node.before(line);
+function countLine(a,live){
+ if(!a?.name||!Number.isInteger(a.n)||!Number.isInteger(a.total)||a.n<1||a.total<a.n)return '';
+ if(a.n>1)return (a.n-1)+' '+(a.n===2?'annen':'andre')+' har svart det samme'+(live?' i dag':'')+'.';
+ if(a.total===1)return live?'Du er først ute i dag.':'Du var eneste spiller.';
+ return 'Du er den eneste av '+a.total+' spillere som har svart dette'+(live?' så langt i dag':'')+'.';
+}
+function answerCounts(list,day,answers){
+ if(!list||!answers)return;
+ const fields=[];
+ list.querySelectorAll('.qrow').forEach((row,i)=>{
+  const badge=row.querySelector('.badge'),answer=answers[i];
+  if(!badge||!answer?.name)return;
+  const line=document.createElement('small');line.className='reef-count';
+  const anchor=badge.nextElementSibling?.matches('.small.muted')?badge.nextElementSibling:badge;
+  fields.push({line,anchor,answer});
+ });
+ if(!fields.length)return;
  async function update(){
-  if(!line.isConnected)return;
+  if(!list.isConnected)return;
   try{
    const [r]=await stats(day,day);
-   const single=r?.answers?.filter(a=>a.n===1&&a.total>=2);
-   line.innerHTML=single?.length?'<strong>Helt alene om svaret</strong><br>'+single.map(a=>'«'+esc(a.name)+'» · 1 av '+a.total).join('<br>')+(day===today()?'<br><small>Så langt i dag · blant registrerte svar</small>':''):'';
+   if(!list.isConnected)return;
+   for(const {line,anchor,answer} of fields){
+    const a=r?.answers?.find(x=>x.id===answer.id&&x.name===answer.name);
+    const text=countLine(a,day===today());
+    if(!text){line.remove();continue}
+    line.textContent=text;line.classList.toggle('solo',a.n===1&&a.total>1);
+    if(!line.isConnected)anchor.after(line);
+   }
   }catch{}
-  if(day===today()&&line.isConnected)setTimeout(update,60000)
+  if(day===today()&&list.isConnected)setTimeout(update,60000)
  }
  Promise.resolve(S.sub).then(update,()=>{});
 }
@@ -664,9 +688,9 @@ drawCard=function(r){
  const messages=(r.newTitles||[]).map(i=>'Ny tittel · '+titleNames[i]);
  if(r.encounter>=0)messages.unshift('Du møtte '+seaLife[r.encounter][0].toLowerCase()+'!');
  if(messages.length)top.insertAdjacentHTML('afterend','<div class="reef-note">'+messages.join('<br>')+' · <a href="#journal">Se journalen</a></div>');
- if(r.kind==='daily'&&!r.practice)alone(top.nextElementSibling||top,r.key)
+ if(r.kind==='daily'&&!r.practice)answerCounts(document.querySelector('#rc #ql'),r.key,r.ans.map((a,i)=>({id:r.ids[i],name:a.a?.name})))
 };
-showToday=function(){again();const b=document.querySelector('.panel #tb');if(b)alone(b,today())};
+showToday=function(){again();const day=today(),h=P().hist.find(x=>x.kind==='daily'&&x.key===day&&!x.practice);answerCounts(document.querySelector('.panel #tb')?.previousElementSibling,day,h?.ans)};
 function recap(){
  const p=P(),days=Object.keys(p.done).sort().reverse(),keys=[...new Set([today(),...days].flatMap(d=>[d.slice(0,7),d.slice(0,4)]))];
  const label=k=>k.length===4?k:new Date(k+'-01T12:00:00').toLocaleString('nb-NO',{month:'long',year:'numeric'});
