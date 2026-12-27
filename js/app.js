@@ -234,19 +234,19 @@ function showToday(){const p=P(),dn=p.done[today()],h=p.hist.find(x=>x.kind==='d
   $('#again').onclick=()=>{close();start('daily',today(),dailyIds(today()),dailyName(dailyIds(today())))}}
 function playNow(){const r=S.run;if(r&&r.phase!=='end'&&(r.kind!=='daily'||r.key===today())){location.hash='spill';return}start('daily',today(),dailyIds(today()),dailyName(dailyIds(today())))}
 
-// Tallene «350 000+» og «1,9 mill.» er talt opp fra banks/ 27.12.2026. Tell på nytt før de økes
+// Tallene «375 000+» og «1,9 mill.» er talt opp med node tools/coverage.cjs 27.12.2026. Tell på nytt før de økes
 V.hjem=()=>{
   const p=P(),ids=IDX.length?dailyIds(today()):[],done=p.done[today()],st=streak(p),rec=bestDaily(p);
   app.innerHTML=`<section class="hero"><div class="hstage" id="st"></div><div class="hshade"></div><div class="hcopy wrap"><div class="hin">
     <span class="tag">Dagens dykk · ${esc(dnice(today()))}</span>
     <h1 class="wordmark">Dypdykk</h1><p class="slogan">Fem spørsmål. Hvor dypt kommer du?</p>
     ${done?`<div class="igjen"><b>Bra dykket! Vi ses i morgen?</b><span>Fem nye spørsmål venter ved midnatt. ${st?`Dykk da også, så har du ${st+1} dager på rad.`:'Hvor dypt kommer du da?'}</span></div>`
-      :'<p class="lead">Over 350 000 ulike svar i svarbanken. Finn de sjeldneste, og dykk dypere enn resten.</p>'}
+      :'<p class="lead">Over 375 000 ulike svar i svarbanken. Finn de sjeldneste, og dykk dypere enn resten.</p>'}
     <div class="row">${done?'<button class="btn glass" id="go">Se dagens dykk</button><button class="btn cta" id="inv">Inviter en venn</button>':'<button class="btn cta" id="go">Start dagens dykk</button><a class="btn glass" href="#kategorier">Velg kategori</a>'}</div>
     <p class="sub"><a href="#gruppedykk">Dykk med venner</a> · <a href="#duell">Dykkerduell</a></p>
     <div class="status"><span class="pill" id="cnt" hidden></span>${st?`<span class="pill">${bubbles(st)} ${st} ${st===1?'dag':'dager'} på rad</span>`:''}${rec?`<span class="pill">Dykkerrekord ${fmt(rec)} m</span>`:''}${done?`<span class="pill">I dag: ${fmt(done.pts)} m</span>`:''}</div>
   </div></div></section>
-  <section class="sec"><div class="wrap"><ul class="tall" aria-label="Dypdykk i tall">${[['350 000+','ulike svar'],['1,9 mill.','godkjente skrivemåter'],[fmt(live().length),'spørsmål']].map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('')}</ul><h2>Slik dykker du</h2><div class="steps">
+  <section class="sec"><div class="wrap"><ul class="tall" aria-label="Dypdykk i tall">${[['375 000+','ulike svar'],['1,9 mill.','godkjente skrivemåter'],[fmt(live().length),'spørsmål']].map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('')}</ul><h2>Slik dykker du</h2><div class="steps">
     <div class="card step"><span class="n">1</span><b>Skriv ett svar</b>Fem spørsmål med hundrevis av riktige svar hver. Du har 25 sekunder. Står svaret ikke i svarbanken, prøver du bare igjen så mange ganger du vil.</div>
     <div class="card step"><span class="n">2</span><b>Sjeldent gir dybde</b>Vanlig svar gir 50 meter, mindre vanlig 150 og sjeldent 300. Hvert spørsmål har ett skjult gullsvar som gir 500. Et vanlig svar er like riktig – det er bare flere som kommer på det.</div>
     <div class="card step"><span class="n">3</span><b>Se hvor dypt du kom</b>Etter hvert svar ser du hvor sjeldent det var, og dykkeren går ned. 2 500 meter er havets dypeste punkt.</div></div></div></section>
@@ -414,7 +414,16 @@ function drawCard(r){
   $('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(shareText(r));toast('Resultatet er kopiert, uten svar og spørsmål.')}catch{toast('Kopiering ble ikke tillatt her.')}};
   $('#mk')&&($('#mk').onclick=()=>acct('ny'));
   const al=()=>{const b=BANK[$('#as').value],t=norm($('#aq').value),hits=(t?b.a.filter(x=>x.keys.some(k=>k.includes(t))):b.a.slice(0,30)).slice(0,60);
-    $('#al').innerHTML=hits.map(x=>`<li><b>${esc(x.name)}</b> <span class="badge t-${x.tier}">${TIER[x.tier].p} m</span><br><span class="small muted">${esc(x.why)}</span></li>`).join('')+`<li class="small muted">${fmt(b.n)} svar i banken${t?'':' – viser de 30 mest kjente'}.</li>`};
+    if(t&&b.catalogue){
+      const exact=b.catalogue.get(t);
+      const item=([,name,i])=>({name,tier:['vanlig','mindre','sjelden'][i],why:'Wikidata'});
+      if(exact){hits.unshift(item(exact));if(hits.length>60)hits.pop()}
+      if(hits.length<60)for(const [key,row] of b.catalogue){
+        if(key!==t&&key.includes(t))hits.push(item(row));
+        if(hits.length>=60)break;
+      }
+    }
+    $('#al').innerHTML=hits.map(x=>`<li><b>${esc(x.name)}</b> <span class="badge t-${x.tier}">${TIER[x.tier].p} m</span><br><span class="small muted">${esc(x.why)}</span></li>`).join('')+`<li class="small muted">${fmt(b.a.length+(b.catalogue?.size||0))} svar i banken${t?'':' – viser de 30 mest kjente'}.</li>`};
   $('#aq').oninput=al;$('#as').onchange=al;al();
   if($('#bd'))Promise.resolve(S.sub).then(()=>window.boardBox?.($('#bd'),r.key,10));
   if($('#cbr')){const[c,l]=r.key.split('-');Promise.resolve(S.sub).then(()=>window.catBoardBox?.($('#cbr'),c,+l))}}
@@ -502,13 +511,13 @@ V.redaktor=()=>{
   const p=P();
   app.innerHTML=`<section class="sec"><div class="wrap"><h1>Redaktør</h1>
   <p class="muted">Faktiske tall fra svarbankene. Svar med Wikidata-ID oppfyller spørsmålets kriterier der. De andre er redaksjonelle lister uten ekstern kilde. Bankene er kontrollert automatisk, ikke lest gjennom svar for svar. Nivå S, A og B er redaksjonelle vurderinger, ikke tall fra spillere, og bare de brukes i dagens dykk.</p>
-  <div class="kpi"><div><span class="small muted">Spørsmål</span><b>${IDX.length}</b></div><div><span class="small muted">Godkjente svar</span><b>${fmt(IDX.reduce((s,b)=>s+b.n,0))}</b></div><div><span class="small muted">Kandidater</span><b>0</b></div><div><span class="small muted">Forslag fra deg</span><b>${p.reports.length}</b></div></div>
+  <div class="kpi"><div><span class="small muted">Spørsmål</span><b>${IDX.length}</b></div><div><span class="small muted">Godkjente svar inkl. innlastede tillegg</span><b id="totalAnswers">${fmt(IDX.reduce((s,b)=>s+(BANK[b.id]?BANK[b.id].a.length+(BANK[b.id].catalogue?.size||0):b.n),0))}</b></div><div><span class="small muted">Kandidater</span><b>0</b></div><div><span class="small muted">Forslag fra deg</span><b>${p.reports.length}</b></div></div>
   <p><button class="btn teal" id="all">Last alle banker for varianter og uklare navn</button></p>
   <div class="scroll"><table><thead><tr><th>Spørsmål</th><th>Kategori</th><th>Nivå</th><th>Vurdering</th><th>Godkjente</th><th>Varianter</th><th>Uklare navn</th><th>Bygget</th></tr></thead><tbody id="tb"></tbody></table></div>
   <h2 style="margin-top:28px">Dine forslag</h2><p class="small muted">Et forslag gir aldri poeng eller legger svaret inn automatisk.</p>
   <div class="scroll"><table class="stack"><thead><tr><th>Dato</th><th>Spørsmål</th><th>Forslag</th></tr></thead><tbody>${p.reports.map(x=>`<tr><td>${esc(x.d)}</td><td>${esc(x.q)}</td><td>${esc(x.t)}</td></tr>`).join('')||'<tr><td colspan="3" class="muted">Ingen forslag.</td></tr>'}</tbody></table></div><div id="adm"></div></div></section>`;window.adminKvalitet?.($('#adm'));
-  const rows=()=>{$('#tb').innerHTML=IDX.map(b=>{const B=BANK[b.id];return `<tr><td>${esc(b.q)}</td><td>${CATS[b.cat].n}</td><td>${['Lett','Middels','Vanskelig'][b.lvl-1]}</td><td>${b.k||'–'}</td><td>${fmt(b.n)}</td><td>${B?fmt(B.a.reduce((s,x)=>s+x.keys.length,0)):'–'}</td><td>${B?fmt(B.amb.size):'–'}</td><td>${esc(b.made)}</td></tr>`}).join('')};rows();
-  $('#all').onclick=async e=>{e.target.disabled=true;let k=0;for(const b of IDX){await loadBank(b.id).catch(()=>{});e.target.textContent=`Laster ${++k} av ${IDX.length} …`}rows();e.target.textContent='Alle banker lastet'}};
+  const rows=()=>{$('#tb').innerHTML=IDX.map(b=>{const B=BANK[b.id];return `<tr><td>${esc(b.q)}</td><td>${CATS[b.cat].n}</td><td>${['Lett','Middels','Vanskelig'][b.lvl-1]}</td><td>${b.k||'–'}</td><td>${fmt(B?B.a.length+(B.catalogue?.size||0):b.n)}</td><td>${B?fmt(B.map.size+(B.catalogue?.size||0)):'–'}</td><td>${B?fmt(B.amb.size):'–'}</td><td>${esc(b.made)}</td></tr>`}).join('')};rows();
+  $('#all').onclick=async e=>{e.target.disabled=true;let k=0;for(const b of IDX){await loadBank(b.id).catch(()=>{});e.target.textContent=`Laster ${++k} av ${IDX.length} …`}rows();$('#totalAnswers').textContent=fmt(IDX.reduce((s,b)=>s+(BANK[b.id]?BANK[b.id].a.length+(BANK[b.id].catalogue?.size||0):b.n),0));e.target.textContent=IDX.every(b=>BANK[b.id]?.extended)?'Alle banker lastet':'Noen banker mangler'}};
 
 /* ---------- oppstart ---------- */
 async function boot(d){

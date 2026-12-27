@@ -29,6 +29,33 @@ const dlead=(G,nm)=>{const a=dsum(G,0),b=dsum(G,1);return a===b?(a?'Helt likt':'
 
 /* Skjermen. h: {mine(G), submit(j), timeout(), next(), again(), local} */
 function duelView(G,h){
+  // Bare i minnet for denne duellen. Deles først når spilleren velger et forslag.
+  const misses=new Map();
+  function rememberMiss(b,v){
+    const k=norm(v);
+    if(k.length<2||v.length>80||/@|https?:|www\.|(?:\d[ .-]?){8}/i.test(v))return;
+    misses.set(b.id+':'+k,{id:b.id,q:b.q,t:v});
+    if(misses.size>15)misses.delete(misses.keys().next().value);
+  }
+  function offerReports(){
+    if(!misses.size||!window.sendReport)return;
+    const panel=document.createElement('details');
+    panel.style.cssText='margin-top:12px;max-height:22vh;overflow:auto;text-align:left';
+    panel.innerHTML='<summary style="cursor:pointer">Mangler et svar?</summary><p class="small">Velg svar du vil sende til vurdering. Spørsmålet og svaret knyttes til spillerkontoen. Poengene endres ikke.</p>';
+    for(const rep of misses.values()){
+      const row=document.createElement('div'),label=document.createElement('p'),btn=document.createElement('button');
+      label.className='small';label.textContent=rep.q+' – «'+rep.t+'»';
+      btn.className='btn ghost sm';btn.textContent='Foreslå svar';
+      btn.onclick=async()=>{
+        btn.disabled=true;btn.textContent='Sender …';
+        const ok=await window.sendReport(rep);
+        btn.textContent=ok?'Sendt til vurdering':'Kunne ikke sende. Prøv igjen';
+        btn.disabled=ok;
+      };
+      row.append(label,btn);panel.append(row);
+    }
+    $('#dagain').parentElement.after(panel);
+  }
   sv('dsett',[...ld('dsett',[]).filter(id=>!G.ids.includes(id)),...G.ids].slice(-90));
   clearInterval(S.tick);curMap?.stop();
   const nm=s=>G.names[s]||'Dykker '+(s+1);
@@ -80,12 +107,12 @@ function duelView(G,h){
       <table class="dtab"><thead><tr><th>Runde</th><th class="s0">${esc(nm(0))}</th><th class="s1">${esc(nm(1))}</th></tr></thead><tbody>${rows}<tr class="tot"><td>Totalt</td><td>${fmt(a)}</td><td>${fmt(c)}</td></tr></tbody></table>
       <div class="row"><button class="btn cta" id="dagain">Omkamp</button><a class="btn ghost" href="#duell">Ny duell</a><a class="btn ghost" href="#hjem">Til forsiden</a><button class="btn ghost" id="dshare">Del resultat</button></div>`);
     if(w!=null){curMap.follow('p'+w);curMap.flag('p'+w);curMap.burst('p'+w,'#FFD166')}snd(w==null?'slutt':'rekord');
-    setTimeout(()=>{show();$('#dagain').onclick=e=>{e.target.disabled=true;h.again()};
+    setTimeout(()=>{show();offerReports();$('#dagain').onclick=e=>{e.target.disabled=true;h.again()};
       $('#dshare').onclick=async()=>{const t=`Dykkerduell i Dypdykk\n${nm(0)} ${fmt(a)} m – ${fmt(c)} m ${nm(1)}\n${w==null?'Uavgjort':nm(w)+' vant'}\n${location.origin+location.pathname}`;
         try{if(navigator.share)await navigator.share({text:t});else{await navigator.clipboard.writeText(t);toast('Resultatet er kopiert.')}}catch{}}},calm()?0:1200)}
   let vent=0;
   $('#f').onsubmit=e=>{e.preventDefault();if(vent||G.phase!=='q'||!h.mine(G))return;const v=inp.value.trim();if(!v)return;const b=BANK[G.ids[G.rnd-1]],j=judge(b,v);
-    if(!j?.a){$('#msg').innerHTML=`<span class="warn">${j?.mente?`Mente du ${j.amb.map(n=>'«'+esc(n)+'»').join(' eller ')}? Skriv det på nytt.`:j?.amb?`«${esc(v)}» kan bety flere svar – skriv mer presist.`:`Fant ikke «${esc(v)}» i svarbanken. Prøv igjen.`}</span> Klokka går.`;curMap.pose('p'+G.turn,'d-puzzle',900);inp.select();return}
+    if(!j?.a){if(!j?.amb)rememberMiss(b,v);$('#msg').innerHTML=`<span class="warn">${j?.mente?`Mente du ${j.amb.map(n=>'«'+esc(n)+'»').join(' eller ')}? Skriv det på nytt.`:j?.amb?`«${esc(v)}» kan bety flere svar – skriv mer presist.`:`Fant ikke «${esc(v)}» i svarbanken. Prøv igjen.`}</span> Klokka går.`;curMap.pose('p'+G.turn,'d-puzzle',900);inp.select();return}
     if(G.used.some(u=>u.r===G.rnd&&u.q===j.a.q)){$('#msg').innerHTML=`<span class="warn">${esc(j.a.name)} er allerede brukt.</span> Klokka går.`;inp.select();return}
     const ok=()=>{$('#msg').textContent=`${j.a.name}: ${TIER[j.a.tier].n}, +${TIER[j.a.tier].p} m.`;h.submit(j,v)};
     if(j.kind!=='fuzzy')return ok();

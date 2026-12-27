@@ -88,7 +88,14 @@ async function legacyAsk(){if(!isAcct()||sessionStorage.getItem('ts-legacy-nei')
 let pushT=null;
 async function pushProg(){if(!isAcct())return;const p=P();const{error}=await sb.from('profiles').upsert({id:me.id,name:(p.name||'Dykker').slice(0,24),progress:p,updated_at:new Date().toISOString()});if(error)console.warn(error)}
 function pushSoon(){if(!isAcct())return;clearTimeout(pushT);pushT=setTimeout(()=>pushProg().catch(console.warn),800)}
-function sendReport(rep){if(!NET.ok)return;ensureUser().then(()=>sb.from('reports').insert({bank:rep.id,question:rep.q,answer:rep.t.slice(0,80)})).catch(console.warn)}
+async function sendReport(rep){
+ if(!NET.ok)return false;
+ try{
+  await ensureUser();
+  const {error}=await sb.from('reports').insert({bank:rep.id,question:rep.q,answer:rep.t.slice(0,80)});
+  return !error;
+ }catch{return false}
+}
 
 // Redaktørsiden for administrator: forslag fra spillere og hvordan spørsmålene faktisk går. Serveren avgjør tilgangen (kvalitet.sql)
 async function adminKvalitet(el){if(!NET.ok||!isAcct()||!(await sb.schema('public').rpc('is_admin')).data||!el.isConnected)return;
