@@ -164,14 +164,24 @@ function countUp(el,n,ms=1200){const t0=performance.now();const f=t=>{const k=ca
 async function dayCount(el){if(!NET.ok||!el)return;try{const[n,top]=await Promise.all([rpc('day_count',{p_day:today()}),rpc('day_board',{p_day:today()})]);if(!el.isConnected)return;
   el.innerHTML=n?`<span class="avs">${top.slice(0,4).map(x=>avatar(x.suit||'gul',22)).join('')}</span><b id="cn">0</b> har fullført dagens dykk`:'Ingen har fullført dagens dykk ennå. Bli den første.';el.hidden=false;n&&countUp($('#cn',el),n)}catch{}}
 const MED=['gull','solv','korall'];
-function boardRows(rows,max=100){return rows.slice(0,max).map((x,i)=>`<li class="${x.me?'me':''} ${x.rank<=3?'top':''}" style="--d:${i*40}ms"><span class="rk">${x.rank<=3?item('merke',MED[x.rank-1]):x.rank}</span>${avatar(x.suit||'gul',34)}<b>${esc(x.name)}${x.me?' (deg)':''}</b><span class="p">${fmt(x.pts)} m<span class="small muted"> · ${fmt(x.pts)} p</span></span></li>`).join('')}
+function boardRows(rows,max=100){return rows.slice(0,max).map((x,i)=>`<li class="${x.me?'me':''} ${x.rank<=3?'top':''}" style="--d:${Math.min(i,12)*40}ms"><span class="rk">${x.rank<=3?item('merke',MED[x.rank-1]):x.rank}</span>${avatar(x.suit||'gul',34)}<b>${esc(x.name)}${x.me?' (deg)':''}</b><span class="p">${fmt(x.pts)} m<span class="small muted"> · ${fmt(x.pts)} p</span></span></li>`).join('')}
+// Ti plasser og din egen rad vises; «Vis mer» åpner hele listen (serveren gir opptil 100)
+const boardShort=(rows,max=10)=>{const m=rows.findIndex(x=>x.me);return `<ol class="board">${boardRows(rows,max)}</ol>${m>=max?`<ol class="board">${boardRows([rows[m]])}</ol>`:''}${rows.length>max?'<p><button class="btn ghost" data-more style="width:100%">Vis mer</button></p>':''}`};
+const boardMore=(el,rows,title)=>{const b=el.querySelector('[data-more]');if(b)b.onclick=()=>boardFull(rows,title)};
+function boardFull(rows,title){const d=document.createElement('dialog');d.className='bfull';d.setAttribute('aria-labelledby','bft');
+  d.innerHTML=`<header><div><h2 id="bft">Resultatliste</h2><p class="small muted">${esc(title)} · ${rows.length<100?`${rows.length} plasser`:'topp 100'}</p></div><button class="btn ghost bx" aria-label="Lukk resultatlisten">✕</button></header>
+    <div class="bin">${rows.findIndex(x=>x.me)>=10?'<button class="btn teal sm" data-min>Finn min plass</button>':''}<ol class="board">${boardRows(rows,100)}</ol></div>`;
+  const shut=()=>d.close();d.querySelector('.bx').onclick=shut;addEventListener('hashchange',shut);
+  d.onkeydown=e=>e.key==='Escape'&&e.stopPropagation(); // Escape skal ikke lukke panelet under
+  d.onclose=()=>{removeEventListener('hashchange',shut);d.remove()};
+  const m=d.querySelector('[data-min]');if(m)m.onclick=()=>d.querySelector('li.me').scrollIntoView({behavior:calm()?'instant':'smooth',block:'center'});
+  document.body.append(d);d.showModal()}
 async function boardBox(el,day,max){if(!el)return;if(!NET.ok){el.innerHTML=OFF;return}
   try{const[rows,n]=await Promise.all([rpc('day_board',{p_day:day}),rpc('day_count',{p_day:day})]);if(!el.isConnected)return;
-    const mine=rows.find(x=>x.me);
     el.innerHTML=`<p class="small muted">${dnice(day)} · ${fmt(n)} ${n===1?'dykker':'dykkere'} har fullført dykket. Alle som har spilt er med – gjester vises som «Gjest #nummer» til de lager konto. Lik dybde gir delt plass. Dykk på nøyaktig 2 500 meter vises ikke, etter spillregelen.</p>
-      ${rows.length?`<ol class="board">${boardRows(rows,max)}</ol>${mine&&rows.indexOf(mine)>=max?`<ol class="board">${boardRows([mine])}</ol>`:''}`:'<p class="muted">Ingen på topplisten ennå.</p>'}
+      ${rows.length?boardShort(rows,max):'<p class="muted">Ingen på topplisten ennå.</p>'}
       ${isAcct()?'':'<p><button class="btn teal" data-acct>Opprett konto for å få navnet ditt på listen</button></p>'}`;
-    el.querySelectorAll('[data-acct]').forEach(b=>b.onclick=()=>acct('ny'))}
+    el.querySelectorAll('[data-acct]').forEach(b=>b.onclick=()=>acct('ny'));boardMore(el,rows,'Dagens dykk · '+dnice(day))}
   catch(e){el.innerHTML=`<p class="warn">Topplisten kunne ikke hentes nå.</p>`}}
 
 // Kategoritopplister: beste øvingsdykk med tidspress per spiller, i dag og denne uka (mandag–søndag)
@@ -184,8 +194,9 @@ async function catBoardBox(el,cat,lvl,per){if(!el)return;if(!NET.ok){el.innerHTM
     <div class="lvls" style="grid-template-columns:repeat(2,minmax(0,1fr));margin:10px 0"><button data-per="dag" aria-pressed="${per==='dag'}">I dag</button><button data-per="uke" aria-pressed="${per==='uke'}">Denne uka</button></div><div class="cbl"><p class="small muted">Henter …</p></div>`;
   el.querySelectorAll('[data-per]').forEach(b=>b.onclick=()=>catBoardBox(el,cat,lvl,b.dataset.per));
   try{const rows=await rpc('cat_board',{p_cat:cat,p_lvl:lvl,p_from:per==='dag'?today():weekStart(),p_to:today()});const box=el.querySelector('.cbl');if(!box)return;
-    box.innerHTML=rows.length?`<p class="small muted">${fmt(rows[0].n)} ${rows[0].n===1?'dykker':'dykkere'} ${per==='dag'?'i dag':'denne uka'}. Hver dykkers beste dykk teller.</p><ol class="board">${boardRows(rows,10)}</ol>${rows.find(x=>x.me)&&rows.findIndex(x=>x.me)>=10?`<ol class="board">${boardRows([rows.find(x=>x.me)])}</ol>`:''}`
-      :`<p class="small muted">Ingen på listen ${per==='dag'?'i dag':'denne uka'} ennå. Bli den første!</p>`}
+    box.innerHTML=rows.length?`<p class="small muted">${fmt(rows[0].n)} ${rows[0].n===1?'dykker':'dykkere'} ${per==='dag'?'i dag':'denne uka'}. Hver dykkers beste dykk teller.</p>${boardShort(rows)}`
+      :`<p class="small muted">Ingen på listen ${per==='dag'?'i dag':'denne uka'} ennå. Bli den første!</p>`;
+    boardMore(box,rows,`${CATS[cat]?.n||cat} · ${nv} · ${per==='dag'?'i dag':'denne uka'}`)}
   catch{const box=el.querySelector('.cbl');box&&(box.innerHTML='<p class="warn small">Topplisten kunne ikke hentes nå.</p>')}}
 
 // Besøkende: bare for administrator. Serveren avgjør tilgangen (visit_stats), siden her er bare visningen.
@@ -224,8 +235,8 @@ V.toppliste=()=>{const p=P();let day=today();
   <div class="lvls" style="grid-template-columns:repeat(2,minmax(0,1fr))"><button data-day="${today()}" aria-pressed="true">I dag</button><button data-day="${addDays(today(),-1)}" aria-pressed="false">I går</button></div>
   <div id="bd"><p class="muted">Henter topplisten …</p></div>
   <h2 style="margin-top:24px">Dine dagsdykk</h2><div class="scroll"><table><thead><tr><th>Dato</th><th>Dybde</th></tr></thead><tbody>${Object.entries(p.done).sort((a,b)=>b[0].localeCompare(a[0])).map(([d,v])=>`<tr><td>${dnice(d)}</td><td>${fmt(v.pts)} m${v.pts===2500?' · maksimal poengsum, utelatt fra topplisten etter spillregelen':''}</td></tr>`).join('')||'<tr><td colspan="2" class="muted">Ingen dagsdykk ennå.</td></tr>'}</tbody></table></div></div></section>`;
-  document.querySelectorAll('[data-day]').forEach(b=>b.onclick=()=>{day=b.dataset.day;document.querySelectorAll('[data-day]').forEach(x=>x.setAttribute('aria-pressed',x===b));boardBox($('#bd'),day,100)});
-  boardBox($('#bd'),day,100)};
+  document.querySelectorAll('[data-day]').forEach(b=>b.onclick=()=>{day=b.dataset.day;document.querySelectorAll('[data-day]').forEach(x=>x.setAttribute('aria-pressed',x===b));boardBox($('#bd'),day,10)});
+  boardBox($('#bd'),day,10)};
 
 /* vennegrupper */
 V.venner=async()=>{

@@ -22,6 +22,6 @@ language sql stable security definer set search_path = public as $$
     b.pts, b.user_id = auth.uid(), coalesce(p.progress->>'coat', 'gul'), (count(*) over ())::int
   from best b join auth.users u on u.id = b.user_id left join profiles p on p.id = b.user_id
   where coalesce(u.is_anonymous, false) or coalesce(p.public, false)
-  order by b.pts desc, b.t limit 50 $$;
+  order by b.pts desc, b.t limit 100 $$;
 
 grant execute on function day_board(date), cat_board(text, int, date, date) to anon, authenticated;

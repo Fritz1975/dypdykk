@@ -36,7 +36,7 @@ language sql stable security definer set search_path = public as $$
     (count(*) over ())::int
   from best b join profiles p on p.id = b.user_id join auth.users u on u.id = b.user_id
   where p.public and not coalesce(u.is_anonymous, false)
-  order by b.pts desc, b.t limit 50 $$;
+  order by b.pts desc, b.t limit 100 $$;
 
 revoke execute on all functions in schema public from public, anon;
 grant execute on all functions in schema public to authenticated;
