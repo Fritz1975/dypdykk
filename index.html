@@ -476,6 +476,23 @@ footer .btn{min-height:36px}.frow{display:flex;gap:14px;align-items:center;flex-
 .log-fold .kpi .kt{font-size:15px}
 .log-fold .gaugecard{display:none}
 </style>
+<style>
+.wrap.ddsetup{max-width:580px!important;padding-top:24px}
+.ddsetup h1{font-size:clamp(2rem,6vw,3rem);margin:0 0 8px}
+.ddsetup>p{margin:0 0 20px;color:#c3dbea}
+.ddsetup nav{display:flex;gap:4px;background:#061f37;padding:5px;border-radius:17px;margin-bottom:14px}
+.ddsetup nav button{flex:1;border:none;background:none;border-radius:12px;color:#c3dbea;font:inherit;font-weight:700;padding:12px 2px;cursor:pointer}
+.ddsetup nav button[aria-pressed=true]{background:#20c9bf;color:#051f31}
+.ddsetup [hidden],.ddsetup .msg:empty{display:none!important}
+.ddsetup .card{display:grid;gap:10px;align-content:start;margin:0!important;padding:22px}
+.ddsetup .card .btn{width:100%;margin:7px 0 5px!important}
+.ddsetup .card p{margin:0}
+.ddsetup .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(135px,100%),1fr));gap:12px;margin:0}
+.ddsetup .f{height:50px;min-width:0;width:100%;box-sizing:border-box}
+.ddsetup .code{text-align:center;letter-spacing:.22em;font-size:1.3rem}
+.ddsetup details{margin-top:19px;color:#c3dbea;font-size:.94rem}
+.ddsetup summary{cursor:pointer;color:#89ede4;font-weight:700}
+</style>
 </head>
 <body>
 <header><div class="wrap">
@@ -1403,7 +1420,59 @@ function tidyJournal(head){
  gear.addEventListener('click',e=>{if(e.target.closest('button[data-c]:not(:disabled)'))sessionStorage.setItem('dyp-open-profile','1')},true)
 }
 
+function setupLobby(){
+ const group=document.getElementById('lj'),join=group||document.getElementById('dj');
+ if(!join)return;
+ const box=join.closest('.wrap');
+ if(!box||box.classList.contains('ddsetup'))return;
+ const get=id=>box.querySelector('#'+id);
+ const intro=box.querySelector('h1+p'),rules=document.createElement('details');
+ rules.innerHTML='<summary>Slik spiller dere</summary>';
+ rules.append(intro.cloneNode(true));
+ intro.textContent=group?'Én viser spørsmålene på storskjerm. Resten svarer på mobilen.':'Svar på tur. Dere har 15 sekunder hver. Flest meter etter tre runder vinner.';
+ const bar=document.createElement('nav');
+ bar.setAttribute('aria-label','Velg hvordan du vil spille');
+ const views=[];
+ function add(title,panel){
+  const b=document.createElement('button');
+  b.type='button';b.textContent=title;
+  b.onclick=()=>views.forEach(([btn,el])=>{btn.setAttribute('aria-pressed',String(btn===b));el.hidden=btn!==b});
+  bar.append(b);views.push([b,panel]);
+ }
+ const code=join.querySelector('input');
+ join.querySelector('h3').remove();
+ if(group){
+  const host=get('lh'),cat=get('lc'),theme=get('lt');
+  host.querySelector('h3').remove();
+  const sync=()=>{for(const el of [theme,theme.previousElementSibling,get('ll').parentElement,get('ln').parentElement])el.hidden=cat.value==='dag'};
+  cat.addEventListener('change',sync);sync();
+  add('Bli med',join);add('Start som vert',host);
+  get('gdx').remove();
+ }else{
+  const q=get('dq'),label=q.previousElementSibling,grid=q.nextElementSibling;
+  label.textContent='Kategori';q.options[0].textContent='Blandede kategorier';
+  const [online,local,ai]=grid.children;
+  for(const panel of [online,local,ai])panel.querySelector('h3').remove();
+  online.querySelector('p').textContent='Lag en duell og del lenken eller koden med en venn.';
+  ai.querySelector('p').textContent='Velg nivå';
+  const net=document.createElement('div');
+  net.append(online,join);
+  join.style.setProperty('margin-top','14px','important');
+  join.querySelector('label').textContent='Har du en duellkode?';
+  add('Over nett',net);add('Samme enhet',local);add('Mot AI',ai);
+  grid.remove();
+  for(const [btn,panel] of views){
+   const select=btn.onclick;
+   btn.onclick=()=>{select();(panel===net?online:panel).prepend(label,q)};
+  }
+ }
+ box.classList.add('ddsetup');
+ box.append(bar,...views.map(v=>v[1]),rules);
+ views[0][0].click();
+}
+
 function install(){
+ setupLobby();
  document.querySelectorAll(".card.mode").forEach(card=>card.setAttribute("data-nosnippet",""));
  const head=document.querySelector('.jhead .wrap');
  if(head)tidyJournal(head);
