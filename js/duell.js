@@ -4,18 +4,32 @@ const DSECS=15000,DREAD=3000,DROUNDS=3;
 // Rettferdig rundeslutt: går den som startet runden tom for tid, får motstanderen én siste tur. Da har begge hatt like mange turer.
 const DRULE='Dere svarer annenhver gang og har 15 sekunder per tur. Godkjent svar sender turen videre – ubrukt tid følger ikke med. Feil svar stopper ikke klokka. Når en spiller går tom for tid, er runden over. Var det den som startet runden, får motstanderen én siste tur, så begge har hatt like mange turer. Etter tre runder vinner den med flest meter totalt.';
 
-// Tre ulike spørsmål med store svarbanker. «blandet»: fra tre ulike kategorier. Ellers: alle fra kategorien.
+// Duellspørsmålene: håndplukket blant de brede spørsmålene i dagens dykk. Alle har minst 500 svar, de fleste over 1000 (prøves av tools/dueltest.cjs).
+const DUELL=new Set(('dyr pattedyr fisk fugl insekt hunderase byverden byeuropa bynorden rett drikke restaurant dessert ost kjottrett '
+  +'film tvserie skuespiller animasjon filmkomedie filmaction filmskrekk serieanimert reality tvprogram norskfilm komiker filmromantisk filmfantasy seriekrim tvfigur filmfigur seriekomi '
+  +'artist sanger sang festival popartist rockeband band instrument sang00 sang10 sang20 idrett fotballspiller fotballklubb fotballno idrettno '
+  +'bilmerke bilmodell nettsted elektronikk mobil program emoji tegneserie figur barnebokbred bok tegneseriefigur starwars '
+  +'dataspill mobilspill spillfigur nintendo pokemon brettspill kortspill spillswitch spillracing spillskyte spillsport '
+  +'yrke jentenavn guttenavn etternavn kjoretoy redskap husholdning leke merkevare butikk kjendisno klaer hodeplagg bygning farge fornoyelse').split(' '));
+// Kategorier med under tre slike spørsmål bruker alle spørsmålene sine med minst 150 svar
+const duelPool=c=>{const all=IDX.filter(b=>b.cat===c&&b.n>=150),top=all.filter(b=>DUELL.has(b.id));return top.length<3?all:top};
+// Spørsmål som ligner, som «en film» og «en komedie», havner ikke i samme duell når kategorien har nok annet
+const duelLik=id=>id.replace(/^(film|tvserie|serie|sang|dataspill|spill|by|fotball|rockeband|pattedyr).*$/,(_,k)=>({tvserie:'serie',dataspill:'spill',rockeband:'band',pattedyr:'dyr'})[k]||k);
+// Tre ulike spørsmål. «blandet»: fra tre ulike kategorier. De som er spilt sist på denne enheten kommer bakerst, og dagens dykk røpes ikke
 function duelPick(mode,avoid=[]){
-  const big=IDX.filter(b=>b.n>=(mode==='blandet'?300:150)&&(mode==='blandet'||b.cat===mode)),mix=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
-  let pool=mix(big.filter(b=>!avoid.includes(b.id)));if(pool.length<3)pool=mix(big);
-  if(mode!=='blandet')return pool.slice(0,3).map(b=>b.id);
-  const out=[],cats=new Set();for(const b of pool)if(!cats.has(b.cat)&&out.length<3){cats.add(b.cat);out.push(b.id)}return out}
-const duelCats=()=>Object.keys(CATS).filter(c=>IDX.filter(b=>b.cat===c&&b.n>=150).length>=3);
+  const sett=[...ld('dsett',[]),...avoid],dag=dailyIds(today()),mix=mode==='blandet',
+    pool=(mix?IDX.filter(b=>DUELL.has(b.id)):duelPool(mode)).map(b=>[dag.includes(b.id)?1e6:sett.lastIndexOf(b.id),Math.random(),b]).sort((p,q)=>p[0]-q[0]||p[1]-q[1]).map(x=>x[2]),
+    out=[],har=new Set(),key=b=>mix?b.cat:duelLik(b.id);
+  for(const b of pool)if(out.length<3&&!har.has(key(b))){har.add(key(b));out.push(b.id)}
+  for(const b of pool)if(out.length<3&&!out.includes(b.id))out.push(b.id);
+  return out}
+const duelCats=()=>Object.keys(CATS).filter(c=>duelPool(c).length>=3);
 const dsum=(G,s,r)=>G.used.filter(u=>u.seat===s&&(r==null||u.r===r)).reduce((t,u)=>t+u.pts,0);
 const dlead=(G,nm)=>{const a=dsum(G,0),b=dsum(G,1);return a===b?(a?'Helt likt':''):`${esc(nm(a>b?0:1))} leder med ${fmt(Math.abs(a-b))} m`};
 
 /* Skjermen. h: {mine(G), submit(j), timeout(), next(), again(), local} */
 function duelView(G,h){
+  sv('dsett',[...ld('dsett',[]).filter(id=>!G.ids.includes(id)),...G.ids].slice(-90));
   clearInterval(S.tick);curMap?.stop();
   const nm=s=>G.names[s]||'Dykker '+(s+1);
   app.innerHTML=`<div class="duel live"><div class="pfold"><div class="wrap">
