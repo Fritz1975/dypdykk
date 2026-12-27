@@ -234,18 +234,19 @@ function showToday(){const p=P(),dn=p.done[today()],h=p.hist.find(x=>x.kind==='d
   $('#again').onclick=()=>{close();start('daily',today(),dailyIds(today()),dailyName(dailyIds(today())))}}
 function playNow(){const r=S.run;if(r&&r.phase!=='end'&&(r.kind!=='daily'||r.key===today())){location.hash='spill';return}start('daily',today(),dailyIds(today()),dailyName(dailyIds(today())))}
 
+// Tallene «350 000+» og «1,9 mill.» er talt opp fra banks/ 27.12.2026. Tell på nytt før de økes
 V.hjem=()=>{
   const p=P(),ids=IDX.length?dailyIds(today()):[],done=p.done[today()],st=streak(p),rec=bestDaily(p);
   app.innerHTML=`<section class="hero"><div class="hstage" id="st"></div><div class="hshade"></div><div class="hcopy wrap"><div class="hin">
     <span class="tag">Dagens dykk · ${esc(dnice(today()))}</span>
     <h1 class="wordmark">Dypdykk</h1><p class="slogan">Fem spørsmål. Hvor dypt kommer du?</p>
     ${done?`<div class="igjen"><b>Bra dykket! Vi ses i morgen?</b><span>Fem nye spørsmål venter ved midnatt. ${st?`Dykk da også, så har du ${st+1} dager på rad.`:'Hvor dypt kommer du da?'}</span></div>`
-      :'<p class="lead">Hvert spørsmål har hundrevis av riktige svar. Finn de sjeldneste, og dykk dypere enn resten.</p>'}
+      :'<p class="lead">Over 350 000 ulike svar i svarbanken. Finn de sjeldneste, og dykk dypere enn resten.</p>'}
     <div class="row">${done?'<button class="btn glass" id="go">Se dagens dykk</button><button class="btn cta" id="inv">Inviter en venn</button>':'<button class="btn cta" id="go">Start dagens dykk</button><a class="btn glass" href="#kategorier">Velg kategori</a>'}</div>
     <p class="sub"><a href="#gruppedykk">Dykk med venner</a> · <a href="#duell">Dykkerduell</a></p>
     <div class="status"><span class="pill" id="cnt" hidden></span>${st?`<span class="pill">${bubbles(st)} ${st} ${st===1?'dag':'dager'} på rad</span>`:''}${rec?`<span class="pill">Dykkerrekord ${fmt(rec)} m</span>`:''}${done?`<span class="pill">I dag: ${fmt(done.pts)} m</span>`:''}</div>
   </div></div></section>
-  <section class="sec"><div class="wrap"><h2>Slik dykker du</h2><div class="steps">
+  <section class="sec"><div class="wrap"><ul class="tall" aria-label="Dypdykk i tall">${[['350 000+','ulike svar'],['1,9 mill.','godkjente skrivemåter'],[fmt(live().length),'spørsmål']].map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('')}</ul><h2>Slik dykker du</h2><div class="steps">
     <div class="card step"><span class="n">1</span><b>Skriv ett svar</b>Fem spørsmål med hundrevis av riktige svar hver. Du har 25 sekunder. Står svaret ikke i svarbanken, prøver du bare igjen så mange ganger du vil.</div>
     <div class="card step"><span class="n">2</span><b>Sjeldent gir dybde</b>Vanlig svar gir 50 meter, mindre vanlig 150 og sjeldent 300. Hvert spørsmål har ett skjult gullsvar som gir 500. Et vanlig svar er like riktig – det er bare flere som kommer på det.</div>
     <div class="card step"><span class="n">3</span><b>Se hvor dypt du kom</b>Etter hvert svar ser du hvor sjeldent det var, og dykkeren går ned. 2 500 meter er havets dypeste punkt.</div></div></div></section>
@@ -253,7 +254,7 @@ V.hjem=()=>{
   <section class="sec"><div class="wrap"><div class="hrow"><h2>Velg kategori</h2><a href="#kategorier">Alle kategorier</a></div><div class="grid cats" id="cats"></div></div></section>
   <section class="sec alt"><div class="wrap"><div class="steps">
     <div class="card mode"><h3>Gruppedykk</h3><p>Én vert, en kode og alle på hver sin mobil. Alle dykker samtidig, og dybden avsløres etter hvert spørsmål.</p><a class="btn teal" href="#gruppedykk">Start et gruppedykk</a></div>
-    <div class="card mode"><h3>Dykkerduell</h3><p>To spillere bytter på å svare innen ti sekunder. Den som går tom for tid, taper.</p><a class="btn teal" href="#duell">Utfordre noen</a></div>
+    <div class="card mode"><h3>Dykkerduell</h3><p>Tre runder, 15 sekunder per svar. Den som har dykket dypest til slutt, vinner.</p><a class="btn teal" href="#duell">Utfordre noen</a></div>
     <div class="card mode"><h3>Dykkerjournal</h3><p>${p.hist.length?`${p.hist.length} dykk, dypeste ${fmt(deepest(p))} m og ${Object.keys(p.rew).length} gjenstander i samlingen.`:'Ingen dykk ennå. Det første dykket starter journalen din.'}</p><a class="btn ghost" href="#journal">Åpne journalen</a></div>
     <div class="card mode"><h3>Tidligere dykk</h3><p>Spill dagsrunder du har gått glipp av, som øving.</p><a class="btn ghost" href="#arkiv">Åpne arkivet</a></div>
     <div class="card mode sister"><h3>Prøv også Tidsdykk</h3><p>Søsterspillet om historie: grav deg ned gjennom jordlagene og finn de sjeldneste svarene fra fortiden.</p><a class="btn ghost" href="https://tidsdykk.no/">Gå til Tidsdykk ↗</a></div></div></div></section>`;
