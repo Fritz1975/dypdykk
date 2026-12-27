@@ -532,7 +532,7 @@ document.getElementById('lg').innerHTML=LOGO;
 
 </script>
 <script src="js/plan.js?v=32"></script>
-<script src="js/app.js?v=40"></script>
+<script src="js/app.js?v=41"></script>
 <script src="js/online.js?v=35"></script>
 <script src="js/duell.js?v=32"></script>
 <script>
@@ -943,10 +943,59 @@ const motion=(el,frames,ms=400)=>{if(el?.animate&&!calm())return el.animate(fram
 function action(parent,text,fn,style='ghost'){
  const b=document.createElement('button');b.type='button';b.className='btn sm '+style;b.textContent=text;b.onclick=fn;parent.append(b);return b
 }
+const perfumeSets=[
+'Jean Paul Gaultier|Jean Paul|JPG|Gaultier|Jean Paul Gautier|Jean Paul Galtier|Jean Paul Gaultier Paris',
+'Yves Saint Laurent|YSL|Saint Laurent','Dior|Christian Dior','Armani|Giorgio Armani','Paco Rabanne|Rabanne','Parfums de Marly|PDM|Parfum de Marly','Maison Francis Kurkdjian|MFK','Louis Vuitton|LV','Dolce & Gabbana|D&G|Dolce and Gabbana','Calvin Klein|CK','Hugo Boss|Boss','Sauvage|Dior Sauvage','Aventus|Creed Aventus','Baccarat Rouge 540|BR540|Baccarat Rouge','Le Male|JPG Le Male|Jean Paul Le Male|Jean Paul Gaultier Le Male','Le Beau|JPG Le Beau|Jean Paul Le Beau|Jean Paul Gaultier Le Beau','Ultra Male|JPG Ultra Male|Ultramale','Le Male Le Parfum|JPG Le Male Le Parfum','Le Male Elixir|JPG Elixir|Jean Paul Elixir|JPG Le Male Elixir|Jean Paul Gaultier Le Male Elixir','Le Beau Le Parfum|JPG Le Beau Le Parfum','Le Beau Paradise Garden|Paradise Garden|JPG Paradise Garden','Le Male Elixir Absolu','Scandal Pour Homme','Le Beau Flower Edition','La Belle Le Parfum','La Belle Paradise Garden','Sauvage Elixir|Dior Sauvage Elixir','Y|YSL Y','Eros|Versace Eros','Eros Flame|Versace Eros Flame','One Million|1 Million|Paco Rabanne 1 Million','Stronger With You|SWY|Armani Stronger With You','Stronger With You Intensely|SWY Intensely','Stronger With You Absolutely|SWY Absolutely','Acqua di Gio|Armani Acqua di Gio|ADG','Code|Armani Code','Bleu de Chanel|BDC','Born in Roma|Valentino Born in Roma','The Most Wanted|Azzaro The Most Wanted','9PM|Afnan 9PM',
+...('Imagination;Afternoon Swim;Pacific Chill;Ombre Nomade;L’Immensité;Météore;City of Stars;Fleur du Désert;Layton;Althaïr;Haltane;Greenley;Sedley;Pegasus;Herod;Carlisle;Oajan;Percival;Naxos;Erba Pura;Torino21;Alexandria II;Grand Soir;Oud Satin Mood;Angels Share;Black Phantom;Apple Brandy;Side Effect;Oud for Greatness;Rehab;Tobacco Oud;Fucking Fabulous;Ombré Leather;Soleil Blanc;Tuscan Leather;Neroli Portofino;Bitter Peach;Cherry Smoke;Silver Mountain Water;Green Irish Tweed;Virgin Island Water;Aventus Cologne;Absolu Aventus;Viking;Royal Oud;Aventus for Her;Aqua Universalis;Aqua Celestia;Arabians Tonka;Instant Crush;Red Tobacco;Cedrat Boise;Intense Café;Ani;Wulong Cha;Gris Charnel;BDK Parfums;Ex Nihilo;Blue Talisman;Fleur Narcotique;Sospiro;Vibrato;Orto Parisi;Megamare;Bergamask;Zoologist;Maison Crivelli;Hibiscus Mahajád;Oud Maracujá;Mind Games;French Defense;BORNTOSTANDOUT;Kerosene;Followed;Toskovat;Maison Alhambra;Fakhar;Asad;Bade’e Al Oud;Oud for Glory;Khamrah Qahwa;Club de Nuit Intense Man;Hawas;Liquid Brun;French Avenue;Aether;Al Wataniah;Orientica;Rayhaan;Stronger With You Tobacco;Wanted;Wanted by Night;Azzaro Chrome;Invictus Victory;Invictus Platinum;1 Million Lucky;1 Million Elixir;Prada L’Homme Intense;Luna Rossa Carbon;Luna Rossa Black;YSL MYSLF;MYSLF Le Parfum;Dior Homme Intense;Dior Homme Sport;Dior Homme Cologne;Miss Dior Blooming Bouquet;JPG Scandal Le Parfum;Valentino Uomo Born in Roma Intense;Coral Fantasy;Yellow Dream;Green Stravaganza;Versace Pour Homme;Versace Man Eau Fraîche;Eros Energy;Burberry Her;Burberry Goddess;Burberry Brit;Boss Bottled;Boss The Scent;Explorer Ultra Blue;Legend Spirit;CK Be;CK Everyone;Gucci Rush 2;Gucci Flora Gorgeous Gardenia;Chanel Chance Eau Tendre;Coco Noir;Chanel Allure Homme;Very Good Girl;Good Girl Blush;Bad Boy Cobalt;Libre Intense;Black Opium Over Red;Black Opium Le Parfum;Mod Vanilla;Ari;Sweet Like Candy;Cloud Pink;God Is a Woman;Eilish;Eilish No 2;Sweet Tooth;Vanilla 28;Yum Pistachio Gelato 33;Cheirosa 62;Cheirosa 40;Cheirosa 68;Cheirosa 71;Brazilian Crush;Bare Vanilla;Love Spell;Pure Seduction;Glossier;Glossier You;Rare Beauty;Fenty;Clean Reserve;Warm Cotton;Skin Reserve Blend;Replica;By the Fireplace;Jazz Club;Lazy Sunday Morning;Beach Walk;Bubble Bath;Another 13;Bergamote 22;Rose 31;Gypsy Water;Bal d’Afrique;Blanche;Mojave Ghost;Wood Sage & Sea Salt;English Pear & Freesia;Philosykos;Tam Dao;Fleur de Peau;Baccarat Rouge 540 Extrait;Laboratorio Olfattivo;Essential Parfums;Bois Impérial;The House of Oud;Memoirs of a Trespasser;Imaginary Authors;Acne Studios par Frédéric Malle;Zadig & Voltaire;This Is Her;BOSS Bottled Night;Davidoff Adventure;Nautica;Nautica Voyage;Ariana Grande R.E.M.;Pink Sugar;Aquolina;Bianco Latte;Giardini di Toscana;Escada;DKNY;Guess;Replay;Bruno Banani;Police;Boucheron;Cerruti;Issey Miyake Pour Homme;Dior Addict;Versace Crystal Noir;Versace Pour Femme;Viktor & Rolf Spicebomb Extreme;Spicebomb Infrared;Flowerbomb Nectar').split(';')
+];
+const escArtists='ABBA;Loreen;Alexander Rybak;Bobbysocks;Secret Garden;KEiiNO;Alessandra;Subwoolfer;Gåte;TIX;JOWST;Agnete;Mørland;Debrah Scarlett;Carl Espen;Margaret Berger;Tooji;Stella Mwangi;Didrik Solli-Tangen;Maria Haukaas Storeng;Guri Schanke;Christine Guldbrandsen;Wig Wam;Knut Anders Sørum;Jostein Hasselgård;Haldor Lægreid;Charmed;Stig van Eijk;Lars Fredriksen;Tor Endresen;Elisabeth Andreassen;Jan Werner Danielsen;Silje Vige;Merethe Trøan;Just 4 Fun;Ketil Stokkan;Britt Synnøve Johansen;Karoline Krüger;Kate Gulbrandsen;Jahn Teigen;Anita Skorgan;Finn Kalvik;Sverre Kjelsberg;Mattis Hætta;Bendik Singers;Kirsti Sparboe;Wenche Myhre;Nora Brockstedt;Hanne Krogh;Céline Dion;Johnny Logan;Lordi;Måneskin;Conchita Wurst;Duncan Laurence;Nemo;Käärijä;Baby Lasagna;Joost Klein;Rosa Linn;Verka Serduchka;Katrina and the Waves;Netta;Salvador Sobral;Jamala;Kalush Orchestra;Måns Zelmerlöw;Emmelie de Forest;Lena Meyer-Landrut;Dima Bilan;Marija Šerifović;Helena Paparizou;Ruslana;Sertab Erener;Olsen Brothers;Dana International;Carola;Bucks Fizz;Sandra Kim;Toto Cutugno;Mocedades;Cliff Richard;Olivia Newton-John;Julio Iglesias;Domenico Modugno;France Gall;Sandie Shaw;Lulu;Nicole;Vicky Leandros;Cascada;Blue;Bonnie Tyler;Flo Rida;Sam Ryder;Mae Muller;Olly Alexander;Chanel;Elena Tsagrinou;Eleni Foureira;Mahmood;Blanco;Daði Freyr;Hatari;Go_A;The Roop;Gjon’s Tears;Barbara Pravi;Konstrakta;S10;Cornelia Jakobs;Eric Saade;The Ark;Charlotte Perrelli;Sanna Nielsen;Benjamin Ingrosso;John Lundvik;Robin Bengtsson;Frans;Tusse;Marcus & Martinus;Guy Sebastian;Dami Im;Voyager;Kate Miller-Heidke;Bambie Thug;Windows95man;Slimane;Angelina Mango;Marina Satti;Jerry Heil;Alyona Alyona;Tommy Cash;JJ;KAJ;Kyle Alessandro;Erika Vikman;Klavdia;Yuval Raphael'.split(';');
+const improved=new WeakSet();
+function improveBank(b,rows=[]){
+ if(improved.has(b))return b;
+ const ids=new Set(b.a.map(x=>x.q)),variants=new Map();
+ function suggest(k,x){
+  if(!k||b.map.has(k)||b.amb.has(k))return;
+  variants.set(k,variants.has(k)&&variants.get(k)!==x?null:x);
+ }
+ function add(q,name,keys=[],tier='sjelden'){
+  const n=norm(name);
+  if(!n||b.amb.has(n))return;
+  let x=b.map.get(n)||b.navn.get(n);
+  if(!x){
+   if(ids.has(q))return;
+   ids.add(q);
+   x={q,name,keys:[n],why:'',rank:b.a.length,s:0,tier};
+   b.a.push(x);b.navn.set(n,x);b.map.set(n,x);
+  }
+  for(const k of keys)suggest(norm(k),x);
+ }
+ if(b.id==='parfyme'||b.id==='eurovision'){
+  const groups=b.id==='parfyme'?perfumeSets:escArtists;
+  groups.forEach((v,i)=>{const [name,...keys]=v.split('|');add(b.id+':ext:'+norm(name),name,keys,i<22?'vanlig':i<65?'mindre':'sjelden')});
+ }
+ for(const [q,name,tier] of rows)add(q,name,[],tier);
+ for(const x of b.a){
+  const n=norm(x.name),w=n.split(' ');
+  if(n.length>=3)suggest(n,x);
+  if(b.type==='person'&&w.length>2&&w[0].length>1&&w.at(-1).length>=3&&!/^(junior|jr|sr|iii|iv|den|eldre|yngre|store)$/.test(w.at(-1)))suggest(w[0]+' '+w.at(-1),x);
+  if(/[øæØÆ]/.test(x.name))suggest(norm(x.name.replace(/ø/gi,'oe').replace(/æ/gi,'e')),x);
+  if(x.name.includes('&'))for(const join of [' og ',' and '])suggest(norm(x.name.replace(/&/g,join)),x);
+ }
+ for(const [k,x] of variants)if(x&&!b.map.has(k)&&!b.amb.has(k)){b.map.set(k,x);if(!x.keys.includes(k))x.keys.push(k)}
+ b.tt=null;improved.add(b);return b;
+}
+
+const largerBanks=new Set(["film","dataspill","tvserie","fotballspiller","fotballklubb","skuespiller","sang","byverden","byeuropa","bandverden","forfatterverden","dyr","pattedyr","fugl","plante","yrke","drikke","rett","godteri","figur","merkevare","bok","fjellverden","elvverden","innsjoverden","museumno","oyverden","sprak","idrett"]);
+let moreAnswers;
+function extendedRows(id){
+ if(!largerBanks.has(id))return [];
+ if(!moreAnswers)moreAnswers=fetch('svar-v1.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).catch(()=>{moreAnswers=null;return {}});
+ return moreAnswers.then(data=>data[id]||[]);
+}
 const pendingBanks=new Map(),loadBase=loadBank;
 loadBank=function(id){
  const k=today()+':'+id;
- if(!pendingBanks.has(k))pendingBanks.set(k,loadBase(id).finally(()=>pendingBanks.delete(k)));
+ if(!pendingBanks.has(k))pendingBanks.set(k,Promise.all([loadBase(id),extendedRows(id)]).then(([b,rows])=>improveBank(b,rows)).finally(()=>pendingBanks.delete(k)));
  return pendingBanks.get(k)
 };
 const vocab=[
@@ -975,6 +1024,9 @@ judge=function(b,input){
  const n=norm(input);if(!n)return null;
  if(b.map.has(n)||b.amb.has(n))return baseJudge(b,input);
  if(n.length>200)return null;
+ 
+ const plain=n.replace(/^(en|ei|et|a|an) /,'').replace(/ (edp|edt|eau de parfum|eau de toilette)$/,(s)=>b.id==='parfyme'?'':s);
+ if(plain!==n&&plain.length>=3&&b.map.has(plain)&&!b.amb.has(plain))return {a:b.map.get(plain),kind:'exact'};
  const a=extraFor(b).get(n);
  if(a)return {a,kind:'exact'};
  const j=baseJudge(b,input);if(j||n.length<7||/\d/.test(n)||EKTE.has(n))return j;
