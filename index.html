@@ -500,7 +500,12 @@ function thoughts(p,h){
  if(p.hist.length)out.push(['Der er du','jo igjen!']);
  return [...out,['Tenk smalt.','Dykk dypt.'],['Hmm …','nebbdyr?'],['Vent litt …','kassettspiller!'],['Hva med …','krumkakejern?']];
 }
-const hour=()=>Number(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Oslo',hour:'2-digit',hourCycle:'h23'}).format(new Date()));
+const osloClock=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Oslo',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+function watchTime(date){
+ const label=osloClock.format(date),[h,m]=label.split(':').map(Number);
+ return {label,h,short:(h%12)*30+m/2,long:m*6};
+}
+const hour=()=>watchTime(new Date()).h;
 function timeSea(svg,h){
  const period=h<6||h>=22?'night':h<10?'dawn':h<18?'day':'dusk';
  if(svg.dataset.light===period)return;
@@ -529,7 +534,16 @@ function mascot(){
  const turn=(el,degrees,ms)=>move(el,degrees.map(deg=>({transform:'rotate('+deg+'deg)'})),ms);
  const wave=()=>turn(arm,[0,-57,-25,-59,-27,-54,0],1500);
  const blink=()=>move(eye,[{transform:'scaleY(1)'},{transform:'scaleY(.08)'},{transform:'scaleY(1)'}],200);
- arm.insertAdjacentHTML('beforeend','<g class="watch"><path d="M42 4l-2 12" stroke="#163449" stroke-width="5"/><circle cx="42" cy="9" r="4" fill="#74ffeb" stroke="#12374b" stroke-width="1.7"/><path d="M42 7v2l2 1" stroke="#144969" fill="none"/></g>');
+ arm.insertAdjacentHTML('beforeend','<g class="watch"><path d="M42 4l-2 12" stroke="#163449" stroke-width="5"/><circle cx="42" cy="9" r="4" fill="#74ffeb" stroke="#12374b" stroke-width="1.7"/><title></title><g stroke="#102b42" stroke-linecap="round"><path class="hours" d="M42 9V7.35" stroke-width="1.05"/><path class="minutes" d="M42 9V6.48" stroke-width=".74"/></g></g>');
+ const watch=arm.querySelector('.watch');
+ function tickWatch(){
+  const now=new Date(),t=watchTime(now);
+  watch.querySelector('title').textContent='Norsk tid · '+t.label;
+  watch.querySelector('.hours').setAttribute('transform','rotate('+t.short+' 42 9)');
+  watch.querySelector('.minutes').setAttribute('transform','rotate('+t.long+' 42 9)');
+  after(60000-now.getTime()%60000+10,tickWatch);
+ }
+ tickWatch();
  hd.insertAdjacentHTML('beforeend','<rect class="fog" x="47" y="-19" width="19" height="14" rx="5" fill="#efffff"/>');
  g.insertAdjacentHTML('beforeend','<g class="thought" aria-hidden="true"><circle class="dot" cx="52" cy="-42" r="3.5"/><circle class="dot second" cx="46" cy="-54" r="5.6"/><g class="pop"><rect x="-54" y="-126" width="184" height="65" rx="32" fill="#09516c" opacity=".16"/><rect x="-54" y="-130" width="184" height="65" rx="32" stroke="#fff" stroke-width="2"/><text x="38" y="-103"></text><text x="38" y="-80"></text></g></g>');
  const thoughtsEl=g.querySelector('.thought');let cursor=0,busyUntil=0;
