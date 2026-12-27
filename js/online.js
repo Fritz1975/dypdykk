@@ -50,6 +50,10 @@ async function ensureUser(){
   }
   return pendingGuest;
 }
+// Godkjente forslag hentes én gang per dag. Svarer ikke serveren innen 1,5 sekunder, brukes banken som den er
+let GK=null,GKd='';
+function godkjente(){if(!sb)return Promise.resolve([]);if(!GK||GKd!==today()){GKd=today();GK=rpc('approved_answers').catch(e=>{console.warn('Godkjente forslag kunne ikke hentes',e);GK=null;return[]})}
+  return Promise.race([GK,new Promise(r=>setTimeout(r,1500,[]))])}
 async function rpc(f,a){const{data,error}=await sb.rpc(f,a);if(error)throw new Error(error.message);return data}
 const OFF=`<div class="card"><h3>Ikke tilgjengelig i denne visningen</h3><p>Her får ikke Dypdykk kontakt med spillserveren, for eksempel i forhåndsvisningen i Claude, som blokkerer eksterne servere. Alt annet virker, og dykkene dine lagres på denne enheten.</p></div>`;
 const SUITK=Object.keys(SUITS);
@@ -88,16 +92,26 @@ function sendReport(rep){if(!NET.ok)return;ensureUser().then(()=>sb.from('report
 
 // Redaktørsiden for administrator: forslag fra spillere og hvordan spørsmålene faktisk går. Serveren avgjør tilgangen (kvalitet.sql)
 async function adminKvalitet(el){if(!NET.ok||!isAcct()||!(await sb.schema('public').rpc('is_admin')).data||!el.isConnected)return;
-  let R,Q;try{[R,Q]=await Promise.all([rpc('report_overview'),rpc('question_stats')])}catch(e){console.warn(e);el.innerHTML='<p>Tallene kunne ikke hentes akkurat nå.</p>';return}
+  let R,Q,G;try{[R,Q,G]=await Promise.all([rpc('report_overview'),rpc('question_stats'),rpc('approved_answers')])}catch(e){console.warn(e);el.innerHTML='<p>Tallene kunne ikke hentes akkurat nå.</p>';return}
   await Promise.all([...new Set(R.map(x=>x.bank))].filter(id=>meta(id)).map(id=>loadBank(id).catch(()=>{})));if(!el.isConnected)return;
-  const pct=(a,b)=>b?Math.round(100*a/b)+' %':'–',sum=k=>Q.reduce((s,x)=>s+ +x[k],0),
-    tips=x=>{const b=BANK[x.bank],j=b&&judge(b,x.answer);return !b?'Spørsmålet er tatt ut':j?.a?`Godtas nå som «${esc(j.a.name)}»`:j?.amb?`Ligner på ${j.amb.slice(0,3).map(n=>'«'+esc(n)+'»').join(', ')}`:'Finnes ikke'},
-    N={ny:'Ny',alias:'Legges inn som skrivemåte',nytt:'Legges inn som nytt svar',avvist:'Avvist'};
-  el.innerHTML=`<h2 style="margin-top:28px">Forslag fra spillere</h2><p class="small muted">Bare du ser dette. Godkjente forslag legges inn i neste versjon av svarbanken, aldri midt i en dag.</p>
-   <div class="scroll"><table><thead><tr><th>Forslag</th><th>Spørsmål</th><th>Spillere</th><th>Kontroll</th><th>Avgjørelse</th></tr></thead><tbody>${R.map((x,i)=>`<tr><td>${esc(x.answer)}</td><td>${esc(x.question)}</td><td>${x.players}</td><td>${tips(x)}</td><td><select class="f" data-rs="${i}" aria-label="Avgjørelse for ${esc(x.answer)}">${Object.entries(N).map(([k,n])=>`<option value="${k}" ${k===x.status?'selected':''}>${n}</option>`).join('')}</select></td></tr>`).join('')||'<tr><td colspan="5" class="muted">Ingen forslag ennå.</td></tr>'}</tbody></table></div>
+  const pct=(a,b)=>b?Math.round(100*a/b)+' %':'–',sum=k=>Q.reduce((s,x)=>s+ +x[k],0);
+  for(const x of R){const b=BANK[x.bank],j=b&&judge(b,x.answer);x.ok=G.find(g=>g.bank===x.bank&&g.guess===x.answer);x.inne=!x.ok&&j?.a?.name;x.borte=!b;x.likt=j?.amb?.slice(0,3);
+    x.navn=x.ok?.name||(b?.type==='person'?x.answer.replace(/(^|[\s-])\p{L}/gu,c=>c.toUpperCase()):x.answer[0].toUpperCase()+x.answer.slice(1))}
+  const rad=(x,i)=>{const ny=x.status==='ny'&&!x.inne&&!x.borte;return `<div class="card fslag" data-i="${i}"><div><b>${esc(x.ok?x.navn:x.answer)}</b><br><span class="small muted">${esc(x.question)}${x.players>1?` · ${x.players} spillere`:''}</span>
+    ${ny?x.likt?`<br><span class="small">Ligner på ${x.likt.map(n=>'«'+esc(n)+'»').join(', ')}</span>`:'':`<br><span class="small">${x.ok?`Godkjent. ${x.ok.from_day>today()?'Gjelder fra i morgen':'Gjelder nå'}`:x.status==='avvist'?'Avvist':x.inne?`Godtas allerede som «${esc(x.inne)}»`:x.borte?'Spørsmålet er tatt ut':'Behandlet'}</span>`}</div>
+    ${ny?`<label class="small">Slik skal svaret stå<input class="f" maxlength="100" value="${esc(x.navn)}"></label><div class="row"><button class="btn teal sm" data-d="nytt">Godkjenn forslag</button><button class="btn ghost sm" data-d="avvist">Avvis forslag</button></div>`:x.status==='ny'?'':`<div class="row"><button class="btn ghost sm" data-d="ny">Angre</button></div>`}</div>`},
+    nye=R.map((x,i)=>x.status==='ny'&&!x.inne&&!x.borte?rad(x,i):'').join(''),gamle=R.map((x,i)=>x.status==='ny'&&!x.inne&&!x.borte?'':rad(x,i)).join('');
+  el.innerHTML=`<h2 style="margin-top:28px">Forslag fra spillere</h2><p class="small muted">Svar spillere mener burde vært godkjent. Godkjenner du, godtas svaret for alle fra i morgen og gir 300 meter. Skriver du navnet på et svar som finnes fra før, blir forslaget en ekstra skrivemåte for det.</p>
+   ${nye||'<p>Ingen nye forslag.</p>'}
+   ${gamle?`<details style="margin-top:14px"${el.dataset.apen?' open':''}><summary><b>Ferdig behandlet</b></summary>${gamle}</details>`:''}
    <h2 style="margin-top:28px">Slik går spørsmålene</h2><p class="small muted">Dagens dykk siste 90 dager, lavest svarprosent først. Rettet ${fmt(sum('fixed'))} ganger, angret ${fmt(sum('undone'))}.</p>
    <div class="scroll"><table><thead><tr><th>Spørsmål</th><th>Vist</th><th>Fikk svar</th><th>Ikke godkjente forsøk</th><th>Rettet</th><th>Angret</th><th>Vanligste svar</th></tr></thead><tbody>${Q.map(x=>`<tr><td>${esc(meta(x.bank)?.q||x.bank)}</td><td>${fmt(+x.shown)}</td><td>${pct(+x.correct,+x.shown)}</td><td>${fmt(+x.misses)}</td><td>${fmt(+x.fixed)}</td><td>${fmt(+x.undone)}</td><td>${x.top.slice(0,5).map(t=>`${esc(t.name)} (${t.n})`).join(', ')||'–'}</td></tr>`).join('')||'<tr><td colspan="7" class="muted">Ingen tall ennå.</td></tr>'}</tbody></table></div>`;
-  el.querySelectorAll('[data-rs]').forEach(s=>s.onchange=async()=>{const x=R[+s.dataset.rs];try{await rpc('report_status',{p_bank:x.bank,p_answer:x.answer,p_status:s.value});toast('Lagret.')}catch(e){s.value=x.status;toast(e.message)}})}
+  el.querySelectorAll('.fslag [data-d]').forEach(k=>k.onclick=async()=>{const c=k.closest('.fslag'),x=R[+c.dataset.i],st=k.dataset.d,inn=c.querySelector('input'),navn=inn?.value.trim();
+    if(st==='nytt'&&!norm(navn)){toast('Skriv hvordan svaret skal stå.');inn.focus();return}
+    c.querySelectorAll('button').forEach(b=>b.disabled=true);
+    try{await rpc('report_decide',{p_bank:x.bank,p_answer:x.answer,p_status:st,p_name:st==='nytt'?navn:null});toast({nytt:'Godkjent. Svaret gjelder fra i morgen.',avvist:'Forslaget er avvist.',ny:'Angret. Forslaget ligger blant de nye igjen.'}[st]);
+      if(el.isConnected){el.dataset.apen=st==='ny'?'1':'';adminKvalitet(el)}}
+    catch(e){console.warn(e);c.querySelectorAll('button').forEach(b=>b.disabled=false);toast('Kunne ikke lagre. Prøv igjen.')}})}
 
 /* konto: knapper i menyen og panelet */
 function drawAcct(){const box=$('#acct');if(!box)return;box.hidden=!NET.ok;const p=P();

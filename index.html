@@ -112,11 +112,13 @@ nav.top a{padding:8px 14px;opacity:.88}nav.top a:hover{opacity:1;background:rgba
 .wordmark{font:800 clamp(52px,8vw,96px)/.95 Unbounded,sans-serif;margin:.22em 0 .12em;letter-spacing:-.03em}
 .slogan{font:700 clamp(20px,2.4vw,27px)/1.2 Unbounded,sans-serif;color:var(--lysbla);margin:0 0 .6em}
 .lead{font-size:clamp(17px,1.6vw,19px);max-width:42ch;margin:0 0 1.2em}
+.igjen{max-width:430px;margin:0 0 1.2em;padding:12px 16px;border-radius:16px;background:rgba(8,33,59,.6);border:1px solid rgba(255,209,102,.5)}.igjen b{display:block;font-size:18px;color:var(--gul)}.igjen span{font-size:16px}
+.fslag{display:grid;gap:12px;margin-top:10px;padding:16px;align-items:center}.fslag b{font-size:18px;overflow-wrap:anywhere}.fslag .row{margin:0}@media(min-width:900px){.fslag{grid-template-columns:minmax(0,1fr) minmax(0,260px) auto}}
 .sub{margin:14px 0 0;font-weight:600}.sub a{color:var(--lys)}
 .status{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
 @media(max-width:860px){.hero{height:auto;overflow:visible}.hstage{position:relative;height:min(42vh,340px);overflow:hidden}
   .hshade{display:none}.hcopy{position:relative;display:block;padding-block:22px 10px;background:linear-gradient(180deg,#0A4A7A,#08213B)}
-  .wordmark{font-size:clamp(44px,14vw,64px)}}
+  .wordmark{font-size:clamp(44px,14vw,64px)}.hin:has(.igjen) .slogan{display:none}.igjen{margin-top:14px}}
 .zones{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
 .zone{scroll-snap-align:start;border-radius:var(--r);padding:18px;min-height:170px;color:#F2FAFF;border:1px solid rgba(242,250,255,.15)}
 .zone b{display:block;font:700 17px Unbounded,sans-serif}.zone span{font-weight:700;color:var(--gul)}.zone p{margin:.5em 0 0;font-size:15px}
@@ -481,8 +483,8 @@ document.getElementById('lg').innerHTML=LOGO;
 
 </script>
 <script src="js/plan.js?v=32"></script>
-<script src="js/app.js?v=35"></script>
-<script src="js/online.js?v=34"></script>
+<script src="js/app.js?v=36"></script>
+<script src="js/online.js?v=35"></script>
 <script src="js/duell.js?v=32"></script>
 <script>
 /* Dypdykk – havliv. Bare i forsiden, egne solodykk og journalen. */
@@ -1167,7 +1169,7 @@ adminKvalitet=async function(el){
     const name=c.querySelector('input').value.trim(),tier=c.querySelector('select').value;
     if(approve&&(!name||!tier)){toast('Velg riktig navn og poengnivå.');return}
     if(!confirm(approve?'Gi '+TIER[tier].p+' m for «'+name+'» og oppdater topplisten?':'Avvis forslaget?'))return;
-    try{const ok=await rpc('dive_decide',{case_id:x.id,canonical:approve?name:null,level:approve?tier:null});if(!ok)throw Error();c.remove();toast(approve?'Resultatet er oppdatert.':'Forslaget er avvist.')}catch{toast('Saken kunne ikke endres. Last inn på nytt.')}
+    try{const ok=await rpc('dive_decide',{case_id:x.id,canonical:approve?name:null,level:approve?tier:null});if(!ok)throw Error();if(approve)await rpc('report_decide',{p_bank:x.bank,p_answer:x.guess,p_status:'nytt',p_name:name}).catch(console.warn);c.remove();toast(approve?'Resultatet er oppdatert, og svaret godtas for alle fra i morgen.':'Forslaget er avvist.')}catch{toast('Saken kunne ikke endres. Last inn på nytt.')}
    };
    action(c,'Godkjenn',()=>decide(true),'teal');action(c,'Avvis',()=>decide(false));box.append(c)
   }

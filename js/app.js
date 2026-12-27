@@ -86,11 +86,17 @@ function goldOf(id,j,day){const x=rng('gull:'+id+':'+day)(),n=j.a.length;if(j.g?
 const loadOrd=()=>fetch('banks/ord.txt?v=1').then(r=>r.ok?r.text():'').then(t=>settEkte(t.split('\n'))).catch(()=>{});
 async function loadIdx(){if(IDX.length)return IDX;const r=await fetch('banks/index.json',{cache:'no-cache'});if(!r.ok)throw new Error('index');IDX=await r.json();return IDX}
 const meta=id=>IDX.find(b=>b.id===id);
+// Forslag administratoren har godkjent legges oppå banken fra og med from_day. Står navnet der fra før, blir forslaget en ny skrivemåte.
+// Lagt til sist og etter at nivåene er regnet ut, så poeng og gullsvar for de andre svarene ikke flytter seg
+function leggTil(a,rows,d){for(const x of rows){if(x.from_day>d)continue;const n=norm(x.name),g=norm(x.guess);if(!n||!g)continue;
+  let s=a.find(y=>norm(y.name)===n)||a.find(y=>y.keys.includes(n));
+  if(!s)a.push(s={q:'forslag:'+n,name:x.name,keys:[n],why:'Foreslått av en spiller',s:0,rank:a.length,tier:'sjelden'});
+  if(!s.keys.includes(g))s.keys.push(g)}return a}
 async function loadBank(id){
   // Poeng og gullsvar gjelder én dag: står siden åpen over midnatt, lastes banken på nytt
   const d=today();if(BANK[id]?.dag===d)return BANK[id];
-  const m=meta(id),fr=FRYS[d]?.includes(id),r=await fetch(fr?`banks/frys/${id}.json?v=${d}`:`banks/${id}.json${m?'?v='+m.made+'-'+m.n:''}`);if(!r.ok)throw new Error(id);const j=await r.json();j.type||=m?.type;
-  const g=goldOf(id,j,d),t=tierOf(j,d),a=j.a.map(([q,name,keys,why,s],i)=>({q,name,keys:keys.split(';'),why:why||'',s,rank:i,tier:i===g?'gull':t(i)}));
+  const m=meta(id),fr=FRYS[d]?.includes(id),[r,gk]=await Promise.all([fetch(fr?`banks/frys/${id}.json?v=${d}`:`banks/${id}.json${m?'?v='+m.made+'-'+m.n:''}`),window.godkjente?.()||[]]);if(!r.ok)throw new Error(id);const j=await r.json();j.type||=m?.type;
+  const g=goldOf(id,j,d),t=tierOf(j,d),a=j.a.map(([q,name,keys,why,s],i)=>({q,name,keys:keys.split(';'),why:why||'',s,rank:i,tier:i===g?'gull':t(i)}));leggTil(a,gk.filter(x=>x.bank===id),d);
   const b=BANK[id]={...j,dag:d,a,...byggOppslag(j,a)};
   // Oppslaget for skrivefeil bygges i en ledig stund, så den første feilstavingen ikke gir hakk
   (window.requestIdleCallback||setTimeout)(()=>skrivefeilIndeks(b),{timeout:2000});return b;
@@ -233,7 +239,8 @@ V.hjem=()=>{
   app.innerHTML=`<section class="hero"><div class="hstage" id="st"></div><div class="hshade"></div><div class="hcopy wrap"><div class="hin">
     <span class="tag">Dagens dykk · ${esc(dnice(today()))}</span>
     <h1 class="wordmark">Dypdykk</h1><p class="slogan">Fem spørsmål. Hvor dypt kommer du?</p>
-    <p class="lead">Hvert spørsmål har hundrevis av riktige svar. Finn de sjeldneste, og dykk dypere enn resten.</p>
+    ${done?`<div class="igjen"><b>Bra dykket! Vi ses i morgen?</b><span>Fem nye spørsmål venter ved midnatt. ${st?`Dykk da også, så har du ${st+1} dager på rad.`:'Hvor dypt kommer du da?'}</span></div>`
+      :'<p class="lead">Hvert spørsmål har hundrevis av riktige svar. Finn de sjeldneste, og dykk dypere enn resten.</p>'}
     <div class="row"><button class="btn cta" id="go">${done?'Se dagens dykk':'Start dagens dykk'}</button><a class="btn glass" href="#kategorier">Velg kategori</a></div>
     <p class="sub"><a href="#gruppedykk">Dykk med venner</a> · <a href="#duell">Dykkerduell</a></p>
     <div class="status"><span class="pill" id="cnt" hidden></span>${st?`<span class="pill">${bubbles(st)} ${st} ${st===1?'dag':'dager'} på rad</span>`:''}${rec?`<span class="pill">Dykkerrekord ${fmt(rec)} m</span>`:''}${done?`<span class="pill">I dag: ${fmt(done.pts)} m</span>`:''}</div>
