@@ -449,6 +449,33 @@ footer .btn{min-height:36px}.frow{display:flex;gap:14px;align-items:center;flex-
 .flow-float{position:fixed;pointer-events:none;z-index:90;color:#9fffee;text-shadow:0 2px 5px #03213b;font-weight:900;font-size:20px}
 .flow-review input,.flow-review select{width:100%;margin:6px 0}
 </style>
+<style>
+.jhead .wrap,.jhead+.sec .wrap{max-width:850px}
+.jhead{padding:34px 0 0}
+.jhead+.sec{padding-top:22px}
+.jhead .who .av{width:62px;height:62px}
+.jhead .who h1{font-size:clamp(26px,4vw,38px);overflow-wrap:anywhere}
+.jhead .who p{font-size:15px}
+.log-main{border:1px solid #64dcd744;border-radius:23px;background:linear-gradient(115deg,#11506499,#103855aa);padding:24px 12px;display:grid;grid-template-columns:repeat(3,1fr);margin-bottom:24px}
+.log-main>div{text-align:center;display:grid;align-content:start;gap:6px;padding:0 4px}
+.log-main>div+div{border-left:1px solid #94dddd33}
+.log-main b{font:800 clamp(17px,3.6vw,28px)/1.3 Unbounded,Figtree,sans-serif;white-space:nowrap}
+.log-main a,.log-main>div:first-child b{color:#73f0df}
+.log-main span{color:#c7dfea;font-size:clamp(13px,2vw,16px);font-weight:600}
+.log-fold{border-bottom:1px solid var(--line)}
+.log-fold>summary{list-style:none;display:flex;align-items:center;gap:14px;padding:21px 4px;font-size:19px;font-weight:750;cursor:pointer}
+.log-fold>summary::-webkit-details-marker{display:none}
+.log-fold>summary svg{width:23px;height:23px;color:#63ded3}
+.log-fold>summary:after{content:'';width:8px;height:8px;transform:rotate(45deg);border-right:2px solid var(--soft);border-bottom:2px solid var(--soft);margin:0 8px 4px auto}
+.log-fold[open]>summary:after{transform:rotate(225deg);margin-bottom:-4px}
+.log-fold>summary:hover{color:#89f1e8}
+.log-fold>div{padding-bottom:20px}
+.log-fold h2{font:800 20px Figtree,sans-serif;margin-top:20px!important}
+.log-fold .kpi{grid-template-columns:repeat(auto-fit,minmax(145px,1fr))}
+.log-fold .kpi b{font-size:18px}
+.log-fold .kpi .kt{font-size:15px}
+.log-fold .gaugecard{display:none}
+</style>
 </head>
 <body>
 <header><div class="wrap">
@@ -488,7 +515,7 @@ document.getElementById('lg').innerHTML=LOGO;
 
 </script>
 <script src="js/plan.js?v=32"></script>
-<script src="js/app.js?v=39"></script>
+<script src="js/app.js?v=40"></script>
 <script src="js/online.js?v=35"></script>
 <script src="js/duell.js?v=32"></script>
 <script>
@@ -1333,15 +1360,53 @@ playNow=function(){
  firstPlay()
 };
 
+function tidyJournal(head){
+ const main=head.closest('.jhead').nextElementSibling?.querySelector('.wrap');
+ if(!main||head.dataset.clean)return;
+ const [grid,collection,description,trophies,clothes,gear,prefs,settings,past,table,groups]=main.children;
+ if(!grid?.matches('.jgrid')||!settings?.querySelector('#nm')||!groups?.matches('.jgrid.two'))return;
+ head.dataset.clean='1';
+ const p=P(),done=p.done[today()],deep=deepest(p),st=streak(p);
+ const caption=head.querySelector('.who p');
+ if(caption)caption.textContent=p.name?'Dykkerjournal':'Her finner du dykkene dine.';
+ const summary=document.createElement('div');summary.className='log-main';
+ summary.innerHTML='<div><span>I dag</span>'+(done?'<b>'+fmt(done.pts)+' m</b>':'<a href="#hjem">Dagens dykk</a>')+'</div><div><span>Dypeste dykk</span><b>'+fmt(deep)+' m</b></div><div><span>Dager på rad</span><b>'+st+'</b></div>';
+ main.prepend(summary);
+ function fold(title,path){
+  const section=document.createElement('details');section.className='log-fold';section.setAttribute('name','log-view');
+  section.innerHTML='<summary><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="'+path+'"/></svg>'+title+'</summary><div></div>';
+  main.append(section);return section.lastElementChild
+ }
+ function links(parent,pairs){
+  const row=document.createElement('div');row.className='flow-actions';
+  for(const [name,fn] of pairs)action(row,name,fn);
+  parent.append(row)
+ }
+ const history=fold('Tidligere dykk','M3 11a9 9 0 1 1 2 7M3 5v6h6M12 7v5l3 2');
+ history.append(table,groups);past.remove();
+ const numbers=fold('Statistikk','M4 20V12m8 8V4m8 16V9');
+ const kpi=grid.querySelector('.kpi'),cells=[...kpi.children];
+ cells[0].remove();cells[2].remove();cells[3].querySelector('span').textContent='Flest dager på rad';
+ cells[1].querySelector('span').textContent='Antall dykk';
+ numbers.append(kpi);
+ const progress=grid.querySelector('.streak')?.nextElementSibling;
+ if(progress)numbers.append(progress);
+ links(numbers,[['Mer statistikk',showInsights],['Måneds- og årsoppsummering',recap]]);
+ grid.remove();
+ const collectionBox=fold('Samlingen min','M12 2l3 6.4 7 1-5 5 1.2 7L12 18l-6.2 3.4 1.2-7-5-5 7-1Z');
+ links(collectionBox,[['Havfunn',finds],['Titler',titles]]);
+ collectionBox.append(collection,description,trophies);
+ const profile=fold('Profil og innstillinger','M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4 21a8 7 0 0 1 16 0');
+ profile.append(settings,clothes,gear);prefs.remove();
+ const selected=sessionStorage.getItem('dyp-open-profile');
+ if(selected==='1'){profile.parentElement.open=true;sessionStorage.removeItem('dyp-open-profile')}
+ gear.addEventListener('click',e=>{if(e.target.closest('button[data-c]:not(:disabled)'))sessionStorage.setItem('dyp-open-profile','1')},true)
+}
+
 function install(){
  document.querySelectorAll(".card.mode").forEach(card=>card.setAttribute("data-nosnippet",""));
  const head=document.querySelector('.jhead .wrap');
- if(head&&!head.querySelector('.reef-entry')){
-  const bar=document.createElement('div');bar.className='reef-entry';head.append(bar);
-  for(const [name,act]of [['Mine dykk',showInsights],['Havfunn',finds],['Titler',titles],['Dypdykk Wrapped',recap]]){
-   const btn=document.createElement('button');btn.className='btn ghost sm';btn.textContent=name;btn.onclick=act;bar.append(btn)
-  }
- }
+ if(head)tidyJournal(head);
  mascot();homeLife()
 }
 new MutationObserver(install).observe(app,{childList:true});install();
