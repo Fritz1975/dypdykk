@@ -40,7 +40,7 @@ function avatar(suit='gul',size=40){const[s,sd]=SUITS[suit]||SUITS.gul;
 
 /* ---------- havdyr og planter ---------- */
 let SEED=1;const srand=()=>(SEED=(SEED*16807)%2147483647)/2147483647;
-function fish(x,y,sc,kind,col,o={}){const[c1,c2]=col,flip=o.flip?-1:1,sw=o.swim;
+function fish(x,y,sc,kind,col,o={}){const[c1,c2]=col,sw=o.swim,flip=(sw ? sw[0]<0 : o.flip)?-1:1;
   const body={
    tang:`<path d="M-24 0c4-16 26-20 40-8 4 4 4 12 0 16-14 12-36 8-40-8z" fill="${c1}"/><path d="M-22 4c10 6 26 8 38 0-2 6-8 9-14 10-10 1-20-2-24-10z" fill="${c2}"/><path d="M-6-14c6-6 16-6 20 0z" fill="${c2}"/><path d="M-4 10c4 6 10 6 14 2z" fill="${c2}"/>`,
    slim:`<path d="M-26 0c8-8 30-10 44-2 2 1 2 3 0 4-14 8-36 6-44-2z" fill="${c1}"/><path d="M-24 1c10 4 28 5 42 0-12 5-30 6-42 0z" fill="${c2}"/><path d="M-4-6l8-5 4 5z" fill="${c2}"/>`,
@@ -51,7 +51,7 @@ function fish(x,y,sc,kind,col,o={}){const[c1,c2]=col,flip=o.flip?-1:1,sw=o.swim;
   const eye=({tang:16,slim:14,klovn:10,rund:9,lang:20})[kind];
   return `<g transform="translate(${x} ${y})"><g class="${sw?'swim':''}" style="${sw?`--d:${sw[0]}px;--t:${sw[1]}s;--dl:${sw[2]||0}s`:''}"><g transform="scale(${sc*flip} ${sc})">
    <g class="tail"><path d="${tail}" fill="${c2}"/></g>${body}<circle cx="${eye}" cy="-3" r="2.6" fill="#fff"/><circle cx="${eye+.6}" cy="-3" r="1.4" fill="#102B42"/></g></g></g>`}
-function school(x,y,n,col,o={}){let s='';for(let i=0;i<n;i++){const a=i*2.4,r=8+i*3.2;s+=fish(Math.cos(a)*r*1.6,Math.sin(a)*r*.7,.32+srand()*.12,'slim',col)}
+function school(x,y,n,col,o={}){let s='';for(let i=0;i<n;i++){const a=i*2.4,r=8+i*3.2;s+=fish(Math.cos(a)*r*1.6,Math.sin(a)*r*.7,.32+srand()*.12,'slim',col,{flip:o.d<0})}
   return `<g transform="translate(${x} ${y})"><g class="school" style="--d:${o.d||520}px;--t:${o.t||70}s">${s}</g></g>`}
 function branch(x,y,h,col,ang=-90,depth=3){if(depth<0||h<6)return'';const a=ang*Math.PI/180,x2=x+Math.cos(a)*h,y2=y+Math.sin(a)*h;
   return `<path d="M${x} ${y}Q${(x+x2)/2+(srand()-.5)*8} ${(y+y2)/2} ${x2} ${y2}" stroke="${col}" stroke-width="${2+depth*2.2}" stroke-linecap="round" fill="none"/>`+
@@ -109,7 +109,7 @@ function seaSVG(max,u){SEED=7;const H=yOf(max)+320,yy=yOf;
   for(const side of[-1,1])for(let m=86;m<300;m+=26){const x=sideX(side,m)+side*(srand()*20),k=['gren','vifte','hjerne','ror','anemone','tang'][Math.floor(srand()*6)],c=REEF[Math.floor(srand()*REEF.length)];deco.push(coral(k,x,yy(m),48+srand()*40,c))}
   deco.push(coral('stjerne',200,yy(170),0,['#FF8A5B','#D9603B']),coral('skjell',790,yy(150),0,['#FFE1D0','#E0A88E']),chest(230,yy(262),1.1));
   deco.push(`<ellipse cx="${sideX(1,220)-20}" cy="${yy(215)}" rx="46" ry="30" fill="#05304F"/><ellipse cx="${sideX(1,220)-14}" cy="${yy(212)}" rx="30" ry="18" fill="#031C30"/>`);
-  deco.push(fish(560,yy(150),.8,'klovn',[],{swim:[-200,30,-5]}),fish(380,yy(205),1,'tang',['#FFD166','#FF9F43'],{swim:[300,40,-12]}),fish(700,yy(250),.8,'rund',['#9B7BFF','#6E52D6'],{flip:1,swim:[-260,44,-3]}));
+  deco.push(fish(560,yy(150),.8,'klovn',['#FF7A3D','#FF7A3D'],{swim:[-200,30,-5]}),fish(380,yy(205),1,'tang',['#FFD166','#FF9F43'],{swim:[300,40,-12]}),fish(700,yy(250),.8,'rund',['#9B7BFF','#6E52D6'],{flip:1,swim:[-260,44,-3]}));
   deco.push(`<g opacity=".35">${wreck(470,yy(265),.45).replace('opacity=".92"','')}</g>`);
   // Skumringsvannet
   deco.push(jelly(330,yy(360),1.1,'#B9A2FF',0),jelly(690,yy(420),1.4,'#7FE7F5',-2),jelly(420,yy(520),.9,'#FF9FD0',-4),jelly(800,yy(560),1,'#B9A2FF',-1));
