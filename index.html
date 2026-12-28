@@ -811,7 +811,7 @@ drawCard=function(r){
 };
 showToday=function(){
  again();
- document.querySelector('.panel #again + p')?.insertAdjacentHTML('afterend','<div style="text-align:center;margin:16px 0 4px"><a class="btn teal" href="#kontakt">Kontakt oss</a></div>');
+ const title=document.querySelector('.panel h2');title.insertAdjacentHTML('beforebegin','<div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-right:12px"><a class="btn teal sm" href="#kontakt">Kontakt oss</a></div>');title.previousElementSibling.prepend(title);
  const day=today(),h=P().hist.find(x=>x.kind==='daily'&&x.key===day&&!x.practice);const board=document.querySelector('.panel #tb'),list=board?.previousElementSibling;if(list?.matches('.qlist')){list.before(board);list.style.marginTop='24px';answerCounts(list,day,h?.ans)}};
 function recap(){
  const p=P(),days=Object.keys(p.done).sort().reverse(),keys=[...new Set([today(),...days].flatMap(d=>[d.slice(0,7),d.slice(0,4)]))];
