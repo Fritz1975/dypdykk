@@ -19,6 +19,7 @@ async function netInit(){
   if(sso&&s?.user?.id!==sso[2]){const{data,error}=await sb.auth.verifyOtp({token_hash:sso[1],type:'magiclink'});if(error)console.warn('Engangsnøkkelen virket ikke',error);else s=data.session}
   me=s?.user||null;NET.ok=true;
   sb.auth.onAuthStateChange((ev,s)=>{const was=me?.id;me=s?.user||null;
+    if(was!==me?.id&&$('.panel[data-score-notice]'))$('.panel .x')?.click();
     if(ev==='PASSWORD_RECOVERY')setTimeout(()=>acct('nytt'),0);
     if(me&&me.id!==was&&!me.is_anonymous)setTimeout(()=>syncProg().catch(console.warn),0);drawAcct()});
   if(isAcct())syncProg().catch(console.warn);drawAcct();
@@ -70,7 +71,7 @@ async function syncProg(){
   // Dagens dykk spilt før innlogging kommer med på topplisten
   if(m.done[today()])await rpc('submit_daily',{p_day:today(),p_pts:m.done[today()].pts,p_answers:[]}).catch(()=>{});
   if(/^(hjem|journal|profil|toppliste|venner|admin.*)?$/.test(location.hash.slice(1)))render();
-  legacyAsk()}
+  legacyAsk();window.revisedScores?.()}
 const pub=()=>sb.schema('public').from('profiles'),shName=n=>((n||'').trim().length>=2?n.trim():'Dykker').slice(0,24);
 function mergeProg(p,s){
   const cats={...(s.cats||{})};for(const[k,v]of Object.entries(p.cats))cats[k]=Math.max(cats[k]||0,v);
@@ -108,7 +109,7 @@ async function adminKvalitet(el){if(!NET.ok||!isAcct()||!(await sb.schema('publi
     ${ny?x.likt?`<br><span class="small">Ligner på ${x.likt.map(n=>'«'+esc(n)+'»').join(', ')}</span>`:'':`<br><span class="small">${x.ok?`Godkjent. ${x.ok.from_day>today()?'Gjelder fra i morgen':'Gjelder nå'}`:x.status==='avvist'?'Avvist':x.inne?`Godtas allerede som «${esc(x.inne)}»`:x.borte?'Spørsmålet er tatt ut':'Behandlet'}</span>`}</div>
     ${ny?`<label class="small">Slik skal svaret stå<input class="f" maxlength="100" value="${esc(x.navn)}"></label><div class="row"><button class="btn teal sm" data-d="nytt">Godkjenn forslag</button><button class="btn ghost sm" data-d="avvist">Avvis forslag</button></div>`:x.status==='ny'?'':`<div class="row"><button class="btn ghost sm" data-d="ny">Angre</button></div>`}</div>`},
     nye=R.map((x,i)=>x.status==='ny'&&!x.inne&&!x.borte?rad(x,i):'').join(''),gamle=R.map((x,i)=>x.status==='ny'&&!x.inne&&!x.borte?'':rad(x,i)).join('');
-  el.innerHTML=`<h2 style="margin-top:28px">Forslag fra spillere</h2><p class="small muted">Svar spillere mener burde vært godkjent. Godkjenner du, godtas svaret for alle fra i morgen og gir 300 meter. Skriver du navnet på et svar som finnes fra før, blir forslaget en ekstra skrivemåte for det.</p>
+  el.innerHTML=`<h2 style="margin-top:28px">Forslag fra spillere</h2><p class="small muted">Svar spillere mener burde vært godkjent. Godkjenner du, godtas svaret for alle fra i morgen og gir 400 meter. Skriver du navnet på et svar som finnes fra før, blir forslaget en ekstra skrivemåte for det.</p>
    ${nye||'<p>Ingen nye forslag.</p>'}
    ${gamle?`<details style="margin-top:14px"${el.dataset.apen?' open':''}><summary><b>Ferdig behandlet</b></summary>${gamle}</details>`:''}
    <h2 style="margin-top:28px">Slik går spørsmålene</h2><p class="small muted">Dagens dykk siste 90 dager, lavest svarprosent først. Rettet ${fmt(sum('fixed'))} ganger, angret ${fmt(sum('undone'))}.</p>
@@ -199,7 +200,7 @@ function boardFull(rows,title){const d=document.createElement('dialog');d.classN
   document.body.append(d);d.showModal()}
 async function boardBox(el,day,max){if(!el)return;if(!NET.ok){el.innerHTML=OFF;return}
   try{const[rows,n]=await Promise.all([rpc('day_board',{p_day:day}),rpc('day_count',{p_day:day})]);if(!el.isConnected)return;
-    el.innerHTML=`<p class="small muted">${dnice(day)} · ${fmt(n)} ${n===1?'dykker':'dykkere'} har fullført dykket. Alle som har spilt er med – gjester vises som «Gjest #nummer» til de lager konto. Lik dybde gir delt plass. Dykk på nøyaktig 2 500 meter vises ikke, etter spillregelen.</p>
+    el.innerHTML=`<p class="small muted">${dnice(day)} · ${fmt(n)} ${n===1?'dykker':'dykkere'} har fullført dykket. Alle som har spilt er med – gjester vises som «Gjest #nummer» til de lager konto. Lik dybde gir delt plass. Dykk på nøyaktig 5 000 meter vises ikke, etter spillregelen.</p>
       ${rows.length?boardShort(rows,max):'<p class="muted">Ingen på topplisten ennå.</p>'}
       ${isAcct()?'':'<p><button class="btn teal" data-acct>Opprett konto for å få navnet ditt på listen</button></p>'}`;
     el.querySelectorAll('[data-acct]').forEach(b=>b.onclick=()=>acct('ny'));boardMore(el,rows,'Dagens dykk · '+dnice(day))}
@@ -224,7 +225,7 @@ V.toppliste=()=>{const p=P();let day=today();
   app.innerHTML=`<section class="sec"><div class="wrap" style="max-width:820px"><h1>Dagens dypeste dykk</h1>
   <div class="lvls" style="grid-template-columns:repeat(2,minmax(0,1fr))"><button data-day="${today()}" aria-pressed="true">I dag</button><button data-day="${addDays(today(),-1)}" aria-pressed="false">I går</button></div>
   <div id="bd"><p class="muted">Henter topplisten …</p></div>
-  <h2 style="margin-top:24px">Dine dagsdykk</h2><div class="scroll"><table><thead><tr><th>Dato</th><th>Dybde</th></tr></thead><tbody>${Object.entries(p.done).sort((a,b)=>b[0].localeCompare(a[0])).map(([d,v])=>`<tr><td>${dnice(d)}</td><td>${fmt(v.pts)} m${v.pts===2500?' · maksimal poengsum, utelatt fra topplisten etter spillregelen':''}</td></tr>`).join('')||'<tr><td colspan="2" class="muted">Ingen dagsdykk ennå.</td></tr>'}</tbody></table></div></div></section>`;
+  <h2 style="margin-top:24px">Dine dagsdykk</h2><div class="scroll"><table><thead><tr><th>Dato</th><th>Dybde</th></tr></thead><tbody>${Object.entries(p.done).sort((a,b)=>b[0].localeCompare(a[0])).map(([d,v])=>`<tr><td>${dnice(d)}</td><td>${fmt(v.pts)} m${v.pts===5000?' · maksimal poengsum, utelatt fra topplisten etter spillregelen':''}</td></tr>`).join('')||'<tr><td colspan="2" class="muted">Ingen dagsdykk ennå.</td></tr>'}</tbody></table></div></div></section>`;
   document.querySelectorAll('[data-day]').forEach(b=>b.onclick=()=>{day=b.dataset.day;document.querySelectorAll('[data-day]').forEach(x=>x.setAttribute('aria-pressed',x===b));boardBox($('#bd'),day,10)});
   boardBox($('#bd'),day,10)};
 
@@ -292,7 +293,7 @@ async function gdRoom(code){
   const L={r:null,pl:[],key:'',mine:null,prev:{},order:[],seaN:-1,busy:false};
   app.innerHTML=`<div class="gd ${host?'host':'guest'}"><section class="stage" id="st"></section><div class="wrap sec" id="lb"></div></div>`;
   const sea=()=>{const pl=host?L.pl:L.pl.filter(x=>x.user_id===me.id);if(L.seaN===pl.length&&curMap)return;L.seaN=pl.length;curMap?.stop();$('#st').innerHTML='';
-    curMap=makeSea($('#st'),{figs:pl.map(x=>['f'+x.seat,x.suit||SUITK[x.seat%SUITK.length],x.name]),rope:false,max:Math.max(2500,L.r.ids.length*500),camK:.35});
+    curMap=makeSea($('#st'),{figs:pl.map(x=>['f'+x.seat,x.suit||SUITK[x.seat%SUITK.length],x.name]),rope:false,max:Math.max(5000,L.r.ids.length*1000),camK:.35});
     for(const x of pl)if(L.prev[x.user_id])curMap.place('f'+x.seat,L.prev[x.user_id]);curMap.camY(yOf(Math.max(0,...Object.values(L.prev))))};
   const upd=async()=>{if(L.busy)return;L.busy=true;try{const s=await roomState(code);if(s.r)draw(s)}finally{L.busy=false}};
   watchRoom(code,upd);S.tick=setInterval(tick,200);draw(st);

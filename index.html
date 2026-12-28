@@ -533,8 +533,8 @@ document.getElementById('lg').innerHTML=LOGO;
 
 </script>
 <script src="js/plan.js?v=35"></script>
-<script src="js/app.js?v=47"></script>
-<script src="js/online.js?v=36"></script>
+<script src="js/app.js?v=48"></script>
+<script src="js/online.js?v=37"></script>
 <script src="js/duell.js?v=36"></script>
 <script>
 /* Dypdykk – havliv. Bare i forsiden, egne solodykk og journalen. */
@@ -552,11 +552,11 @@ const seaLife=[
 const illustration=i=>'<svg aria-hidden="true" viewBox="-53 -33 106 66">'+seaLife[i][2]+'</svg>';
 const roll=x=>{for(let i=0;i<seaLife.length;i++){x-=seaLife[i][1];if(x<0)return i}return -1};
 const titleNames=['Snorkleren','Nisjeeksperten','Gullgraveren','Dyphavsveteranen','Vanedyret','Overtenkeren','Den utvalgte','OG'];
-const requirements=['Fullfør ditt første dykk','Fem sjeldne svar eller gull på rad','Finn ti gullsvar','Fullfør 100 dykk','30 dagsdykk på rad','Svar riktig med under et halvt sekund igjen','Nå 2 500 meter','Spill i 2026'];
+const requirements=['Fullfør ditt første dykk','Fem sjeldne svar eller gull på rad','Finn ti gullsvar','Fullfør 100 dykk','30 dagsdykk på rad','Svar riktig med under et halvt sekund igjen','Nå 5 000 meter','Spill i 2026'];
 const tierRare=a=>['sjelden','gull'].includes(a.tier);
 function earned(p){
  const h=p.hist,d=Object.keys(p.done),log=h.flatMap(r=>r.ans||[]);
- const flags=[h.length||d.length,h.slice().reverse().flatMap(r=>r.ans||[]).map(a=>tierRare(a)?'1':'0').join('').includes('11111'),log.filter(a=>a.tier==='gull').length>=10,Math.max(h.length,d.length)>=100,longest(p)>=30,p.lastMoment,h.some(r=>r.pts===2500)||d.some(k=>p.done[k].pts===2500),d.some(k=>k.startsWith('2026-'))||h.some(r=>r.d?.startsWith('2026-'))];
+ const flags=[h.length||d.length,h.slice().reverse().flatMap(r=>r.ans||[]).map(a=>tierRare(a)?'1':'0').join('').includes('11111'),log.filter(a=>a.tier==='gull').length>=10,Math.max(h.length,d.length)>=100,longest(p)>=30,p.lastMoment,h.some(r=>r.pts===5000)||d.some(k=>p.done[k].pts===5000),d.some(k=>k.startsWith('2026-'))||h.some(r=>r.d?.startsWith('2026-'))];
  return flags.map((yes,i)=>!!(yes||p.havTitles?.[i]));
 }
 const mergeBase=mergeProg;
@@ -1375,33 +1375,60 @@ adminKvalitet=async function(el){
     const name=c.querySelector('input').value.trim(),tier=c.querySelector('select').value;
     if(approve&&(!name||!tier)){toast('Velg riktig navn og poengnivå.');return}
     if(!confirm(approve?'Gi '+TIER[tier].p+' m for «'+name+'» og oppdater topplisten?':'Avvis forslaget?'))return;
-    try{const ok=await rpc('dive_decide',{case_id:x.id,canonical:approve?name:null,level:approve?tier:null});if(!ok)throw Error();if(approve)await rpc('report_decide',{p_bank:x.bank,p_answer:x.guess,p_status:'nytt',p_name:name}).catch(console.warn);c.remove();toast(approve?'Resultatet er oppdatert, og svaret godtas for alle fra i morgen.':'Forslaget er avvist.')}catch{toast('Saken kunne ikke endres. Last inn på nytt.')}
+    try{const ok=await rpc('dive_decide',{case_id:x.id,canonical:approve?name:null,level:approve?tier:null});if(!ok)throw Error();if(approve)try{await rpc('report_decide',{p_bank:x.bank,p_answer:x.guess,p_status:'nytt',p_name:name})}catch{c.remove();toast('Poeng og varsel er lagret. Svaret kunne ikke legges i banken.');return}c.remove();toast(approve?'Poengene er oppdatert. Spilleren får beskjed ved neste besøk.':'Forslaget er avvist.')}catch{toast('Saken kunne ikke endres. Last inn på nytt.')}
    };
    action(c,'Godkjenn',()=>decide(true),'teal');action(c,'Avvis',()=>decide(false));box.append(c)
   }
  }catch{box.append('Kunne ikke hente saker.')}
 };
+let revisionBusy=false;
+const scoreViews=['hjem','journal','profil','toppliste'];
 async function revisedScores(){
- if(!me||!NET.ok)return;
+ if(!me||!NET.ok||document.hidden||revisionBusy)return;
+ revisionBusy=true;
  const id=me.id;
  try{
-  const rows=await rpc('dive_revisions',{});if(id!==me?.id||!rows.length)return;
+  const rows=await rpc('my_score_changes',{});
+  if(id!==me?.id||!rows?.length)return;
   const p=P();let changed=false;
   for(const x of rows){
-   const h=p.hist.find(r=>r.kind==='daily'&&!r.practice&&r.key===x.day),a=h?.ans.find(a=>a.id===x.bank);
-   if(p.done[x.day]?.pts!==x.pts){p.done[x.day]={pts:x.pts};changed=true}
-   if(a&&a.name!==x.canonical){Object.assign(a,{name:x.canonical,tier:x.level,pts:TIER[x.level].p});h.pts=x.pts;changed=true}
+   const h=p.hist.find(r=>r.kind==='daily'&&!r.practice&&r.key===x.day),a=h?.ans?.find(a=>a.id===x.bank);
+   if(p.done[x.day]?.pts!==x.pts){p.done[x.day]={...p.done[x.day],pts:x.pts};changed=true}
+   if(h&&h.pts!==x.pts){h.pts=x.pts;changed=true}
+   if(a&&(a.name!==x.canonical||a.pts!==x.award||a.tier!==x.level)){
+    Object.assign(a,{name:x.canonical,tier:x.level,pts:x.award,misses:[]});changed=true
+   }
    const r=S.run;
-   if(r?.saved&&!r.practice&&r.key===x.day){
+   if(r?.saved&&r.kind==='daily'&&!r.practice&&r.key===x.day){
     const slot=r.ans[r.ids.indexOf(x.bank)];
-    if(slot&&!slot.a){Object.assign(slot,{a:{name:x.canonical,why:'Ettergodkjent'},tier:x.level,pts:TIER[x.level].p,misses:[]});r.pts=x.pts;saveRun()}
+    if(slot){Object.assign(slot,{a:{...slot.a,name:x.canonical,why:'Ettergodkjent'},tier:x.level,pts:x.award,misses:[]});r.pts=x.pts;saveRun()}
    }
   }
-  if(changed){saveP(p);toast('Et svar er ettergodkjent. Poeng og plassering er oppdatert.');if(['hjem','journal'].includes(document.body.dataset.view)&&!$('.panel'))render()}
- }catch{}
+  if(changed)saveP(p);
+  if(document.hidden||!scoreViews.includes(document.body.dataset.view)||$('.panel'))return;
+  if(changed)render();
+  const key='score-notices-'+id,seen=new Set(ld(key,[]));
+  const pending=rows.filter(x=>x.pending),fresh=pending.filter(x=>!seen.has(x.review_id));
+  const ack=items=>{if(items.length&&me?.id===id)rpc('read_score_changes',{ids:items.map(x=>x.review_id)}).catch(console.warn)};
+  ack(pending.filter(x=>seen.has(x.review_id)));
+  if(!fresh.length||$('.panel'))return;
+  const title=fresh.length===1?'Svaret ditt ble godkjent!':'Svarene dine ble godkjent!';
+  const {el,close}=dialog('<h2 style="margin:0">'+title+'</h2><p class="muted">Vi har oppdatert resultatet ditt og topplisten.</p>'+
+   fresh.map(x=>'<div class="card" style="margin:12px 0"><small>'+esc(dnice(x.day))+' · '+esc(meta(x.bank)?.q||x.bank)+'</small><div style="font-weight:800;font-size:1.25em;overflow-wrap:anywhere">'+esc(x.canonical)+' <span style="color:var(--teal);white-space:nowrap">+'+fmt(x.award)+' m</span></div><div class="small">Ny dybde denne dagen · '+fmt(x.pts)+' m</div></div>').join('')+
+   '<button class="btn teal" style="width:100%" data-score-ok>Supert!</button>',title);
+  el.dataset.scoreNotice=id;
+  const ok=el.querySelector('[data-score-ok]');ok.onclick=close;ok.focus();
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{
+   if(!el.isConnected||document.hidden||me?.id!==id)return;
+   fresh.forEach(x=>seen.add(x.review_id));sv(key,[...seen].slice(-500));ack(fresh)
+  }))
+ }catch(e){console.warn('Kunne ikke hente poengendringer',e)}
+ finally{revisionBusy=false}
 }
+window.revisedScores=revisedScores;
 const netBase=netInit;
-netInit=async function(){const result=await netBase();revisedScores();return result};
+netInit=async function(){const result=await netBase();if(!isAcct())setTimeout(revisedScores,0);return result};
+window.addEventListener('hashchange',()=>{if(scoreViews.includes(document.body.dataset.view))revisedScores()});
 let currentDay=today(),lastCheck=0;
 function clockTick(){
  if(document.hidden)return;
@@ -1422,7 +1449,7 @@ function clockTick(){
  el.textContent='Neste dykk om '+[Math.floor(left/3600),Math.floor(left/60)%60,left%60].map(pad).join(':')
 }
 setInterval(clockTick,1000);
-document.addEventListener('visibilitychange',()=>{clockTick();if(!document.hidden&&Date.now()-lastCheck>60000){lastCheck=Date.now();revisedScores()}});
+document.addEventListener('visibilitychange',()=>{clockTick();if(!document.hidden&&Date.now()-lastCheck>5000){lastCheck=Date.now();revisedScores()}});
 function isEaster(d){
  const y=+d.slice(0,4),a=y%19,b=Math.floor(y/100),c=y%100,k=Math.floor((b+8)/25);
  const h=(19*a+b-Math.floor(b/4)-Math.floor((b-k+1)/3)+15)%30;
