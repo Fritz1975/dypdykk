@@ -532,10 +532,10 @@ new ResizeObserver(hh).observe(h);addEventListener('scroll',()=>h.classList.togg
 document.getElementById('lg').innerHTML=LOGO;
 
 </script>
-<script src="js/plan.js?v=33"></script>
-<script src="js/app.js?v=46"></script>
+<script src="js/plan.js?v=34"></script>
+<script src="js/app.js?v=47"></script>
 <script src="js/online.js?v=36"></script>
-<script src="js/duell.js?v=35"></script>
+<script src="js/duell.js?v=36"></script>
 <script>
 /* Dypdykk – havliv. Bare i forsiden, egne solodykk og journalen. */
 (()=>{
@@ -1019,11 +1019,11 @@ function improveBank(b,rows=[]){
  b.tt=null;improved.add(b);return b;
 }
 
-const extraFiles={"film":"6683355d66","dataspill":"ef4b1d0cb3","tvserie":"77c9b10375","fotballspiller":"f2f2f8bc8f","fotballklubb":"aadfc86277","skuespiller":"a03fa5a3bb","sang":"78fffa3a63","byverden":"ce5ceb9937","byeuropa":"f6df8dd940","bandverden":"3cf51f10bf","forfatterverden":"1342a9ecf7","dyr":"04dffcdf59","pattedyr":"b5c769fdce","fugl":"f8e57d8f2c","plante":"b767f08ad5","yrke":"5390e158c6","drikke":"626728929e","rett":"9623a14d3b","godteri":"a50485d8e9","figur":"5241833993","merkevare":"444e9d2ccd","bok":"52256a1f4d","fjellverden":"8612956515","elvverden":"0f97212d41","innsjoverden":"d8432397f9","museumno":"db7d1cb31b","oyverden":"2bba503ff1","sprak":"61a8b1efcc","idrett":"a0b6c1fbd6","kjokken":"98f81e90f0","middag":"aaa0e4e0c9","superhelt":"28d9477fee"};
+const extraFiles={"film":"3ffebc9621","dataspill":"aac861ab4d","tvserie":"33c72d0391","fotballspiller":"00e060d801","fotballklubb":"b3c86dc9d9","skuespiller":"8f213caafb","sang":"78fffa3a63","byverden":"2033fc2fc8","byeuropa":"f6df8dd940","bandverden":"c0dcee3b51","forfatterverden":"cc90f1ba40","dyr":"04dffcdf59","pattedyr":"b5c769fdce","fugl":"f8e57d8f2c","plante":"b767f08ad5","yrke":"5390e158c6","drikke":"626728929e","rett":"9623a14d3b","godteri":"a50485d8e9","figur":"5241833993","merkevare":"444e9d2ccd","bok":"52256a1f4d","fjellverden":"9b2de4a017","elvverden":"3c793219b4","innsjoverden":"583b08bec7","museumno":"db7d1cb31b","oyverden":"04edc48b4b","sprak":"61a8b1efcc","idrett":"a0b6c1fbd6","kjokken":"98f81e90f0","middag":"aaa0e4e0c9","superhelt":"28d9477fee","kunstner":"e375e54631","sanger":"d29b85cac2","fisk":"a1d8c7014f","spillsport":"e4139e248d","dessert":"ad02df2076","jentenavn":"40c380cc10","politiker":"b3edcff621","regissor":"e9bf399b41","komponist":"da40e5216a"};
 const pendingBanks=new Map(),loadBase=loadBank;
 async function extendedRows(id){
  if(!Object.hasOwn(extraFiles,id))return {};
- const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),8500);
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),20000);
  try{
   const r=await fetch('banks/extra/'+id+'.json?v='+extraFiles[id],{signal:controller.signal});
   if(!r.ok)throw Error(r.status);
@@ -1031,8 +1031,33 @@ async function extendedRows(id){
  }catch{ return null }finally{clearTimeout(timer)}
 }
 // Keep the large catalogue out of the AI pool and the full edit-distance scan.
+const extraCriteria={
+ tvserie:'Skriv tittelen på en TV-serie. Norske og originale titler kan være registrert på samme serie.',
+ fisk:'Skriv navnet på en fisk eller en type fisk.',
+ spillsport:'Skriv navnet på et sportsspill til PC eller konsoll. Du kan også prøve en bestemt årsutgave.',
+ dessert:'Skriv navnet på en dessert eller kake, for eksempel en type iskake.',
+ jentenavn:'Skriv ett fornavn som brukes som jentenavn.',
+ fotballspiller:'Skriv fornavn og etternavn på en nåværende eller tidligere fotballspiller.',
+ fotballklubb:'Skriv navnet på en fotballklubb. Mange forkortelser er også med.',
+ skuespiller:'Skriv navnet på en skuespiller fra film, TV eller teater.',
+ forfatterverden:'Skriv navnet på en forfatter fra Norge eller utlandet.',
+ kunstner:'Skriv navnet på en kunstmaler.',
+ politiker:'Skriv navnet på en nåværende eller tidligere politiker.',
+ regissor:'Skriv navnet på en filmregissør.',
+ komponist:'Skriv navnet på en komponist.',
+ sanger:'Skriv navnet på én person som synger, gjerne artistnavnet.',
+ film:'Skriv en filmtittel. Prøv originaltittelen hvis den norske tittelen mangler.',
+ dataspill:'Skriv tittelen på et dataspill.',
+ bandverden:'Skriv navnet på et band eller en musikkgruppe.',
+ byverden:'Skriv navnet på en by hvor som helst i verden.',
+ innsjoverden:'Skriv navnet på en innsjø i Norge eller utlandet.',
+ elvverden:'Skriv navnet på en elv i Norge eller utlandet.',
+ fjellverden:'Skriv navnet på et fjell eller en fjellkjede.',
+ oyverden:'Skriv navnet på en øy i Norge eller utlandet.'
+};
 function extendCatalogue(b,data){
  if(!data){if(BANK[b.id]===b)delete BANK[b.id];throw Error('Svarbanken er ikke komplett: '+b.id)}
+ if(Object.hasOwn(extraCriteria,b.id))b.def=extraCriteria[b.id];
  if(b.id==='kjokken')b.def='Redskaper, servise, utstyr og matvarer du kan finne på et kjøkken.';
  improveBank(b,data.base);
  if(data.aliases?.length){

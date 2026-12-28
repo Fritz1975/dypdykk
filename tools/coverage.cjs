@@ -4,13 +4,18 @@ const html=fs.readFileSync(M.ROOT+'/index.html','utf8');
 for(const [,src] of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new Function(src);
 const part=html.slice(html.indexOf('const perfumeSets='),html.indexOf('const oldAsk='));
 const actual=new Function('loadBank','judge','norm','EKTE','today','BANK','fetch',part+';return {loadBank,judge}')(async id=>M.load(id),M.judge,M.norm,new Set(fs.readFileSync(M.ROOT+'/banks/ord.txt','utf8').split('\n')),()=>1,{},async path=>({ok:true,json:()=>JSON.parse(fs.readFileSync(M.ROOT+'/'+path.split('?')[0]))}));
+const files=JSON.parse(html.match(/const extraFiles=(.*);/)[1]);
+for(const [id,hash] of Object.entries(files)){
+ const data=fs.readFileSync(M.ROOT+'/banks/extra/'+id+'.json');
+ assert.equal(require('node:crypto').createHash('sha256').update(data).digest('hex').slice(0,10),hash,id);
+}
 const test=new Map();
 for(const f of fs.readdirSync(M.ROOT+'/tools/test').filter(f=>f.endsWith('.txt')))for(const line of fs.readFileSync(M.ROOT+'/tools/test/'+f,'utf8').split('\n')){
  const hit=line.match(/^([a-z0-9]+):\s*(.+)/);if(hit)test.set(hit[1],hit[2].split(',').map(x=>x.trim()).filter(Boolean));
 }
 (async()=>{
  let total=0,ok=0,missing=0,count=0,keys=0,covered=0;const names=new Set();
- for(const {id,k,n} of M.idx()){
+ for(const {id,k,n,retired} of M.idx()){
   const b=await actual.loadBank(id);assert(b.extended,id);
   if(id==='emoji')for(const v of ['😂','👍🏽','🇳🇴'])assert(actual.judge(b,v)?.a,v);
   if(id==='yrke')assert.equal(actual.judge(b,'plumber').a.name,'Rørlegger');
@@ -21,6 +26,12 @@ for(const f of fs.readdirSync(M.ROOT+'/tools/test').filter(f=>f.endsWith('.txt')
    for(const v of ['Jean','Paul','helt tilfeldig'])assert(!actual.judge(b,v)?.a);
   }
   const probes={
+   tvserie:"Skam|Rådebank|Raadebank|Side om side|Førstegangstjenesten|Nytt på nytt|Lilyhammer|Hjem til jul|Pørni|Exit|Ragnarok|Vikingane|Norsemen|Makta|Flus|Dagsrevyen|Klassen|Lik meg|Hvite gutter|Helt perfekt|Kongen befaler|Fleksnes fataliteter|Fleksnes|Hotel Cæsar|Hotel Caesar|Neste sommer|Kampen for tilværelsen|Dag|Jul i Blåfjell|Snøfall|The Last of Us|The Office|Stranger Things|The Boys|The Walking Dead|The Bear|Wednesday|Game of Thrones|GOT|Outer Banks|OBX",
+   fisk:"Laks|Ørret|Aure|Sei|Torsk|Makrell|Kveite|Abbor|Røye|Breiflabb|Gullfisk|Sik|Steinbit|Sjøørret|Skrei|Uer|Tunfisk|Sverdfisk|Berggylte|Gjedde|Mort|Gjørs|Suter|Karuss|Sørv|Brasme|Harr|Lake|Ørekyt|Hork|Hvithai|Klovnefisk",
+   spillsport:"FIFA|FIFA 23|EA Sports FC 24|FC 24|FC24|EA Sports FC 25|FC 25|FC25|EA Sports FC 26|FC 26|FC26|Wii Sports|Wii Sports Resort|Nintendo Switch Sports|Rocket League|NBA 2K|Football Manager|FM|Football Manager 2024|FM24|Steep|Riders Republic|Skate 3|Tony Hawk's Pro Skater|SSX|eFootball|Pro Evolution Soccer|PES|F1 24|NHL 24|Madden NFL 24|Punch-Out!!|Mario Tennis Aces|Mario Golf: Super Rush",
+   dessert:"Kvæfjordkake|Verdens beste|Sjokoladekake|Pavlova|Gulrotkake|Krumkake|Karamellpudding|Riskrem|Skolebrød|Skolebolle|Ostekake|Brownies|Brownie|Tilslørte bondepiker|Trollkrem|Panna cotta|Pannacotta|Suksessterte|Suksesskake|Dronning Maud-pudding|Dronning Mauds pudding|Firkløverkake|Sjokoladefondant|Vaffel|Multekrem|Moltekrem|Eplekake|Rullekake|Bløtkake|Iskake|Softis|Sorbet|Tiramisu|Crème brûlée|Daimkake|Oreokake|Kanelbolle|Smuldrepai",
+   jentenavn:"Ylva|Linnea|Nora|Emilie|Ada|Leah|Sara|Sofie|Sofia|Emma|Maja|Mia|Solveig|Ingeborg|Sigrid|Lykke|Ingrid|Jenny|Frida|Tuva|Ella|Iben|Live|Oda|Hedda|Tiril|Selma|Thea|Mathilde|Julie|Alma|Astrid|Aurora|Sunniva|Amalie|Vilde|Sanna|Aisha|Fatima|Amira|Nadia|Kaja|Ida",
+
    byverden:'Oslo|Bergen|Lillestrøm|København|London|Tokyo|Paris|Manchester|New York|Los Angeles|Roma|Dubai|Budapest|Gøteborg|Bangkok|Barcelona|Stockholm|New Delhi|Madrid|Beijing|Hamar|Ålesund|Tromsø|Stavanger|Trondheim|Drammen',
    fotballklubb:'Lillestrøm|Lillestrøm SK|LSK|Vålerenga|VIF|Rælingen FK|Rosenborg|RBK|Brann|Molde|Bodø Glimt|Glimt|Manchester United|Man Utd|Manchester City|Man City|Liverpool|Chelsea|Barcelona|Real Madrid|Tottenham|PSG|Arsenal|Juventus|Inter|Bayern München|Ajax|Dortmund|AC Milan',
    kjokken:'Ostehøvel|Zalo|Airfryer|Langpanne|Stekespade|Mikro|Kjøleskap|Kniv|Gaffel|Kjele|Kjøkkenbenk|Kaffetrakter|Kaffemaskin|Tørkepapir|Tørkerull|Kjøkkenrull|Skjærefjøl|Sleiv|Slikkepott|Bakepapir|Brødrister|Vannkoker|Dørslag|Visp|Oppvaskbørste|Oppvaskmaskin|Tallerken|Sukker|Vaffeljern|Salt|Mel|Melk|Egg|Matpapir|Eple|Teskje|Kjøkkenvekt|Pastasleiv',
@@ -34,7 +45,7 @@ for(const f of fs.readdirSync(M.ROOT+'/tools/test').filter(f=>f.endsWith('.txt')
    for(const v of probes[id].split('|'))assert(actual.judge(b,v)?.a,id+' mangler '+v);
    console.log('bank',id,b.a.length+(b.catalogue?.size||0));
   }
-  if(n<30||k==='D'||['emoji','norsksang'].includes(id))continue;
+  if(n<30||k==='D'||retired)continue;
   if(test.has(id))covered++;
   for(const v of test.get(id)||[]){total++;const j=actual.judge(b,v);if(j?.a)ok++;else if(!j?.amb){missing++;if(process.argv.includes('-v'))console.log(id,v)}}
   keys+=b.map.size+(b.catalogue?.size||0);
@@ -45,5 +56,6 @@ for(const f of fs.readdirSync(M.ROOT+'/tools/test').filter(f=>f.endsWith('.txt')
    names.add(key)
   }
  }
+ assert(names.size>=800000, "Under 800 000 normaliserte navn i aktive banker");
  console.log({covered,total,ok,missing,count,keys,names:names.size})
 })()

@@ -8,7 +8,7 @@ for (const id of DUELL) assert(by.get(id)?.n >= 500, id + ' mangler eller har un
 for (const mode of ['blandet', ...duelCats()]) {
   lager.dsett = []; const spilt = [];
   for (let i = 0; i < 300; i++) {
-    const p = duelPick(mode); assert(p.length === 3 && new Set(p).size === 3, mode);
+    const p = duelPick(mode); assert(p.every(id => !by.get(id).retired), mode); assert(p.length === 3 && new Set(p).size === 3, mode);
     if (mode === 'blandet') { assert.equal(new Set(p.map(id => by.get(id).cat)).size, 3); assert(p.every(id => DUELL.has(id))); assert(!p.some(id => dag.includes(id)), 'røper dagens dykk') }
     else assert(p.every(id => by.get(id).cat === mode));
     lager.dsett = [...lager.dsett.filter(x => !p.includes(x)), ...p].slice(-90); spilt.push(...p);

@@ -7,3 +7,11 @@ Hver fil gjelder ett spørsmål. `base` er de tidligere oppføringene i svar-v1.
 Når en fil endres, oppdater de ti første tegnene av filens SHA-256 i extraFiles i index.html. Kjør node tools/coverage.cjs -v for å teste de aktive svarbankene og se avviste eksempler. Testlisten inneholder også ugyldige svar, og antall treff er ikke et mål på hvor mange spillerforslag som er riktige.
 
 Utvidelse 28.12.2026. De engelske tilleggsnavnene på byer og fotballklubber er hentet fra Wikidata (CC0), P31 Q515 og Q476028, med minst to språklenker. Film er supplert med et deluttrekk på fire til ni språklenker. Q-ID og normalisert navn brukes til å luke ut dubletter. Disse uttrekkene er ikke uttømmende. Norsk redaksjonelt innhold til kjøkken, middag og superhelt er supplert med forslag fra Claude og utvalgte eksisterende matbanker. Svar i base bruker samme ID som før når et svar allerede finnes i spørsmålet.
+
+## Utvidelse til 800 000 svar
+
+Kjør `node tools/coverage.cjs` for å telle ulike normaliserte hovednavn på tvers av aktive banker. Alternative skrivemåter, utgåtte spørsmål, nivå D og banker under 30 svar er utelatt. Et navn kan vise til flere personer, og én person kan ha ulike navn i forskjellige språk. Antallet måler navn, ikke antall identiteter.
+
+`node tools/wikidata-tillegg.cjs katalog` leser deluttrekk fra Wikidata (CC0, engelske navn med minst to språklenker). Filene heter Q-nummer.json og inneholder lister med [Q-ID, navn, antall språklenker]. Bruk P106 for yrke og P31 for type, se tabellene i importverktøyet. Kjør svartesten etter import. Den sjekker at gamle nøkler beholdes, at hvert av de indekserte navnene godkjennes og at filversjonene stemmer. Den kan ikke avgjøre om alle navn er riktig kategorisert.
+
+`retired` i banks/index.json holder spørsmål utenfor nye spill. Den mer restriktive listen UTENFOR gjelder bare Dagens dykk. Behold tidligere banker for lagrede runder.

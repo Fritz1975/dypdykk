@@ -90,7 +90,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   /* oversikten spillet laster. Rekkefølgen styrer gamle dagsrunder: gamle banker beholder plassen, nye legges sist */
   let old = []; try { old = JSON.parse(fs.readFileSync(ROOT + 'banks/index.json')) } catch {}
   const pos = new Map(old.map((o, i) => [o.id, i])), liste = fs.readdirSync(ROOT + 'banks').filter(f => f.endsWith('.json')).map(f => f.slice(0, -5)).filter(f => f !== 'index').map(id => { const j = JSON.parse(fs.readFileSync(ROOT + `banks/${id}.json`)), o = old[pos.get(id)];
-    return { id, cat: j.cat, type: j.type, lvl: j.lvl, q: j.q, hint: j.hint, def: j.def, n: j.n, k: niva(id).tier, made: j.made, since: o?.since || new Date().toISOString().slice(0, 10) } }).sort((x, y) => (pos.get(x.id) ?? 1e9) - (pos.get(y.id) ?? 1e9));
+    return { id, cat: j.cat, type: j.type, lvl: j.lvl, q: j.q, hint: j.hint, def: j.def, n: j.n, k: niva(id).tier, made: j.made, retired: o?.retired, since: o?.since || new Date().toISOString().slice(0, 10) } }).sort((x, y) => (pos.get(x.id) ?? 1e9) - (pos.get(y.id) ?? 1e9));
   fs.writeFileSync(ROOT + 'banks/index.json', JSON.stringify(liste).replace(/},{/g, '},\n{'));
   console.log(ids.length, 'banker,', k, 'skrevet.', JSON.stringify(STAT));
 }

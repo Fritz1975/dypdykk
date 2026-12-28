@@ -12,13 +12,13 @@ const DUELL=new Set(('dyr pattedyr fisk fugl insekt hunderase byverden byeuropa 
   +'dataspill mobilspill spillfigur nintendo pokemon brettspill kortspill spillswitch spillracing spillskyte spillsport '
   +'yrke jentenavn guttenavn etternavn kjoretoy redskap husholdning leke merkevare butikk kjendisno klaer hodeplagg bygning farge fornoyelse').split(' '));
 // Kategorier med under tre slike spørsmål bruker alle spørsmålene sine med minst 150 svar
-const duelPool=c=>{const all=IDX.filter(b=>!['emoji','norsksang'].includes(b.id)&&b.cat===c&&b.n>=150),top=all.filter(b=>DUELL.has(b.id));return top.length<3?all:top};
+const duelPool=c=>{const all=IDX.filter(b=>!b.retired&&b.cat===c&&b.n>=150),top=all.filter(b=>DUELL.has(b.id));return top.length<3?all:top};
 // Spørsmål som ligner, som «en film» og «en komedie», havner ikke i samme duell når kategorien har nok annet
 const duelLik=id=>id.replace(/^(film|tvserie|serie|sang|dataspill|spill|by|fotball|rockeband|pattedyr).*$/,(_,k)=>({tvserie:'serie',dataspill:'spill',rockeband:'band',pattedyr:'dyr'})[k]||k);
 // Tre ulike spørsmål. «blandet»: fra tre ulike kategorier. De som er spilt sist på denne enheten kommer bakerst, og dagens dykk røpes ikke
 function duelPick(mode,avoid=[]){
   const sett=[...ld('dsett',[]),...avoid],dag=dailyIds(today()),mix=mode==='blandet',
-    pool=(mix?IDX.filter(b=>DUELL.has(b.id)):duelPool(mode)).map(b=>[dag.includes(b.id)?1e6:sett.lastIndexOf(b.id),Math.random(),b]).sort((p,q)=>p[0]-q[0]||p[1]-q[1]).map(x=>x[2]),
+    pool=(mix?IDX.filter(b=>!b.retired&&DUELL.has(b.id)):duelPool(mode)).map(b=>[dag.includes(b.id)?1e6:sett.lastIndexOf(b.id),Math.random(),b]).sort((p,q)=>p[0]-q[0]||p[1]-q[1]).map(x=>x[2]),
     out=[],har=new Set(),key=b=>mix?b.cat:duelLik(b.id);
   for(const b of pool)if(out.length<3&&!har.has(key(b))){har.add(key(b));out.push(b.id)}
   for(const b of pool)if(out.length<3&&!out.includes(b.id))out.push(b.id);

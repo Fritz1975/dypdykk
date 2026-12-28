@@ -71,7 +71,7 @@ const icon=c=>`<svg viewBox="0 0 56 56" aria-hidden="true">${IC[c]||IC.blanding}
 /* ---------- svarbanker ---------- */
 let IDX=[];const BANK={};
 // Spørsmål med færre enn 30 godkjente svar står på pause (under arbeid) og brukes ikke i runder
-const MINN=30,live=()=>IDX.filter(b=>!['emoji','norsksang'].includes(b.id)&&b.n>=MINN&&b.k!=='D');   // D: for smale, spilles bare i gamle runder i arkivet
+const MINN=30,live=()=>IDX.filter(b=>!b.retired&&b.n>=MINN&&b.k!=='D');   // D: for smale, spilles bare i gamle runder i arkivet
 const TIER={vanlig:{n:'Vanlig svar',p:50},mindre:{n:'Mindre vanlig',p:150},sjelden:{n:'Sjeldent svar',p:300},gull:{n:'Gullsvar',p:500},ingen:{n:'Ingen poeng',p:0}};
 // Redaksjonelt anslag, fast for hver bankversjon: banken er sortert etter hvor sannsynlig det er at nordmenn kommer på svaret
 // (egen rekkefølge, visninger på norsk Wikipedia og antall språk). Grensene v og m og gullkandidatene g er regnet ut på forhånd.
@@ -185,7 +185,7 @@ const trailOf=p=>(COS.find(c=>c.t==='trail'&&c.id===p.trail)||COS[6]).v;
 /* ---------- runder ---------- */
 // Dagens dykk følger en fast plan, lik for alle (js/plan.js, laget av tools/plan.mjs og prøvd av tools/plansjekk.mjs).
 // Rundene før planen står som de ble spilt. Etter siste planlagte dag starter planen på nytt, så spillet aldri står uten runde.
-function dailyIds(d){const n=Math.round((Date.parse(d)-Date.parse(PLAN.start))/864e5);return n<0?SPILT[d]||[]:PLAN.ids[n%PLAN.ids.length]}
+function dailyIds(d){const n=Math.round((Date.parse(d)-Date.parse(PLAN.start))/864e5);return n<0?SPILT[d]||[]:PLAN.ids[n<PLAN.ids.length?n:2+(n-2)%(PLAN.ids.length-2)]}
 function dailyName(ids){const c=[...new Set(ids.map(id=>CATS[meta(id).cat].k))];return 'Dagens dykk – '+c.slice(0,-1).join(', ')+' og '+c.at(-1)}
 function themeIds(cat,lvl,seed=Math.random()+'',n=5){const r=rng(seed),pool=live().filter(b=>cat==='blanding'||b.cat===cat);
   const pick=[...pool].sort((a,b)=>(lvl?Math.abs(a.lvl-lvl)-Math.abs(b.lvl-lvl):0)||r()-.5);
@@ -248,7 +248,7 @@ V.hjem=()=>{
     <p class="sub"><a href="#gruppedykk">Dykk med venner</a> · <a href="#duell">Dykkerduell</a></p>
     <div class="status"><span class="pill" id="cnt" hidden></span>${st?`<span class="pill">${bubbles(st)} ${st} ${st===1?'dag':'dager'} på rad</span>`:''}${rec?`<span class="pill">Dykkerrekord ${fmt(rec)} m</span>`:''}${done?`<span class="pill">I dag: ${fmt(done.pts)} m</span>`:''}</div>
   </div></div></section>
-  <section class="sec"><div class="wrap"><ul class="tall" aria-label="Dypdykk i tall">${[['2 mill.+','mulige svar og skrivemåter'],['435 000+','ulike svar'],[fmt(live().length),'ulike spørsmål']].map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('')}</ul><h2>Slik dykker du</h2><div class="steps">
+  <section class="sec"><div class="wrap"><ul class="tall" aria-label="Dypdykk i tall">${[['2 mill.+','mulige svar og skrivemåter'],['800 000+','ulike svar'],[fmt(live().length),'ulike spørsmål']].map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('')}</ul><h2>Slik dykker du</h2><div class="steps">
     <div class="card step"><span class="n">1</span><b>Skriv ett svar</b>Fem spørsmål med hundrevis av riktige svar hver. Du har 25 sekunder. Står svaret ikke i svarbanken, prøver du bare igjen så mange ganger du vil.</div>
     <div class="card step"><span class="n">2</span><b>Sjeldent gir dybde</b>Vanlig svar gir 50 meter, mindre vanlig 150 og sjeldent 300. Hvert spørsmål har ett skjult gullsvar som gir 500. Et vanlig svar er like riktig – det er bare flere som kommer på det.</div>
     <div class="card step"><span class="n">3</span><b>Se hvor dypt du kom</b>Etter hvert svar ser du hvor sjeldent det var, og dykkeren går ned. 2 500 meter er havets dypeste punkt.</div></div></div></section>
