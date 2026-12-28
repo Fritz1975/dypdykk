@@ -1,7 +1,7 @@
 // Laget av tools/plan.mjs. Rediger ikke for hånd: dager som er spilt må aldri endres.
 const PLAN={start:'2026-12-27',ids:[
 ["plante","ost","skuespiller","dataspillps","instrument"], // 2026-12-27
-["byverden","kjokken","fotballklubb","middag","superhelt"], // 2026-12-28
+["byverden","kjokken","fotballklubb","restaurant","superhelt"], // 2026-12-28
 ["tvserie","fisk","spillsport","dessert","jentenavn"], // 2026-12-29
 ["bok","filmscifi","leke","nettsted","spillfigur"], // 2026-12-30
 ["reality","mobilspill","burger","butikk","fjord"], // 2026-12-31
@@ -28,7 +28,7 @@ const PLAN={start:'2026-12-27',ids:[
 ["skomerke","hovedstad","mobil","dokumentar","norskdyr"], // 2027-01-21
 ["mobilabonnement","filmfigur","dyrepark","blad","hav"], // 2027-01-22
 ["smykke","toord","energidrikk","norskserie","mytologi"], // 2027-01-23
-["restaurant","nettbutikk","filmdisney","bokstavaa","oslo"], // 2027-01-24
+["bro","nettbutikk","filmdisney","bokstavaa","oslo"], // 2027-01-24
 ["rett","filmyrke","stadion","dataspillpc","tolkien"], // 2027-01-25
 ["mobler","seriedrama","krydder","sanger","tekselskap"], // 2027-01-26
 ["hygieneprodukt","iskrem","filmromantisk","spillserie","klubbnorge"], // 2027-01-27
