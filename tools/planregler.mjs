@@ -3,6 +3,7 @@ import { VURD, META } from './kvalitet.mjs';
 import { createRequire } from 'node:module';
 const { norm } = createRequire(import.meta.url)('../norm.js');
 export const add = (d, n) => { const t = new Date(d + 'T12:00:00Z'); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10) };
+export const UTENFOR = new Set('emoji norsksang sang sang00 sang10 sang20 sang80 sang90 barnesang filmmusikk julesang karaoke partylat'.split(' '));
 export const KRAV = { samme: 60, lik: 14, familie: 7, fornavn: 30, personer: 2, hverdag: new Set(['hverdag', 'mat']), moro: new Set(['film', 'musikk', 'spill', 'bok']) };
 export const FORNAVN = /^(guttenavn|jentenavn|etternavn|navndyr|navn.*)$/;
 // Smale familier: spørsmål som føles like for spilleren. Første treff gjelder

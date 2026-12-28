@@ -20,7 +20,21 @@ for(const f of fs.readdirSync(M.ROOT+'/tools/test').filter(f=>f.endsWith('.txt')
    for(const v of ['JPG','Jean Paul','Jean-Paul','Jean Pual','Jean Paul Gaultier'])assert.equal(actual.judge(b,v).a.name,'Jean Paul Gaultier');
    for(const v of ['Jean','Paul','helt tilfeldig'])assert(!actual.judge(b,v)?.a);
   }
-  if(n<30||k==='D')continue;
+  const probes={
+   byverden:'Oslo|Bergen|Lillestrøm|København|London|Tokyo|Paris|Manchester|New York|Los Angeles|Roma|Dubai|Budapest|Gøteborg|Bangkok|Barcelona|Stockholm|New Delhi|Madrid|Beijing|Hamar|Ålesund|Tromsø|Stavanger|Trondheim|Drammen',
+   fotballklubb:'Lillestrøm|Lillestrøm SK|LSK|Vålerenga|VIF|Rælingen FK|Rosenborg|RBK|Brann|Molde|Bodø Glimt|Glimt|Manchester United|Man Utd|Manchester City|Man City|Liverpool|Chelsea|Barcelona|Real Madrid|Tottenham|PSG|Arsenal|Juventus|Inter|Bayern München|Ajax|Dortmund|AC Milan',
+   kjokken:'Ostehøvel|Zalo|Airfryer|Langpanne|Stekespade|Mikro|Kjøleskap|Kniv|Gaffel|Kjele|Kjøkkenbenk|Kaffetrakter|Kaffemaskin|Tørkepapir|Tørkerull|Kjøkkenrull|Skjærefjøl|Sleiv|Slikkepott|Bakepapir|Brødrister|Vannkoker|Dørslag|Visp|Oppvaskbørste|Oppvaskmaskin|Tallerken|Sukker|Vaffeljern|Salt|Mel|Melk|Egg|Matpapir|Eple|Teskje|Kjøkkenvekt|Pastasleiv',
+   middag:'Pizza|Taco|Grandis|Grandiosa|Kebab|Lasagne|Lasagna|Spaghetti bolognese|Spagetti bolognese|Sushi|Laks|Pasta|Tikka masala|Pølse i brød|Pannekaker|Fiskepinner|Kjøttkaker|Nachos|Burger|Wok|Ramen|Pad thai|Risotto|Kylling og ris|Fårikål|Pytt i panne|Fiskegrateng|Tomatsuppe|Carbonara|Kyllingfilet|Frossenpizza|Nudler|Kjøttboller|Butter chicken|Pinnekjøtt',
+   superhelt:'Spider man|Spiderman|Peter Parker|Batman|Superman|Supermann|Bruce Wayne|Iron Man|Tony Stark|Hulk|Captain America|Thor|Wonder Woman|Flash|Deadpool|Wolverine|Fantomet|Black Panther|Aquaman|Hawkeye|Doctor Strange|Daredevil|Captain Marvel|Supergirl|Robin|Black Widow|Miles Morales|Lynvingen|Edderkoppen|Kaptein Supertruse',
+   sang:'Balkong',norsksang:'Balkong'
+  };
+  if(id==='kjokken')assert(!actual.judge(b,'Ultrasonic toothbrush')?.a);
+  if(['norsksang','sang'].includes(id))assert.equal(actual.judge(b,'Balkong').a.name,'Balkong');
+  if(probes[id]){
+   for(const v of probes[id].split('|'))assert(actual.judge(b,v)?.a,id+' mangler '+v);
+   console.log('bank',id,b.a.length+(b.catalogue?.size||0));
+  }
+  if(n<30||k==='D'||['emoji','norsksang'].includes(id))continue;
   if(test.has(id))covered++;
   for(const v of test.get(id)||[]){total++;const j=actual.judge(b,v);if(j?.a)ok++;else if(!j?.amb){missing++;if(process.argv.includes('-v'))console.log(id,v)}}
   keys+=b.map.size+(b.catalogue?.size||0);

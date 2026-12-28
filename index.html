@@ -532,10 +532,10 @@ new ResizeObserver(hh).observe(h);addEventListener('scroll',()=>h.classList.togg
 document.getElementById('lg').innerHTML=LOGO;
 
 </script>
-<script src="js/plan.js?v=32"></script>
-<script src="js/app.js?v=45"></script>
+<script src="js/plan.js?v=33"></script>
+<script src="js/app.js?v=46"></script>
 <script src="js/online.js?v=36"></script>
-<script src="js/duell.js?v=34"></script>
+<script src="js/duell.js?v=35"></script>
 <script>
 /* Dypdykk – havliv. Bare i forsiden, egne solodykk og journalen. */
 (()=>{
@@ -951,6 +951,7 @@ const perfumeSets=[
 ];
 const escArtists='ABBA;Loreen;Alexander Rybak;Bobbysocks;Secret Garden;KEiiNO;Alessandra;Subwoolfer;Gåte;TIX;JOWST;Agnete;Mørland;Debrah Scarlett;Carl Espen;Margaret Berger;Tooji;Stella Mwangi;Didrik Solli-Tangen;Maria Haukaas Storeng;Guri Schanke;Christine Guldbrandsen;Wig Wam;Knut Anders Sørum;Jostein Hasselgård;Haldor Lægreid;Charmed;Stig van Eijk;Lars Fredriksen;Tor Endresen;Elisabeth Andreassen;Jan Werner Danielsen;Silje Vige;Merethe Trøan;Just 4 Fun;Ketil Stokkan;Britt Synnøve Johansen;Karoline Krüger;Kate Gulbrandsen;Jahn Teigen;Anita Skorgan;Finn Kalvik;Sverre Kjelsberg;Mattis Hætta;Bendik Singers;Kirsti Sparboe;Wenche Myhre;Nora Brockstedt;Hanne Krogh;Céline Dion;Johnny Logan;Lordi;Måneskin;Conchita Wurst;Duncan Laurence;Nemo;Käärijä;Baby Lasagna;Joost Klein;Rosa Linn;Verka Serduchka;Katrina and the Waves;Netta;Salvador Sobral;Jamala;Kalush Orchestra;Måns Zelmerlöw;Emmelie de Forest;Lena Meyer-Landrut;Dima Bilan;Marija Šerifović;Helena Paparizou;Ruslana;Sertab Erener;Olsen Brothers;Dana International;Carola;Bucks Fizz;Sandra Kim;Toto Cutugno;Mocedades;Cliff Richard;Olivia Newton-John;Julio Iglesias;Domenico Modugno;France Gall;Sandie Shaw;Lulu;Nicole;Vicky Leandros;Cascada;Blue;Bonnie Tyler;Flo Rida;Sam Ryder;Mae Muller;Olly Alexander;Chanel;Elena Tsagrinou;Eleni Foureira;Mahmood;Blanco;Daði Freyr;Hatari;Go_A;The Roop;Gjon’s Tears;Barbara Pravi;Konstrakta;S10;Cornelia Jakobs;Eric Saade;The Ark;Charlotte Perrelli;Sanna Nielsen;Benjamin Ingrosso;John Lundvik;Robin Bengtsson;Frans;Tusse;Marcus & Martinus;Guy Sebastian;Dami Im;Voyager;Kate Miller-Heidke;Bambie Thug;Windows95man;Slimane;Angelina Mango;Marina Satti;Jerry Heil;Alyona Alyona;Tommy Cash;JJ;KAJ;Kyle Alessandro;Erika Vikman;Klavdia;Yuval Raphael'.split(';');
 const acceptedForms={
+ norsksang:['Balkong'],sang:['Balkong'],
  yrke:['Rørlegger|plumber','Snekker|carpenter','Elektriker|electrician','Kokk|cook|chef','Politi|police officer|policeman','Tannlege|dentist','Frisør|hairdresser','Brannmann|firefighter','Baker|baker','Programmerer|programmer|coder','Regnskapsfører|accountant','Arkitekt|architect','Sjåfør|driver','Bonde|farmer','Skribent|writer','Journalist|journalist','Veterinær|veterinarian|vet','Servitør|waiter|waitress','Anleggsarbeider|construction worker','Barnehagelærer|kindergarten teacher','Psykolog|psychologist','Forsker|scientist','Kirurg|surgeon','Flyvertinne|flight attendant','Butikkmedarbeider|shop assistant','Renholder|cleaner'],
  instrument:['Fløyte|flute','Blokkfløyte|recorder','Trommer|drums|drum kit','Bassgitar|bass guitar','Elgitar|electric guitar','Harpe|harp','Bratsj|viola','Sekkepipe|bagpipes','Skarptromme|snare drum','Obo|oboe','Fagott|bassoon','Xylofon|xylophone','Triangel|triangle','Baryton|baritone horn','Valthorn|french horn'],
  klesmerke:['Ralph Lauren|Polo Ralph Lauren|Polo by Ralph Lauren|RL','Helly Hansen|HH','Calvin Klein|CK','Tommy Hilfiger|Tommy H','The North Face|TNF|Northface','Louis Vuitton|LV','Zadig & Voltaire|Zadig','Jean Paul','Jacob Cohën|Jacob Cohen','Nudie Jeans|Nudie','Arc’teryx|Arcteryx','Morris Stockholm|Morris','C.P. Company|CP Company','H&M|Hennes og Mauritz|Hennes and Mauritz'],
@@ -1018,7 +1019,7 @@ function improveBank(b,rows=[]){
  b.tt=null;improved.add(b);return b;
 }
 
-const extraFiles={"film":"7da038b5cb","dataspill":"ef4b1d0cb3","tvserie":"77c9b10375","fotballspiller":"f2f2f8bc8f","fotballklubb":"38209a6665","skuespiller":"a03fa5a3bb","sang":"78fffa3a63","byverden":"1118e70d85","byeuropa":"f6df8dd940","bandverden":"3cf51f10bf","forfatterverden":"1342a9ecf7","dyr":"04dffcdf59","pattedyr":"b5c769fdce","fugl":"f8e57d8f2c","plante":"b767f08ad5","yrke":"5390e158c6","drikke":"626728929e","rett":"9623a14d3b","godteri":"a50485d8e9","figur":"5241833993","merkevare":"444e9d2ccd","bok":"52256a1f4d","fjellverden":"8612956515","elvverden":"0f97212d41","innsjoverden":"d8432397f9","museumno":"db7d1cb31b","oyverden":"2bba503ff1","sprak":"61a8b1efcc","idrett":"a0b6c1fbd6"};
+const extraFiles={"film":"6683355d66","dataspill":"ef4b1d0cb3","tvserie":"77c9b10375","fotballspiller":"f2f2f8bc8f","fotballklubb":"aadfc86277","skuespiller":"a03fa5a3bb","sang":"78fffa3a63","byverden":"ce5ceb9937","byeuropa":"f6df8dd940","bandverden":"3cf51f10bf","forfatterverden":"1342a9ecf7","dyr":"04dffcdf59","pattedyr":"b5c769fdce","fugl":"f8e57d8f2c","plante":"b767f08ad5","yrke":"5390e158c6","drikke":"626728929e","rett":"9623a14d3b","godteri":"a50485d8e9","figur":"5241833993","merkevare":"444e9d2ccd","bok":"52256a1f4d","fjellverden":"8612956515","elvverden":"0f97212d41","innsjoverden":"d8432397f9","museumno":"db7d1cb31b","oyverden":"2bba503ff1","sprak":"61a8b1efcc","idrett":"a0b6c1fbd6","kjokken":"98f81e90f0","middag":"aaa0e4e0c9","superhelt":"28d9477fee"};
 const pendingBanks=new Map(),loadBase=loadBank;
 async function extendedRows(id){
  if(!Object.hasOwn(extraFiles,id))return {};
@@ -1031,7 +1032,8 @@ async function extendedRows(id){
 }
 // Keep the large catalogue out of the AI pool and the full edit-distance scan.
 function extendCatalogue(b,data){
- if(!data){improveBank(b);improved.delete(b);return b}
+ if(!data){if(BANK[b.id]===b)delete BANK[b.id];throw Error('Svarbanken er ikke komplett: '+b.id)}
+ if(b.id==='kjokken')b.def='Redskaper, servise, utstyr og matvarer du kan finne på et kjøkken.';
  improveBank(b,data.base);
  if(data.aliases?.length){
   const byId=new Map(b.a.map(x=>[x.q,x]));

@@ -71,7 +71,7 @@ const icon=c=>`<svg viewBox="0 0 56 56" aria-hidden="true">${IC[c]||IC.blanding}
 /* ---------- svarbanker ---------- */
 let IDX=[];const BANK={};
 // Spørsmål med færre enn 30 godkjente svar står på pause (under arbeid) og brukes ikke i runder
-const MINN=30,live=()=>IDX.filter(b=>b.n>=MINN&&b.k!=='D');   // D: for smale, spilles bare i gamle runder i arkivet
+const MINN=30,live=()=>IDX.filter(b=>!['emoji','norsksang'].includes(b.id)&&b.n>=MINN&&b.k!=='D');   // D: for smale, spilles bare i gamle runder i arkivet
 const TIER={vanlig:{n:'Vanlig svar',p:50},mindre:{n:'Mindre vanlig',p:150},sjelden:{n:'Sjeldent svar',p:300},gull:{n:'Gullsvar',p:500},ingen:{n:'Ingen poeng',p:0}};
 // Redaksjonelt anslag, fast for hver bankversjon: banken er sortert etter hvor sannsynlig det er at nordmenn kommer på svaret
 // (egen rekkefølge, visninger på norsk Wikipedia og antall språk). Grensene v og m og gullkandidatene g er regnet ut på forhånd.
@@ -197,7 +197,9 @@ const S={run:ld('run',null)};
 const saveRun=()=>{sv('run',S.run);window.claude?.hot?.snapshot?.(()=>({run:S.run}))};
 async function start(kind,key,ids,label,opt={}){
   const ov=diveIn(),t0=Date.now();
-  try{await Promise.all(ids.map(loadBank))}catch(e){ov.remove();app.innerHTML='<div class="wrap sec"><h2>Svarbankene kunne ikke lastes</h2><p>Sjekk nettforbindelsen og prøv igjen.</p><a class="btn" href="#hjem">Til forsiden</a></div>';return}
+  try{
+    await Promise.all(ids.map(loadBank));
+  }catch(e){ov.remove();app.innerHTML='<div class="wrap sec"><h2>Svarbankene kunne ikke lastes</h2><p>Sjekk nettforbindelsen og prøv igjen.</p><a class="btn" href="#hjem">Til forsiden</a></div>';return}
   const replay=kind==='daily'&&P().done[key];
   await new Promise(r=>setTimeout(r,Math.max(0,(calm()?0:1100)-(Date.now()-t0))));
   S.run={kind,key,ids,label,i:0,pts:0,ans:[],phase:'q',practice:!!replay||kind!=='daily',notime:!!opt.notime};saveRun();location.hash='spill';render();
@@ -246,7 +248,7 @@ V.hjem=()=>{
     <p class="sub"><a href="#gruppedykk">Dykk med venner</a> · <a href="#duell">Dykkerduell</a></p>
     <div class="status"><span class="pill" id="cnt" hidden></span>${st?`<span class="pill">${bubbles(st)} ${st} ${st===1?'dag':'dager'} på rad</span>`:''}${rec?`<span class="pill">Dykkerrekord ${fmt(rec)} m</span>`:''}${done?`<span class="pill">I dag: ${fmt(done.pts)} m</span>`:''}</div>
   </div></div></section>
-  <section class="sec"><div class="wrap"><ul class="tall" aria-label="Dypdykk i tall">${[['2 mill.+','mulige svar og skrivemåter'],['375 000+','ulike svar'],[fmt(live().length),'ulike spørsmål']].map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('')}</ul><h2>Slik dykker du</h2><div class="steps">
+  <section class="sec"><div class="wrap"><ul class="tall" aria-label="Dypdykk i tall">${[['2 mill.+','mulige svar og skrivemåter'],['435 000+','ulike svar'],[fmt(live().length),'ulike spørsmål']].map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('')}</ul><h2>Slik dykker du</h2><div class="steps">
     <div class="card step"><span class="n">1</span><b>Skriv ett svar</b>Fem spørsmål med hundrevis av riktige svar hver. Du har 25 sekunder. Står svaret ikke i svarbanken, prøver du bare igjen så mange ganger du vil.</div>
     <div class="card step"><span class="n">2</span><b>Sjeldent gir dybde</b>Vanlig svar gir 50 meter, mindre vanlig 150 og sjeldent 300. Hvert spørsmål har ett skjult gullsvar som gir 500. Et vanlig svar er like riktig – det er bare flere som kommer på det.</div>
     <div class="card step"><span class="n">3</span><b>Se hvor dypt du kom</b>Etter hvert svar ser du hvor sjeldent det var, og dykkeren går ned. 2 500 meter er havets dypeste punkt.</div></div></div></section>
@@ -294,7 +296,7 @@ function marks(r,cur){return `<div class="marks" aria-label="Spørsmål ${Math.m
 V.spill=()=>{
   const r=S.run;if(!r){location.hash='hjem';return}
   if(r.phase==='end'){location.hash='resultat';return}
-  if(!r.ids.every(id=>BANK[id])){app.innerHTML='<p class="wrap sec">Henter svarbankene …</p>';Promise.all(r.ids.map(loadBank)).then(render,()=>{app.innerHTML='<div class="wrap sec"><p>Svarbankene kunne ikke lastes.</p><a class="btn" href="#hjem">Til forsiden</a></div>'});return}
+  if(!r.ids.every(id=>BANK[id]?.extended)){app.innerHTML='<p class="wrap sec">Henter svarbankene …</p>';Promise.all(r.ids.map(loadBank)).then(render,()=>{app.innerHTML='<div class="wrap sec"><p>Svarbankene kunne ikke lastes.</p><a class="btn" href="#hjem">Til forsiden</a></div>'});return}
   const p=P(),id=r.ids[r.i],b=BANK[id],m=meta(id),A=r.ans[r.i];
   app.innerHTML=`<div class="play"><div class="pfold"><div class="wrap"><div class="pbar"><b>Spørsmål ${r.i+1} av ${r.ids.length}</b>${marks(r,r.i)}<span class="ptot" id="ptot">${fmt(r.pts-(A?A.pts:0))} m</span></div>
     <div class="qcard"><div class="qtop"><div class="qmeta"><span class="pill soft">${icon(m.cat).replace('<svg','<svg width="20" height="20"')}${CATS[m.cat].n}</span></div>${r.notime?'<span class="pill soft">Uten tidspress</span>':`<div class="timer" id="tm"><svg viewBox="0 0 54 54"><circle cx="27" cy="27" r="23" fill="none" stroke="var(--line)" stroke-width="6"/><circle id="tr" cx="27" cy="27" r="23" fill="none" stroke="var(--turkis)" stroke-width="6" stroke-linecap="round" stroke-dasharray="144.5"/></svg><b id="tn">25</b></div>`}</div>
@@ -364,7 +366,7 @@ function finish(){
 /* ---------- resultat: dykkesekvensen og resultatkortet ---------- */
 V.resultat=()=>{
   const r=S.run;if(!r||r.phase!=='end'){location.hash='hjem';return}
-  if(!r.ids.every(id=>BANK[id])){app.innerHTML='<p class="wrap sec">Henter svarbankene …</p>';Promise.all(r.ids.map(loadBank)).then(render,()=>{app.innerHTML='<div class="wrap sec"><p>Svarbankene kunne ikke lastes.</p><a class="btn" href="#hjem">Til forsiden</a></div>'});return}
+  if(!r.ids.every(id=>BANK[id]?.extended)){app.innerHTML='<p class="wrap sec">Henter svarbankene …</p>';Promise.all(r.ids.map(loadBank)).then(render,()=>{app.innerHTML='<div class="wrap sec"><p>Svarbankene kunne ikke lastes.</p><a class="btn" href="#hjem">Til forsiden</a></div>'});return}
   const p=P(),z=zoneOf(r.pts);
   app.innerHTML=`<div class="res${!r.practice&&r.kind==='daily'?' day':''}"><section class="stage" id="st"><div class="seq" id="seq">${marks(r,0)}<div class="depth" aria-live="polite"><b id="dn">0</b> m<span id="dz">Solsonen</span></div><button class="btn glass sm" id="skip">Hopp over</button></div></section>
    <div class="wrap"><div class="rcard" id="rc"></div></div></div>`;

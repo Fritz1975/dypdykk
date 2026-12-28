@@ -3,14 +3,14 @@
 import fs from 'node:fs';
 import { createRequire } from 'node:module';
 import { niva, VURD } from './kvalitet.mjs';
-import { add, OVERLAPP, fam, SESONG, iSesong, lettfor, KRAV, FORNAVN } from './planregler.mjs';
+import { UTENFOR, add, OVERLAPP, fam, SESONG, iSesong, lettfor, KRAV, FORNAVN } from './planregler.mjs';
 const { norm } = createRequire(import.meta.url)('../norm.js');
 const ROOT = new URL('..', import.meta.url).pathname, START = '2026-12-27', DAGER = 371;
 const idx = JSON.parse(fs.readFileSync(ROOT + 'banks/index.json')), by = new Map(idx.map(b => [b.id, b]));
 const oslo = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Oslo' }).format(new Date()), fra = process.argv[2] || add(oslo, 1);
 const BRUKT = JSON.parse(fs.readFileSync(ROOT + 'tools/brukt.json'));
 const HOLDES = new Set(fs.existsSync(ROOT + 'tools/kvalitet/holdt.txt') ? fs.readFileSync(ROOT + 'tools/kvalitet/holdt.txt', 'utf8').split(/\s+/) : []);   // B-spørsmål tatt ut etter test
-const pool = idx.filter(b => 'SAB'.includes(b.k) && b.n >= 40 && !HOLDES.has(b.id) && VURD[b.id]).map(b => b.id), T = id => by.get(id).type, K = id => by.get(id).cat;
+const pool = idx.filter(b => 'SAB'.includes(b.k) && !UTENFOR.has(b.id) && b.n >= 100 && !HOLDES.has(b.id) && VURD[b.id]).map(b => b.id), T = id => by.get(id).type, K = id => by.get(id).cat;
 const lik = OVERLAPP(pool, id => JSON.parse(fs.readFileSync(ROOT + `banks/${id}.json`)));
 const gammel = new Function(fs.readFileSync(ROOT + 'js/plan.js', 'utf8') + ';return PLAN')().ids;
 const behold = Math.max(0, Math.min(gammel.length, Math.round((Date.parse(fra) - Date.parse(START)) / 864e5)));
@@ -29,7 +29,7 @@ function lagPlan(fro, PAUSE) {
       if (dag.filter(x => T(x) === T(id)).length >= 2) return false;
       return lettfor(id) || !dag.some(x => !lettfor(x)) };
     // Spørsmål som har ventet lengst i forhold til hvor ofte kategorien rekker rundt, går først. Sesongspørsmål går foran i sin egen tid
-    const vekt = id => (SESONG[id] && !SESONG[id].bred ? 9 : 0) + Math.min(4, (n - (sist.get(id) ?? -PAUSE - 60 - hash(id + fro) % 60)) / PAUSE) + antK[K(id)] / 60 + ({ S: .5, A: .25 }[by.get(id).k] || 0) + (hash(id + d + fro) % 100) / 130;
+    const vekt = id => (by.get(id).n >= 500 ? .65 : 0) + (SESONG[id] && !SESONG[id].bred ? 9 : 0) + Math.min(4, (n - (sist.get(id) ?? -PAUSE - 60 - hash(id + fro) % 60)) / PAUSE) + antK[K(id)] / 60 + ({ S: .5, A: .25 }[by.get(id).k] || 0) + (hash(id + d + fro) % 100) / 130;
     const velg = f => { const x = pool.filter(id => f(id) && ok(id)).map(id => [vekt(id), id]).sort((a, b) => b[0] - a[0])[0]; if (x) dag.push(x[1]); return !!x };
     pool.filter(id => SESONG[id] && !SESONG[id].bred && iSesong(id, d) && ok(id)).slice(0, 1).forEach(id => dag.push(id));   // høytiden får sin egen dag
     if (dag.some(id => KRAV.hverdag.has(K(id)))); else if (n < 21) velg(id => 'SA'.includes(by.get(id).k) && lettfor(id) && KRAV.hverdag.has(K(id))); else velg(id => KRAV.hverdag.has(K(id)));

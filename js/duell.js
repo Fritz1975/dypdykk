@@ -8,11 +8,11 @@ const DRULE='Dere svarer annenhver gang og har 15 sekunder per tur. Godkjent sva
 const DUELL=new Set(('dyr pattedyr fisk fugl insekt hunderase byverden byeuropa bynorden rett drikke restaurant dessert ost kjottrett '
   +'film tvserie skuespiller animasjon filmkomedie filmaction filmskrekk serieanimert reality tvprogram norskfilm komiker filmromantisk filmfantasy seriekrim tvfigur filmfigur seriekomi '
   +'artist sanger sang festival popartist rockeband band instrument sang00 sang10 sang20 idrett fotballspiller fotballklubb fotballno idrettno '
-  +'bilmerke bilmodell nettsted elektronikk mobil program emoji tegneserie figur barnebokbred bok tegneseriefigur starwars '
+  +'bilmerke bilmodell nettsted elektronikk mobil program tegneserie figur barnebokbred bok tegneseriefigur starwars '
   +'dataspill mobilspill spillfigur nintendo pokemon brettspill kortspill spillswitch spillracing spillskyte spillsport '
   +'yrke jentenavn guttenavn etternavn kjoretoy redskap husholdning leke merkevare butikk kjendisno klaer hodeplagg bygning farge fornoyelse').split(' '));
 // Kategorier med under tre slike spørsmål bruker alle spørsmålene sine med minst 150 svar
-const duelPool=c=>{const all=IDX.filter(b=>b.cat===c&&b.n>=150),top=all.filter(b=>DUELL.has(b.id));return top.length<3?all:top};
+const duelPool=c=>{const all=IDX.filter(b=>!['emoji','norsksang'].includes(b.id)&&b.cat===c&&b.n>=150),top=all.filter(b=>DUELL.has(b.id));return top.length<3?all:top};
 // Spørsmål som ligner, som «en film» og «en komedie», havner ikke i samme duell når kategorien har nok annet
 const duelLik=id=>id.replace(/^(film|tvserie|serie|sang|dataspill|spill|by|fotball|rockeband|pattedyr).*$/,(_,k)=>({tvserie:'serie',dataspill:'spill',rockeband:'band',pattedyr:'dyr'})[k]||k);
 // Tre ulike spørsmål. «blandet»: fra tre ulike kategorier. De som er spilt sist på denne enheten kommer bakerst, og dagens dykk røpes ikke
