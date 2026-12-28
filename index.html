@@ -145,6 +145,17 @@ nav.top a{padding:8px 14px;opacity:.88}nav.top a:hover{opacity:1;background:rgba
 .panel .x{float:right;min-height:38px}
 @media(min-width:760px){.panel{inset:0 0 0 auto;width:min(540px,94vw);max-height:none;border-radius:26px 0 0 26px}}
 .panel.sheet{inset:auto 0 0 0;width:min(760px,100%);margin:0 auto;max-height:88vh;border-radius:26px 26px 0 0}
+/* velkomstkort: midt på skjermen, tegning øverst */
+.panel.welcome{inset:0;margin:auto;width:min(460px,calc(100% - 24px));height:fit-content;max-height:calc(100dvh - 24px);border-radius:26px;padding:0 24px 20px;text-align:center;box-shadow:0 30px 80px -20px #000}
+.welcome .x{position:absolute;top:12px;right:12px;z-index:1;float:none;background:rgba(8,33,59,.72)}
+.wsea{margin:0 -24px;height:170px;overflow:hidden}.wsea svg{display:block;width:100%;height:100%}
+.welcome h2{margin:12px 0 8px;font-size:clamp(21px,6vw,27px);line-height:1.15}.wlead{margin:0 auto;max-width:36ch}
+.wtier{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:18px 0;padding:0}
+.wtier li{display:grid;gap:3px;align-content:center;border-radius:14px;padding:11px 4px;color:#fff}.wtier li.t-mindre{color:#04201d}.wtier li.t-gull{color:#2a1a00}
+.wtier b{font:800 clamp(13px,3.7vw,16px) Unbounded,sans-serif;white-space:nowrap}.wtier span{font-size:12.5px;font-weight:700;line-height:1.2}
+.wfacts{list-style:none;margin:0 0 18px;padding:0;text-align:left;display:grid;gap:7px}.wfacts li{display:flow-root;padding-left:26px;position:relative}.wfacts li::before{content:"";position:absolute;left:5px;top:.42em;width:10px;height:10px;border-radius:50%;border:2px solid var(--turkis)}
+.welcome #ok{width:100%}.wnote{margin:14px 0 0}
+@media(max-width:440px){.panel.welcome{padding:0 16px 14px}.wsea{margin:0 -16px;height:118px}.welcome h2{font-size:clamp(17px,5.3vw,22px);margin-top:8px}.wlead,.wfacts{font-size:15px;line-height:1.35}.wtier{gap:6px;margin:12px 0}.wtier li{padding:8px 2px}.wtier b{font-size:12px;letter-spacing:-.03em}.wtier span{font-size:11.5px}.wfacts{gap:5px;margin-bottom:12px}.wnote{margin-top:10px;font-size:13px;line-height:1.35}}
 @keyframes up{from{transform:translateY(24px);opacity:0}}
 .scrim{position:fixed;inset:0;z-index:49;background:rgba(2,8,23,.55);animation:fade var(--t-dlg)}@keyframes fade{from{opacity:0}}
 .phead{display:flex;gap:12px;align-items:center}.phead svg{width:56px;height:56px}
@@ -533,7 +544,7 @@ document.getElementById('lg').innerHTML=LOGO;
 
 </script>
 <script src="js/plan.js?v=35"></script>
-<script src="js/app.js?v=48"></script>
+<script src="js/app.js?v=49"></script>
 <script src="js/online.js?v=37"></script>
 <script src="js/duell.js?v=36"></script>
 <script>

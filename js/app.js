@@ -276,10 +276,21 @@ function catCards(max=99){return Object.entries(CATS).map(([c,o])=>{const bs=c==
   return `<button class="cat ${MOVE[c]||'float'}" data-cat="${c}"><span class="vit">${icon(c)}</span><b>${o.n}</b><span class="small">${esc(o.d)}</span><span class="small muted">${bs.length} ${bs.length===1?'tema':'temaer'} · ${lv.join(', ')}</span></button>`}).filter(Boolean).slice(0,max).join('')}
 function bindCats(){document.querySelectorAll('[data-cat]').forEach(b=>b.onclick=()=>catPanel(b.dataset.cat))}
 function intro(){
-  const{close}=dialog(`<h2>Velkommen til Dypdykk</h2><p>Hvert spørsmål har mange riktige svar. Skriv ett, og jo færre som ville kommet på det, desto dypere dykker du.</p>
-  <ul><li>Fem spørsmål, 25 sekunder hver. Enter sender svaret.</li><li>Står ikke svaret i svarbanken, kan du prøve igjen så mange ganger du vil. Du taper bare tid.</li><li>Tydelige skrivefeil rettes automatisk, og du kan angre rettingen.</li><li>Etter hvert svar ser du hvor sjeldent det var og hvor mange meter det ga. Maks er 5 000 meter.</li><li>Et dykk på nøyaktig 5 000 meter lagres i journalen din, men kommer ikke på den offentlige topplisten.</li></ul>
-  <button class="btn cta" id="ok">Skjønner</button>`,'Velkommen');
-  $('#ok').onclick=()=>{close();const p=P();p.seen=true;saveP(p)};$('#ok').focus()}
+  const p=P();
+  const{el,close}=dialog(`<div class="wsea" aria-hidden="true"><svg viewBox="0 0 460 170" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="wsg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5FD3E6"/><stop offset=".45" stop-color="#1587B0"/><stop offset="1" stop-color="#0B2A48"/></linearGradient></defs>
+    <rect width="460" height="170" fill="url(#wsg)"/><path d="M70 0h50L70 170H-10zM210 0h36l-10 170h-70zM350 0h44l60 170h-80z" fill="#fff" opacity=".1"/>
+    ${school(88,44,7,['#FFD166','#E8A93A'])}${fish(404,104,.7,'slim',['#FF6B61','#D9473F'],{flip:true})}
+    ${coral('vifte',40,172,56,REEF[0])}${coral('gren',92,174,62,REEF[1])}${coral('anemone',424,172,52,REEF[4])}${coral('gren',372,174,54,REEF[2])}
+    <g transform="translate(236 84)">${diver('wdv',p.coat)}</g></svg></div>
+  <h2>Velkommen til Dypdykk</h2><p class="wlead">Hvert spørsmål har mange riktige svar. Jo færre som kommer på ditt, desto dypere dykker du.</p>
+  <ul class="wtier">${['vanlig','mindre','sjelden','gull'].map(t=>`<li class="t-${t}"><b>${fmt(TIER[t].p)} m</b><span>${TIER[t].n}</span></li>`).join('')}</ul>
+  <ul class="wfacts"><li><b>5 spørsmål</b> om dagen, 25 sekunder på hvert</li><li><b>Prøv igjen</b> så mye du vil, du taper bare tid</li><li><b>Skrivefeil</b> rettes for deg, og du kan angre</li></ul>
+  <button class="btn cta" id="ok">Kom i gang</button>
+  <p class="small muted wnote">Maks er 5 000 meter. Et dykk på nøyaktig 5 000 lagres i journalen, men vises ikke på topplisten.</p>`,'Velkommen');
+  el.classList.add('welcome');$('#ok').onclick=close;$('#ok').focus({preventScroll:true});
+  // Sett når spilleren lukker det, uansett hvordan. Ikke når det vises: render() kjøres to ganger ved oppstart og fjerner det første
+  const sett=()=>{const p=P();p.seen=true;saveP(p)};[$('#ok'),$('.panel .x'),$('.scrim')].forEach(b=>b.addEventListener('click',sett));
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&el.isConnected)sett()},true)}
 function catPanel(c){
   const bs=c==='blanding'?live():live().filter(b=>b.cat===c),lvls=[1,2,3].filter(l=>bs.some(b=>b.lvl===l));let lvl=0;
   // Spørsmålene vises ikke på forhånd: spilleren velger bare kategori og nivå
