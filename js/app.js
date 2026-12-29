@@ -402,6 +402,7 @@ function drawCard(r){
    ${(r.newRew||[]).length?`<h2>Nytt i samlingen</h2><div class="cab">${r.newRew.map(id=>{const w=REW.find(x=>x.id===id);return `<div class="trophy new">${item(w.k,w.m)}<b>${w.n}</b><span class="small muted">${w.d}</span></div>`}).join('')}</div>`:''}
    ${!r.practice&&r.kind==='daily'?'<h2>Dagens dypeste dykk</h2><div id="bd"><p class="muted">Henter plasseringen …</p></div>':''}
    ${r.kind==='tema'&&!r.notime?`<h2>Toppliste: ${esc(r.label)}</h2><div id="cbr"><p class="muted">Henter plasseringen …</p></div>`:''}
+   ${!r.practice&&r.kind==='daily'?'<div id="vur"></div>':''}
    <h2>Dine svar</h2><div class="qlist" id="ql"></div>
    ${!r.practice&&r.kind==='daily'?'<div id="da"></div>':''}
    ${fact?`<div class="card fact"><h3>Et funn fra dybden</h3><p><b>${esc(rare.a.name)}</b> – ${esc(fact)}.</p><p class="small muted">Beskrivelse fra Wikidata. <a href="https://www.wikidata.org/wiki/${esc(rare.a.q)}">Les mer</a></p></div>`:''}
@@ -416,6 +417,7 @@ function drawCard(r){
       ${(a.misses||[]).length?`<div class="small miss">Ikke godkjent fordi svaret ikke står i svarbanken for dette spørsmålet: ${a.misses.map(m=>`<button class="btn ghost sm" data-rep="${i}" data-t="${esc(m)}">Foreslå «${esc(m)}»</button>`).join(' ')}</div>`:''}</div><span class="p">+${a.pts} m</span></div>`}).join('');
   document.querySelectorAll('[data-rep]').forEach(x=>x.onclick=()=>{const p=P(),id=r.ids[+x.dataset.rep],rep={id,q:BANK[id].q,t:x.dataset.t,d:today()};p.reports.push(rep);saveP(p);window.sendReport?.(rep);x.disabled=true;x.textContent='Foreslått';
     toast('Forslaget er registrert. Det gir ikke poeng i dette dykket. Godkjente forslag gjelder i svarbanken fra neste dag.')});
+  window.vurderBox?.($('#vur'),r.key);
   $('#inv')&&($('#inv').onclick=invite);
   $('#share').onclick=()=>shareCard(r);
   $('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(shareText(r));toast('Resultatet er kopiert, uten svar og spørsmål.')}catch{toast('Kopiering ble ikke tillatt her.')}};

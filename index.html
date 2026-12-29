@@ -162,8 +162,8 @@ nav.top a{padding:8px 14px;opacity:.88}nav.top a:hover{opacity:1;background:rgba
 .qs{margin:8px 0;padding:0;list-style:none;display:grid;gap:6px}.qs li{padding:10px 12px;border-radius:12px;background:var(--card)}
 .chk{display:flex;gap:10px;align-items:center;margin:12px 0;font-weight:600}.chk input{width:22px;height:22px;accent-color:var(--turkis)}
 .aform{display:grid;gap:8px}.pwrow{display:flex;gap:8px}
-input.f,select.f,input[type=search]{width:100%;min-height:50px;font:inherit;font-size:16px;padding:0 14px;border-radius:14px;border:2px solid var(--line);background:rgba(2,12,26,.45);color:var(--ink)}
-input.f:focus,select.f:focus,input[type=search]:focus{border-color:var(--turkis);outline:none}
+input.f,select.f,textarea.f,input[type=search]{width:100%;min-height:50px;font:inherit;font-size:16px;padding:0 14px;border-radius:14px;border:2px solid var(--line);background:rgba(2,12,26,.45);color:var(--ink)}
+input.f:focus,select.f:focus,textarea.f:focus,input[type=search]:focus{border-color:var(--turkis);outline:none}
 select.f option{background:#0B2A48}
 .filters{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));margin:14px 0}.filters label{display:grid;gap:4px;font-size:14px;font-weight:700}
 /* scene */
@@ -216,6 +216,8 @@ select.f option{background:#0B2A48}
 .seq #skip{pointer-events:auto;justify-self:end}
 .seq.end .depth{animation:pop .5s var(--ease)}@keyframes pop{from{transform:scale(.9);opacity:.5}}
 .rcard{position:relative;z-index:5;margin-top:-60px;background:rgba(9,37,64,.96);border:1px solid var(--line);border-radius:28px;padding:clamp(18px,3vw,32px);opacity:0;transform:translateY(20px);transition:opacity .45s var(--ease),transform .45s var(--ease)}
+.vur{margin-top:30px}.vur h2{margin:0!important}.vur fieldset{display:flex;border:0;padding:0;margin:6px 0 12px -6px}.vur fieldset label{position:relative;padding:0 6px;font-size:42px;line-height:1.2;color:#4a6680;cursor:pointer}
+.vur fieldset label:has(input:checked),.vur fieldset label:has(~label input:checked){color:var(--gul)}.vur fieldset label:has(:focus-visible){outline:3px solid var(--gul);border-radius:8px}.vur textarea{display:block;padding:12px 14px;margin:6px 0 14px;resize:vertical}
 .rcard.show{opacity:1;transform:none}.rcard h2{margin-top:30px}
 .rtop{display:flex;gap:20px;align-items:center;justify-content:space-between}
 .bigd{font:800 26px Unbounded,sans-serif}.bigd b{font-size:clamp(48px,8vw,76px)}.zone-n{margin:0;font-weight:800;color:var(--gul);font-size:18px}
@@ -541,8 +543,8 @@ document.getElementById('lg').innerHTML=LOGO;
 
 </script>
 <script src="js/plan.js?v=35"></script>
-<script src="js/app.js?v=52"></script>
-<script src="js/online.js?v=41"></script>
+<script src="js/app.js?v=53"></script>
+<script src="js/online.js?v=42"></script>
 <script src="js/duell.js?v=36"></script>
 <script>
 /* Dypdykk – havliv. Bare i forsiden, egne solodykk og journalen. */
@@ -1692,6 +1694,6 @@ function install(){
 new MutationObserver(install).observe(app,{childList:true});install();
 })();
 </script>
-<script src="js/admin.js?v=2"></script>
+<script src="js/admin.js?v=3"></script>
 </body>
 </html>

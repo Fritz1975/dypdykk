@@ -1,6 +1,6 @@
 /* Dypdykk – adminpanel (#admin). Bare visningen: serveren avgjør tilgangen i hver funksjon (is_admin). */
 (()=>{
-const TABS={admin:'Oversikt','admin-kart':'Kart','admin-spillere':'Spillere','admin-meldinger':'Meldinger','admin-innhold':'Spørsmål'},
+const TABS={admin:'Oversikt','admin-vurderinger':'Vurderinger','admin-kart':'Kart','admin-spillere':'Spillere','admin-meldinger':'Meldinger','admin-innhold':'Spørsmål'},
   SITES={dypdykk:'Dypdykk',tidsdykk:'Tidsdykk',begge:'Begge'},VISIT0='2026-12-26',RES0='2026-12-19'; // første dag med besøksteller og med resultater
 const A={site:'dypdykk',dager:30,sted:null,data:null,t:0,uid:null,map:null};
 const pubRpc=async f=>{const r=await sb.schema('public').rpc(f);if(r.error)throw r.error;return r.data};
@@ -41,8 +41,8 @@ const seg=(k,o,l)=>`<div class="seg" role="group" aria-label="${l}">${Object.ent
 
 async function hent(){if(A.data&&A.uid===me?.id&&Date.now()-A.t<60000)return A.data;
   const uid=me?.id,dd=siste(30).filter(d=>d>=RES0),ok=p=>Promise.resolve(p).catch(e=>(console.warn(e),null));
-  const[besok,sted,spill,ulest,sist,...done]=await Promise.all([ok(pubRpc('visit_stats')),ok(pubRpc('visit_map')),ok(rpc('player_summary')),ok(rpc('contact_unread',{})),ok(rpc('last_dives',{})),...dd.map(d=>ok(rpc('day_count',{p_day:d})))]);
-  A.uid=uid;A.t=Date.now();return A.data={besok,sted,spill,ulest,sist,done:Object.fromEntries(dd.map((d,i)=>[d,done[i]]))}}
+  const[besok,sted,spill,ulest,sist,vurd,...done]=await Promise.all([ok(pubRpc('visit_stats')),ok(pubRpc('visit_map')),ok(rpc('player_summary')),ok(rpc('contact_unread',{})),ok(rpc('last_dives',{})),ok(rpc('feedback_admin',{})),...dd.map(d=>ok(rpc('day_count',{p_day:d})))]);
+  A.uid=uid;A.t=Date.now();return A.data={besok,sted,spill,ulest,sist,vurd,done:Object.fromEntries(dd.map((d,i)=>[d,done[i]]))}}
 
 async function vis(h){const her=()=>(location.hash.slice(1)||'hjem')===h;A.map?.remove();A.map=null;
   if(!$('#admcss'))document.head.insertAdjacentHTML('beforeend',`<style id="admcss">${CSS}</style>`);
@@ -57,7 +57,7 @@ async function vis(h){const her=()=>(location.hash.slice(1)||'hjem')===h;A.map?.
   const na=$('.adm .at'),ak=$('[aria-current]',na);na.scrollLeft=ak.offsetLeft-na.offsetLeft-60;
   $('#opp').onclick=()=>{A.t=0;vis(h)};
   const uls=$('#uls'),puls=async()=>{if(!uls.isConnected)return;try{uls.textContent=await rpc('contact_unread',{})||''}catch{}setTimeout(puls,30000)};setTimeout(puls,30000);
-  ({admin:oversikt,'admin-kart':kart,'admin-spillere':spillere,'admin-meldinger':b=>adminInbox(b),'admin-innhold':innhold})[h]($('#ab'),D)}
+  ({admin:oversikt,'admin-vurderinger':vurderinger,'admin-kart':kart,'admin-spillere':spillere,'admin-meldinger':b=>adminInbox(b),'admin-innhold':innhold})[h]($('#ab'),D)}
 function segs(b,D,f){b.querySelectorAll('[data-seg]').forEach(x=>x.onclick=()=>{const k=x.dataset.seg;A[k]=k==='dager'?+x.dataset.v:x.dataset.v;f(b,D);b.querySelector(`[data-seg="${k}"][data-v="${x.dataset.v}"]`).focus()});bindBars(b)}
 const paa=s=>A.site==='begge'||s===A.site;
 
@@ -136,6 +136,13 @@ function spillere(b,D){const s=D.spill;if(!s){b.innerHTML='<p>Spillerstatistikke
    <div class="card" style="margin-top:16px"><h2>Spillere per dag</h2>${bars(dd.map(x=>({d:x.day,v:[+x.fresh,+x.returning_players]})),r=>`${dag(r.d)}: ${fmt(r.v[0]+r.v[1])} aktive, ${fmt(r.v[0])} nye og ${fmt(r.v[1])} tilbake`)}<p class="key"><span>Tilbake</span><span>Nye</span></p></div>
    ${tab(['Dag','Aktive','Nye','Tilbake','Andel tilbake'],s.days.map(x=>[dag(x.day),fmt(+x.active),fmt(+x.fresh),fmt(+x.returning_players),x.active?pst(x.returning_players,x.active):'–']))}
    <p class="small muted">Gjelder Dypdykk. Én spiller per bruker-ID med resultat i dagens dykk eller kategorier. Ny betyr første registrerte spilledag. Samme person kan ha flere ID-er.</p>`;bindBars(b)}
+function vurderinger(b,D){const v=D.vurd,stj=n=>`<span style="color:var(--gul)" role="img" aria-label="${n} av 5 stjerner">${'★'.repeat(n)}${'☆'.repeat(5-n)}</span>`;
+  if(!v){b.innerHTML='<p>Vurderingene kunne ikke hentes akkurat nå.</p>';return}
+  if(!v.n){b.innerHTML='<p>Ingen har svart ennå. Spørsmålet vises etter dagens dykk 30. desember.</p>';return}
+  b.innerHTML=`<div class="kpi" style="margin-top:0"><div><span class="small muted">Snitt</span><b>${(+v.snitt).toLocaleString('nb-NO',{maximumFractionDigits:1})} av 5</b></div><div><span class="small muted">Antall svar</span><b>${fmt(v.n)}</b></div></div>
+   ${tab(['Stjerner','Antall','Andel'],v.fordeling.map((n,i)=>[stj(5-i),fmt(n),pst(n,v.n)]))}
+   <h2>Svarene</h2>${v.svar.map(x=>{const[t,d]=kl(x.t);return `<div class="card" style="margin-top:12px">${stj(x.stars)} <span class="small muted">${d} kl. ${t}</span><p style="margin:6px 0 0;white-space:pre-wrap;overflow-wrap:anywhere">${x.comment?esc(x.comment):'<span class="muted">Ingen kommentar</span>'}</p></div>`}).join('')}
+   ${v.n>v.svar.length?`<p class="small muted">Viser de ${fmt(v.svar.length)} nyeste.</p>`:''}`}
 function innhold(b){b.innerHTML='<p><a class="btn ghost sm" href="#redaktor">Se hele svarbanken</a></p><div id="adm"><p>Henter forslag og tall …</p></div>';adminKvalitet($('#adm'))}
 
 for(const h of Object.keys(TABS))V[h]=()=>vis(h);

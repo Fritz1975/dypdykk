@@ -250,6 +250,22 @@ async function boardBox(el,day,max){if(!el)return;if(!NET.ok){el.innerHTML=OFF;r
   catch(e){el.innerHTML=`<p class="warn">Topplisten kunne ikke hentes nå.</p>`}}
 
 // Kategoritopplister: beste øvingsdykk med tidspress per spiller, i dag og denne uka (mandag–søndag)
+// «Hva synes du om Dypdykk?» vises etter dagens dykk denne dagen, til spilleren har svart eller takket nei. Ny runde: sett en ny dato
+const VURDER='2026-12-30';
+function vurderBox(el,day){if(!el||day!==VURDER||!NET.ok||ld('vurdert')===VURDER)return;
+  el.innerHTML=`<form class="card vur"><h2>Hva synes du om Dypdykk?</h2><p>Ærlige svar hjelper oss å utvikle Dypdykk videre. Det er helt frivillig, og navnet ditt vises ikke sammen med svaret.</p>
+    <fieldset><legend class="sr">Antall stjerner</legend>${[1,2,3,4,5].map(n=>`<label><input type="radio" name="s" value="${n}" class="sr" aria-label="${n} av 5 stjerner"><span aria-hidden="true">★</span></label>`).join('')}</fieldset>
+    <label for="vk">Kommentar (valgfritt)</label><textarea id="vk" class="f" rows="3" maxlength="1000" placeholder="Hva liker du, og hva kan bli bedre?"></textarea>
+    <div class="row"><button class="btn cta">Send svar</button><button class="btn ghost" type="button" id="vn">Nei takk</button></div><p role="status" class="small"></p></form>`;
+  const f=el.firstChild,b=$('.cta',f),st=$('[role=status]',f);
+  $('#vn').onclick=()=>{sv('vurdert',VURDER);el.innerHTML=''};
+  f.onchange=()=>st.textContent='';
+  f.onsubmit=async e=>{e.preventDefault();const s=+new FormData(f).get('s');if(b.disabled)return;
+    if(!s){st.textContent='Velg hvor mange stjerner du vil gi.';return}
+    b.disabled=true;b.textContent='Sender …';
+    try{await ensureUser();const ny=await rpc('feedback_send',{p_day:day,p_stars:s,p_text:$('#vk').value.trim()});sv('vurdert',VURDER);
+      el.innerHTML=`<div class="card vur" role="status" tabindex="-1"><h2>${ny?'Takk for svaret!':'Du har allerede svart'}</h2><p>${ny?'Det hjelper oss å gjøre Dypdykk bedre.':'Det første svaret ditt er lagret. Takk!'}</p></div>`;el.firstChild.focus()}
+    catch(err){console.warn(err);b.disabled=false;b.textContent='Send svar';st.textContent='Svaret ble ikke sendt. Sjekk nettet og prøv igjen.'}}}
 function submitCat(r){if(!NET.ok||r.kind!=='tema'||r.notime)return Promise.resolve();const[c,l]=r.key.split('-');
   return ensureUser().then(()=>rpc('submit_cat',{p_cat:c,p_lvl:+l,p_day:today(),p_pts:r.pts})).catch(e=>console.warn('Kategoriresultatet ble ikke lagret',e))}
 const weekStart=()=>addDays(today(),-((new Date().getDay()+6)%7));
