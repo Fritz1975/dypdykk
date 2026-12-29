@@ -130,6 +130,21 @@ function drawAcct(){const box=$('#acct');if(!box)return;box.hidden=!NET.ok;const
 const AERR={'Invalid login credentials':'Feil e-post eller passord.','User already registered':'Det finnes allerede en konto med denne e-posten. Logg inn i stedet.','Password should be at least 6 characters.':'Passordet må ha minst 6 tegn.','Email rate limit exceeded':'For mange e-poster sendt. Vent litt og prøv igjen.','Unable to validate email address: invalid format':'E-postadressen ser ikke riktig ut.'};
 const aerr=e=>AERR[e?.message]||e?.message||'Noe gikk galt. Prøv igjen.';
 const googleOn=()=>googleOn.p||=fetch(SB_URL+'/auth/v1/settings',{headers:{apikey:SB_KEY}}).then(r=>r.json()).then(x=>!!x.external?.google).catch(()=>false);
+const GLOGO='<svg class="glogo" viewBox="0 0 48 48" width="20" height="20" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>';
+// Google-innlogging: kontoen har Google, og økten ble ikke startet med passord. Søsterlenken gir en engangsnøkkel, så metoden alene holder ikke
+const viaGoogle=s=>{try{return s.user.app_metadata.providers.includes('google')&&!JSON.parse(atob(s.access_token.split('.')[1].replace(/-/g,'+').replace(/_/g,'/'))).amr?.some(a=>a.method==='password')}catch{return false}};
+const whereIn=g=>`<span class="ginn">${g?GLOGO+'Logget inn med Google':'Logget inn'} på både Dypdykk og Tidsdykk</span>`;
+// Googles egen knapp ligger på siden, så Google viser «dypdykk.no» i stedet for databaseadressen. Lastes den ikke, brukes knappen med videresending.
+const GOOGLE_ID='524771761004-shoq6bm6visqd3t4nbffjkon75qv3ek0.apps.googleusercontent.com';
+const GSI_KLAR=false; // settes til true når Google har tatt nettadressene i bruk (accounts.google.com/gsi/status svarer 200)
+const gsi=()=>!GSI_KLAR?Promise.reject('ikke tatt i bruk'):gsi.p||=new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://accounts.google.com/gsi/client?hl=no';s.onload=()=>window.google?.accounts?.id?ok(google.accounts.id):no(Error('Google mangler'));s.onerror=no;document.head.append(s)}).catch(e=>{gsi.p=null;throw e});
+// supabase-js 2.49 kan ikke koble et Google-bevis til en gjest, så det kallet gjøres direkte
+async function googleToken(token,nonce,link){
+  if(!link){const{error}=await sb.auth.signInWithIdToken({provider:'google',token,nonce});if(error)throw error;return}
+  const{data}=await sb.auth.getSession();if(!data.session)throw Error('Økten har endret seg. Åpne skjemaet på nytt.');
+  const r=await fetch(SB_URL+'/auth/v1/token?grant_type=id_token',{method:'POST',headers:{apikey:SB_KEY,authorization:'Bearer '+data.session.access_token,'content-type':'application/json'},body:JSON.stringify({provider:'google',id_token:token,nonce,link_identity:true})}),x=await r.json();
+  if(!r.ok)throw Object.assign(Error(x.msg||x.error_description||''),{code:x.error_code});
+  const{error}=await sb.auth.setSession(x);if(error)throw error}
 function acct(mode=isAcct()?'meg':'inn'){
   if(!NET.ok){toast('Kontoer virker ikke i denne visningen.');return}
   const p=P(),em=`<label for="ae" class="small">E-post</label><input id="ae" class="f" type="email" autocomplete="email" required>`,
@@ -139,20 +154,27 @@ function acct(mode=isAcct()?'meg':'inn'){
     ny:`<h2>Opprett konto</h2><p class="small muted">Med konto følger dykkerjournalen, streaken og samlingen deg mellom enheter, du får ditt eget navn på topplisten, og vennegruppene dine følger med.</p><form id="af" class="aform"><label for="an2" class="small">Brukernavn</label><input id="an2" class="f" type="text" minlength="2" maxlength="24" required value="${esc(p.name)}" autocomplete="nickname">${em}${me?.is_anonymous?'<p class="small">Du beholder resultatene dine. Velg passord etter at e-postadressen er bekreftet.</p>':pw(1)}<button class="btn cta">Opprett konto</button></form><p>Har du konto? <button class="lnk" data-m="inn">Logg inn</button></p>`,
     glemt:`<h2>Glemt passord</h2><p class="small muted">Du får en e-post med en lenke for å velge nytt passord.</p><form id="af" class="aform">${em}<button class="btn cta">Send lenke</button></form><p><button class="lnk" data-m="inn">Tilbake</button></p>`,
     nytt:`<h2>Velg nytt passord</h2><form id="af" class="aform">${pw(1)}<button class="btn cta">Lagre passord</button></form>`,
-    meg:`<div class="who">${avatar(coatOf(p),56)}<div><h2 style="margin:0">${esc(p.name||'Min konto')}</h2><p class="small muted" style="margin:0">Innlogget som ${esc(me?.email||'')}</p></div></div>
+    meg:`<div class="who">${avatar(coatOf(p),56)}<div><h2 style="margin:0">${esc(p.name||'Min konto')}</h2><p class="small muted" style="margin:0">Innlogget som ${esc(me?.email||'')}</p><p class="small muted" id="ginn" style="margin:0"></p></div></div>
       <p class="row"><a class="btn ghost sm" href="#journal">Dykkerjournal</a><a class="btn ghost sm" href="#venner">Vennegrupper</a><a class="btn ghost sm" href="#toppliste">Toppliste</a><a class="btn ghost sm" id="avis" href="#admin" hidden>Adminpanel</a></p>
       <form id="af" class="aform"><label for="an2" class="small">Brukernavn</label><input id="an2" class="f" type="text" minlength="2" maxlength="24" required value="${esc(p.name)}"><label class="chk"><input type="checkbox" id="apub"> Vis meg på de offentlige topplistene</label><p class="small muted" style="margin:0">Navnet og synligheten gjelder både Dypdykk og Tidsdykk.</p><button class="btn">Lagre</button></form><p><button class="btn ghost" id="out">Logg ut</button></p>`}[mode];
-  const goo=/^(inn|ny)$/.test(mode)?'<p id="goob" hidden><button class="btn ghost" id="goo" style="width:100%">Fortsett med Google</button></p>':'';
+  const goo=/^(inn|ny)$/.test(mode)?'<p id="goob" hidden><button class="btn ghost" id="goo" style="width:100%">'+GLOGO+'Fortsett med Google</button></p>':'';
   const{el,close}=dialog(body+goo+'<p class="msg" id="amsg" aria-live="polite"></p>',{inn:'Logg inn',ny:'Opprett konto',glemt:'Glemt passord',nytt:'Nytt passord',meg:'Min konto'}[mode]);
   el.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>acct(b.dataset.m));el.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));
   $('#eye')&&($('#eye').onclick=e=>{const i=$('#ap'),show=i.type==='password';i.type=show?'text':'password';e.target.textContent=show?'Skjul':'Vis';e.target.setAttribute('aria-pressed',show)});
   const msg=t=>$('#amsg').textContent=t;
   // Vises av seg selv når Google er slått på i Supabase. En gjest får Google koblet til samme bruker og beholder resultatene
-  if(goo){googleOn().then(on=>{$('#goob')&&($('#goob').hidden=!on)});
-    $('#goo').onclick=async()=>{const n=$('#an2')?.value.trim();if(n?.length>=2){const q=P();q.name=n.slice(0,24);sv('prof',q)}
-      const o={provider:'google',options:{redirectTo:location.origin+location.pathname}},link=mode==='ny'&&me?.is_anonymous;
+  if(goo){const link=mode==='ny'&&!!me?.is_anonymous,keep=()=>{const n=$('#an2')?.value.trim();if(n?.length>=2){const q=P();q.name=n.slice(0,24);sv('prof',q)}};
+    googleOn().then(async on=>{const box=$('#goob');if(!box||!on)return;
+      try{const g=await gsi(),nonce=crypto.randomUUID(),h=new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(nonce)));if(!box.isConnected)return;
+        g.initialize({client_id:GOOGLE_ID,nonce:[...h].map(b=>b.toString(16).padStart(2,'0')).join(''),callback:async r=>{if(!box.isConnected)return;keep();msg('Logger inn …');
+          // En gjest beholder ID-en, så fremgangen må lagres herfra. syncProg åpner kontopanelet selv når brukernavnet mangler
+          try{await googleToken(r.credential,nonce,link);if(box.isConnected)close();if(link)await syncProg();toast('Du er logget inn.')}
+          catch(e){if(e.code==='identity_already_exists'){acct('inn');toast('Du har alt en konto med denne Google-brukeren. Logg inn med Google her.')}else msg(aerr(e))}}});
+        box.textContent='';box.hidden=false;g.renderButton(box,{theme:'filled_blue',size:'large',shape:'pill',text:'continue_with',locale:'no',width:Math.min(400,$('#af').offsetWidth)})}
+      catch(e){console.warn('Googles knapp ble ikke lastet',e);box.hidden=false}});
+    $('#goo').onclick=async()=>{keep();const o={provider:'google',options:{redirectTo:location.origin+location.pathname}};
       const{error}=await(link?sb.auth.linkIdentity(o):sb.auth.signInWithOAuth(o));if(error)msg(aerr(error))}}
-  if(mode==='meg'){sb.schema('public').rpc('is_admin').then(({data})=>{$('#avis')&&($('#avis').hidden=!data)});pub().select('hidden').eq('id',me.id).maybeSingle().then(({data})=>{$('#apub')&&($('#apub').checked=!data?.hidden)});
+  if(mode==='meg'){sb.auth.getSession().then(({data})=>{$('#ginn')&&($('#ginn').innerHTML=whereIn(viaGoogle(data.session)))});sb.schema('public').rpc('is_admin').then(({data})=>{$('#avis')&&($('#avis').hidden=!data)});pub().select('hidden').eq('id',me.id).maybeSingle().then(({data})=>{$('#apub')&&($('#apub').checked=!data?.hidden)});
     // Som i Tidsdykk: utlogging gjelder begge spillene og alle enheter, og fremgangen ligger trygt på kontoen
     $('#out').onclick=async()=>{const saved=await pushProg().then(()=>1,()=>0);await sb.auth.signOut();if(saved)localStorage.removeItem('ts-prof');close();toast('Du er logget ut av Dypdykk og Tidsdykk. Fremgangen er lagret på kontoen.');setTimeout(()=>{location.hash='#hjem';location.reload()},900)}}
   $('#af').onsubmit=async e=>{e.preventDefault();const btn=e.target.querySelector('button.cta,button.btn:last-child');btn.disabled=true;msg('');
