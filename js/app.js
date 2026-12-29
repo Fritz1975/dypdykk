@@ -287,7 +287,7 @@ V.hjem=()=>{
   $('#go').onclick=window.dailyViewer?.()?dailyOverview:done?showToday:playNow;if(done)$('#inv').onclick=invite;$('#cats').innerHTML=catCards(8);bindCats();
   window.dayCount?.($('#cnt'))};
 // Midlertidig 30. desember: fast snakkeboble i samme gruppe som kroppen, så den følger svevingen. Dreies tilbake 10 grader fordi dykkeren ligger på skrå
-function ropBoble(){$('#st .dvb').insertAdjacentHTML('beforeend',`<g transform="rotate(10)"><g class="rop"><path d="M40-60l-4 30 28-30z"/><rect x="-78" y="-166" width="236" height="110" rx="30"/><text x="40" y="-131">Vurder Dypdykk</text><text x="40" y="-105">etter dagens dykk!</text><text class="rs" x="40" y="-74">★★★★★</text></g></g>`)}
+function ropBoble(){$('#st .dvb').insertAdjacentHTML('beforeend',`<g transform="rotate(10)"><g class="rop"><path d="M40-60l-4 30 28-30z"/><rect x="-86" y="-192" width="252" height="136" rx="30"/><text x="40" y="-157">Vurder Dypdykk</text><text x="40" y="-131">etter du har fullført</text><text x="40" y="-105">dagens dykk!</text><text class="rs" x="40" y="-74">★★★★★</text></g></g>`)}
 // Første besøk: én knapp, og reglene kommer underveis i de to første spørsmålene
 const isNew=p=>!p.seen&&!p.hist.length&&!Object.keys(p.done).length;
 const bubbles=n=>`<span class="bubs3" aria-hidden="true">${'<i></i>'.repeat(Math.min(3,n))}</span>`;
