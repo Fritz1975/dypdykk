@@ -43,6 +43,22 @@ for(const f of fs.readdirSync(M.ROOT+'/tools/test').filter(f=>f.endsWith('.txt')
     }
    }
   }
+  if(files[id]){
+   const extra=JSON.parse(fs.readFileSync(M.ROOT+'/banks/extra/'+id+'.json'));
+   for(const [q,name] of [...extra.base,...extra.aliases]){
+    if(q.startsWith('nisje:'))assert.equal(actual.judge(b,name)?.a?.q,q,id+' '+name);
+   }
+  }
+  const nichePairs={
+   parfyme:[['PDM Althair','Parfums de Marly Althaïr'],['Megamare','Orto Parisi Megamare'],['LV Pacific Chill','Louis Vuitton Pacific Chill']],
+   spillsport:[['DSJ 2','Deluxe Ski Jump 2']],
+   motorsykkel:[['ZX4RR','Kawasaki Ninja ZX-4RR']],
+   klesmerke:[['Tramarossa','Sartoria Tramarossa']]
+  };
+  for(const [short,full] of nichePairs[id]||[]){
+   const a=actual.judge(b,short)?.a,ref=actual.judge(b,full)?.a;
+   assert(a&&ref,short);assert.equal(a.q,ref.q,short);assert.equal(a.tier,ref.tier,short);
+  }
   const probes={
    selskap:'Equinor|Elkjøp|Baker Nordby|Orkla|Vipps',
    selskapnorge:'Equinor|Elkjøp|Baker Nordby|Peppes Pizza',
