@@ -41,8 +41,8 @@ const seg=(k,o,l)=>`<div class="seg" role="group" aria-label="${l}">${Object.ent
 
 async function hent(){if(A.data&&A.uid===me?.id&&Date.now()-A.t<60000)return A.data;
   const uid=me?.id,dd=siste(30).filter(d=>d>=RES0),ok=p=>Promise.resolve(p).catch(e=>(console.warn(e),null));
-  const[besok,sted,spill,ulest,...done]=await Promise.all([ok(pubRpc('visit_stats')),ok(pubRpc('visit_map')),ok(rpc('player_summary')),ok(rpc('contact_unread',{})),...dd.map(d=>ok(rpc('day_count',{p_day:d})))]);
-  A.uid=uid;A.t=Date.now();return A.data={besok,sted,spill,ulest,done:Object.fromEntries(dd.map((d,i)=>[d,done[i]]))}}
+  const[besok,sted,spill,ulest,sist,...done]=await Promise.all([ok(pubRpc('visit_stats')),ok(pubRpc('visit_map')),ok(rpc('player_summary')),ok(rpc('contact_unread',{})),ok(rpc('last_dives',{})),...dd.map(d=>ok(rpc('day_count',{p_day:d})))]);
+  A.uid=uid;A.t=Date.now();return A.data={besok,sted,spill,ulest,sist,done:Object.fromEntries(dd.map((d,i)=>[d,done[i]]))}}
 
 async function vis(h){const her=()=>(location.hash.slice(1)||'hjem')===h;A.map?.remove();A.map=null;
   if(!$('#admcss'))document.head.insertAdjacentHTML('beforeend',`<style id="admcss">${CSS}</style>`);
@@ -61,14 +61,18 @@ async function vis(h){const her=()=>(location.hash.slice(1)||'hjem')===h;A.map?.
 function segs(b,D,f){b.querySelectorAll('[data-seg]').forEach(x=>x.onclick=()=>{const k=x.dataset.seg;A[k]=k==='dager'?+x.dataset.v:x.dataset.v;f(b,D);b.querySelector(`[data-seg="${k}"][data-v="${x.dataset.v}"]`).focus()});bindBars(b)}
 const paa=s=>A.site==='begge'||s===A.site;
 
+// Klokkeslettet er norsk tid uansett hvor administratoren er
+const kl=(t,u='')=>{if(!t)return['–',u];const o=f=>new Date(t).toLocaleString('sv-SE',{timeZone:'Europe/Oslo',...f}),d=o({dateStyle:'short'});
+  return[o({timeStyle:'short'}),(d===back(0)?'I dag':d===back(1)?'I går':dag(d))+(u&&' · '+u)]};
 function oversikt(b,D){
   const R=(D.besok||[]).filter(x=>paa(x.site)),n=(p,d)=>D.besok&&R.filter(x=>x.period===p&&x.start===d).reduce((s,x)=>s+x.n,0),
     i=oslo(),mon=back((T(i).getDay()+6)%7),dager=siste(Math.min(30,Math.max(14,Math.round((T(i)-T(VISIT0))/864e5)+1))),dyp=A.site!=='tidsdykk',
     S=steder(D).slice(0,5),sum=steder(D).reduce((s,x)=>s+x.n,0),k=(t,v,u='')=>`<div><span class="small muted">${t}</span><b>${tall(v)}</b><small>${u}</small></div>`,
+    kat=D.sist?.kat,sd=(t,v,u)=>{const[x,y]=kl(v,u);return `<div><span class="small muted">${t}</span><b>${x}</b><small>${y}</small></div>`},
     fl=(p,h,f)=>tab([h,'Besøkende'],[...new Set(R.filter(x=>x.period===p).map(x=>x.start))].map(d=>[f(d),fmt(n(p,d))]));
   b.innerHTML=`<div class="av">${seg('site',SITES,'Velg spill')}</div>
    <div class="kpi" style="margin-top:0">${k('Besøkende i dag',n('day',i),`I går: ${back(1)<VISIT0?'–':tall(n('day',back(1)))}`)}${k('Denne uken',n('week',mon))}${k('Denne måneden',n('month',i.slice(0,8)+'01'))}
-    ${dyp?k('Fullført dagens dykk',D.done[i],`I går: ${tall(D.done[back(1)])}`)+k('Unike spillere',D.spill?.players,D.spill?`${fmt(D.spill.players-D.spill.guests)} med konto`:''):''}${k('Uleste meldinger',D.ulest,'<a href="#admin-meldinger">Åpne innboksen</a>')}</div>
+    ${dyp?k('Fullført dagens dykk',D.done[i],`I går: ${tall(D.done[back(1)])}`)+sd('Siste dykk i Dagens',D.sist?.dag)+sd('Siste dykk i kategorier',kat?.t,kat?esc(CATS[kat.cat]?.n||kat.cat):'')+k('Unike spillere',D.spill?.players,D.spill?`${fmt(D.spill.players-D.spill.guests)} med konto`:''):''}${k('Uleste meldinger',D.ulest,'<a href="#admin-meldinger">Åpne innboksen</a>')}</div>
    <div class="a2"><div class="card"><h2>Besøkende per dag</h2>${bars(dager.map(d=>({d,v:[n('day',d)||0]})),r=>r.d<VISIT0?`${dag(r.d)}: ikke talt ennå`:`${dag(r.d)}: ${fmt(r.v[0])} besøkende`)}</div>
     ${dyp?`<div class="card"><h2>Fullførte dagens dykk</h2>${bars(dager.map(d=>({d,v:[+D.done[d]||0]})),r=>r.d<RES0?`${dag(r.d)}: ingen tall`:`${dag(r.d)}: ${fmt(r.v[0])} fullførte`)}</div>`:''}
     <div class="card"><div class="ah"><h2>Hvor de kommer fra</h2><a href="#admin-kart">Åpne kartet</a></div><div class="stl" style="margin-top:10px">${S.map(x=>rad(x,sum,S[0].n)).join('')||'<p class="muted">Ingen steder er telt ennå.</p>'}</div></div></div>
