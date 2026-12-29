@@ -12,7 +12,7 @@ async function netInit(){
   // Søsterlenken fra Tidsdykk har med en engangsnøkkel (#sso=nøkkel.bruker-id) som logger inn samme konto her
   const sso=location.hash.match(/sso=(\w+)\.([\w-]+)/);if(sso)history.replaceState(null,'',location.pathname+location.search);
   // Google-kontoen er alt knyttet til en Dypdykk-konto: da er det innlogging, ikke ny konto, som trengs
-  if(/error_code=identity_already_exists/.test(location.hash+location.search)){history.replaceState(null,'',location.pathname);setTimeout(()=>{acct('inn');toast('Du har alt en konto med denne Google-brukeren. Logg inn med Google her.')},600)}
+  if(/error_code=identity_already_exists/.test(location.hash+location.search)){history.replaceState(null,'',location.pathname);setTimeout(()=>{if(isAcct())return toast(GOPPTATT);acct('inn');toast('Du har alt en konto med denne Google-brukeren. Logg inn med Google her.')},600)}
   const restored=await sb.auth.getSession();
   if(restored.error){console.warn('Økten kunne ikke hentes',restored.error);return}
   let s=restored.data.session;
@@ -138,6 +138,7 @@ const whereIn=g=>`<span class="ginn">${g?GLOGO+'Logget inn med Google':'Logget i
 const GOOGLE_ID='524771761004-shoq6bm6visqd3t4nbffjkon75qv3ek0.apps.googleusercontent.com';
 const gsi=()=>gsi.p||=new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://accounts.google.com/gsi/client?hl=no';s.onload=()=>window.google?.accounts?.id?ok(google.accounts.id):no(Error('Google mangler'));s.onerror=no;document.head.append(s)}).catch(e=>{gsi.p=null;throw e});
 // supabase-js 2.49 kan ikke koble et Google-bevis til en gjest, så det kallet gjøres direkte
+const GOPPTATT='Denne Google-kontoen har allerede en egen konto i spillene. Velg en annen Google-konto, eller kontakt oss for å få slettet den andre kontoen.';
 async function googleToken(token,nonce,link){
   if(!link){const{error}=await sb.auth.signInWithIdToken({provider:'google',token,nonce});if(error)throw error;return}
   const{data}=await sb.auth.getSession();if(!data.session)throw Error('Økten har endret seg. Åpne skjemaet på nytt.');
@@ -156,19 +157,21 @@ function acct(mode=isAcct()?'meg':'inn'){
     meg:`<div class="who">${avatar(coatOf(p),56)}<div><h2 style="margin:0">${esc(p.name||'Min konto')}</h2><p class="small muted" style="margin:0">Innlogget som ${esc(me?.email||'')}</p><p class="small muted" id="ginn" style="margin:0"></p></div></div>
       <p class="row"><a class="btn ghost sm" href="#journal">Dykkerjournal</a><a class="btn ghost sm" href="#venner">Vennegrupper</a><a class="btn ghost sm" href="#toppliste">Toppliste</a><a class="btn ghost sm" id="avis" href="#admin" hidden>Adminpanel</a></p>
       <form id="af" class="aform"><label for="an2" class="small">Brukernavn</label><input id="an2" class="f" type="text" minlength="2" maxlength="24" required value="${esc(p.name)}"><label class="chk"><input type="checkbox" id="apub"> Vis meg på de offentlige topplistene</label><p class="small muted" style="margin:0">Navnet og synligheten gjelder både Dypdykk og Tidsdykk.</p><button class="btn">Lagre</button></form><p><button class="btn ghost" id="out">Logg ut</button></p>`}[mode];
-  const goo=/^(inn|ny)$/.test(mode)?'<p id="goob" hidden><button class="btn ghost" id="goo" style="width:100%">'+GLOGO+'Fortsett med Google</button></p>':'';
+  // Innlogget uten Google: samme knapp kobler Google til kontoen, så begge innloggingene virker
+  const kobl=mode==='meg'&&isAcct()&&!me.app_metadata?.providers?.includes('google');
+  const goo=kobl?'<div id="gokobl" hidden><h3>Koble til Google</h3><p class="small muted">Da kan du logge inn med både e-post og Google. Det er samme konto, og du beholder alt.</p><p id="goob"><button class="btn ghost" id="goo" style="width:100%">'+GLOGO+'Fortsett med Google</button></p></div>':/^(inn|ny)$/.test(mode)?'<p id="goob" hidden><button class="btn ghost" id="goo" style="width:100%">'+GLOGO+'Fortsett med Google</button></p>':'';
   const{el,close}=dialog(body+goo+'<p class="msg" id="amsg" aria-live="polite"></p>',{inn:'Logg inn',ny:'Opprett konto',glemt:'Glemt passord',nytt:'Nytt passord',meg:'Min konto'}[mode]);
   el.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>acct(b.dataset.m));el.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));
   $('#eye')&&($('#eye').onclick=e=>{const i=$('#ap'),show=i.type==='password';i.type=show?'text':'password';e.target.textContent=show?'Skjul':'Vis';e.target.setAttribute('aria-pressed',show)});
   const msg=t=>$('#amsg').textContent=t;
   // Vises av seg selv når Google er slått på i Supabase. En gjest får Google koblet til samme bruker og beholder resultatene
-  if(goo){const link=mode==='ny'&&!!me?.is_anonymous,keep=()=>{const n=$('#an2')?.value.trim();if(n?.length>=2){const q=P();q.name=n.slice(0,24);sv('prof',q)}};
-    googleOn().then(async on=>{const box=$('#goob');if(!box||!on)return;
+  if(goo){const link=kobl||mode==='ny'&&!!me?.is_anonymous,keep=()=>{if(kobl)return;const n=$('#an2')?.value.trim();if(n?.length>=2){const q=P();q.name=n.slice(0,24);sv('prof',q)}};
+    googleOn().then(async on=>{const box=$('#goob');if(!box||!on)return;if(kobl)$('#gokobl').hidden=false;
       try{const g=await gsi(),nonce=crypto.randomUUID(),h=new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(nonce)));if(!box.isConnected)return;
-        g.initialize({client_id:GOOGLE_ID,nonce:[...h].map(b=>b.toString(16).padStart(2,'0')).join(''),callback:async r=>{if(!box.isConnected)return;keep();msg('Logger inn …');
+        g.initialize({client_id:GOOGLE_ID,nonce:[...h].map(b=>b.toString(16).padStart(2,'0')).join(''),callback:async r=>{if(!box.isConnected)return;keep();msg(kobl?'Kobler til …':'Logger inn …');
           // En gjest beholder ID-en, så fremgangen må lagres herfra. syncProg åpner kontopanelet selv når brukernavnet mangler
-          try{await googleToken(r.credential,nonce,link);if(box.isConnected)close();if(link)await syncProg();toast('Du er logget inn.')}
-          catch(e){if(e.code==='identity_already_exists'){acct('inn');toast('Du har alt en konto med denne Google-brukeren. Logg inn med Google her.')}else msg(aerr(e))}}});
+          try{await googleToken(r.credential,nonce,link);if(box.isConnected)close();if(link)await syncProg();if(kobl)acct('meg');toast(kobl?'Google er koblet til. Du kan logge inn med både e-post og Google.':'Du er logget inn.')}
+          catch(e){if(e.code==='identity_already_exists'&&kobl)msg(GOPPTATT);else if(e.code==='identity_already_exists'){acct('inn');toast('Du har alt en konto med denne Google-brukeren. Logg inn med Google her.')}else msg(aerr(e))}}});
         box.textContent='';box.hidden=false;g.renderButton(box,{theme:'filled_blue',size:'large',shape:'pill',text:'continue_with',locale:'no',width:Math.min(400,$('#af').offsetWidth)})}
       catch(e){console.warn('Googles knapp ble ikke lastet',e);box.hidden=false}});
     $('#goo').onclick=async()=>{keep();const o={provider:'google',options:{redirectTo:location.origin+location.pathname}};
