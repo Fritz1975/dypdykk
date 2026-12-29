@@ -1,4 +1,4 @@
--- «Hva synes du om Dypdykk?»: 1–5 stjerner og valgfri kommentar, én gang per spiller og runde. Runden er dagen kortet vises (VURDER i js/online.js).
+-- «Hva synes du om Dypdykk?»: 1–5 stjerner og valgfri kommentar, én gang per spiller og runde. Runden er siste dag kortet vises (VURDER i js/online.js).
 -- Tabellen er lukket for alle; svar sendes og leses bare gjennom funksjonene. user_id brukes bare til å hindre dobbeltsvar og vises ikke i panelet.
 create table if not exists dyp.feedback (
   round date not null,

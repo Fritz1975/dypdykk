@@ -138,7 +138,7 @@ function spillere(b,D){const s=D.spill;if(!s){b.innerHTML='<p>Spillerstatistikke
    <p class="small muted">Gjelder Dypdykk. Én spiller per bruker-ID med resultat i dagens dykk eller kategorier. Ny betyr første registrerte spilledag. Samme person kan ha flere ID-er.</p>`;bindBars(b)}
 function vurderinger(b,D){const v=D.vurd,stj=n=>`<span style="color:var(--gul)" role="img" aria-label="${n} av 5 stjerner">${'★'.repeat(n)}${'☆'.repeat(5-n)}</span>`;
   if(!v){b.innerHTML='<p>Vurderingene kunne ikke hentes akkurat nå.</p>';return}
-  if(!v.n){b.innerHTML='<p>Ingen har svart ennå. Spørsmålet vises etter dagens dykk 30. desember.</p>';return}
+  if(!v.n){b.innerHTML='<p>Ingen har svart ennå. Spørsmålet vises etter dagens dykk 29. og 30. desember.</p>';return}
   b.innerHTML=`<div class="kpi" style="margin-top:0"><div><span class="small muted">Snitt</span><b>${(+v.snitt).toLocaleString('nb-NO',{maximumFractionDigits:1})} av 5</b></div><div><span class="small muted">Antall svar</span><b>${fmt(v.n)}</b></div></div>
    ${tab(['Stjerner','Antall','Andel'],v.fordeling.map((n,i)=>[stj(5-i),fmt(n),pst(n,v.n)]))}
    <h2>Svarene</h2>${v.svar.map(x=>{const[t,d]=kl(x.t);return `<div class="card" style="margin-top:12px">${stj(x.stars)} <span class="small muted">${d} kl. ${t}</span><p style="margin:6px 0 0;white-space:pre-wrap;overflow-wrap:anywhere">${x.comment?esc(x.comment):'<span class="muted">Ingen kommentar</span>'}</p></div>`}).join('')}
