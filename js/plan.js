@@ -3,7 +3,7 @@ const PLAN={start:'2026-12-27',ids:[
 ["plante","ost","skuespiller","dataspillps","instrument"], // 2026-12-27
 ["byverden","kjokken","fotballklubb","restaurant","superhelt"], // 2026-12-28
 ["tvserie","fisk","spillsport","dessert","jentenavn"], // 2026-12-29
-["bok","filmscifi","leke","nettsted","spillfigur"], // 2026-12-30
+["bok","norskfilm","leke","nettsted","spillfigur"], // 2026-12-30
 ["reality","mobilspill","burger","butikk","fjord"], // 2026-12-31
 ["politikerno","bilmodell","artist","anime","bibel"], // 2027-01-01
 ["insekt","drikke","fornoyelse","klesmerke","filmmusikal"], // 2027-01-02

@@ -71,7 +71,7 @@ const icon=c=>`<svg viewBox="0 0 56 56" aria-hidden="true">${IC[c]||IC.blanding}
 /* ---------- svarbanker ---------- */
 let IDX=[];const BANK={};
 // Spørsmål med færre enn 30 godkjente svar står på pause (under arbeid) og brukes ikke i runder
-const MINN=30,live=()=>IDX.filter(b=>!b.retired&&b.n>=MINN&&b.k!=='D');   // D: for smale, spilles bare i gamle runder i arkivet
+const MINN=30,live=()=>IDX.filter(b=>b.id!=='filmdansk'&&!b.retired&&b.n>=MINN&&b.k!=='D');   // D: for smale, spilles bare i gamle runder i arkivet
 const TIER={vanlig:{n:'Vanlig svar',p:100},mindre:{n:'Mindre vanlig',p:200},sjelden:{n:'Sjeldent svar',p:400},gull:{n:'Gullsvar',p:1000},ingen:{n:'Ingen poeng',p:0}};
 // Redaksjonelt anslag, fast for hver bankversjon: banken er sortert etter hvor sannsynlig det er at nordmenn kommer på svaret
 // (egen rekkefølge, visninger på norsk Wikipedia og antall språk). Grensene v og m og gullkandidatene g er regnet ut på forhånd.
@@ -542,6 +542,11 @@ V.redaktor=()=>{
 /* ---------- oppstart ---------- */
 async function boot(d){
   if(!S.run&&d?.run)S.run=d.run;
+  // Bytt bare ubesvarte filmspørsmål i dagens påbegynte runde.
+  if(S.run?.kind==='daily'&&S.run.key==='2026-12-30'&&S.run.phase!=='end'&&Array.isArray(S.run.ids)&&!S.run.ids.includes('norskfilm')){
+    const r=S.run,j=r.ids.findIndex((id,i)=>i>=r.ans.length&&['filmscifi','filmdansk'].includes(id));
+    if(j>=0){r.ids[j]='norskfilm';if(j===r.i){r.draft='';r.miss=[]}saveRun()}
+  }
   sndToggle($('#sndf'));
   try{await loadIdx()}catch{app.innerHTML='<div class="wrap sec"><h2>Svarbankene kunne ikke lastes</h2><p>Last siden på nytt for å prøve igjen.</p></div>';return}
   if(S.run&&S.run.phase!=='end'&&S.run.kind==='daily'&&S.run.key!==today())S.run=null;
