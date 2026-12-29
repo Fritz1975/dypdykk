@@ -200,7 +200,19 @@ function themeIds(cat,lvl,seed=Math.random()+'',n=5){const r=rng(seed),pool=live
 
 const S={run:ld('run',null)};
 const saveRun=()=>{sv('run',S.run);window.claude?.hot?.snapshot?.(()=>({run:S.run}))};
+function dailyOverview(){
+ const day=today();
+ const {el}=dialog(`<h2>Dagens dykk</h2><div id="tb"></div>
+ <p><a href="#admin-spillere" class="btn teal sm">Administrer spillere</a></p>
+ <div class="qlist">${dailyIds(day).map((id,i)=>`<div class="qrow"><span class="num">${i+1}</span><b>${esc(meta(id).q)}</b></div>`).join('')}</div>
+ <div id="da"></div>`,'Dagens dykk');
+ el.classList.add('sheet');boardBox(el.querySelector('#tb'),day,10);dayAnswers(el.querySelector('#da'),day)
+}
 async function start(kind,key,ids,label,opt={}){
+  if(kind==='daily'){
+    await S.netReady;
+    try{if(await window.identifyViewer?.())return dailyOverview()}catch{return toast('Kunne ikke sjekke kontoen. Prøv igjen.')}
+  }
   const ov=diveIn(),t0=Date.now();
   try{
     await Promise.all(ids.map(loadBank));
@@ -229,6 +241,9 @@ function render(){curMap?.stop();curMap=null;clearInterval(S.tick);clearTimeout(
   document.querySelectorAll('[data-nav]').forEach(a=>{const on=a.dataset.nav===(room?{gd:'gruppedykk',duell:'duell',gruppe:'journal'}[room[1]]:V[h]?h:'hjem');on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
   document.body.dataset.view=room?'rom':h;
   app.classList.remove('enter');void app.offsetWidth;app.classList.add('enter');
+  if(h==='spill'&&S.run?.kind==='daily'&&window.dailyViewer?.()){
+    history.replaceState(null,'','#hjem');V.hjem();dailyOverview();return
+  }
   if(room){({gd:gdRoom,duell:duelRoom,gruppe:joinGroupLink})[room[1]](room[2].toUpperCase());scrollTo(0,0);return}
   const v=V[h]?h:'hjem';V[v]();if(v!=='spill')scrollTo(0,0)}
 addEventListener('hashchange',render);
@@ -245,7 +260,7 @@ function playNow(){const r=S.run;if(r&&r.phase!=='end'&&(r.kind!=='daily'||r.key
 
 // Talt opp 27.12.2026: 375 296 ulike svar i aktive spørsmål (tools/coverage.cjs), 2 167 693 svar og skrivemåter når arkivspørsmålene er med. Tell på nytt før tallene økes
 V.hjem=()=>{
-  const p=P(),ids=IDX.length?dailyIds(today()):[],done=p.done[today()],st=streak(p),rec=bestDaily(p),ny=isNew(p),dare=dareBox();
+  const p=P(),ids=IDX.length?dailyIds(today()):[],done=window.dailyViewer?.()||p.done[today()],st=streak(p),rec=bestDaily(p),ny=isNew(p),dare=window.dailyViewer?.()?'<p class="lead">Fem nye spørsmål venter ved midnatt.</p>':dareBox();
   app.innerHTML=`<section class="hero"><div class="hstage" id="st"></div><div class="hshade"></div><div class="hcopy wrap"><div class="hin">
     <span class="tag">Dagens dykk · ${esc(dnice(today()))}</span>
     <h1 class="wordmark">Dypdykk</h1><p class="slogan">Fem spørsmål. Hvor dypt kommer du?</p>
@@ -269,7 +284,7 @@ V.hjem=()=>{
     <div class="card mode sister"><h3>Prøv også Tidsdykk</h3><p>Søsterspillet om historie: grav deg ned gjennom jordlagene og finn de sjeldneste svarene fra fortiden.</p><a class="btn ghost" href="https://tidsdykk.no/">Gå til Tidsdykk ↗</a></div></div></div></section>`;
   const stg=$('#st'),wide=()=>innerWidth>=860;
   curMap=makeSea(stg,{hero:true,figs:[['me',coatOf(p)]],x:wide()?720:540,camAt:wide()?72:62,camK:.5,rope:false,trail:trailOf(p)});curMap.place('me',58,-10);
-  $('#go').onclick=done?showToday:playNow;if(done)$('#inv').onclick=invite;$('#cats').innerHTML=catCards(8);bindCats();
+  $('#go').onclick=window.dailyViewer?.()?dailyOverview:done?showToday:playNow;if(done)$('#inv').onclick=invite;$('#cats').innerHTML=catCards(8);bindCats();
   window.dayCount?.($('#cnt'))};
 // Første besøk: én knapp, og reglene kommer underveis i de to første spørsmålene
 const isNew=p=>!p.seen&&!p.hist.length&&!Object.keys(p.done).length;
@@ -552,8 +567,8 @@ async function boot(d){
   if(S.run&&S.run.phase!=='end'&&S.run.kind==='daily'&&S.run.key!==today())S.run=null;
   loadOrd();$('#playnow').onclick=e=>{e.preventDefault();playNow()};
   // Rom og sider med serverdata venter på spillserveren; resten vises med en gang
-  const net=window.netInit?.()||Promise.resolve(),h=location.hash.slice(1);
-  if(/^(gd|duell|gruppe)-/.test(h))await net;
+  const net=S.netReady=window.netInit?.()||Promise.resolve(),h=location.hash.slice(1);
+  if(/^(gd|duell|gruppe)-/.test(h)||h==='spill')await net;
   render();await net;
   if(window.NET?.ok&&/^(hjem|toppliste|journal|venner|gruppedykk|lagspill|profil|besok|meldinger|admin.*)?$/.test(location.hash.slice(1)))render()}
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});

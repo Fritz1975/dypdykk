@@ -4,6 +4,17 @@
 const SB_URL='https://kmenfavmejuyeconfhmm.supabase.co',SB_KEY='sb_publishable_JI6EmxGC6q4NwyXDgMhPUA_PUCMp-xE',SISTER='https://tidsdykk.no';
 // I Claude-forhåndsvisningen blokkeres eksterne servere. Da blir NET.ok false, og spillet sier ærlig at nettfunksjonene ikke virker der.
 var NET={ok:false,off:0};let sb=null,me=null;
+let ownerId=null;
+function dailyViewer(){return !!ownerId&&ownerId===me?.id}
+async function identifyViewer(){
+ const id=me?.id;
+ if(!id||me.is_anonymous)return false;
+ if(dailyViewer())return true;
+ const {data,error}=await sb.schema('public').rpc('is_admin');
+ if(error||id!==me?.id)throw Error('Kunne ikke bekrefte konto');
+ ownerId=data===true?id:null;
+ return dailyViewer()
+}
 async function netInit(){
   if(!window.supabase)return;
   try{sb=supabase.createClient(SB_URL,SB_KEY,{auth:{persistSession:true,detectSessionInUrl:true},db:{schema:'dyp'}});
@@ -23,8 +34,11 @@ async function netInit(){
   sb.auth.onAuthStateChange((ev,s)=>{const was=me?.id;me=s?.user||null;
     if(was!==me?.id&&$('.panel[data-score-notice]'))$('.panel .x')?.click();
     if(ev==='PASSWORD_RECOVERY')setTimeout(()=>acct('nytt'),0);
-    if(me&&me.id!==was&&!me.is_anonymous)setTimeout(()=>syncProg().catch(console.warn),0);drawAcct()});
-  if(isAcct())syncProg().catch(console.warn);drawAcct();
+    if(me&&me.id!==was&&!me.is_anonymous)setTimeout(async()=>{try{await identifyViewer();await syncProg();if(dailyViewer()&&location.hash==="#spill"&&S.run?.kind==="daily")render()}catch(e){console.warn(e)}},0);drawAcct()});
+  if(isAcct()){
+    try{await identifyViewer()}catch(e){console.warn(e)}
+    syncProg().catch(console.warn)
+  }drawAcct();
   if(isAcct()&&ld('guest-upgrade','')===me.id)setTimeout(()=>acct('nytt'),0);
   countVisit();document.addEventListener('visibilitychange',countVisit)}
 // Besøksteller: serveren får bare datoen for forrige besøk, aldri hvem det er. Ikke fra testkjøring på egen maskin.
@@ -71,7 +85,7 @@ async function syncProg(){
   // Kontoen er ny her (opprettet i Dypdykk): det delte navnet lagres så Tidsdykk ser det også
   if(!pp)await pub().upsert({id:me.id,name:shName(m.name)}).then(r=>r.error&&console.warn(r.error));
   // Dagens dykk spilt før innlogging kommer med på topplisten
-  if(m.done[today()])await rpc('submit_daily',{p_day:today(),p_pts:m.done[today()].pts,p_answers:[]}).catch(()=>{});
+  if(!dailyViewer()&&m.done[today()])await rpc('submit_daily',{p_day:today(),p_pts:m.done[today()].pts,p_answers:[]}).catch(()=>{});
   if(/^(hjem|journal|profil|toppliste|venner|admin.*)?$/.test(location.hash.slice(1)))render();
   legacyAsk();window.revisedScores?.();if(!m.name)acct('meg')}
 const pub=()=>sb.schema('public').from('profiles'),shName=n=>((n||'').trim().length>=2?n.trim():'Dykker').slice(0,24);
@@ -213,7 +227,7 @@ function acct(mode=isAcct()?'meg':'inn'){
     catch(err){msg(aerr(err))}btn.disabled=false}}
 
 /* dagsresultat, antall dykkere og toppliste */
-function submitDaily(r){if(!NET.ok||r.kind!=='daily'||r.practice)return Promise.resolve();
+function submitDaily(r){if(dailyViewer()||!NET.ok||r.kind!=='daily'||r.practice)return Promise.resolve();
   return ensureUser().then(()=>rpc('submit_daily',{p_day:r.key,p_pts:r.pts,p_answers:r.ans.map((a,i)=>({id:r.ids[i],name:a.a?.name||null,tier:a.tier,pts:a.pts,miss:a.misses?.length||0,fix:a.corrected?1:0,undo:a.undo||0}))})).catch(e=>console.warn('Resultatet ble ikke lagret på serveren',e))}
 function countUp(el,n,ms=1200){const t0=performance.now();const f=t=>{const k=calm()?1:Math.min(1,(t-t0)/ms);el.textContent=fmt(n*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
 async function dayCount(el){if(!NET.ok||!el)return;try{const[n,top]=await Promise.all([rpc('day_count',{p_day:today()}),rpc('day_board',{p_day:today()})]);if(!el.isConnected)return;

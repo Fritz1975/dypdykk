@@ -543,8 +543,8 @@ document.getElementById('lg').innerHTML=LOGO;
 
 </script>
 <script src="js/plan.js?v=36"></script>
-<script src="js/app.js?v=54"></script>
-<script src="js/online.js?v=45"></script>
+<script src="js/app.js?v=55"></script>
+<script src="js/online.js?v=46"></script>
 <script src="js/duell.js?v=36"></script>
 <script>
 /* Dypdykk – havliv. Bare i forsiden, egne solodykk og journalen. */
@@ -1585,6 +1585,7 @@ diveIn=function(){
 addEventListener('pagehide',()=>{if(S.run?.draft&&!S.run.saved&&$('#in'))saveRun()});
 const firstPlay=playNow;
 playNow=function(){
+ if(dailyViewer())return dailyOverview();
  const r=S.run;
  if(r?.kind==='daily'&&!r.practice&&r.key===today()&&!P().done[today()]&&r.phase!=='end'){location.hash='spill';return}
  firstPlay()
@@ -1694,6 +1695,6 @@ function install(){
 new MutationObserver(install).observe(app,{childList:true});install();
 })();
 </script>
-<script src="js/admin.js?v=4"></script>
+<script src="js/admin.js?v=5"></script>
 </body>
 </html>

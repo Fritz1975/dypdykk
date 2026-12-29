@@ -130,12 +130,27 @@ function kart(b,D){A.map?.remove();A.map=null;
     navnene();if(A.sted&&punkt[A.sted])velg(A.sted,true)
   }).catch(e=>{console.warn(e);const el=b.querySelector('#akart');if(el)el.outerHTML='<p class="card">Kartet kunne ikke lastes. Listen viser de samme tallene.</p>'})}
 
-function spillere(b,D){const s=D.spill;if(!s){b.innerHTML='<p>Spillerstatistikken kunne ikke hentes akkurat nå.</p>';return}
+async function dagensListe(b){
+ const box=document.createElement('section'),day=oslo();
+ box.className='card';box.style.marginBottom='18px';b.prepend(box);
+ const paint=({total,rows})=>{
+  box.innerHTML=`<h2>Dagens dykk · ${fmt(total)} spillere</h2>`+rows.map(x=>`<div class="row" style="padding:10px 0"><strong>${esc(x.name)}</strong><span class="small">${fmt(x.pts)} m · ${new Date(x.time).toLocaleTimeString('nb-NO',{timeZone:'Europe/Oslo'})}</span><button class="btn ghost sm" style="margin-left:auto;color:#ff9898">Fjern</button></div>`).join('');
+  box.querySelectorAll('button').forEach((btn,i)=>btn.onclick=async()=>{
+   const x=rows[i];
+   if(!confirm(`Slett dagens resultat for ${x.name} (${x.pts} m)? Spillertallet går ned med én. Konto og tidligere dager beholdes. Dette kan ikke angres.`))return;
+   box.querySelectorAll('button').forEach(z=>z.disabled=true);
+   try{const next=await rpc('daily_moderate',{p_day:day,p_uid:x.uid,p_time:x.time});A.t=0;A.data=null;paint(next);if(box.isConnected)vis('admin-spillere')}
+   catch{box.textContent='Kunne ikke bekrefte sletting. Trykk Oppdater for å hente dagens liste.'}
+  })
+ };
+ try{paint(await rpc('daily_moderate',{p_day:day}))}catch{box.textContent='Kunne ikke hente dagens spillere.'}
+}
+function spillere(b,D){const s=D.spill;if(!s){b.innerHTML='<p>Spillerstatistikken kunne ikke hentes akkurat nå.</p>';dagensListe(b);return}
   const dd=[...s.days].reverse(),i=s.days[0];
   b.innerHTML=`<div class="kpi" style="margin-top:0">${[['Unike spillere',s.players],['Med konto',s.players-s.guests],['Gjester',s.guests],['Aktive i dag',i.active],['Nye i dag',i.fresh]].map(([t,v])=>`<div><span class="small muted">${t}</span><b>${tall(v)}</b></div>`).join('')}</div>
    <div class="card" style="margin-top:16px"><h2>Spillere per dag</h2>${bars(dd.map(x=>({d:x.day,v:[+x.fresh,+x.returning_players]})),r=>`${dag(r.d)}: ${fmt(r.v[0]+r.v[1])} aktive, ${fmt(r.v[0])} nye og ${fmt(r.v[1])} tilbake`)}<p class="key"><span>Tilbake</span><span>Nye</span></p></div>
    ${tab(['Dag','Aktive','Nye','Tilbake','Andel tilbake'],s.days.map(x=>[dag(x.day),fmt(+x.active),fmt(+x.fresh),fmt(+x.returning_players),x.active?pst(x.returning_players,x.active):'–']))}
-   <p class="small muted">Gjelder Dypdykk. Én spiller per bruker-ID med resultat i dagens dykk eller kategorier. Ny betyr første registrerte spilledag. Samme person kan ha flere ID-er.</p>`;bindBars(b)}
+   <p class="small muted">Gjelder Dypdykk. Én spiller per bruker-ID med resultat i dagens dykk eller kategorier. Ny betyr første registrerte spilledag. Samme person kan ha flere ID-er.</p>`;bindBars(b);dagensListe(b)}
 function vurderinger(b,D){const v=D.vurd,stj=n=>`<span style="color:var(--gul)" role="img" aria-label="${n} av 5 stjerner">${'★'.repeat(n)}${'☆'.repeat(5-n)}</span>`;
   if(!v){b.innerHTML='<p>Vurderingene kunne ikke hentes akkurat nå.</p>';return}
   if(!v.n){b.innerHTML='<p>Ingen har svart ennå. Spørsmålet vises etter dagens dykk 29. og 30. desember.</p>';return}
