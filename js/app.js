@@ -270,8 +270,6 @@ V.hjem=()=>{
     <p class="sub"${ny?' hidden':''}><a href="#gruppedykk">Dykk med venner</a> · <a href="#duell">Dykkerduell</a></p>
     <div class="status"><span class="pill" id="cnt" hidden></span>${st?`<span class="pill">${bubbles(st)} ${st} ${st===1?'dag':'dager'} på rad</span>`:''}${rec?`<span class="pill">Dykkerrekord ${fmt(rec)} m</span>`:''}${done?`<span class="pill">I dag: ${fmt(done.pts)} m</span>`:''}</div>
   </div></div></section>
-  ${today()==='2026-12-30'&&!p.vurdert?`<section class="wrap vpost"><svg viewBox="-128 -46 216 100" aria-hidden="true">${diver('vd',coatOf(p))}</svg>
-    <p><b>Hei, dykker!</b>Ta dagens dykk, og fortell oss etterpå hva du synes om Dypdykk. Ærlige svar hjelper oss å gjøre spillet bedre.</p></section>`:''}
   <section class="sec"><div class="wrap"><ul class="tall" aria-label="Dypdykk i tall">${[['3 mill.+','mulige svar og skrivemåter'],['1,5 mill.+','ulike svarnavn'],[fmt(live().length),'ulike spørsmål']].map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('')}</ul><h2>Slik dykker du</h2><div class="steps">
     <div class="card step"><span class="n">1</span><b>Skriv ett svar</b>Fem spørsmål med hundrevis av riktige svar hver. Du har 25 sekunder. Står svaret ikke i svarbanken, prøver du bare igjen så mange ganger du vil.</div>
     <div class="card step"><span class="n">2</span><b>Sjeldent gir dybde</b>Vanlig svar gir 100 meter, mindre vanlig 200 og sjeldent 400. Hvert spørsmål har ett skjult gullsvar som gir 1 000. Et vanlig svar er like riktig – det er bare flere som kommer på det.</div>
@@ -285,9 +283,11 @@ V.hjem=()=>{
     <div class="card mode"><h3>Tidligere dykk</h3><p>Spill dagsrunder du har gått glipp av, som øving.</p><a class="btn ghost" href="#arkiv">Åpne arkivet</a></div>
     <div class="card mode sister"><h3>Prøv også Tidsdykk</h3><p>Søsterspillet om historie: grav deg ned gjennom jordlagene og finn de sjeldneste svarene fra fortiden.</p><a class="btn ghost" href="https://tidsdykk.no/">Gå til Tidsdykk ↗</a></div></div></div></section>`;
   const stg=$('#st'),wide=()=>innerWidth>=860;
-  curMap=makeSea(stg,{hero:true,figs:[['me',coatOf(p)]],x:wide()?720:540,camAt:wide()?72:62,camK:.5,rope:false,trail:trailOf(p)});curMap.place('me',58,-10);
+  curMap=makeSea(stg,{hero:true,figs:[['me',coatOf(p)]],x:wide()?720:540,camAt:wide()?72:62,camK:.5,rope:false,trail:trailOf(p)});curMap.place('me',58,-10);if(today()==='2026-12-30')ropBoble();
   $('#go').onclick=window.dailyViewer?.()?dailyOverview:done?showToday:playNow;if(done)$('#inv').onclick=invite;$('#cats').innerHTML=catCards(8);bindCats();
   window.dayCount?.($('#cnt'))};
+// Midlertidig 30. desember: fast snakkeboble i samme gruppe som kroppen, så den følger svevingen. Dreies tilbake 10 grader fordi dykkeren ligger på skrå
+function ropBoble(){$('#st .dvb').insertAdjacentHTML('beforeend',`<g transform="rotate(10)"><g class="rop"><path d="M40-60l-4 30 28-30z"/><rect x="-78" y="-166" width="236" height="110" rx="30"/><text x="40" y="-131">Vurder Dypdykk</text><text x="40" y="-105">etter dagens dykk!</text><text class="rs" x="40" y="-74">★★★★★</text></g></g>`)}
 // Første besøk: én knapp, og reglene kommer underveis i de to første spørsmålene
 const isNew=p=>!p.seen&&!p.hist.length&&!Object.keys(p.done).length;
 const bubbles=n=>`<span class="bubs3" aria-hidden="true">${'<i></i>'.repeat(Math.min(3,n))}</span>`;
