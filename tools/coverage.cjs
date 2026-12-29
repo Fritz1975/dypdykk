@@ -25,7 +25,23 @@ for(const f of fs.readdirSync(M.ROOT+'/tools/test').filter(f=>f.endsWith('.txt')
    for(const v of ['JPG','Jean Paul','Jean-Paul','Jean Pual','Jean Paul Gaultier'])assert.equal(actual.judge(b,v).a.name,'Jean Paul Gaultier');
    for(const v of ['Jean','Paul','helt tilfeldig'])assert(!actual.judge(b,v)?.a);
   }
+  if(id==='restaurant'){
+   const baker=actual.judge(b,'baker nordby')?.a;
+   assert.equal(baker?.name,'Baker Nordby');
+   for(const text of ['BAKER NORDBY','BakerNordby','Baker-Nordby','Baker Norby','Baker Norbdy','Baker Nordbi','Nordby bakeri','Baker Nordby Triaden','Baker Nordby Metro']){
+    const a=actual.judge(b,text)?.a;
+    assert.equal(a?.q,baker.q,text);assert.equal(a.tier,baker.tier,text);
+   }
+   for(const text of ['Baker Hansen','Baker Brun','Baker Jørgensen'])assert.notEqual(actual.judge(b,text).a.q,baker.q);
+   for(const text of ['kafé','bakeri','kaffe','restaurant','Baker','Nordby'])assert(!actual.judge(b,text)?.a,text);
+  }
   const probes={
+   restaurant:'Baker Nordby|Åpent Bakeri|Kaffebønna|Kanelsnurren|Baker Klausen|WB Samson|Peppes|Bastard Burgers|Fattigmann|Kverneriet|Råde Bakeri|Bislett Kebab House|Dromedar',
+   leke:'Bionicle|Kanonball|Boksen går|Hot Wheels',
+   bok:'Snøsøsteren|Vaffelhjarte|Ti kniver i hjertet',
+   filmscifi:'Interstellar|Dune 2|Tilbake til fremtiden',
+   nettsted:'Dypdykk.no|Tidsdykk.no|Helsenorge|SNL',
+   spillfigur:'Waluigi|Squirtle|Fishstick|Daxter',
    tvserie:"Skam|Rådebank|Raadebank|Side om side|Førstegangstjenesten|Nytt på nytt|Lilyhammer|Hjem til jul|Pørni|Exit|Ragnarok|Vikingane|Norsemen|Makta|Flus|Dagsrevyen|Klassen|Lik meg|Hvite gutter|Helt perfekt|Kongen befaler|Fleksnes fataliteter|Fleksnes|Hotel Cæsar|Hotel Caesar|Neste sommer|Kampen for tilværelsen|Dag|Jul i Blåfjell|Snøfall|The Last of Us|The Office|Stranger Things|The Boys|The Walking Dead|The Bear|Wednesday|Game of Thrones|GOT|Outer Banks|OBX",
    fisk:"Laks|Ørret|Aure|Sei|Torsk|Makrell|Kveite|Abbor|Røye|Breiflabb|Gullfisk|Sik|Steinbit|Sjøørret|Skrei|Uer|Tunfisk|Sverdfisk|Berggylte|Gjedde|Mort|Gjørs|Suter|Karuss|Sørv|Brasme|Harr|Lake|Ørekyt|Hork|Hvithai|Klovnefisk",
    spillsport:"FIFA|FIFA 23|EA Sports FC 24|FC 24|FC24|EA Sports FC 25|FC 25|FC25|EA Sports FC 26|FC 26|FC26|Wii Sports|Wii Sports Resort|Nintendo Switch Sports|Rocket League|NBA 2K|Football Manager|FM|Football Manager 2024|FM24|Steep|Riders Republic|Skate 3|Tony Hawk's Pro Skater|SSX|eFootball|Pro Evolution Soccer|PES|F1 24|NHL 24|Madden NFL 24|Punch-Out!!|Mario Tennis Aces|Mario Golf: Super Rush",

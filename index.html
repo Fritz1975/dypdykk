@@ -1030,7 +1030,7 @@ function improveBank(b,rows=[]){
  b.tt=null;improved.add(b);return b;
 }
 
-const extraFiles={"film":"3ffebc9621","dataspill":"aac861ab4d","tvserie":"33c72d0391","fotballspiller":"00e060d801","fotballklubb":"b3c86dc9d9","skuespiller":"8f213caafb","sang":"78fffa3a63","byverden":"2033fc2fc8","byeuropa":"f6df8dd940","bandverden":"c0dcee3b51","forfatterverden":"cc90f1ba40","dyr":"04dffcdf59","pattedyr":"b5c769fdce","fugl":"f8e57d8f2c","plante":"b767f08ad5","yrke":"5390e158c6","drikke":"626728929e","rett":"9623a14d3b","godteri":"a50485d8e9","figur":"5241833993","merkevare":"444e9d2ccd","bok":"52256a1f4d","fjellverden":"9b2de4a017","elvverden":"3c793219b4","innsjoverden":"583b08bec7","museumno":"db7d1cb31b","oyverden":"04edc48b4b","sprak":"61a8b1efcc","idrett":"a0b6c1fbd6","kjokken":"98f81e90f0","middag":"aaa0e4e0c9","superhelt":"28d9477fee","kunstner":"e375e54631","sanger":"d29b85cac2","fisk":"a1d8c7014f","spillsport":"e4139e248d","dessert":"ad02df2076","jentenavn":"40c380cc10","politiker":"b3edcff621","regissor":"e9bf399b41","komponist":"da40e5216a"};
+const extraFiles={"film":"45b16462d6","dataspill":"4921f787ec","tvserie":"51927ab673","fotballspiller":"00e060d801","fotballklubb":"b3c86dc9d9","skuespiller":"8f213caafb","sang":"78fffa3a63","byverden":"2033fc2fc8","byeuropa":"f6df8dd940","bandverden":"c0dcee3b51","forfatterverden":"cc90f1ba40","dyr":"04dffcdf59","pattedyr":"b5c769fdce","fugl":"f8e57d8f2c","plante":"b767f08ad5","yrke":"5390e158c6","drikke":"626728929e","rett":"9623a14d3b","godteri":"a50485d8e9","figur":"5241833993","merkevare":"444e9d2ccd","bok":"e5c1cafa57","fjellverden":"9b2de4a017","elvverden":"3c793219b4","innsjoverden":"583b08bec7","museumno":"db7d1cb31b","oyverden":"04edc48b4b","sprak":"61a8b1efcc","idrett":"a0b6c1fbd6","kjokken":"98f81e90f0","middag":"aaa0e4e0c9","superhelt":"28d9477fee","kunstner":"e375e54631","sanger":"d29b85cac2","fisk":"27a4e5cbb1","spillsport":"049beaabc9","dessert":"803434710a","jentenavn":"32cff72ee8","politiker":"b3edcff621","regissor":"e9bf399b41","komponist":"da40e5216a","restaurant":"190921b6dc","nettsted":"b93eaa6d48","spillfigur":"62101501a4","leke":"d22056f8ff","filmscifi":"789e677787"};
 const pendingBanks=new Map(),loadBase=loadBank;
 async function extendedRows(id){
  if(!Object.hasOwn(extraFiles,id))return {};
@@ -1043,6 +1043,12 @@ async function extendedRows(id){
 }
 // Keep the large catalogue out of the AI pool and the full edit-distance scan.
 const extraCriteria={
+ restaurant:'Skriv navnet på en restaurantkjede, kafékjede eller bakerikjede med kaféer. Flere avdelinger av samme kjede teller som ett svar.',
+ bok:'Skriv tittelen på en bok. Mange norske oversettelser og originaltitler er med.',
+ filmscifi:'Skriv tittelen på en science fiction-film.',
+ leke:'Skriv navnet på en leke eller en lek.',
+ nettsted:'Skriv navnet på en nettside eller nettjeneste.',
+ spillfigur:'Skriv navnet på en figur fra et dataspill.',
  tvserie:'Skriv tittelen på en TV-serie. Norske og originale titler kan være registrert på samme serie.',
  fisk:'Skriv navnet på en fisk eller en type fisk.',
  spillsport:'Skriv navnet på et sportsspill til PC eller konsoll. Du kan også prøve en bestemt årsutgave.',
