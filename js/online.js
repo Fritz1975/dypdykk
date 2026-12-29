@@ -136,8 +136,7 @@ const viaGoogle=s=>{try{return s.user.app_metadata.providers.includes('google')&
 const whereIn=g=>`<span class="ginn">${g?GLOGO+'Logget inn med Google':'Logget inn'} på både Dypdykk og Tidsdykk</span>`;
 // Googles egen knapp ligger på siden, så Google viser «dypdykk.no» i stedet for databaseadressen. Lastes den ikke, brukes knappen med videresending.
 const GOOGLE_ID='524771761004-shoq6bm6visqd3t4nbffjkon75qv3ek0.apps.googleusercontent.com';
-const GSI_KLAR=false; // settes til true når Google har tatt nettadressene i bruk (accounts.google.com/gsi/status svarer 200)
-const gsi=()=>!GSI_KLAR?Promise.reject('ikke tatt i bruk'):gsi.p||=new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://accounts.google.com/gsi/client?hl=no';s.onload=()=>window.google?.accounts?.id?ok(google.accounts.id):no(Error('Google mangler'));s.onerror=no;document.head.append(s)}).catch(e=>{gsi.p=null;throw e});
+const gsi=()=>gsi.p||=new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://accounts.google.com/gsi/client?hl=no';s.onload=()=>window.google?.accounts?.id?ok(google.accounts.id):no(Error('Google mangler'));s.onerror=no;document.head.append(s)}).catch(e=>{gsi.p=null;throw e});
 // supabase-js 2.49 kan ikke koble et Google-bevis til en gjest, så det kallet gjøres direkte
 async function googleToken(token,nonce,link){
   if(!link){const{error}=await sb.auth.signInWithIdToken({provider:'google',token,nonce});if(error)throw error;return}
