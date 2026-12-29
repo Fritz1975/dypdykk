@@ -253,14 +253,20 @@ async function boardBox(el,day,max){if(!el)return;if(!NET.ok){el.innerHTML=OFF;r
 // «Hva synes du om Dypdykk?» vises etter dagens dykk fra og med første til og med siste dag, til spilleren har svart eller takket nei.
 // Siste dag er også rundens navn på serveren, som tar imot den fra dagen før. Ny runde: sett nye datoer, høyst to dager
 const VURDER_FRA='2026-12-29',VURDER='2026-12-30';
-// Kommer midt på skjermen etter dykkeanimasjonen. Trykk utenfor lukker ikke, så en påbegynt kommentar ikke forsvinner
-function vurderBox(el,day){if(!el||day<VURDER_FRA||day>VURDER||!NET.ok||ld('vurdert')===VURDER)return;
-  setTimeout(function vis(){if(!el.isConnected||ld('vurdert')===VURDER)return;if($('.panel'))return setTimeout(vis,1000);
+// Kommer midt på skjermen etter dykkeanimasjonen. Bare krysset, Escape eller et sendt svar gjør den ferdig: forsvinner den på annen måte
+// (nytt vindu, annen side, lukket fane), kommer den tilbake på neste rolige side så lenge dagens ekte dykk er fullført.
+let vurderDag=null,vurderKlar=0;
+function vurderBox(el,day){if(el)vurderDag=day}
+setInterval(()=>{const v=document.body.dataset.view,d=vurderDag||(P().done[today()]&&today()),
+    klar=d>=VURDER_FRA&&d<=VURDER&&NET.ok&&!document.hidden&&ld('vurdert')!==VURDER&&P().vurdert!==VURDER&&!$('.panel,.divein')
+      &&(v==='resultat'?$('.rcard.show')&&!S.run?.practice:['hjem','kategorier','toppliste','journal','venner','arkiv'].includes(v));
+  vurderKlar=klar?vurderKlar+1:0;if(vurderKlar>1){vurderKlar=0;vurderVis()}},700);
+function vurderVis(){
     const{el:p,close}=dialog(`<form class="vur"><h2>Hva synes du om Dypdykk?</h2><p>Ærlige svar hjelper oss å utvikle Dypdykk videre. Det er helt frivillig, og navnet ditt vises ikke sammen med svaret.</p>
       <fieldset><legend class="sr">Antall stjerner</legend>${[1,2,3,4,5].map(n=>`<label><input type="radio" name="s" value="${n}" class="sr" aria-label="${n} av 5 stjerner"><span aria-hidden="true">★</span></label>`).join('')}</fieldset>
       <label for="vk">Kommentar (valgfritt)</label><textarea id="vk" class="f" rows="3" maxlength="1000" placeholder="Hva liker du, og hva kan bli bedre?"></textarea>
       <button class="btn cta">Send svar</button><p role="status" class="small"></p></form>`,'Hva synes du om Dypdykk?'),
-      f=$('form',p),b=$('.cta',f),st=$('[role=status]',f),x=$('.x',p),ferdig=()=>sv('vurdert',VURDER);
+      f=$('form',p),b=$('.cta',f),st=$('[role=status]',f),x=$('.x',p),ferdig=()=>{sv('vurdert',VURDER);const q=P();q.vurdert=VURDER;saveP(q)}; // følger kontoen til andre enheter
     p.classList.add('mid');p.tabIndex=-1;p.focus();$('.scrim').onclick=null;
     x.textContent='✕';x.onclick=()=>{ferdig();close()};p.onkeydown=e=>{if(e.key==='Escape')ferdig()};
     f.onchange=()=>st.textContent='';
@@ -269,8 +275,7 @@ function vurderBox(el,day){if(!el||day<VURDER_FRA||day>VURDER||!NET.ok||ld('vurd
       b.disabled=true;b.textContent='Sender …';
       try{await ensureUser();const ny=await rpc('feedback_send',{p_day:VURDER,p_stars:s,p_text:$('#vk',f).value.trim()});ferdig();
         f.innerHTML=`<h2>${ny?'Takk for svaret!':'Du har allerede svart'}</h2><p role="status">${ny?'Det hjelper oss å gjøre Dypdykk bedre.':'Det første svaret ditt er lagret. Takk!'}</p>`;$('.scrim')&&($('.scrim').onclick=close);p.focus()}
-      catch(err){console.warn(err);b.disabled=false;b.textContent='Send svar';st.textContent='Svaret ble ikke sendt. Sjekk nettet og prøv igjen.'}}
-  },1200)}
+      catch(err){console.warn(err);b.disabled=false;b.textContent='Send svar';st.textContent='Svaret ble ikke sendt. Sjekk nettet og prøv igjen.'}}}
 function submitCat(r){if(!NET.ok||r.kind!=='tema'||r.notime)return Promise.resolve();const[c,l]=r.key.split('-');
   return ensureUser().then(()=>rpc('submit_cat',{p_cat:c,p_lvl:+l,p_day:today(),p_pts:r.pts})).catch(e=>console.warn('Kategoriresultatet ble ikke lagret',e))}
 const weekStart=()=>addDays(today(),-((new Date().getDay()+6)%7));
