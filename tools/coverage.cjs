@@ -35,7 +35,19 @@ for(const f of fs.readdirSync(M.ROOT+'/tools/test').filter(f=>f.endsWith('.txt')
    for(const text of ['Baker Hansen','Baker Brun','Baker Jørgensen'])assert.notEqual(actual.judge(b,text).a.q,baker.q);
    for(const text of ['kafé','bakeri','kaffe','restaurant','Baker','Nordby'])assert(!actual.judge(b,text)?.a,text);
   }
+  if(id==='flyplass'){
+   for(const [city,short,code] of [['Sandefjord','Torp','TRF'],['Trondheim','Værnes','TRD']]){
+    const ref=actual.judge(b,city+' lufthavn, '+short).a;
+    for(const v of [short,code,city+' flyplass']){
+     const a=actual.judge(b,v).a;assert.equal(a.q,ref.q,v);assert.equal(a.tier,ref.tier,v);
+    }
+   }
+  }
   const probes={
+   selskap:'Equinor|Elkjøp|Baker Nordby|Orkla|Vipps',
+   selskapnorge:'Equinor|Elkjøp|Baker Nordby|Peppes Pizza',
+   flyplass:'Torp|Værnes|Flesland|Gardermoen|TRF|TRD',
+   handball:'Torbjørn Bergerud|Tobias Grøndahl',
    restaurant:'Baker Nordby|Åpent Bakeri|Kaffebønna|Kanelsnurren|Baker Klausen|WB Samson|Peppes|Bastard Burgers|Fattigmann|Kverneriet|Råde Bakeri|Bislett Kebab House|Dromedar',
    leke:'Bionicle|Kanonball|Boksen går|Hot Wheels',
    bok:'Snøsøsteren|Vaffelhjarte|Ti kniver i hjertet',
@@ -68,10 +80,10 @@ for(const f of fs.readdirSync(M.ROOT+'/tools/test').filter(f=>f.endsWith('.txt')
   count+=b.a.length+(b.catalogue?.size||0);
   for(const x of b.a)names.add(M.norm(x.name));
   if(b.catalogue)for(const [key,row] of b.catalogue){
-   assert.equal(actual.judge(b,row[1])?.a?.q,'Q'+row[0],id+' '+key);
+   assert.equal(actual.judge(b,row[1])?.a?.q,typeof row[0]==='number'?'Q'+row[0]:row[0],id+' '+key);
    names.add(key)
   }
  }
- assert(names.size>=800000, "Under 800 000 normaliserte navn i aktive banker");
+ assert(names.size>=1500000, "Under 1 500 000 normaliserte navn i aktive banker");
  console.log({covered,total,ok,missing,count,keys,names:names.size})
 })()

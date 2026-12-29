@@ -248,12 +248,12 @@ V.hjem=()=>{
     <span class="tag">Dagens dykk · ${esc(dnice(today()))}</span>
     <h1 class="wordmark">Dypdykk</h1><p class="slogan">Fem spørsmål. Hvor dypt kommer du?</p>
     ${done?`<div class="igjen"><b>Bra dykket! Vi ses i morgen?</b><span>Fem nye spørsmål venter ved midnatt. ${st?`Dykk da også, så har du ${st+1} dager på rad.`:'Hvor dypt kommer du da?'}</span></div>`
-      :'<p class="lead">2 millioner+ godkjente svar og skrivemåter. Finn de sjeldneste, og dykk dypere enn resten.</p>'}
+      :'<p class="lead">Over 1,5 millioner ulike svar. Finn de sjeldneste, og dykk dypere enn resten.</p>'}
     <div class="row">${done?'<button class="btn glass" id="go">Se dagens dykk</button><button class="btn cta" id="inv">Inviter en venn</button>':'<button class="btn cta" id="go">Start dagens dykk</button><a class="btn glass" href="#kategorier">Velg kategori</a>'}</div>
     <p class="sub"><a href="#gruppedykk">Dykk med venner</a> · <a href="#duell">Dykkerduell</a></p>
     <div class="status"><span class="pill" id="cnt" hidden></span>${st?`<span class="pill">${bubbles(st)} ${st} ${st===1?'dag':'dager'} på rad</span>`:''}${rec?`<span class="pill">Dykkerrekord ${fmt(rec)} m</span>`:''}${done?`<span class="pill">I dag: ${fmt(done.pts)} m</span>`:''}</div>
   </div></div></section>
-  <section class="sec"><div class="wrap"><ul class="tall" aria-label="Dypdykk i tall">${[['2 mill.+','mulige svar og skrivemåter'],['800 000+','ulike svar'],[fmt(live().length),'ulike spørsmål']].map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('')}</ul><h2>Slik dykker du</h2><div class="steps">
+  <section class="sec"><div class="wrap"><ul class="tall" aria-label="Dypdykk i tall">${[['3 mill.+','mulige svar og skrivemåter'],['1,5 mill.+','ulike svarnavn'],[fmt(live().length),'ulike spørsmål']].map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('')}</ul><h2>Slik dykker du</h2><div class="steps">
     <div class="card step"><span class="n">1</span><b>Skriv ett svar</b>Fem spørsmål med hundrevis av riktige svar hver. Du har 25 sekunder. Står svaret ikke i svarbanken, prøver du bare igjen så mange ganger du vil.</div>
     <div class="card step"><span class="n">2</span><b>Sjeldent gir dybde</b>Vanlig svar gir 100 meter, mindre vanlig 200 og sjeldent 400. Hvert spørsmål har ett skjult gullsvar som gir 1 000. Et vanlig svar er like riktig – det er bare flere som kommer på det.</div>
     <div class="card step"><span class="n">3</span><b>Se hvor dypt du kom</b>Etter hvert svar ser du hvor sjeldent det var, og dykkeren går ned. 5 000 meter er havets dypeste punkt.</div></div></div></section>
@@ -434,7 +434,7 @@ function drawCard(r){
   const al=()=>{const b=BANK[$('#as').value],t=norm($('#aq').value),hits=(t?b.a.filter(x=>x.keys.some(k=>k.includes(t))):b.a.slice(0,30)).slice(0,60);
     if(t&&b.catalogue){
       const exact=b.catalogue.get(t);
-      const item=([,name,i])=>({name,tier:['vanlig','mindre','sjelden'][i],why:'Wikidata'});
+      const item=([q,name,i])=>({name,tier:['vanlig','mindre','sjelden'][i],why:typeof q==='number'?'Wikidata':String(q).startsWith('ssb:')?'SSB':'U.S. Census Bureau'});
       if(exact){hits.unshift(item(exact));if(hits.length>60)hits.pop()}
       if(hits.length<60)for(const [key,row] of b.catalogue){
         if(key!==t&&key.includes(t))hits.push(item(row));
@@ -528,7 +528,7 @@ V.regler=()=>{app.innerHTML=`<section class="sec"><div class="wrap" style="max-w
 V.redaktor=()=>{
   const p=P();
   app.innerHTML=`<section class="sec"><div class="wrap"><h1>Redaktør</h1>
-  <p class="muted">Faktiske tall fra svarbankene. Svar med Wikidata-ID oppfyller spørsmålets kriterier der. De andre er redaksjonelle lister uten ekstern kilde. Bankene er kontrollert automatisk, ikke lest gjennom svar for svar. Nivå S, A og B er redaksjonelle vurderinger, ikke tall fra spillere, og bare de brukes i dagens dykk.</p>
+  <p class="muted">Faktiske tall fra svarbankene. Svar med Wikidata-ID oppfyller spørsmålets kriterier der. Vi bruker også offentlige registre og egne lister. Bankene er kontrollert automatisk, ikke lest gjennom svar for svar. Nivå S, A og B er redaksjonelle vurderinger, ikke tall fra spillere, og bare de brukes i dagens dykk.</p>
   <div class="kpi"><div><span class="small muted">Spørsmål</span><b>${IDX.length}</b></div><div><span class="small muted">Godkjente svar inkl. innlastede tillegg</span><b id="totalAnswers">${fmt(IDX.reduce((s,b)=>s+(BANK[b.id]?BANK[b.id].a.length+(BANK[b.id].catalogue?.size||0):b.n),0))}</b></div><div><span class="small muted">Kandidater</span><b>0</b></div><div><span class="small muted">Forslag fra deg</span><b>${p.reports.length}</b></div></div>
   <p><button class="btn teal" id="all">Last alle banker for varianter og uklare navn</button></p>
   <div class="scroll"><table><thead><tr><th>Spørsmål</th><th>Kategori</th><th>Nivå</th><th>Vurdering</th><th>Godkjente</th><th>Varianter</th><th>Uklare navn</th><th>Bygget</th></tr></thead><tbody id="tb"></tbody></table></div>
