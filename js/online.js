@@ -11,6 +11,8 @@ async function netInit(){
   catch(e){console.warn('Spillserveren svarer ikke',e);NET.ok=false;drawAcct();return}
   // Søsterlenken fra Tidsdykk har med en engangsnøkkel (#sso=nøkkel.bruker-id) som logger inn samme konto her
   const sso=location.hash.match(/sso=(\w+)\.([\w-]+)/);if(sso)history.replaceState(null,'',location.pathname+location.search);
+  // Google-kontoen er alt knyttet til en Dypdykk-konto: da er det innlogging, ikke ny konto, som trengs
+  if(/error_code=identity_already_exists/.test(location.hash+location.search)){history.replaceState(null,'',location.pathname);setTimeout(()=>{acct('inn');toast('Du har alt en konto med denne Google-brukeren. Logg inn med Google her.')},600)}
   const restored=await sb.auth.getSession();
   if(restored.error){console.warn('Økten kunne ikke hentes',restored.error);return}
   let s=restored.data.session;
@@ -71,7 +73,7 @@ async function syncProg(){
   // Dagens dykk spilt før innlogging kommer med på topplisten
   if(m.done[today()])await rpc('submit_daily',{p_day:today(),p_pts:m.done[today()].pts,p_answers:[]}).catch(()=>{});
   if(/^(hjem|journal|profil|toppliste|venner|admin.*)?$/.test(location.hash.slice(1)))render();
-  legacyAsk();window.revisedScores?.()}
+  legacyAsk();window.revisedScores?.();if(!m.name)acct('meg')}
 const pub=()=>sb.schema('public').from('profiles'),shName=n=>((n||'').trim().length>=2?n.trim():'Dykker').slice(0,24);
 function mergeProg(p,s){
   const cats={...(s.cats||{})};for(const[k,v]of Object.entries(p.cats))cats[k]=Math.max(cats[k]||0,v);
@@ -127,22 +129,29 @@ function drawAcct(){const box=$('#acct');if(!box)return;box.hidden=!NET.ok;const
   $('#am')&&($('#am').onclick=()=>acct('meg'));$('#ai')&&($('#ai').onclick=()=>acct('inn'));$('#an')&&($('#an').onclick=()=>acct('ny'))}
 const AERR={'Invalid login credentials':'Feil e-post eller passord.','User already registered':'Det finnes allerede en konto med denne e-posten. Logg inn i stedet.','Password should be at least 6 characters.':'Passordet må ha minst 6 tegn.','Email rate limit exceeded':'For mange e-poster sendt. Vent litt og prøv igjen.','Unable to validate email address: invalid format':'E-postadressen ser ikke riktig ut.'};
 const aerr=e=>AERR[e?.message]||e?.message||'Noe gikk galt. Prøv igjen.';
+const googleOn=()=>googleOn.p||=fetch(SB_URL+'/auth/v1/settings',{headers:{apikey:SB_KEY}}).then(r=>r.json()).then(x=>!!x.external?.google).catch(()=>false);
 function acct(mode=isAcct()?'meg':'inn'){
   if(!NET.ok){toast('Kontoer virker ikke i denne visningen.');return}
   const p=P(),em=`<label for="ae" class="small">E-post</label><input id="ae" class="f" type="email" autocomplete="email" required>`,
     pw=nw=>`<label for="ap" class="small">Passord${nw?' (minst 6 tegn)':''}</label><div class="pwrow"><input id="ap" class="f" type="password" autocomplete="${nw?'new-password':'current-password'}" minlength="6" required><button type="button" class="btn ghost sm" id="eye" aria-pressed="false">Vis</button></div>`;
   const body={
     inn:`<h2>Logg inn</h2><form id="af" class="aform">${em}${pw(0)}<button class="btn cta">Logg inn</button></form><p class="small"><button class="lnk" data-m="glemt">Glemt passord?</button></p><p>Ny her? <button class="lnk" data-m="ny">Opprett konto</button></p>`,
-    ny:`<h2>Opprett konto</h2><p class="small muted">Med konto følger dykkerjournalen, streaken og samlingen deg mellom enheter, du får ditt eget navn på topplisten, og du kan bli med i vennegrupper.</p><form id="af" class="aform"><label for="an2" class="small">Brukernavn</label><input id="an2" class="f" type="text" minlength="2" maxlength="24" required value="${esc(p.name)}" autocomplete="nickname">${em}${me?.is_anonymous?'<p class="small">Du beholder resultatene dine. Velg passord etter at e-postadressen er bekreftet.</p>':pw(1)}<button class="btn cta">Opprett konto</button></form><p>Har du konto? <button class="lnk" data-m="inn">Logg inn</button></p>`,
+    ny:`<h2>Opprett konto</h2><p class="small muted">Med konto følger dykkerjournalen, streaken og samlingen deg mellom enheter, du får ditt eget navn på topplisten, og vennegruppene dine følger med.</p><form id="af" class="aform"><label for="an2" class="small">Brukernavn</label><input id="an2" class="f" type="text" minlength="2" maxlength="24" required value="${esc(p.name)}" autocomplete="nickname">${em}${me?.is_anonymous?'<p class="small">Du beholder resultatene dine. Velg passord etter at e-postadressen er bekreftet.</p>':pw(1)}<button class="btn cta">Opprett konto</button></form><p>Har du konto? <button class="lnk" data-m="inn">Logg inn</button></p>`,
     glemt:`<h2>Glemt passord</h2><p class="small muted">Du får en e-post med en lenke for å velge nytt passord.</p><form id="af" class="aform">${em}<button class="btn cta">Send lenke</button></form><p><button class="lnk" data-m="inn">Tilbake</button></p>`,
     nytt:`<h2>Velg nytt passord</h2><form id="af" class="aform">${pw(1)}<button class="btn cta">Lagre passord</button></form>`,
     meg:`<div class="who">${avatar(coatOf(p),56)}<div><h2 style="margin:0">${esc(p.name||'Min konto')}</h2><p class="small muted" style="margin:0">Innlogget som ${esc(me?.email||'')}</p></div></div>
       <p class="row"><a class="btn ghost sm" href="#journal">Dykkerjournal</a><a class="btn ghost sm" href="#venner">Vennegrupper</a><a class="btn ghost sm" href="#toppliste">Toppliste</a><a class="btn ghost sm" id="avis" href="#admin" hidden>Adminpanel</a></p>
       <form id="af" class="aform"><label for="an2" class="small">Brukernavn</label><input id="an2" class="f" type="text" minlength="2" maxlength="24" required value="${esc(p.name)}"><label class="chk"><input type="checkbox" id="apub"> Vis meg på de offentlige topplistene</label><p class="small muted" style="margin:0">Navnet og synligheten gjelder både Dypdykk og Tidsdykk.</p><button class="btn">Lagre</button></form><p><button class="btn ghost" id="out">Logg ut</button></p>`}[mode];
-  const{el,close}=dialog(body+'<p class="msg" id="amsg" aria-live="polite"></p>',{inn:'Logg inn',ny:'Opprett konto',glemt:'Glemt passord',nytt:'Nytt passord',meg:'Min konto'}[mode]);
+  const goo=/^(inn|ny)$/.test(mode)?'<p id="goob" hidden><button class="btn ghost" id="goo" style="width:100%">Fortsett med Google</button></p>':'';
+  const{el,close}=dialog(body+goo+'<p class="msg" id="amsg" aria-live="polite"></p>',{inn:'Logg inn',ny:'Opprett konto',glemt:'Glemt passord',nytt:'Nytt passord',meg:'Min konto'}[mode]);
   el.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>acct(b.dataset.m));el.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));
   $('#eye')&&($('#eye').onclick=e=>{const i=$('#ap'),show=i.type==='password';i.type=show?'text':'password';e.target.textContent=show?'Skjul':'Vis';e.target.setAttribute('aria-pressed',show)});
   const msg=t=>$('#amsg').textContent=t;
+  // Vises av seg selv når Google er slått på i Supabase. En gjest får Google koblet til samme bruker og beholder resultatene
+  if(goo){googleOn().then(on=>{$('#goob')&&($('#goob').hidden=!on)});
+    $('#goo').onclick=async()=>{const n=$('#an2')?.value.trim();if(n?.length>=2){const q=P();q.name=n.slice(0,24);sv('prof',q)}
+      const o={provider:'google',options:{redirectTo:location.origin+location.pathname}},link=mode==='ny'&&me?.is_anonymous;
+      const{error}=await(link?sb.auth.linkIdentity(o):sb.auth.signInWithOAuth(o));if(error)msg(aerr(error))}}
   if(mode==='meg'){sb.schema('public').rpc('is_admin').then(({data})=>{$('#avis')&&($('#avis').hidden=!data)});pub().select('hidden').eq('id',me.id).maybeSingle().then(({data})=>{$('#apub')&&($('#apub').checked=!data?.hidden)});
     // Som i Tidsdykk: utlogging gjelder begge spillene og alle enheter, og fremgangen ligger trygt på kontoen
     $('#out').onclick=async()=>{const saved=await pushProg().then(()=>1,()=>0);await sb.auth.signOut();if(saved)localStorage.removeItem('ts-prof');close();toast('Du er logget ut av Dypdykk og Tidsdykk. Fremgangen er lagret på kontoen.');setTimeout(()=>{location.hash='#hjem';location.reload()},900)}}
@@ -198,6 +207,16 @@ function boardFull(rows,title){const d=document.createElement('dialog');d.classN
   d.onclose=()=>{removeEventListener('hashchange',shut);d.remove()};
   const m=d.querySelector('[data-min]');if(m)m.onclick=()=>d.querySelector('li.me').scrollIntoView({behavior:calm()?'instant':'smooth',block:'center'});
   document.body.append(d);d.showModal()}
+// Hva spillerne svarte: ekte tall fra serveren, først etter eget dykk, og bare svar som står i svarbanken og er gitt av minst to
+async function dayAnswers(el,day){if(!el||!NET.ok)return;
+  try{const rows=await rpc('day_answers',{p_day:day});if(!rows?.length||!el.isConnected)return;
+    const ids=[...new Set(rows.map(x=>x.bank))].filter(meta);await Promise.all(ids.map(loadBank));if(!el.isConnected)return;
+    const mine=new Set((P().hist.find(h=>h.kind==='daily'&&h.key===day&&!h.practice)?.ans||[]).map(a=>a.id+'|'+norm(a.name||'')));
+    const html=ids.map(id=>{const top=rows.filter(x=>x.bank===id&&judge(BANK[id],x.answer)?.kind==='exact').slice(0,3);
+      return top.length?`<div class="daq"><b>${esc(meta(id).q)}</b><ol>${top.map(x=>{const pc=Math.round(100*x.n/x.total),me=mine.has(id+'|'+norm(x.answer));
+        return `<li${me?' class="me"':''}><i style="width:${pc}%"></i><span>${esc(x.answer)}${me?' (ditt svar)':''}</span><span>${pc} %</span></li>`}).join('')}</ol></div>`:''}).join('');
+    if(html)el.innerHTML=`<h2 style="margin-top:28px">Dette svarte Norge</h2><p class="small muted">Fra ${fmt(Math.max(...rows.map(x=>x.total)))} dykkere${day===today()?' så langt i dag':''}. Viser svar som minst to har gitt.</p>${html}`}
+  catch(e){console.warn('Svarene kunne ikke hentes',e)}}
 async function boardBox(el,day,max){if(!el)return;if(!NET.ok){el.innerHTML=OFF;return}
   try{const[rows,n]=await Promise.all([rpc('day_board',{p_day:day}),rpc('day_count',{p_day:day})]);if(!el.isConnected)return;
     el.innerHTML=`<p class="small muted">${dnice(day)} · ${fmt(n)} ${n===1?'dykker':'dykkere'} har fullført dykket. Alle som har spilt er med – gjester vises som «Gjest #nummer» til de lager konto. Lik dybde gir delt plass. Dykk på nøyaktig 5 000 meter vises ikke, etter spillregelen.</p>
@@ -233,11 +252,13 @@ V.toppliste=()=>{const p=P();let day=today();
 V.venner=async()=>{
   app.innerHTML=`<section class="sec"><div class="wrap" style="max-width:860px"><h1>Vennegrupper</h1><p class="muted">Lag en gruppe og del koden. Medlemmene ser hverandres dybde i dagens dykk, ikke svarene.</p><div id="vg"></div></div></section>`;
   const el=$('#vg');if(!NET.ok){el.innerHTML=OFF;return}
-  if(!isAcct()){el.innerHTML=`<div class="card"><p>Vennegrupper krever en konto, så gruppen finner deg igjen på alle enheter.</p><button class="btn cta" id="la">Opprett konto eller logg inn</button></div>`;$('#la').onclick=()=>acct('ny');return}
-  el.innerHTML=`<div class="steps"><form class="card aform" id="gc"><h3>Ny gruppe</h3><label for="gn" class="small">Navn på gruppen</label><input id="gn" class="f" type="text" maxlength="40" required placeholder="For eksempel Klassen eller Familien"><button class="btn teal">Lag gruppe</button></form>
+  const guest=!isAcct();
+  el.innerHTML=`${guest?`<div class="card aform" style="margin-bottom:14px"><label for="gnm" class="small">Navnet ditt i gruppen</label><input id="gnm" class="f" type="text" minlength="2" maxlength="24" value="${esc(P().name)}" autocomplete="nickname"><p class="small muted" style="margin:0">Du trenger ikke konto. Uten konto ligger gruppen bare i denne nettleseren. <button class="lnk" id="la">Opprett konto</button> for å ha den på alle enheter.</p></div>`:''}<div class="steps"><form class="card aform" id="gc"><h3>Ny gruppe</h3><label for="gn" class="small">Navn på gruppen</label><input id="gn" class="f" type="text" maxlength="40" required placeholder="For eksempel Klassen eller Familien"><button class="btn teal">Lag gruppe</button></form>
     <form class="card aform" id="gj"><h3>Bli med</h3><label for="gk" class="small">Gruppekode</label><input id="gk" class="f code" type="text" maxlength="6" required autocapitalize="characters" placeholder="ABC123"><button class="btn">Bli med</button></form></div><div id="gl" style="margin-top:20px"><p class="muted">Henter gruppene dine …</p></div>`;
-  $('#gc').onsubmit=async e=>{e.preventDefault();try{const c=await rpc('create_group',{p_name:$('#gn').value.trim()});toast('Gruppen er laget. Koden er '+c+'.');render()}catch(err){toast(err.message)}};
-  $('#gj').onsubmit=async e=>{e.preventDefault();try{const n=await rpc('join_group',{p_code:$('#gk').value});toast('Du er med i '+n+'.');render()}catch(err){toast(err.message)}};
+  if(guest)$('#la').onclick=()=>acct('ny');
+  $('#gc').onsubmit=async e=>{e.preventDefault();try{if(guest)await guestName($('#gnm'));const c=await rpc('create_group',{p_name:$('#gn').value.trim()});toast('Gruppen er laget. Koden er '+c+'.');render()}catch(err){toast(err.message)}};
+  $('#gj').onsubmit=async e=>{e.preventDefault();try{if(guest)await guestName($('#gnm'));const n=await rpc('join_group',{p_code:$('#gk').value});toast('Du er med i '+n+'.');render()}catch(err){toast(err.message)}};
+  if(!me){$('#gl').innerHTML='<p class="muted">Du er ikke med i noen grupper ennå.</p>';return}
   try{const gs=await rpc('my_groups');if(!$('#gl'))return;
     $('#gl').innerHTML=gs.length?gs.map(g=>`<div class="card" style="margin-bottom:14px"><div class="row"><h3 style="margin:0">${esc(g.name)}</h3><span class="pill soft">${g.members} ${g.members===1?'medlem':'medlemmer'}</span><span class="pill soft code">${esc(g.code)}</span>
       <button class="btn ghost sm" data-cp="${esc(g.code)}">Kopier invitasjon</button><button class="btn ghost sm" data-lv="${esc(g.code)}">Forlat</button></div><ol class="board" data-gb="${esc(g.code)}"><li class="muted">Henter …</li></ol></div>`).join(''):'<p class="muted">Du er ikke med i noen grupper ennå.</p>';
@@ -246,7 +267,16 @@ V.venner=async()=>{
     for(const ol of document.querySelectorAll('[data-gb]')){const rows=await rpc('group_board',{p_code:ol.dataset.gb,p_day:today()});
       ol.innerHTML=rows.map((x,i)=>`<li class="${x.me?'me':''}" style="--d:${i*40}ms"><span class="rk">${x.pts==null?'–':i+1}</span>${avatar(x.suit||'gul',30)}<b>${esc(x.name)}${x.me?' (deg)':''}</b><span class="p">${x.pts==null?'<span class="small muted">ikke dykket i dag</span>':fmt(x.pts)+' m'}</span></li>`).join('')}}
   catch(e){$('#gl')&&($('#gl').innerHTML='<p class="warn">Gruppene kunne ikke hentes nå.</p>')}};
-async function joinGroupLink(code){if(!NET.ok||!isAcct()){location.hash='venner';return}try{toast('Du er med i '+await rpc('join_group',{p_code:code})+'.')}catch(e){toast(e.message)}location.hash='venner'}
+// Gjester får en egen rad med navn og drakt, så vennene i gruppen ser hvem de er. På den åpne topplisten står de fortsatt som «Gjest #nummer»
+async function guestName(i){const n=i.value.trim();if(n.length<2){i.focus();throw Error('Skriv navnet ditt først, minst to tegn.')}
+  const q=P();q.name=n.slice(0,24);sv('prof',q);await ensureUser();
+  const{error}=await sb.from('profiles').upsert({id:me.id,name:q.name,progress:{coat:q.coat},updated_at:new Date().toISOString()});if(error)throw error}
+async function joinGroupLink(code){if(!NET.ok){location.hash='venner';return}
+  const go=async()=>{toast('Du er med i '+await rpc('join_group',{p_code:code})+'.');location.hash='venner'};
+  if(isAcct()){try{await go()}catch(e){toast(e.message);location.hash='venner'}return}
+  app.innerHTML=`<section class="sec"><div class="wrap" style="max-width:560px"><h1>Bli med i vennegruppen</h1><form class="card aform" id="jf"><p class="bigcode sm">${esc(code)}</p><label for="jn" class="small">Navnet ditt</label><input id="jn" class="f" type="text" minlength="2" maxlength="24" required value="${esc(P().name)}" autocomplete="nickname"><button class="btn cta">Bli med</button><p class="small muted" style="margin:0">Du trenger ikke konto. Vennene i gruppen ser navnet og dybden din. Har du konto? <button type="button" class="lnk" id="la">Logg inn</button></p><p class="msg" id="jm" aria-live="polite"></p></form></div></section>`;
+  $('#la').onclick=()=>acct('inn');
+  $('#jf').onsubmit=async e=>{e.preventDefault();const b=e.target.querySelector('.cta');b.disabled=true;try{await guestName($('#jn'));await go()}catch(err){$('#jm').textContent=err.message;b.disabled=false}}}
 
 /* rom: felles for Gruppedykk og Dykkerduell */
 function roomLink(kind,code){return location.href.split('#')[0]+'#'+kind+'-'+code}

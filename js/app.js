@@ -223,6 +223,8 @@ const V={},ALIAS={temaer:'kategorier',profil:'journal',lagspill:'gruppedykk'};
 let curMap=null;
 function render(){curMap?.stop();curMap=null;clearInterval(S.tick);clearTimeout(S.vent);S.off?.();S.off=null;S.skip=false;document.querySelectorAll('.panel,.scrim').forEach(e=>e.remove());
   let h=location.hash.slice(1)||'hjem';h=ALIAS[h]||h;
+  if(h.startsWith('utfordring-')){const d=readDare(h);history.replaceState(null,'',location.pathname+location.search+'#hjem');h='hjem';
+    if(d?.day===today())sv('dare',d);else toast('Den utfordringen er over. Her er dagens dykk.')}
   const room=h.match(/^(gd|duell|gruppe)-([A-Z0-9]{5,6})$/i);
   document.querySelectorAll('[data-nav]').forEach(a=>{const on=a.dataset.nav===(room?{gd:'gruppedykk',duell:'duell',gruppe:'journal'}[room[1]]:V[h]?h:'hjem');on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
   document.body.dataset.view=room?'rom':h;
@@ -235,29 +237,29 @@ function showToday(){const p=P(),dn=p.done[today()],h=p.hist.find(x=>x.kind==='d
   const{close}=dialog(`<h2 style="margin:0">Dagens dykk</h2><p class="muted">${esc(dailyName(dailyIds(today())))} · ${dnice(today())}</p>
    <p style="font:800 44px/1 Unbounded,sans-serif;margin:14px 0 4px;color:var(--turkis)">${fmt(dn.pts)} m</p><p class="small muted">${zoneOf(dn.pts)[0]}</p>
    ${h?`<div class="qlist">${h.ans.map((a,i)=>`<div class="qrow"><span class="num">${i+1}</span><div><b>${esc(meta(a.id)?.q||'')}</b><br>${a.name?`<b>${esc(a.name)}</b> <span class="badge t-${a.tier}">${TIER[a.tier].n}</span>`:'<span class="muted">Ingen svar</span>'}</div><span class="p">+${a.pts} m</span></div>`).join('')}</div>`:''}
-   <div id="tb" style="margin-top:18px"></div>
+   <div id="tb" style="margin-top:18px"></div><div id="da"></div>
    <button class="btn cta" id="again" style="width:100%;margin-top:18px">Spill på nytt (øving)</button><p class="small muted" style="text-align:center">Et nytt forsøk teller ikke – resultatet ditt over står.</p>`,'Dagens dykk');
-  $('.panel').classList.add('sheet');window.boardBox?.($('#tb'),today(),10);
+  $('.panel').classList.add('sheet');window.boardBox?.($('#tb'),today(),10);window.dayAnswers?.($('#da'),today());
   $('#again').onclick=()=>{close();start('daily',today(),dailyIds(today()),dailyName(dailyIds(today())))}}
 function playNow(){const r=S.run;if(r&&r.phase!=='end'&&(r.kind!=='daily'||r.key===today())){location.hash='spill';return}start('daily',today(),dailyIds(today()),dailyName(dailyIds(today())))}
 
 // Talt opp 27.12.2026: 375 296 ulike svar i aktive spørsmål (tools/coverage.cjs), 2 167 693 svar og skrivemåter når arkivspørsmålene er med. Tell på nytt før tallene økes
 V.hjem=()=>{
-  const p=P(),ids=IDX.length?dailyIds(today()):[],done=p.done[today()],st=streak(p),rec=bestDaily(p);
+  const p=P(),ids=IDX.length?dailyIds(today()):[],done=p.done[today()],st=streak(p),rec=bestDaily(p),ny=isNew(p),dare=dareBox();
   app.innerHTML=`<section class="hero"><div class="hstage" id="st"></div><div class="hshade"></div><div class="hcopy wrap"><div class="hin">
     <span class="tag">Dagens dykk · ${esc(dnice(today()))}</span>
     <h1 class="wordmark">Dypdykk</h1><p class="slogan">Fem spørsmål. Hvor dypt kommer du?</p>
-    ${done?`<div class="igjen"><b>Bra dykket! Vi ses i morgen?</b><span>Fem nye spørsmål venter ved midnatt. ${st?`Dykk da også, så har du ${st+1} dager på rad.`:'Hvor dypt kommer du da?'}</span></div>`
-      :'<p class="lead">Over 1,5 millioner ulike svar. Finn de sjeldneste, og dykk dypere enn resten.</p>'}
-    <div class="row">${done?'<button class="btn glass" id="go">Se dagens dykk</button><button class="btn cta" id="inv">Inviter en venn</button>':'<button class="btn cta" id="go">Start dagens dykk</button><a class="btn glass" href="#kategorier">Velg kategori</a>'}</div>
-    <p class="sub"><a href="#gruppedykk">Dykk med venner</a> · <a href="#duell">Dykkerduell</a></p>
+    ${dare||(done?`<div class="igjen"><b>Bra dykket! Vi ses i morgen?</b><span>Fem nye spørsmål venter ved midnatt. ${st?`Dykk da også, så har du ${st+1} dager på rad.`:'Hvor dypt kommer du da?'}</span></div>`
+      :`<p class="lead">${ny?'Skriv ett svar på hvert spørsmål. Jo færre som kommer på det samme, desto dypere dykker du.':'Over 1,5 millioner ulike svar. Finn de sjeldneste, og dykk dypere enn resten.'}</p>`)}
+    <div class="row">${done?'<button class="btn glass" id="go">Se dagens dykk</button><button class="btn cta" id="inv">Inviter en venn</button>':`<button class="btn cta" id="go">${dare?'Ta utfordringen':'Start dagens dykk'}</button>${ny?'':'<a class="btn glass" href="#kategorier">Velg kategori</a>'}`}</div>
+    <p class="sub"${ny?' hidden':''}><a href="#gruppedykk">Dykk med venner</a> · <a href="#duell">Dykkerduell</a></p>
     <div class="status"><span class="pill" id="cnt" hidden></span>${st?`<span class="pill">${bubbles(st)} ${st} ${st===1?'dag':'dager'} på rad</span>`:''}${rec?`<span class="pill">Dykkerrekord ${fmt(rec)} m</span>`:''}${done?`<span class="pill">I dag: ${fmt(done.pts)} m</span>`:''}</div>
   </div></div></section>
   <section class="sec"><div class="wrap"><ul class="tall" aria-label="Dypdykk i tall">${[['3 mill.+','mulige svar og skrivemåter'],['1,5 mill.+','ulike svarnavn'],[fmt(live().length),'ulike spørsmål']].map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('')}</ul><h2>Slik dykker du</h2><div class="steps">
     <div class="card step"><span class="n">1</span><b>Skriv ett svar</b>Fem spørsmål med hundrevis av riktige svar hver. Du har 25 sekunder. Står svaret ikke i svarbanken, prøver du bare igjen så mange ganger du vil.</div>
     <div class="card step"><span class="n">2</span><b>Sjeldent gir dybde</b>Vanlig svar gir 100 meter, mindre vanlig 200 og sjeldent 400. Hvert spørsmål har ett skjult gullsvar som gir 1 000. Et vanlig svar er like riktig – det er bare flere som kommer på det.</div>
     <div class="card step"><span class="n">3</span><b>Se hvor dypt du kom</b>Etter hvert svar ser du hvor sjeldent det var, og dykkeren går ned. 5 000 meter er havets dypeste punkt.</div></div></div></section>
-  <section class="sec deep"><div class="wrap"><h2>Havets soner</h2><p class="muted">Poengene dine blir meter. Hver sone har sitt eget liv.</p><div class="zones scroll" id="zs">${ZONES.map(([n,m,d],i)=>`<div class="zone z${i}"><b>${n}</b><span>${fmt(m)}–${fmt(ZONES[i+1]?.[1]??5000)} m</span><p>${d}</p></div>`).join('')}</div></div></section>
+  ${ny?'':`<section class="sec deep"><div class="wrap"><h2>Havets soner</h2><p class="muted">Poengene dine blir meter. Hver sone har sitt eget liv.</p><div class="zones scroll" id="zs">${ZONES.map(([n,m,d],i)=>`<div class="zone z${i}"><b>${n}</b><span>${fmt(m)}–${fmt(ZONES[i+1]?.[1]??5000)} m</span><p>${d}</p></div>`).join('')}</div></div></section>`}
   <section class="sec"><div class="wrap"><div class="hrow"><h2>Velg kategori</h2><a href="#kategorier">Alle kategorier</a></div><div class="grid cats" id="cats"></div></div></section>
   <section class="sec alt"><div class="wrap"><div class="steps">
     <div class="card mode"><h3>Gruppedykk</h3><p>Én vert, en kode og alle på hver sin mobil. Alle dykker samtidig, og dybden avsløres etter hvert spørsmål.</p><a class="btn teal" href="#gruppedykk">Start et gruppedykk</a></div>
@@ -268,29 +270,15 @@ V.hjem=()=>{
   const stg=$('#st'),wide=()=>innerWidth>=860;
   curMap=makeSea(stg,{hero:true,figs:[['me',coatOf(p)]],x:wide()?720:540,camAt:wide()?72:62,camK:.5,rope:false,trail:trailOf(p)});curMap.place('me',58,-10);
   $('#go').onclick=done?showToday:playNow;if(done)$('#inv').onclick=invite;$('#cats').innerHTML=catCards(8);bindCats();
-  window.dayCount?.($('#cnt'));
-  if(!p.seen)intro()};
+  window.dayCount?.($('#cnt'))};
+// Første besøk: én knapp, og reglene kommer underveis i de to første spørsmålene
+const isNew=p=>!p.seen&&!p.hist.length&&!Object.keys(p.done).length;
+const HINT=['Skriv ett svar og trykk Send. Feil svar koster bare tid, så prøv igjen.','Vanlige svar gir 100 meter, sjeldne 400. Ett skjult gullsvar gir 1 000.'];
 const bubbles=n=>`<span class="bubs3" aria-hidden="true">${'<i></i>'.repeat(Math.min(3,n))}</span>`;
 function catCards(max=99){return Object.entries(CATS).map(([c,o])=>{const bs=c==='blanding'?live():live().filter(b=>b.cat===c);if(!bs.length)return'';
   const lv=[1,2,3].filter(l=>bs.some(b=>b.lvl===l)).map(l=>['Lett','Middels','Vanskelig'][l-1]);
   return `<button class="cat ${MOVE[c]||'float'}" data-cat="${c}"><span class="vit">${icon(c)}</span><b>${o.n}</b><span class="small">${esc(o.d)}</span><span class="small muted">${bs.length} ${bs.length===1?'tema':'temaer'} · ${lv.join(', ')}</span></button>`}).filter(Boolean).slice(0,max).join('')}
 function bindCats(){document.querySelectorAll('[data-cat]').forEach(b=>b.onclick=()=>catPanel(b.dataset.cat))}
-function intro(){
-  const p=P();
-  const{el,close}=dialog(`<div class="wsea" aria-hidden="true"><svg viewBox="0 0 460 170" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="wsg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5FD3E6"/><stop offset=".45" stop-color="#1587B0"/><stop offset="1" stop-color="#0B2A48"/></linearGradient></defs>
-    <rect width="460" height="170" fill="url(#wsg)"/><path d="M70 0h50L70 170H-10zM210 0h36l-10 170h-70zM350 0h44l60 170h-80z" fill="#fff" opacity=".1"/>
-    ${school(88,44,7,['#FFD166','#E8A93A'])}${fish(404,104,.7,'slim',['#FF6B61','#D9473F'],{flip:true})}
-    ${coral('vifte',40,172,56,REEF[0])}${coral('gren',92,174,62,REEF[1])}${coral('anemone',424,172,52,REEF[4])}${coral('gren',372,174,54,REEF[2])}
-    <g transform="translate(236 84)">${diver('wdv',p.coat)}</g></svg></div>
-  <h2>Velkommen til Dypdykk</h2><p class="wlead">Hvert spørsmål har mange riktige svar. Jo færre som kommer på ditt, desto dypere dykker du.</p>
-  <ul class="wtier">${['vanlig','mindre','sjelden','gull'].map(t=>`<li class="t-${t}"><b>${fmt(TIER[t].p)} m</b><span>${TIER[t].n}</span></li>`).join('')}</ul>
-  <ul class="wfacts"><li><b>5 spørsmål</b> om dagen, 25 sekunder på hvert</li><li><b>Prøv igjen</b> så mye du vil, du taper bare tid</li><li><b>Skrivefeil</b> rettes for deg, og du kan angre</li></ul>
-  <button class="btn cta" id="ok">Kom i gang</button>
-  <p class="small muted wnote">Maks er 5 000 meter. Et dykk på nøyaktig 5 000 lagres i journalen, men vises ikke på topplisten.</p>`,'Velkommen');
-  el.classList.add('welcome');$('#ok').onclick=close;$('#ok').focus({preventScroll:true});
-  // Sett når spilleren lukker det, uansett hvordan. Ikke når det vises: render() kjøres to ganger ved oppstart og fjerner det første
-  const sett=()=>{const p=P();p.seen=true;saveP(p)};[$('#ok'),$('.panel .x'),$('.scrim')].forEach(b=>b.addEventListener('click',sett));
-  addEventListener('keydown',e=>{if(e.key==='Escape'&&el.isConnected)sett()},true)}
 function catPanel(c){
   const bs=c==='blanding'?live():live().filter(b=>b.cat===c),lvls=[1,2,3].filter(l=>bs.some(b=>b.lvl===l));let lvl=0;
   // Spørsmålene vises ikke på forhånd: spilleren velger bare kategori og nivå
@@ -328,7 +316,7 @@ const pstat=m=>{$('#pdep')&&($('#pdep').textContent=fmt(m)+' m',$('#pzone').text
 function ask(){
   const r=S.run,b=BANK[r.ids[r.i]];
   if(!r.dl){r.dl=Date.now()+ROUNDT;r.miss=[];saveRun()}
-  $('#body').innerHTML=`<form class="ansrow" id="f" autocomplete="off"><label class="sr" for="in">Ditt svar</label><input id="in" enterkeyhint="send" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="Skriv svaret ditt"><button class="btn cta" id="send">Send</button></form><div class="msg" id="msg" aria-live="polite"></div><div id="sg"></div>`;
+  $('#body').innerHTML=`${isNew(P())&&HINT[r.i]?`<p class="hint1">${HINT[r.i]}</p>`:''}<form class="ansrow" id="f" autocomplete="off"><label class="sr" for="in">Ditt svar</label><input id="in" enterkeyhint="send" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="Skriv svaret ditt"><button class="btn cta" id="send">Send</button></form><div class="msg" id="msg" aria-live="polite"></div><div id="sg"></div>`;
   let vent=0,fest=()=>{};
   const inp=$('#in');inp.focus({preventScroll:true});setTimeout(()=>inp.scrollIntoView({block:'nearest'}),300);
   $('#f').onsubmit=e=>{e.preventDefault();
@@ -408,6 +396,7 @@ function drawCard(r){
   $('#rc').innerHTML=`<div class="rtop"><div><p class="muted" style="margin:0">${esc(r.label)}${r.practice?' · øvingsdykk':''}</p>
     <div class="bigd"><b>${fmt(r.pts)}</b> m</div><p class="zone-n">${z[0]} · ${fmt(r.pts)} poeng</p></div>
     <div class="gauge-mini" aria-hidden="true"><i style="height:${r.pts/50}%"></i></div>${!r.practice&&r.kind==='daily'?'<button class="btn cta inv" id="inv">Inviter en venn</button>':''}</div>
+   ${!r.practice&&r.kind==='daily'&&r.key===today()?dareBox():''}
    ${r.record?'<p class="banner gold">Ny dybderekord! Dykkeren fant en lysende perle.</p>':''}
    ${r.pts===5000?'<p class="banner">Maksimal poengsum. Etter spillregelen vises et dykk på nøyaktig 5 000 meter ikke på den offentlige topplisten, men det er lagret i journalen din.</p>':''}
    <div class="kpi"><div><span class="small muted">Streak</span><b>${st} ${bubbles(st)}</b></div><div><span class="small muted">Dykkerrekord</span><b>${fmt(rec)} m</b></div><div><span class="small muted">Sjeldneste svar</span><b class="kt">${rare?esc(rare.a.name):'—'}</b></div><div><span class="small muted">Neste milepæl</span><b>${next?next+' dager':'—'}</b></div></div>
@@ -415,6 +404,7 @@ function drawCard(r){
    ${!r.practice&&r.kind==='daily'?'<h2>Dagens dypeste dykk</h2><div id="bd"><p class="muted">Henter plasseringen …</p></div>':''}
    ${r.kind==='tema'&&!r.notime?`<h2>Toppliste: ${esc(r.label)}</h2><div id="cbr"><p class="muted">Henter plasseringen …</p></div>`:''}
    <h2>Dine svar</h2><div class="qlist" id="ql"></div>
+   ${!r.practice&&r.kind==='daily'?'<div id="da"></div>':''}
    ${fact?`<div class="card fact"><h3>Et funn fra dybden</h3><p><b>${esc(rare.a.name)}</b> – ${esc(fact)}.</p><p class="small muted">Beskrivelse fra Wikidata. <a href="https://www.wikidata.org/wiki/${esc(rare.a.q)}">Les mer</a></p></div>`:''}
    <div class="row" style="margin-top:22px"><button class="btn cta" id="share">Del resultat</button><button class="btn ghost" id="copy">Kopier resultat</button><a class="btn ghost" href="#kategorier">Velg kategori</a><a class="btn ghost" href="#gruppedykk">Dykk med venner</a></div>
    ${window.isAcct?.()||!window.NET?.ok?'':`<div class="card nudge"><p>Opprett konto for å lagre dykkerjournalen og streaken din.</p><button class="btn teal" id="mk">Opprett konto</button></div>`}
@@ -443,13 +433,23 @@ function drawCard(r){
     }
     $('#al').innerHTML=hits.map(x=>`<li><b>${esc(x.name)}</b> <span class="badge t-${x.tier}">${TIER[x.tier].p} m</span><br><span class="small muted">${esc(x.why)}</span></li>`).join('')+`<li class="small muted">${fmt(b.a.length+(b.catalogue?.size||0))} svar i banken${t?'':' – viser de 30 mest kjente'}.</li>`};
   $('#aq').oninput=al;$('#as').onchange=al;al();
-  if($('#bd'))Promise.resolve(S.sub).then(()=>window.boardBox?.($('#bd'),r.key,10));
+  if($('#bd'))Promise.resolve(S.sub).then(()=>{window.boardBox?.($('#bd'),r.key,10);window.dayAnswers?.($('#da'),r.key)});
   if($('#cbr')){const[c,l]=r.key.split('-');Promise.resolve(S.sub).then(()=>window.catBoardBox?.($('#cbr'),c,+l))}}
+// Utfordring: lenken bærer dag, dybde og navn (#utfordring-20261229-2300-Navn). Tallet er avsenderens eget, så det brukes bare til sammenligning, aldri til poeng
+const SITE='https://dypdykk.no/';
+const dareUrl=(day,pts,name)=>`${SITE}#utfordring-${day.replace(/-/g,'')}-${pts}${name?'-'+encodeURIComponent(name):''}`;
+function readDare(h){const m=h.match(/^utfordring-(\d{4})(\d\d)(\d\d)-(\d{1,4})(?:-(.*))?$/);if(!m||+m[4]>5000||m[4]%100)return null;
+  let name='';try{name=decodeURIComponent(m[5]||'').replace(/\s+/g,' ').trim().slice(0,24)}catch{}
+  return{day:m.slice(1,4).join('-'),pts:+m[4],name}}
+const dareNow=()=>{const d=ld('dare',null);const p=P();return d?.day===today()&&!(d.name===p.name&&d.pts===p.done[today()]?.pts)?d:null};
+function dareBox(){const d=dareNow(),mine=P().done[today()]?.pts,who=esc(d?.name||'Vennen din');if(!d)return'';
+  if(mine==null)return `<div class="igjen"><b>${who} kom til ${fmt(d.pts)} meter. Slår du?</b><span>Dere får de samme fem spørsmålene. Du har 25 sekunder på hvert.</span></div>`;
+  return `<div class="igjen"><b>${mine>d.pts?`Du slo ${d.name?who:'vennen din'}!`:mine<d.pts?`${who} vant denne gangen`:'Dere kom like dypt!'}</b><span>Du: ${fmt(mine)} m · ${who}: ${fmt(d.pts)} m</span></div>`}
 const TS={vanlig:'●',mindre:'◆',sjelden:'★',gull:'✦',ingen:'○'};
-function shareText(r){const p=P(),st=streak(p);return `Dypdykk ${r.kind==='daily'?dshort(r.key):r.label}\n${fmt(r.pts)} meter · ${zoneOf(r.pts)[0]}\n${r.ans.map(a=>TS[a.tier]).join(' ')}${st&&!r.practice?`\n${st} ${st===1?'dag':'dager'} på rad`:''}`}
+function shareText(r){const p=P(),st=streak(p);return `Dypdykk ${r.kind==='daily'?dshort(r.key):r.label}\n${fmt(r.pts)} meter · ${zoneOf(r.pts)[0]}\n${r.ans.map(a=>TS[a.tier]).join(' ')}${st&&!r.practice?`\n${st} ${st===1?'dag':'dager'} på rad`:''}\n${r.kind==='daily'&&!r.practice?`Slår du meg? ${dareUrl(r.key,r.pts,p.name)}`:SITE}`}
 async function invite(e){
-  const b=e.currentTarget;
-  try{await navigator.clipboard.writeText('https://dypdykk.no/')}catch{toast('Kopiering ble ikke tillatt her. Adressen er dypdykk.no');return}
+  const b=e.currentTarget,p=P(),dn=p.done[today()];
+  try{await navigator.clipboard.writeText(dn?`Jeg kom til ${fmt(dn.pts)} meter i dagens dykk. Slår du meg? ${dareUrl(today(),dn.pts,p.name)}`:SITE)}catch{toast('Kopiering ble ikke tillatt her. Adressen er dypdykk.no');return}
   b.style.minWidth=b.offsetWidth+'px';b.textContent='Lenke kopiert';b.setAttribute('aria-live','polite');
   clearTimeout(b.t);b.t=setTimeout(()=>{b.textContent='Inviter en venn'},3000)}
 async function shareCard(r){
@@ -465,7 +465,8 @@ async function shareCard(r){
   r.ans.forEach((a,i)=>{const x=150+i*190,y=930;g.beginPath();g.arc(x,y,60,0,7);g.fillStyle={vanlig:'#2D6E8C',mindre:'#18C9C2',sjelden:'#9B7BFF',gull:'#FFD166',ingen:'#3A4A5E'}[a.tier];g.fill();
     g.fillStyle='#08213B';g.font='800 44px Figtree, sans-serif';g.textAlign='center';g.fillText(a.pts?'+'+a.pts:'0',x,y+16);g.textAlign='left'});
   g.fillStyle='#F2FAFF';g.font='600 44px Figtree, sans-serif';g.fillText(`${r.ans.length} spørsmål fullført${st&&!r.practice?` · ${st} ${st===1?'dag':'dager'} på rad`:''}`,90,1110);
-  g.fillStyle='#A4E9F5';g.font='500 36px Figtree, sans-serif';g.fillText('Fem spørsmål. Hvor dypt kommer du?',90,1240);
+  g.fillStyle='#A4E9F5';g.font='500 36px Figtree, sans-serif';g.fillText(r.kind==='daily'&&!r.practice?'Slår du meg?':'Fem spørsmål. Hvor dypt kommer du?',90,1190);
+  g.fillStyle='#FFD166';g.font='800 56px Unbounded, Figtree, sans-serif';g.fillText('dypdykk.no',88,1265);
   const blob=await new Promise(res=>c.toBlob(res,'image/png')),file=new File([blob],'dypdykk.png',{type:'image/png'});
   try{if(navigator.canShare?.({files:[file]})){await navigator.share({files:[file],text:shareText(r)});return}}catch(e){if(e.name==='AbortError')return}
   const url=URL.createObjectURL(blob);const{el}=dialog(`<h2>Del resultat</h2><img src="${url}" alt="Resultatkort: ${fmt(r.pts)} meter, ${esc(z[0])}" style="width:100%;border-radius:18px"><p class="small muted">Deling direkte fra spillet er ikke tilgjengelig her. Hold inne eller høyreklikk på bildet for å lagre det, eller kopier teksten.</p><button class="btn ghost" id="cp2">Kopier resultat</button>`,'Del resultat');
@@ -548,5 +549,5 @@ async function boot(d){
   const net=window.netInit?.()||Promise.resolve(),h=location.hash.slice(1);
   if(/^(gd|duell|gruppe)-/.test(h))await net;
   render();await net;
-  if(window.NET?.ok&&/^(hjem|toppliste|journal|venner|gruppedykk|lagspill|profil|besok|meldinger|admin.*)?$/.test(h))render()}
+  if(window.NET?.ok&&/^(hjem|toppliste|journal|venner|gruppedykk|lagspill|profil|besok|meldinger|admin.*)?$/.test(location.hash.slice(1)))render()}
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
