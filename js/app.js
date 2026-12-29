@@ -273,7 +273,6 @@ V.hjem=()=>{
   window.dayCount?.($('#cnt'))};
 // Første besøk: én knapp, og reglene kommer underveis i de to første spørsmålene
 const isNew=p=>!p.seen&&!p.hist.length&&!Object.keys(p.done).length;
-const HINT=['Skriv ett svar og trykk Send. Feil svar koster bare tid, så prøv igjen.','Vanlige svar gir 100 meter, sjeldne 400. Ett skjult gullsvar gir 1 000.'];
 const bubbles=n=>`<span class="bubs3" aria-hidden="true">${'<i></i>'.repeat(Math.min(3,n))}</span>`;
 function catCards(max=99){return Object.entries(CATS).map(([c,o])=>{const bs=c==='blanding'?live():live().filter(b=>b.cat===c);if(!bs.length)return'';
   const lv=[1,2,3].filter(l=>bs.some(b=>b.lvl===l)).map(l=>['Lett','Middels','Vanskelig'][l-1]);
@@ -316,7 +315,7 @@ const pstat=m=>{$('#pdep')&&($('#pdep').textContent=fmt(m)+' m',$('#pzone').text
 function ask(){
   const r=S.run,b=BANK[r.ids[r.i]];
   if(!r.dl){r.dl=Date.now()+ROUNDT;r.miss=[];saveRun()}
-  $('#body').innerHTML=`${isNew(P())&&HINT[r.i]?`<p class="hint1">${HINT[r.i]}</p>`:''}<form class="ansrow" id="f" autocomplete="off"><label class="sr" for="in">Ditt svar</label><input id="in" enterkeyhint="send" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="Skriv svaret ditt"><button class="btn cta" id="send">Send</button></form><div class="msg" id="msg" aria-live="polite"></div><div id="sg"></div>`;
+  $('#body').innerHTML=`<form class="ansrow" id="f" autocomplete="off"><label class="sr" for="in">Ditt svar</label><input id="in" enterkeyhint="send" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="Skriv svaret ditt"><button class="btn cta" id="send">Send</button></form><div class="msg" id="msg" aria-live="polite"></div><div id="sg"></div>`;
   let vent=0,fest=()=>{};
   const inp=$('#in');inp.focus({preventScroll:true});setTimeout(()=>inp.scrollIntoView({block:'nearest'}),300);
   $('#f').onsubmit=e=>{e.preventDefault();
