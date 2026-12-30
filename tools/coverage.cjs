@@ -9,6 +9,10 @@ for(const [id,hash] of Object.entries(files)){
  const data=fs.readFileSync(M.ROOT+'/banks/extra/'+id+'.json');
  assert.equal(require('node:crypto').createHash('sha256').update(data).digest('hex').slice(0,10),hash,id);
 }
+for(const [id,hash] of Object.entries(JSON.parse(html.match(/const packedFiles=(.*);/)[1]))){
+ assert.equal(hash,files[id]);
+ assert(require('node:zlib').gunzipSync(fs.readFileSync(M.ROOT+'/banks/packed/'+id+'.gz')).equals(fs.readFileSync(M.ROOT+'/banks/extra/'+id+'.json')),id);
+}
 const test=new Map();
 for(const f of fs.readdirSync(M.ROOT+'/tools/test').filter(f=>f.endsWith('.txt')))for(const line of fs.readFileSync(M.ROOT+'/tools/test/'+f,'utf8').split('\n')){
  const hit=line.match(/^([a-z0-9]+):\s*(.+)/);if(hit)test.set(hit[1],hit[2].split(',').map(x=>x.trim()).filter(Boolean));
@@ -17,6 +21,17 @@ for(const f of fs.readdirSync(M.ROOT+'/tools/test').filter(f=>f.endsWith('.txt')
  let active=0,unreachable=0,total=0,ok=0,missing=0,count=0,keys=0,covered=0;const names=new Set();
  for(const {id,k,n,retired} of M.idx()){
   const b=await actual.loadBank(id);assert(b.extended,id);
+  if(id==='klubbnorge'){
+   const club=name=>actual.judge(b,name)?.a?.q;
+   for(const name of ['Båtsfjord Sjakklubb','Rælingen Klatreklubb','Lillestrøm Håndballklubb','Rælingen HK','Båtsfjord SK'])assert(club(name),name);
+   assert.equal(club('Rælingen HK'),club('Rælingen Håndballklubb'));
+   assert.notEqual(club('Rælingen HK'),club('Rælingen FK'));
+   assert.equal(club('Båtsfjord SK'),club('Båtsfjord Sportsklubb'));
+  }
+  if(id==='film'){
+   for(const title of ['Shrek 5','Frost 3','Sonic 4','Spider-Man Beyond the Spider-Verse','Avengers Secret Wars'])assert(actual.judge(b,title)?.a,title);
+   assert.equal(actual.judge(b,'Frozen 3').a.q,actual.judge(b,'Frost 3').a.q);
+  }
   if(id==='emoji')for(const v of ['😂','👍🏽','🇳🇴'])assert(actual.judge(b,v)?.a,v);
   if(id==='yrke')assert.equal(actual.judge(b,'plumber').a.name,'Rørlegger');
   if(id==='pattedyr')assert(!actual.judge(b,'vandrefalk')?.a);
@@ -110,6 +125,6 @@ for(const f of fs.readdirSync(M.ROOT+'/tools/test').filter(f=>f.endsWith('.txt')
   }
  }
  assert.equal(unreachable,0);
- assert(names.size>=1500000, "Under 1 500 000 normaliserte navn i aktive banker");
+ assert(names.size>=3000000, "Under 3 000 000 normaliserte navn i aktive banker");
  console.log({active,unreachable,covered,total,ok,missing,count,keys,names:names.size})
 })()
