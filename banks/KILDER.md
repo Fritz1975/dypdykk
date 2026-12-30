@@ -21,3 +21,9 @@ Andre tillegg bygger blant annet på butikkoversikter fra norske kjøpesentre og
 Nettadresser med prefikset brweb er registrerte hjemmesider fra [Enhetsregisteret](https://data.brreg.no/enhetsregisteret/api/enheter) for kommuner og idrettslag (NLOD, uttrekk 30. desember 2026). Protokoll og www er fjernet, og adressene er filtrert for dubletter. Registrering bekrefter ikke at tjenesten fortsatt er aktiv.
 
 Verktøyet tools/felles-svar.cjs viser hvilke oppføringer som kan supplere bredere kategorier. Kontroller utvalget før bruk med --write. Pakk bankene på nytt etter skriving. Nye forekomster i en annen kategori er ikke nødvendigvis nye unike navn.
+
+## Banktilsyn 30. desember
+
+Tillegg med prefikset no27 omfatter redaksjonelle prøvesvar, overføring av romantitler fra romanbred, bearbeidede stedsnavn fra [GeoNames NO og cities500](https://download.geonames.org/export/dump/) (CC BY 4.0) og titler fra Wikipedia-bidragsyternes [amerikanske filmlister](https://en.wikipedia.org/wiki/Lists_of_American_films) for 1980–2026 (CC BY-SA 4.0). Navn og titler er filtrert og slått sammen etter normalisering.
+
+Kjør `node --max-old-space-size=5200 tools/banktilsyn.cjs` for å oppdatere tools/kvalitet/rapport.json. Status viser bruken i 2027-planen, kategorispill eller arkivet. Prøvene tester godkjenning og avvisning. De måler ikke alle mulige svar eller om alle treff har riktig poengverdi.

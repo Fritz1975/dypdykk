@@ -114,11 +114,13 @@ for(const f of fs.readdirSync(M.ROOT+'/tools/test').filter(f=>f.endsWith('.txt')
   };
   if(id==='kjokken')assert(!actual.judge(b,'Ultrasonic toothbrush')?.a);
   if(['norsksang','sang'].includes(id))assert.equal(actual.judge(b,'Balkong').a.name,'Balkong');
+  if(id==='lego')assert.equal(actual.judge(b,'LEGO Ninjago').a.q,actual.judge(b,'Ninjago').a.q);
+  if(id==='sprakprog')assert.equal(new Set(['C','C++','C#'].map(s=>actual.judge(b,s).a.q)).size,3);
   if(probes[id]){
    for(const v of probes[id].split('|'))assert(actual.judge(b,v)?.a,id+' mangler '+v);
    console.log('bank',id,b.a.length+(b.catalogue?.size||0));
   }
-  if(n<30||k==='D'||retired)continue;
+  if(n<30||k==='D'||retired||['filmdansk','nettsted','skihopper','skoyter','serieanimert','brusmerke'].includes(id))continue;
   active++;if(test.has(id))covered++;
   for(const v of test.get(id)||[]){total++;const j=actual.judge(b,v);if(j?.a)ok++;else if(!j?.amb){missing++;if(process.argv.includes('-v'))console.log(id,v)}}
   keys+=b.map.size+(b.catalogue?.size||0);

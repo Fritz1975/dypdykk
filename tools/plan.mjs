@@ -11,7 +11,7 @@ const oslo = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Oslo' }).forma
 const BRUKT = JSON.parse(fs.readFileSync(ROOT + 'tools/brukt.json'));
 const HOLDES = new Set(fs.existsSync(ROOT + 'tools/kvalitet/holdt.txt') ? fs.readFileSync(ROOT + 'tools/kvalitet/holdt.txt', 'utf8').split(/\s+/) : []);   // B-spørsmål tatt ut etter test
 const pool = idx.filter(b => !["bok","nettsted"].includes(b.id) && 'SAB'.includes(b.k) && !b.retired && !UTENFOR.has(b.id) && b.n >= 100 && !HOLDES.has(b.id) && VURD[b.id]).map(b => b.id), T = id => by.get(id).type, K = id => by.get(id).cat;
-const lik = OVERLAPP(pool, id => JSON.parse(fs.readFileSync(ROOT + `banks/${id}.json`)));
+const lik = OVERLAPP([...new Set([...pool,'nettsted','bok',...Object.values(BRUKT).flat().filter(id=>by.has(id))])], id => JSON.parse(fs.readFileSync(ROOT + `banks/${id}.json`)));
 const gammel = new Function(fs.readFileSync(ROOT + 'js/plan.js', 'utf8') + ';return PLAN')().ids;
 const behold = Math.max(0, Math.min(gammel.length, Math.round((Date.parse(fra) - Date.parse(START)) / 864e5)));
 const dagnr = d => Math.round((Date.parse(d) - Date.parse(START)) / 864e5), hash = s => { let h = 7; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 2654435761) >>> 0; h ^= h >>> 15; return Math.imul(h, 2246822519) >>> 0 };
@@ -38,7 +38,7 @@ function lagPlan(fro, PAUSE) {
     dag.forEach(id => merk(id, n)); dag.sort((a, b) => lettfor(b) - lettfor(a) || hash(a + d) - hash(b + d)); plan.push(dag) }   // lettest først
   return { plan, bruk };
 }
-let best; for (let p = Math.min(60, Math.floor(pool.length / 5)); p >= KRAV.samme && !best; p--) for (let f = 0; f < 6 && !best; f++) { const r = lagPlan('f' + f, p); if (!r.stopp) best = { ...r, p } }
+let best; for (let p = Math.min(60, Math.floor(pool.length / 5)); p >= KRAV.samme && !best; p--) for (let f = 0; f < (p === KRAV.samme ? 100 : 6) && !best; f++) { const r = lagPlan('f' + f, p); if (!r.stopp) best = { ...r, p } }
 if (!best) throw new Error('Fant ingen plan som følger reglene: ' + JSON.stringify([0, 1, 2].map(f => lagPlan('f' + f, KRAV.samme).stopp)));
 let frys = {}; try { frys = new Function(fs.readFileSync(ROOT + 'js/plan.js', 'utf8') + ';return typeof FRYS==="undefined"?{}:FRYS')() } catch {}
 fs.writeFileSync(ROOT + 'js/plan.js', `// Laget av tools/plan.mjs. Rediger ikke for hånd: dager som er spilt må aldri endres.\nconst PLAN={start:'${START}',ids:[\n${best.plan.map((x, n) => JSON.stringify(x) + (n < best.plan.length - 1 ? ',' : '') + ' // ' + add(START, n)).join('\n')}\n]};\n// Rundene før planen, slik de ble spilt\nconst SPILT=${JSON.stringify(BRUKT)};\n// Bankene til dagen som pågikk da nye banker ble lagt ut, spilles uendret ut dagen\nconst FRYS=${JSON.stringify(frys)};\n`);

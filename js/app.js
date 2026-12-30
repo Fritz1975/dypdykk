@@ -71,7 +71,7 @@ const icon=c=>`<svg viewBox="0 0 56 56" aria-hidden="true">${IC[c]||IC.blanding}
 /* ---------- svarbanker ---------- */
 let IDX=[];const BANK={};
 // Spørsmål med færre enn 30 godkjente svar står på pause (under arbeid) og brukes ikke i runder
-const MINN=30,live=()=>IDX.filter(b=>b.id!=='filmdansk'&&b.id!=='nettsted'&&!b.retired&&b.n>=MINN&&b.k!=='D');   // D: for smale, spilles bare i gamle runder i arkivet
+const MINN=30,live=()=>IDX.filter(b=>!['filmdansk','nettsted','skihopper','skoyter','serieanimert','brusmerke'].includes(b.id)&&!b.retired&&b.n>=MINN&&b.k!=='D');   // D: for smale, spilles bare i gamle runder i arkivet
 const TIER={vanlig:{n:'Vanlig svar',p:100},mindre:{n:'Mindre vanlig',p:200},sjelden:{n:'Sjeldent svar',p:400},gull:{n:'Gullsvar',p:1000},ingen:{n:'Ingen poeng',p:0}};
 // Redaksjonelt anslag, fast for hver bankversjon: banken er sortert etter hvor sannsynlig det er at nordmenn kommer på svaret
 // (egen rekkefølge, visninger på norsk Wikipedia og antall språk). Grensene v og m og gullkandidatene g er regnet ut på forhånd.
@@ -89,7 +89,30 @@ function goldOf(id,j,day){const x=rng('gull:'+id+':'+day)(),n=j.a.length;if(j.g?
   const lo=Math.floor(n*.1),hi=Math.max(lo+1,Math.floor(n*.5));return lo+Math.floor(x*(hi-lo))}
 // Ekte ord som aldri rettes til noe annet. Hentes i bakgrunnen; uten lista virker alt som før
 const loadOrd=()=>fetch('banks/ord.txt?v=1').then(r=>r.ok?r.text():'').then(t=>settEkte(t.split('\n'))).catch(()=>{});
-async function loadIdx(){if(IDX.length)return IDX;const r=await fetch('banks/index.json',{cache:'no-cache'});if(!r.ok)throw new Error('index');IDX=await r.json();return IDX}
+function presiser(b){
+ const hint={
+  restaurant:'Skriv navnet på kjeden. Bakerikjeder med kafé teller også.',
+  lego:'Skriv serienavnet med eller uten LEGO foran.',
+  norskfilm:'Skriv filmtittelen. Norske samproduksjoner teller også.',
+  klubbnorge:'Skriv klubbnavnet eller en vanlig forkortelse.',
+  program:'Skriv navnet på appen eller programmet.',
+  byfrankrike:'Skriv navnet på byen eller kommunen.',
+  nasjonalpark:'Skriv navnet på parken i Norge eller utlandet.',
+  film00:'Skriv tittelen på en film fra 2000–2009.',
+  film10:'Skriv tittelen på en film fra 2010–2019.',
+  film90:'Skriv tittelen på en film fra 1990–1999.',
+  romanbred:'Skriv tittelen på en roman utgitt fra og med 1900.',
+  solord:'Skriv ett ord som starter med «sol».',
+  toord:'Skriv ett sammensatt ord som starter med «snø».',
+  vannord:'Skriv ett sammensatt ord som starter med «vann».'
+ }[b.id];
+ if(hint)b.hint=hint;
+ if(b.id==='restaurant')b.q='Nevn en restaurantkjede, kafékjede eller bakerikjede med kafé';
+ if(b.id==='romanbred')b.q='Nevn en roman utgitt i 1900 eller senere';
+ if(b.id==='byeuropa'||b.id==='italia'||/høyst 1500|minst \d+ Wikipedia/.test(b.def))b.def=b.hint.replace(/[.]?$/,'.');
+ return b;
+}
+async function loadIdx(){if(IDX.length)return IDX;const r=await fetch('banks/index.json',{cache:'no-cache'});if(!r.ok)throw new Error('index');IDX=(await r.json()).map(presiser);return IDX}
 const meta=id=>IDX.find(b=>b.id===id);
 // Forslag administratoren har godkjent legges oppå banken fra og med from_day. Står navnet der fra før, blir forslaget en ny skrivemåte.
 // Lagt til sist og etter at nivåene er regnet ut, så poeng og gullsvar for de andre svarene ikke flytter seg
@@ -102,7 +125,7 @@ async function loadBank(id){
   const d=today();if(BANK[id]?.dag===d)return BANK[id];
   const m=meta(id),fr=FRYS[d]?.includes(id),[r,gk]=await Promise.all([fetch(fr?`banks/frys/${id}.json?v=${d}`:`banks/${id}.json${m?'?v='+m.made+'-'+m.n:''}`),window.godkjente?.()||[]]);if(!r.ok)throw new Error(id);const j=await r.json();j.type||=m?.type;
   const g=goldOf(id,j,d),t=tierOf(j,d),a=j.a.map(([q,name,keys,why,s],i)=>({q,name,keys:keys.split(';'),why:why||'',s,rank:i,tier:i===g?'gull':t(i)}));leggTil(a,gk.filter(x=>x.bank===id),d);
-  const b=BANK[id]={...j,dag:d,a,...byggOppslag(j,a)};
+  const b=BANK[id]=presiser({...j,dag:d,a,...byggOppslag(j,a)});
   // Oppslaget for skrivefeil bygges i en ledig stund, så den første feilstavingen ikke gir hakk
   (window.requestIdleCallback||setTimeout)(()=>skrivefeilIndeks(b),{timeout:2000});return b;
 }

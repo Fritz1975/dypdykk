@@ -1,0 +1,487 @@
+sopp:kantarell|rød fluesopp|steinsopp|traktkantarell|fåresopp|svart trompetsopp|matblekksopp|granmatriske
+italia:Roma|Venezia|Napoli|Lucca|Bergamo|Trieste|Lecce
+elv:Glomma|Donau|Rhinen|Nidelva|Namsen|Sjoa|Otra
+fjell:Galdhøpiggen|Gaustatoppen|Snøhetta|Rondslottet|Høgronden|Stetind|Møysalen|Bitihorn
+middelhav:Kreta|Sicilia|Malta|Naxos|Paros|Ios|Hydra
+innsjo:Mjøsa|Femunden|Røssvatnet|Tyrifjorden|Øyeren|Aursunden|Gjende
+spielberg:Jurassic Park|Haisommer|E.T.|Schindlers liste|Redd menig Ryan|München
+bond:Daniel Craig|Sean Connery|Pierce Brosnan|Judi Dench|Mads Mikkelsen|Léa Seydoux
+sjanger:pop|rock|jazz|russemusikk|visesang|bygderap|black metal|dansebandmusikk
+komponist:Edvard Grieg|Mozart|Beethoven|Agathe Backer Grøndahl|Geirr Tveitt|Johan Svendsen
+sjakk:Magnus Carlsen|Hikaru Nakamura|Fabiano Caruana|Johan-Sebastian Christiansen|Aryan Tari|Simen Agdestein
+nobel:Marie Curie|Albert Einstein|Jon Fosse|Sigrid Undset|May-Britt Moser|Edvard Moser
+forsker:Albert Einstein|Marie Curie|Stephen Hawking|Kristian Birkeland|May-Britt Moser|Kári Stefánsson
+mineral:diamant|kvarts|rubin|feltspat|olivin|thulitt
+sprakprog:Python|Java|C++|C#|Swift|Kotlin|Rust|Elixir|Dart|Fortran
+forfatter:Jo Nesbø|Jon Fosse|Henrik Ibsen|Maria Parr|Bobbie Peers|Zeshan Shakar|Maja Lunde|Gulraiz Sharif|Siri Pettersen
+roman:Sult|Beatles|Doppler|Tante Ulrikkes vei|Naiv. Super.|Arv og miljø
+barnebok:Astrid Lindgren|Roald Dahl|Anne-Cath. Vestly|Thorbjørn Egner|Bjørn F. Rørvik|Jørn Lier Horst|Maria Parr
+museum:Munchmuseet|Louvre|Prado|Astrup Fearnley Museet|Henie Onstad Kunstsenter
+billedkunstner:Edvard Munch|Theodor Kittelsen|Nikolai Astrup|Harriet Backer|Håkon Bleken
+maleri:Skrik|Mona Lisa|Stjernenatt|Brudeferd i Hardanger|Vinternatt i Rondane
+slag:Slaget på Stiklestad|Slaget ved Waterloo|Slaget ved Hastings|Slaget i Hafrsfjord|Slaget ved Svolder
+skuespillerno:Aksel Hennie|Kristoffer Joner|Renate Reinsve|Sjur Vatne Brean|Ine Marie Wilmann|Herman Tømmeraas
+skuespillersv:Alicia Vikander|Alexander Skarsgård|Bill Skarsgård|Noomi Rapace|Rolf Lassgård
+skuespilleruk:Tom Holland|Emma Watson|Daniel Radcliffe|Florence Pugh|Idris Elba
+skuespillerus:Tom Hanks|Zendaya|Leonardo DiCaprio|Jenna Ortega|Sydney Sweeney
+regissor:Christopher Nolan|Steven Spielberg|Joachim Trier|Roar Uthaug|Iram Haq|Erik Poppe
+programleder:Thomas Numme|Harald Rønneberg|Else Kåss Furuseth|Silje Nordnes|Synnøve Skarbø|Erik Solbakken|Mikkel Niva|Martin Lepperød
+filmthriller:Seven|Gone Girl|The Silence of the Lambs|Hodejegerne|Insomnia
+filmkrim:Gudfaren|Pulp Fiction|Knives Out|Hodejegerne|Uno
+filmkrig:1917|Dunkirk|Max Manus|Kongens nei|Kampen om Narvik|Konvoi|Nr. 24|Den 12. mann
+filmmusikal:Grease|Mamma Mia!|La La Land|High School Musical|Wicked|The Greatest Showman
+filmdok:Ibelin|The Social Dilemma|Free Solo|Kunstneren og tyven|Ukjent landskap|Aksel
+film80:Top Gun|E.T.|Dirty Dancing|Back to the Future|Orions belte|Veiviseren
+film90:Titanic|Jurassic Park|Løvenes konge|Døden på Oslo S|Håkon Håkonsen
+film00:Avatar|Shrek|Max Manus|Elling|Lange flate ballær|Fritt vilt
+film10:Frozen|Interstellar|Bølgen|Skjelvet|Kon-Tiki|Hodejegerne
+film20:Barbie|Oppenheimer|Verdens verste menneske|Troll|Affeksjonsverdi|Armand|Jentetur|Ibelin
+filmsvensk:En mann ved navn Ove|Fucking Åmål|Menn som hater kvinner|Ondskapen|Turist
+filmdansk:Druk|Festen|Jakten|Adams æbler|Riders of Justice
+filmbritisk:Skyfall|Love Actually|Notting Hill|Paddington|Trainspotting
+filmwarner:Barbie|The Dark Knight|Inception|Harry Potter og de vises stein|Dune
+filmuniversal:Jurassic Park|Haisommer|Minions|Oppenheimer|Grusomme meg
+serieskandi:Broen|Borgen|Klovn|Solsidan|Young Royals|Bonusfamilien|Kastanjemannen
+rapper:Eminem|Tupac|Chirag Patel|Arif|Kamelen|Lars Vaular|Cezinando|Bausa
+metalband:Metallica|Iron Maiden|Black Sabbath|Dimmu Borgir|Mayhem|Kvelertak|Satyricon
+bandverden:Queen|The Beatles|a-ha|Kaizers Orchestra|Kakkmaddafakka|Brenn.|Honningbarna
+bandus:Nirvana|Metallica|Green Day|Foo Fighters|The Killers
+banduk:Queen|The Beatles|Coldplay|Oasis|The 1975|Arctic Monkeys
+bandsvensk:ABBA|Avicii|Zara Larsson|Kent|Hov1|Bolaget
+kpop:BTS|Blackpink|Stray Kids|NewJeans|Twice|Seventeen
+gitarist:Jimi Hendrix|Slash|Eric Clapton|Knut Reiersrud|Øystein Sunde|Marius Müller
+trommeslager:Ringo Starr|Lars Ulrich|Dave Grohl|Jan Axel Blomberg
+pianist:Lang Lang|Elton John|Leif Ove Andsnes|Håvard Gimse|Tord Gustavsen
+dj:Avicii|Kygo|Alan Walker|Matoma|Martin Garrix|Tiësto|K-391
+jazz:Miles Davis|Louis Armstrong|Jan Garbarek|Bugge Wesseltoft|Silje Nergaard
+musiker:Adele|Taylor Swift|Aurora|Sigrid|Astrid S|Dagny|Emma Steinbakken|Alessandra Mele
+sang80:Take on Me|Thriller|Billie Jean|Livin' on a Prayer|Forelska i lærer'n
+sang90:Barbie Girl|Wannabe|Smells Like Teen Spirit|Neste sommer
+album:Thriller|Abbey Road|25|Sour|Ompa til du dør|Heisann Montebello|Omar Sheriff
+klubbspania:Real Madrid|Barcelona|Atlético Madrid|Osasuna|Getafe|Rayo Vallecano
+klubbitalia:Juventus|Milan|Inter|Napoli|Lecce|Como|Atalanta
+klubbtyskland:Bayern München|Borussia Dortmund|Werder Bremen|Mainz 05|St. Pauli
+klubbnorge:Rælingen HK|Lillestrøm SK|Båtsfjord Sjakklubb|Fjellhamar FK|Skedsmo FK|Fet IL|Lørenskog IF|Rælingen FK
+fotballkvinne:Ada Hegerberg|Caroline Graham Hansen|Marta|Frida Maanum|Guro Reiten|Ingrid Syrstad Engen|Signe Gaupset
+fotballtrener:Pep Guardiola|Jürgen Klopp|Arne Slot|Kjetil Knutsen|Ståle Solbakken|Eirik Bakke|Geir Bakke
+fotballbrasil:Neymar|Pelé|Ronaldinho|Vinicius Junior|Raphinha|Endrick
+fotballengland:Harry Kane|David Beckham|Jude Bellingham|Bukayo Saka|Cole Palmer|Phil Foden
+fotballspansk:Lamine Yamal|Rodri|Pedri|Gavi|Sergio Ramos|Nico Williams
+fotballtysk:Manuel Neuer|Thomas Müller|Jamal Musiala|Florian Wirtz|Toni Kroos
+fotballfransk:Kylian Mbappé|Zinedine Zidane|Antoine Griezmann|Ousmane Dembélé|Désiré Doué
+fotballitalia:Gianluigi Buffon|Andrea Pirlo|Paolo Maldini|Federico Chiesa|Sandro Tonali
+nba:Michael Jordan|LeBron James|Kobe Bryant|Stephen Curry|Luka Dončić|Nikola Jokić
+tennis:Casper Ruud|Roger Federer|Rafael Nadal|Carlos Alcaraz|Viktor Durasovic|Ulrikke Eikeri
+formel1:Max Verstappen|Lewis Hamilton|Petter Solberg|Oliver Solberg|Andreas Mikkelsen|Dennis Hauger
+bokser:Muhammad Ali|Mike Tyson|Cecilia Brækhus|Ole Klemetsen|Israil Madrimov|Magne Havnå
+wrestler:John Cena|The Rock|Conor McGregor|Khabib Nurmagomedov|Jack Hermansson|Grace Bullen
+handball:Sander Sagosen|Henny Reistad|Nora Mørk|Stine Bredal Oftedal|Kari Brattset Dale|Torbjørn Bergerud|Kristian Bjørnsen|Emil Nielsen|Magnus Abelvik Rød|Thale Rushfeldt Deila|Live Rushfeldt Deila|Alexander Blonz|Sanna Solberg-Isaksen|Kristine Breistøl
+ishockey:Mats Zuccarello|Wayne Gretzky|Sidney Crosby|Emil Lilleberg|Michael Brandsegg-Nygård|Patrick Thoresen
+svommer:Michael Phelps|Alexander Dale Oen|Henrik Christiansen|Sarah Sjöström|Tomoe Zenimoto Hvas
+friidrett:Jakob Ingebrigtsen|Karsten Warholm|Markus Rooth|Henriette Jæger|Narve Gilje Nordås|Sondre Nordstad Moen
+syklist:Jonas Vingegaard|Tadej Pogačar|Thor Hushovd|Alexander Kristoff|Tobias Halland Johannessen|Søren Wærenskjold
+skihopper:Johann André Forfang|Marius Lindvik|Maren Lundby|Anders Jacobsen|Anna Odine Strøm|Anette Sagen
+skiskytter:Ole Einar Bjørndalen|Johannes Thingnes Bø|Tarjei Bø|Sturla Holm Lægreid|Ingrid Landmark Tandrevold|Maren Kirkeeide
+langrenn:Johannes Høsflot Klæbo|Therese Johaug|Petter Northug|Harald Østberg Amundsen|Kristine Stavås Skistad|Astrid Øyre Slind
+alpinist:Aksel Lund Svindal|Henrik Kristoffersen|Lucas Braathen|Atle Lie McGrath|Kajsa Vickhoff Lie|Thea Louise Stjernesund
+skoyter:Hjallis|Hjalmar Andersen|Johann Olav Koss|Peder Kongshaug|Sander Eitrem|Ragne Wiklund
+golfspiller:Viktor Hovland|Tiger Woods|Suzann Pettersen|Kristoffer Ventura|Celine Borge
+turner:Simone Biles|Nadia Comăneci|Sofus Heggemsnes|Julie Dicko Erichsen
+spillrolle:Skyrim|The Witcher 3|Baldur's Gate 3|Elden Ring|Fallout 4|Cyberpunk 2077
+spillplattform:Super Mario Bros.|Sonic the Hedgehog|Celeste|Hollow Knight|Rayman Legends|Astro Bot
+spillstrategi:Age of Empires II|Civilization VI|StarCraft|Clash of Clans|Hearts of Iron IV
+spill90:Doom|Half-Life|Super Mario 64|Pokémon Red|Crash Bandicoot
+spill00:GTA San Andreas|The Sims|World of Warcraft|Halo 3|Wii Sports|The Sims 2
+spill10:Minecraft|Fortnite|GTA V|Red Dead Redemption 2|Among Us|Rocket League
+spillselskap:Nintendo|Ubisoft|Rockstar Games|Funcom|Mojang|Supercell|Red Thread Games|D-Pad Studio
+dataspillno:Resident Evil|Silent Hill|Outlast|The Forest|Subnautica|Sons of the Forest
+tolkien:Frodo|Gandalf|Gollum|Legolas|Samvis Gamgod|Lommekroken|Hobsyssel|Rivendell
+romanbred:1984|Doppler|Beatles|Sofies verden|Tante Ulrikkes vei|Naiv. Super.
+fantasybok:Hobbiten|Ringenes herre|Dune|Harry Potter og de vises stein|Odinsbarn|Skammerens datter
+forfatterverden:J.K. Rowling|Jo Nesbø|Jon Fosse|Maria Parr|Zeshan Shakar
+forfatterus:Stephen King|Ernest Hemingway|Colleen Hoover|John Green|Suzanne Collins
+forfatteruk:J.K. Rowling|Charles Dickens|Roald Dahl|Jane Austen|George Orwell
+forfattersv:Astrid Lindgren|H.C. Andersen|Stieg Larsson|Camilla Läckberg|Jussi Adler-Olsen
+dikter:Henrik Wergeland|Inger Hagerup|Olav H. Hauge|Rolf Jacobsen|Yahya Hassan|Trygve Skaug
+manga:One Piece|Naruto|Dragon Ball|Death Note|Jujutsu Kaisen|Chainsaw Man
+skuespill:Et dukkehjem|Peer Gynt|Hamlet|Vildanden|Hedda Gabler|En folkefiende
+byfrankrike:Paris|Nice|Lyon|Lille|Annecy|Antibes
+byspania:Madrid|Barcelona|Valencia|Torrox|Torrevieja|Marbella
+bystorbritannia:London|Manchester|Liverpool|Leeds|York|Bath|Brighton
+bysverige:Stockholm|Göteborg|Malmö|Strömstad|Charlottenberg|Åre
+bydanmark:København|Aarhus|Odense|Hirtshals|Skagen|Billund|Aalborg
+byasia:Tokyo|Seoul|Bangkok|Dubai|Osaka|Phuket|Busan
+byafrika:Kairo|Nairobi|Cape Town|Lagos|Tunis|Marrakech|Dakar
+bysoramerika:Rio de Janeiro|Buenos Aires|Lima|Santiago|Medellín|Quito
+innsjoverden:Mjøsa|Vänern|Bajkalsjøen|Titicacasjøen|Gardasjøen|Øyeren
+vulkan:Etna|Vesuv|Hekla|Krakatau|Eyjafjallajökull|Beerenberg
+nasjonalpark:Jotunheimen|Rondane|Yellowstone|Hardangervidda|Dovrefjell-Sunndalsfjella|Færder|Ytre Hvaler
+fjord:Oslofjorden|Sognefjorden|Geirangerfjorden|Lysefjorden|Trollfjorden|Hjørundfjorden|Nærøyfjorden|Båtsfjorden
+kystnorge:Gudbrandsdalen|Vøringsfossen|Jostedalsbreen|Mardalsfossen|Briksdalsbreen|Romsdalen
+verdensarv:Bryggen i Bergen|Røros|Urnes stavkirke|Vegaøyan|Bergkunsten i Alta
+delstat:California|Texas|Ontario|Bayern|Florida|Alaska|Queensland
+flyplass:Gardermoen|Heathrow|Torp|Flesland|Værnes|Sola|Kjevik|Evenes
+stasjonnorge:Oslo S|Lillestrøm stasjon|Nationaltheatret|Bergen stasjon|Strømmen stasjon|Fetsund stasjon|Leirsund stasjon
+hav:Stillehavet|Atlanterhavet|Nordsjøen|Barentshavet|Skagerrak|Øresund
+bergen:Bryggen|Fløyen|Ulriken|Voss|Brann Stadion|Fantoft stavkirke|Troldhaugen
+bro:Golden Gate Bridge|Eiffeltårnet|Hardangerbrua|Mjøsbrua|Ypsilon|Hålogalandsbrua
+kirke:Nidarosdomen|Notre-Dame|Oslo domkirke|Borgund stavkirke|Ishavskatedralen|Skedsmo kirke
+kirkenorge:Nidarosdomen|Oslo domkirke|Borgund stavkirke|Ishavskatedralen|Skedsmo kirke|Lillestrøm kirke|Rælingen kirke|Fjellhamar kirke
+museumno:Munchmuseet|Frammuseet|Teknisk museum|Kistefos|Norsk Folkemuseum
+kunstner:Edvard Munch|Vincent van Gogh|Pablo Picasso|Harriet Backer|Kitty Kielland|Nikolai Astrup
+arkitekt:Arnstein Arneberg|Sverre Fehn|Zaha Hadid|Frank Lloyd Wright|Kjetil Trædal Thorsen
+fotograf:Annie Leibovitz|Morten Krogvold|Per Heimly|Fin Serck-Hanssen|Knut Bry
+mytologi:Tor|Odin|Loke|Zeus|Fenrisulven|Ratatosk|Midgardsormen
+gresk:Zeus|Athene|Afrodite|Poseidon|Medusa|Orfeus
+bibel:Jesus|Maria|Moses|Noah|Abraham|Sakkeus|Bartimeus
+nordmann:Erling Braut Haaland|Magnus Carlsen|Kong Harald|Ane Brun|Odd Nordstoga|Herman Flesvig
+svenske:Zlatan Ibrahimovic|Astrid Lindgren|Avicii|Zara Larsson|Armand Duplantis
+danske:H.C. Andersen|Mads Mikkelsen|Christian Eriksen|Viktor Axelsen|Lars Mikkelsen
+tysker:Angela Merkel|Albert Einstein|Thomas Müller|Jürgen Klopp|Florian Wirtz
+franskmann:Kylian Mbappé|Napoleon|Emmanuel Macron|Zinedine Zidane|Victor Hugo
+italiener:Leonardo da Vinci|Giorgia Meloni|Francesco Totti|Andrea Bocelli|Jannik Sinner
+brite:Harry Styles|Emma Watson|Adele|Ed Sheeran|David Beckham|Dua Lipa
+amerikaner:Taylor Swift|Donald Trump|Barack Obama|Michael Jordan|Billie Eilish|Sabrina Carpenter
+spanjol:Rafael Nadal|Pablo Picasso|Lamine Yamal|Fernando Alonso|Carlos Alcaraz
+russer:Vladimir Putin|Jurij Gagarin|Lev Tolstoj|Maria Sjarapova|Aleksandr Ovetsjkin
+kjent50:Michael Jackson|Madonna|Bill Gates|Oprah Winfrey|Jens Stoltenberg
+kjent60:Barack Obama|Tom Cruise|Brad Pitt|Michael Jordan
+kjent70:Leonardo DiCaprio|David Beckham|Eminem|Shakira|Aksel Hennie
+kjent80:Taylor Swift|Cristiano Ronaldo|Lionel Messi|Adele|Petter Northug
+kjent90:Justin Bieber|Ariana Grande|Magnus Carlsen|Martin Ødegaard|Johannes Høsflot Klæbo
+kjent00:Erling Braut Haaland|Billie Eilish|Jakob Ingebrigtsen|Olivia Rodrigo|Lamine Yamal|Jude Bellingham
+fodtoslo:Jens Stoltenberg|Aksel Hennie|Christian Krohg
+fodtbergen:Erna Solberg|Sondre Lerche|Kurt Nilsen
+fodtlondon:Adele|David Beckham|Dua Lipa|Harry Kane|Daniel Radcliffe
+fodtnewyork:Donald Trump|Lady Gaga|Jay-Z|Alicia Keys|Scarlett Johansson
+fodtla:Billie Eilish|Leonardo DiCaprio|Zendaya|Katy Perry|Snoop Dogg
+fodtparis:Kylian Mbappé|Emma Watson|Edith Piaf|Marion Cotillard|Claude Monet
+sprakafrika:arabisk|japansk|swahili|koreansk|thai|urdu|somali|tigrinja
+rovdyr:løve|tiger|ulv|gaupe|jerv|oter|mår
+primat:sjimpanse|gorilla|ekorn|hare|bever|lemen|marsvin
+smafugl:kjøttmeis|blåmeis|gråspurv|bokfink|linerle|sidensvans|svarttrost
+vannfugl:stokkand|havørn|fiskeørn|knoppsvane|ærfugl|hønsehauk
+brusmerke:Coca-Cola|Pepsi Max|Solo|Urge|Villa|Mozell|Battery|Oskar Sylte|Grans|Isklar
+kokk:Gordon Ramsay|Jamie Oliver|Eyvind Hellstrøm|Ingrid Espelid Hovig|Bent Stiansen|Christopher Haatuft
+motorsykkel:Yamaha YZF-R125|KTM Duke 125|Honda CBR650R|BMW S1000RR|Yamaha R7|Ducati Panigale V2|Aprilia RS 660|Kawasaki Ninja 400|Yamaha MT-125|Honda Monkey
+fly:Boeing 737|Airbus A320|Concorde|F-16|F-35|Dash 8|DHC-6 Twin Otter
+helikopter:Leopard 2|F-16|F-35|M1 Abrams|CV90|F-22 Raptor|UH-60 Black Hawk
+skip:Titanic|Fram|Kon-Tiki|Gjøa|Statsraad Lehmkuhl|Christian Radich|Skibladner
+tekselskap:Apple|Microsoft|Google|Nvidia|Kahoot|Visma|Nordic Semiconductor|Opera Software
+oppfinner:Thomas Edison|Nikola Tesla|Alfred Nobel|Thor Bjørklund|Kristian Birkeland
+romfart:Neil Armstrong|Buzz Aldrin|Jurij Gagarin|Challenger|Discovery|Falcon 9|Saturn V
+grunder:Elon Musk|Jeff Bezos|Bill Gates|Petter Stordalen|Kjell Inge Røkke|Olav Thon|Johan H. Andresen
+medisin:Paracet|Ibux|Pinex|Voltaren|Paralgin forte|Zyrtec|Otrivin|Ventoline
+filosof:Sokrates|Platon|Aristoteles|Arne Næss|Simone de Beauvoir
+matematiker:Albert Einstein|Isaac Newton|Marie Curie|Niels Henrik Abel|Sofja Kovalevskaja
+nobelbred:Marie Curie|Charles Darwin|Alexander Fleming|Edvard Moser|May-Britt Moser|Gro Harlem Brundtland
+enhet:meter|liter|kilogram|sekund|hektar|desiliter|nautisk mil|kilowattime|knop
+bakterie:E. coli|salmonella|koronavirus|influensavirus|norovirus|rhinovirus|HPV
+krig:Andre verdenskrig|Første verdenskrig|Vietnamkrigen|Koreakrigen|Den store nordiske krig
+konge:Harald V|Olav V|Haakon VII|Elizabeth II|Harald Hårfagre|Magnus Lagabøte
+kongelig:Kong Harald|Dronning Sonja|Kronprins Haakon|Prinsesse Ingrid Alexandra|Prins Sverre Magnus
+general:Napoleon|Julius Cæsar|Erwin Rommel|Otto Ruge|Birger Eriksen
+rike:Romerriket|Sovjetunionen|Jugoslavia|Tsjekkoslovakia|Øst-Tyskland|Kalmarunionen
+helgen:Olav den hellige|Pave Frans|Dalai Lama|Mor Teresa|Sankta Lucia
+middelalder:Olav den hellige|Harald Hardråde|Snorre Sturlason|Jeanne d'Arc
+antikken:Julius Cæsar|Kleopatra|Sokrates|Platon|Alexander den store
+person1800:Henrik Ibsen|Edvard Grieg|Abraham Lincoln|Charles Darwin|Camilla Collett
+ulykke:Titanic-forliset|Tsjernobyl-ulykken|Fukushima-ulykken|Alexander Kielland-ulykken|Åsta-ulykken
+ww2:Winston Churchill|Adolf Hitler|Max Manus|Gunnar Sønsteby|Joachim Rønneberg
+slag1900:Slaget om Stalingrad|Slaget om Narvik|D-dagen|Operasjon Overlord|Slaget ved Somme
+revolusjonaer:Nelson Mandela|Mahatma Gandhi|Martin Luther King jr.|Rosa Parks|Malala Yousafzai
+diplomat:Marie Curie|Rosa Parks|Kleopatra|Amalie Skram|Camilla Collett
+bydelerverden:Manhattan|Brooklyn|Eiffeltårnet|Big Ben|Camden|Soho|Montmartre
+elvverden:Nilen|Amazonas|Glomma|Mississippi|Namsen|Otra|Vorma
+fjellverden:Mount Everest|K2|Galdhøpiggen|Kilimanjaro|Andesfjellene|Jotunheimen
+krimforfatter:Jo Nesbø|Agatha Christie|Jørn Lier Horst|Karin Fossum|Anne Holt|Unni Lindell|Samuel Bjørk
+oynorge:Senja|Hinnøya|Karmøy|Smøla|Frøya|Dønna|Hidra
+pris:Nobels fredspris|Oscar|Spellemannprisen|Gullruten|Brageprisen|Amandaprisen
+serieuk:Sherlock|Peaky Blinders|Doctor Who|The Crown|Black Mirror|After Life
+statue:Frihetsgudinnen|Sinnataggen|Monolitten|Den lille havfrue|Sverd i fjell
+turist:Eiffeltårnet|Colosseum|Preikestolen|Trolltunga|Atlanterhavsveien|Stegastein
+bytyskland:Berlin|Hamburg|München|Dortmund|Köln|Freiburg|Bremen
+selskap:Apple|Equinor|Telenor|Kongsberg Gruppen|Norwegian|Vipps|Oda
+selskapnorge:Equinor|Telenor|DNB|Orkla|Tomra|Oda|Fjordkraft|Aker Solutions|Jotun
+boknorsk:Vaffelhjarte|Lars er LOL|Sult|Brune|Hør her'a!|Snøsøsteren
+landsdomene:.no|se|.dk|.uk|.tv|.io|.sj|.bv
+pattedyr:spissmus|moskus|fjellrev|klappmyss|vågehval
+fugl:svartbak|havhest|kjernebiter|grønnfink|lappugle
+fisk:knurr|bergnebb|røye|brosme|ørekyt|kveite
+insekt:stankelbein|humle|saksedyr|vannløper|klegg|blomsterflue
+plante:pengeplante|monstera|løvetann|hestehov|geitrams|gullranke
+land:Eswatini|Øst-Timor|Saint Kitts og Nevis|Elfenbenskysten
+hovedstad:Mbabane|Dili|Yamoussoukro|Ngerulmud
+byeuropa:Bodø|Lillestrøm|San Sebastián|Gdańsk
+kommune:Rælingen|Utsira|Røst|Kvænangen|Nordre Follo
+rett:raspeballer|blodpudding|sodd|fårikål|pølse i lompe|flesk og duppe
+italiensk:cacio e pepe|arancini|bistecca alla fiorentina|pasta alla norma
+frukt:stikkelsbær|solbær|molte|multe|dragefrukt|pasjonsfrukt
+gronnsak:knutekål|jordskokk|purre|rotpersille|sellerirot
+ost:Snøfrisk|Nøkkelost|Pultost|Skjørost|Gamalost|Kraftkar|Norvegia|Ridderost
+krydder:allehånde|karve|estragon|sumak|spisskummen|gressløk
+cocktail:Fjellbekk|Moscow Mule|Aperol Spritz|Gin og tonic|Pisco Sour
+bakverk:skolebolle|solskinnsbolle|svele|suksessterte|kardemommebolle|kringle
+animasjon:Flåklypa Grand Prix|Kurt blir grusom|Bukkene Bruse på badeland|Knutsen & Ludvigsen og den fæle Rasputin
+norskfilm:Jentetur|Velkommen til familien|Tina og Bettina 2|Døde menn går på ski|Den stygge stesøsteren|Affeksjonsverdi|Hør her'a!|Flåklypa Grand Prix|Elskling|Kampen om Narvik
+tvserie:Side om side|Rådebank|Makta|Lykkeland|Heimebane
+band:Trang Fødsel|Kaizers Orchestra|Postgirobygget|deLillos|Vazelina Bilopphøggers|The September When
+instrument:hardingfele|baryton|munnharpe|langeleik|seljefløyte|kornett
+artist:Ramón|Sondre Justad|Delara|Synne Vo|Emma Steinbakken|Beathoven|Bausa|Hkeem
+vinter:Johannes Høsflot Klæbo|Kristine Stavås Skistad|Astrid Øyre Slind|Anna Odine Strøm
+idrett:undervannsrugby|frisbeegolf|rumpeldunk|padel|orientering|rullestolrugby
+fotballspiller:Martin Ødegaard|Antonio Nusa|Oscar Bobb|Jørgen Strand Larsen|Julian Ryerson|Fredrik Aursnes|Marius Wolf
+sykdom:kyssesyken|omgangssyke|skarlagensfeber|vannkopper|kikhoste
+konsoll:PlayStation 5 Pro|Xbox Series S|Nintendo Switch 2|Game Boy Advance SP|PS Vita|Sega Dreamcast
+bilmerke:Koenigsegg|Hongqi|Polestar|Zeekr|Xpeng|Nio|Voyah
+tegneserie:Pondus|Nemi|Lunch|Kollektivet|Rutetid|Hjalmar|Radio Gaga
+nintendo:Super Mario Bros. Wonder|Mario Kart World|Donkey Kong Bananza|Animal Crossing New Horizons
+brettspill:Den forsvunne diamant|Villkatten|Ticket to Ride Europe|Klask|Ryktet går|Hitster
+dataspill:Pokémon Violet|It Takes Two|Split Fiction|Peak|Lethal Company|Schedule I|Balatro
+yrke:heismontør|børsemaker|kulde og varmepumpemontør|trafikklærer|banemontør|ambulansearbeider|barne og ungdomsarbeider
+klaer:stillongs|badeshorts|helsetrøye|bunadsskjorte|dressbukse|regnponcho
+verktoy:skiftenøkkel|avbitertang|dor|senterpunsj|tvinge|bitssett
+hoytid:olsok|valentinsdagen|samefolkets dag|fastelavn|luciadagen
+sprak:nordsamisk|kvensk|tigrinja|pashto|amharisk
+sekk:matboks|nøkkelkort|passer|viskelær|Chromebook
+kiosk:smågodt|baconpølse|skolebrød|tyggegummi
+skuff:ostehøvel|stekespade|hvitløkspresse|flaskeåpner|potetskreller
+palegg:leverpostei|prim|fårepølse|makrell i tomat|nugatti|bananskiver|kaviar
+bad:dobørste|doholder|tanntråd|nal|slukrist|hårføner
+app:Vipps|Ruter|Spond|MinFotball|Min Håndball|Helsenorge|YR|Too Good To Go|Tise|Entur
+godteri:Smash|Troika|IFA|Bamsemums|Laban Seigmenn|Sure føtter|Hobby|Krembanan
+skuespiller:Sjur Vatne Brean|Renate Reinsve|Herman Tømmeraas|Tobias Santelmann|Jan Gunnar Røise
+dataspillps:Astro Bot|Ghost of Yotei|The Last of Us Part II|Gran Turismo 7|Ratchet & Clank Rift Apart
+guttenavn:Linus|Trym|Isak|Oddvar|Sverre|Vetle
+dyr:Vortesvin|nesebjørn|grevling|lemen|skolopender|nebbdyr
+drikke:Solo Super|Urge|Eventyrbrus|Tørst|hylleblomstsaft|solbærtoddy|iskaffe
+sanger:Synne Vo|Hkeem|Sondre Justad|Ane Brun|Emelie Hollow|Chris Holsten
+fotballklubb:Fet IL|Rælingen FK|Skedsmo FK|Strømmen IF|Lørenskog IF|KFUM Oslo|Fjellhamar FK
+marvel:Moon Knight|Spider-Gwen|Miles Morales|Deadpool|Groot|Agatha Harkness
+komiker:Herman Flesvig|Martin Lepperød|Karsten Blomvik|Maria Stavang|Tore Sagen|Jonis Josef
+film:Jentetur|Velkommen til familien|Affeksjonsverdi|Flåklypa Grand Prix|Shrek 5|Frost 3
+filmkomedie:Olsenbanden|Lange flate ballær|Jentetur|Børning|Døde menn går på ski
+filmaction:Børning|Troll|Troll 2|John Wick|Fall Guy
+filmskrekk:Fritt vilt|Død snø|Villmark|De uskyldige|Den stygge stesøsteren
+filmromantisk:Love Actually|Notting Hill|Titanic|Verdens verste menneske|The Notebook
+filmscifi:Interstellar|Dune Part Two|Star Wars|Ex Machina|Arrival
+filmfantasy:Hobbiten|Frost|Narnia|Ringenes herre|Harry Potter og de vises stein
+filmeventyr:Askeladden i Dovregubbens hall|Kon-Tiki|Jumanji|Indiana Jones og de fordømtes tempel
+filmdisney:Frost|Vaiana|Løvenes konge|Encanto|To på rømmen
+seriedrama:Skam|Makta|Rådebank|Exit|Heimebane|Lykkeland
+seriekrim:Wisting|Valkyrien|Broen|Kastanjemannen
+serieanimert:Bluey|Svampebob Firkant|Simpsons|Peppa Gris|Arcane
+anime:Pokémon|Death Note|Demon Slayer|Solo Leveling|One Punch Man|Jujutsu Kaisen
+reality:Spillet|Boksen|Vokteren|Forræder|Jaget|Norges dummeste|Farmen kjendis|Team Pølsa|Ekstrem gjemsel|71 grader nord|Kompani Lauritzen
+popartist:Dagny|Sigrid|Astrid S|Aurora|Emma Steinbakken|Sabrina Carpenter
+rockeband:Honningbarna|Kaizers Orchestra|DumDum Boys|The Dogs|Raga Rockers
+sang:Balkong|Neste sommer|Forelska i lærer'n|Hjerteknuser|Tusen tegninger
+sang00:Fairytale|Hey Ya!|Poker Face|Ompa til du dør
+sang10:Hjerteknuser|Faded|Firestone|I Took a Pill in Ibiza
+sang20:Espresso|Flowers|Birds of a Feather|Queen of Kings
+opera:Les Misérables|Tryllefløyten|Carmen|The Book of Mormon|Kristina från Duvemåla
+festival:Øyafestivalen|Stavernfestivalen|Palmesus|Tons of Rock|Slottsfjell|Landstreff Stavanger
+klubbengland:Ipswich Town|Luton Town|Salford City|Notts County
+fotballno:Antonio Nusa|Oscar Bobb|Jørgen Strand Larsen|Alexander Sørloth|Sander Berge|Andreas Schjelderup
+idrettno:Henny Reistad|Jakob Ingebrigtsen|Karsten Warholm|Viktor Hovland|Nora Mørk
+stadion:Åråsen stadion|Intility Arena|Nadderud stadion|DNB Arena|Jordal Amfi|Unity Arena|Oslo Spektrum
+dataspillxbox:Halo Infinite|Forza Horizon 5|Sea of Thieves|Gears 5|Starfield
+dataspillpc:Schedule I|Counter-Strike 2|Valorant|Lethal Company|Peak|R.E.P.O.
+mobilspill:Block Blast|Royal Match|Monopoly Go|Hay Day|Brawl Stars|FC Mobile|Wordfeud|Quizkampen|Touchgrind BMX 2|Pou|Bike Race|Geometry Dash Lite
+spillswitch:Super Mario Bros Wonder|Animal Crossing New Horizons|Mario Kart 8 Deluxe|Pokémon Violet|Nintendo Switch Sports
+spillracing:Forza Horizon 5|Trackmania|Gran Turismo 7|Mario Kart World|F1 25
+spillskyte:Valorant|Counter-Strike 2|Apex Legends|Fortnite|Call of Duty Warzone
+spillsport:EA Sports FC 26|FIFA 23|NBA 2K26|Wii Sports|Deluxe Ski Jump 2|Football Manager 2024
+spillaction:The Last of Us|Uncharted 4|God of War Ragnarök|GTA V|Ghost of Tsushima
+spillserie:Ratchet & Clank|Sly Cooper|The Sims|Football Manager|EA Sports FC
+kortspill:Uno|Ligretto|Ryktet går|Stigespill|Exploding Kittens
+spillfigur:Peely|Jonesy|Enderman|Creeper|Midas|Shelly|El Primo|Pekka|Mega Knight|Arthur Morgan
+pokemon:Sprigatito|Fuecoco|Quaxly|Miraidon|Koraidon|Terapagos|Pecharunt
+dc:Harley Quinn|Robin|Joker|Nightwing|Blue Beetle
+starwars:Grogu|Ahsoka Tano|Din Djarin|BB-8|Mandalore|Dødsstjernen
+figur:Albert Åberg|Pelle Politibil|Kaptein Sabeltann|Flode|Fantorangen|Brillebjørn
+tvfigur:Pompel|Pilt|Fantorangen
+filmfigur:Solan Gundersen|Ludvig|Reodor Felgen|Askeladden|Bør Børson
+tegneseriefigur:Pondus|Nemi|Kjell fra Lunch|Lille Sprint|Onkel Skrue
+bok:Tante Ulrikkes vei|Sult|Odinsbarn|Jente, 1983|Vaffelhjarte|Doppler|Ut og stjæle hester
+barnebokbred:Brune|Ti kniver i hjertet|Lars er LOL|Snøsøsteren|Tonje Glimmerdal|Hør her'a!
+avis:Romerikes Blad|Indre Akershus Blad|Akers Avis Groruddalen|Raumnes|Østlendingen|Svalbardposten
+blad:Donald Duck & Co|Illustrert Vitenskap|Vi Menn|Se og Hør|Norsk Ukeblad|Det Nye
+diktverk:De tre bukkene Bruse|Askeladden som kappåt med trollet|Kvitebjørn kong Valemon|Pannekaka
+byverden:Lillestrøm|Bodø|Sandnes|Hønefoss|Gjøvik|Mo i Rana|Fredrikstad
+byusa:Boise|Anchorage|Salt Lake City|San Diego|Portland
+oslo:Tøyen|Grünerløkka|Vulkan|Ensjø|Stovner|Løren|Sognsvann|Akerselva
+skyskraper:Mjøstårnet|Oslo Plaza|Empire State Building|Burj Khalifa
+slott:Det kongelige slott|Akershus festning|Oscarshall|Bergenhus festning|Versailles
+fornoyelse:Tusenfryd|Hunderfossen|Kongeparken|Bø Sommarland|Dyreparken i Kristiansand|Bjørneparken
+motedesigner:Holzweiler|byTiMo|Tom Wood|Moods of Norway|Fleischer Couture
+dans:Halling|springar|pols|swing|breakdance|slowfox
+gud:Tor|Odin|Frøya|Balder|Njord|Ra
+religion:sikhisme|jødedom|buddhisme|bahai|hinduisme
+jentenavn:Ylva|Synne|Vilde|Ragnhild|Saga|Live
+mobler:skjenk|puff|sjeselong|nattbord|stuebord|skohylle
+kjoretoy:sparkesykkel|mopedbil|snøscooter|firehjuling|beltevogn
+bygning:naust|stabbur|redskapsbod|vaskerom|loftstue
+redskap:kjøkkenmaskin|riskoker|melkeskummer|robotgressklipper|tepperenser
+husholdning:potetmoser|hvitløkspresse|rivjern|brødkniv|kjøkkenvekt
+hodeplagg:bunad|buff|balaklava|sydvest|ørevarmere|hårbøyle
+leke:Stiv heks|Boksen går|Rødt lys|Hauk og due|Haien kommer|Beyblade|Squishmallows|Labubu|Magnetfliser
+farge:petroleumsblå|støvet rosa|salviegrønn|koksgrå|mørkeblå|eggehvit
+valuta:norske kroner|svenske kroner|islandske kroner|danske kroner|britiske pund|sveitsiske franc
+merkevare:Helly Hansen|Norrøna|Urge|Jotun|Devold|Swix|Hennig-Olsen
+butikk:Normal|Joker|Holdbart|Havaristen|Extra Leker|Nærbutikken|Ringo|Mester Grønn|Europris|Jernia|Anton Sport|Sport Outlet
+politiker:Sylvi Listhaug|Trygve Slagsvold Vedum|Kari Nessa Nordtun|Jan Christian Vestre|Tonje Brenna
+politikerno:Kari Nessa Nordtun|Marte Mjøs Persen|Lan Marie Berg|Bjørnar Moxnes|Guri Melby|Mímir Kristjánsson|Trygve Slagsvold Vedum
+kjendisno:Oskar Westerlin|Herman Flesvig|Victor Sotberg|Sofie Karlstad|Sara Emilie Tandberg
+hunderase:Norsk lundehund|Norsk buhund|Dansk svensk gårdshund|Finsk lapphund|Dvergschnauzer
+hesterase:Dølahest|Nordlandshest|Fjordhest|Islandshest|Norsk rødt fe|Norsk skogkatt
+blomst:prestekrage|blåveis|hvitveis|marikåpe|forglemmegei|tiriltunge
+alkohol:akevitt|mjød|sider|eplevin|pils
+dessert:tilslørte bondepiker|karamellpudding|riskrem|multekrem|Dronning Maud-pudding
+suppe:fiskesuppe|sodd|fårikål|viltsaus|lapskaus
+brod:grovbrød|kneippbrød|gulrotbrød|havrebrød|ostesmørbrød|quiche lorraine
+restaurant:Baker Nordby|Baker Hansen|Kaffebrenneriet|Godt Brød|Backstube|Kanelsnurren|Åpent Bakeri|Espresso House|Dromedar Kaffebar
+mateuropa:raspeballer|fårikål|brun lapskaus|lasagne|paella
+kjottrett:lutefisk|fiskekaker|fårikål|pinnekjøtt|ribbe
+program:PowerPoint|GeoGebra|Visma InSchool|Spond|Vipps|Teams
+nettsted:dypdykk.no|tidsdykk.no|rb.no|yr.no|vg.no|ndla.no
+mobil:iPhone 16 Pro Max|iPhone 17 Pro|Samsung Galaxy S25 Ultra|Google Pixel 9 Pro|iPad Air
+bilmodell:Toyota Yaris|Volkswagen ID.4|Tesla Model Y|Skoda Enyaq|Volvo EX30|BMW i4
+flyselskap:Norwegian|Widerøe|SAS|Flyr|Norse Atlantic Airways|KLM
+elektronikk:lader|AirPods|pulsklokke|lesebrett|smartklokke|hodetelefoner
+ballspill:kanonball|stikkball|håndball|innebandy|slåball|padel
+bankforsikring:SpareBank 1|DNB|Eika|Gjensidige|Storebrand|Fremtind|KLP|Romerike Sparebank
+barnerom:leketeppe|legoklosser|dukkeseng|nattlampe|kosedyr
+barnesang:Bjørnen sover|Lille Petter Edderkopp|Alle fugler|Bæ bæ lille lam
+barnetv:Fantorangen|Newton|FlippKlipp|Labyrint|Jul i Blåfjell|Brillebjørn|Minibarna
+bynorden:Fetsund|Sørumsand|Fjellhamar|Strømmen|Kjeller|Marikollen|Rælingen|Løvenstad
+dyrepark:surikat|rød panda|kattalemur|kamel|alpakka|sjimpanse
+eurovisionlat:Fairytale|Nocturne|La det swinge|Queen of Kings|Spirit in the Sky|Ulveham|Lighter
+familiemedlem:grandtante|tremenning|stebror|halvsøster|svigerdatter|fosterfar
+filmmusikk:Let It Go|Shallow|My Heart Will Go On|Can You Feel the Love Tonight|En helt ny verden
+filmserie:Istid|Børning|Olsenbanden|Fritt vilt|Grusomme meg|Lange flate ballær
+filmskurk:Voldemort|Darth Vader|Joker|Thanos|Bowser|Scar|Lord Farquaad
+flyplassting:sikkerhetskontroll|bagasjebånd|passkontroll|taxfree|gate|boardingkort
+form:rombe|trapes|parallellogram|sekskant|femkant|rutemønster
+fortnite:Peely|Tilted Towers|Loot Lake|Battle Bus|Chug Jug|Slurp Juice|V-Bucks|Port-a-Fort
+frisyre:midtskill|bollesveis|hockeysveis|hestehale|pannelugg|geiteskjegg|low taper fade
+garasje:garasjejekk|verktøybenk|høytrykksspyler|spylervæske|vinterdekk
+gard:melkerobot|fjøs|traktor|siloball|rundball|møkkakjeller
+hage:robotgressklipper|ripsbusk|hagebenk|bålpanne|bringebærbusk
+havdyra:kråkebolle|sjøpølse|sjøstjerne|spekkhogger|krill|blåskjell
+himmel:passasjerfly|regnbue|nordlys|måke|kondensstripe
+hotellkjede:Thon Hotels|Scandic|Quality Hotel|Clarion Hotel|Strawberry|Comfort Hotel|Citybox
+hotellrom:nøkkelkort|dørskilt|vannkoker|minibar|bagasjestativ|hårføner
+hvitevare:Wilfa|Smeg|Miele|Bosch|OBH Nordica|Electrolux|Asko
+jul:adventsstake|julebrus|pepperkakehus|julekalender|riskrem
+julefilm:Tre nøtter til Askepott|Reisen til julestjernen|Jul i Blåfjell|Snøsøsteren|Snekker Andersen og Julenissen
+julesang:På låven sitter nissen|Jul i Svingen|En stjerne skinner i natt|Musevisa|Tenn lys
+kampsport:brasiliansk jiu jitsu|muay thai|taekwondo|kickboksing|krav maga
+katterase:norsk skogkatt|maine coon|ragdoll|britisk korthår|hellig birma
+kjaledyr:dverghamster|kanin|marsvin|undulat|gekko|skjeggagame
+kjoleskap:leverpostei|syltetøy|rømme|matfløte|brunost|majones
+klasserom:smartboard|tavletusj|viskelær|linjal|passer|projektor
+klesmerke:Jean Paul|Holzweiler|Jacob Cohën|Tramarossa|Fleischer Couture|Devold|Bergans|Dæhlie
+klokkemerke:Garmin|Suunto|Polar|Certina|Longines|Tudor|Casio|Tissot
+kontor:stiftemaskin|hullemaskin|kontorstol|post it lapper|skrivebordslampe
+kortspilla:gris|vri åtter|amerikaner|hopp i havet|idiot|ligretto
+kroppsdel:kragebein|skinnebein|akillessene|kneskål|lillefinger|drøvel
+leketoymerke:BRIO|Playmobil|Mattel|Hasbro|Schleich|Fisher Price|Plus Plus
+minecraft:netherite|enderperle|ender pearl|elytra|creeper|diamond pickaxe|crafting table|arbeidsbenk|diamantsverd|redstone|ancient debris
+mobilabonnement:Talkmore|OneCall|PlussMobil|Tibber|Fortum|Fjordkraft|Gudbrandsdal Energi
+natursted:fjellvidde|dal|myr|skjærgård|innsjø|furuskog
+nettbutikk:Zalando|Boozt|Fjellsport|Milrab|Proshop|Komplett|Outnorth|Blivakker|Tights.no
+nettleserspill:Slither.io|Agar.io|Krunker.io|GeoGuessr|Wordle|Dypdykk|Tidsdykk|Skribbl.io
+norskdyr:grevling|røyskatt|fjellrev|moskus|lemen|nise
+norskmatmerke:Tine|Gilde|Prior|Q-Meieriene|Synnøve Finden|Mills|Fjordland|Toro|Stabburet|Den Stolte Hane
+norskserie:Heimebane|Makta|Side om side|Hjem til jul|Rådebank|Flus|Pørni|Kids in Crime|Furia
+olympisk:skiskyting|håndball|sleggekast|kulestøt|sportsklatring|sjumannsrugby
+oyverden:Hinnøya|Madeira|Rhodos|Kreta|Bali|Smøla
+parfyme:Jean Paul|Jean Paul Gaultier|Le Male Elixir|Dior Sauvage|Sauvage Elixir|YSL Y|Azzaro The Most Wanted|Lattafa Khamrah|Xerjoff Naxos|PDM Althair|Valentino Uomo Born in Roma
+roblox:Adopt Me|Brookhaven RP|Grow a Garden|Steal a Brainrot|Blox Fruits|Dress to Impress|99 Nights in the Forest|Fisch|Murder Mystery 2
+seriekomi:Side om side|Hvite gutter|Førstegangstjenesten|Neste sommer|Dag|Helt perfekt
+serieus:Breaking Bad|The Office|Friends|The Bear|Stranger Things|Wednesday
+skjonnhet:Clinique|The Ordinary|La Roche-Posay|CeraVe|Rare Beauty|Beauty of Joseon|Estée Lauder
+skolefag:medier og kommunikasjon|treningslære|aktivitetslære|breddeidrett|toppidrett|samfunnskunnskap|KRLE|mat og helse
+skomerke:Hoka|On|Saucony|New Balance|Asics|Christian Louboutin|Vagabond|GaitLine
+sosialtmedium:Snapchat|TikTok|BeReal|Discord|Signal|Jodel|WhatsApp|Bluesky
+soverom:madrassbeskytter|laken|nattbordslampe|klesskap|putevar
+sportsmerke:Norrøna|Helly Hansen|Swix|Johaug|Craft|Dæhlie|Amundsen Sports|Aclima
+sportsutstyr:håndballklister|leggbeskyttere|knebeskyttere|ballpumpe|drikkebelte|pulsbelte
+streamer:Oskar Westerlin|Noobwork|Ninja|Faker|Hans sama|s1mple|MrSavage
+strommetjeneste:TV 2 Play|NRK TV|Viaplay|Strim|HBO Max|Apple TV+|SkyShowtime|Disney+
+stue:sofapute|salongbord|gulvlampe|tv benk|peisovn
+superhelt:Kaptein Supertruse|Spider Gwen|Miles Morales|Black Panther|Ms. Marvel|Lynvingen
+sykkelmerke:Merida|Scott|Specialized|Trek|DBS|Canyon|Hard Rocx|Birk
+teknologimerke:Garmin|JBL|Bose|Sonos|Logitech|Bang & Olufsen|Xiaomi|OnePlus
+tilpc:skjermkabel|minnepinne|dokkingstasjon|webkamera|lydkort|ekstern harddisk
+trening:bulgarsk utfall|rumensk markløft|tåhev|ettbeins knebøy|hip thrust|sideplanke|pallof press|nedtrekk
+treningssenter:kabelapparat|beinpress|spinningsykkel|romaskin|vektskive|kettlebell|strikk|foam roller
+tvprogram:Kongen befaler|Nytt på nytt|Alle mot alle|Jaget|Spillet|Maskorama|Hver gang vi møtes
+vaskerom:tørkestativ|tøymykner|vaskemiddel|lofilter|skittentøyskurv
+youtuber:Victor Sotberg|Noobwork|Randulle|Prebz og Dennis|MrBeast|Herman Dahl
+barnetvfigur:Fantorangen|Pivi|Brillebjørn|Flode|Kuraffen|Titten Tei
+bat:anker|fender|redningsvest|ekkolodd|kartplotter|påhengsmotor
+bilting:varseltrekant|refleksvest|parkeringsskive|bombrikke|isskrape|spylervæske
+bokstavaa:åker|åre|årstid|åpning|åpenbaring|åkle|ål
+bokstavq:quiz|wok|webkamera|xylofon|zebra|wasabi
+brus:Urge|Solo Super|Villa|Mozell|Oskar Sylte Ananas|Grans Cola|Hamar julebrus|Eventyrbrus
+burger:stekt løk|karamellisert løk|sylteagurk|syltet rødløk|knust potetgull|cheddarsaus|baconjam|aioli|burgerbrød|briochebrød|jalapeños|trøffelmajones
+byggeplass:anleggsgjerde|stillas|betongbil|armeringsjern|vernesko
+dagligvare:melk|knekkebrød|fiskekaker|havregryn|mais|matpapir
+disneyfigur:Vaiana|Olaf|Sven|Kristoffer Robin|Lilo|Stitch
+energidrikk:Battery|Red Bull|Monster Ultra White|Celsius|Prime Hydration|Powerade|Tørst|Burn
+forstehjelp:gnagsårplaster|sårvask|enkeltmannspakke|støttebandasje|tupfer|brannsalve
+frokostblanding:Havrefras|Weetabix|Honni Korn|Nesquik|All-Bran|granola
+hygieneprodukt:Dr. Greve|Define|Lano|Neutral|Zalo|Omo|Blenda|Jordan|Zendium
+hytte:vedkurv|hyttebok|kortstokk|parafinlampe|ullteppe
+iskrem:Krone-is|Lollipop|Pinup|Royal Trippel|Dream|Daim-is|Kjempe Yes|Sandwich
+julemat:medisterkaker|surkål|pinnekjøtt|kålrabistappe|riskrem
+juleting:julestjerne|julekuler|glitter|juletrelys|adventsstake
+kake:kvæfjordkake|suksessterte|sjokoladekake|gulrotkake|verdens beste
+kjeks:Bixit|Kornmo|Gjende|Sætre Safari|Ritz|Mariekjeks|Digestive|Oreo
+kjokken:pastasleiv|hvitløkspresse|melkeskummer|airfryer|vannkoker|smørkniv
+luksusmerke:Louis Vuitton|Hermès|Moncler|Loro Piana|Brunello Cucinelli|Bottega Veneta
+norskkjendis:Herman Flesvig|Else Kåss Furuseth|Mikkel Niva|Sofie Karlstad|Victor Sotberg
+paske:påskelilje|påskekrim|appelsin|Kvikk Lunsj|påskeegg
+pizzatopping:parmaskinke|ruccola|rødløk|pepperoni|ananas|kjøttboller|jalapeños
+saus:bearnaise|aioli|tzatziki|hvitløksdressing|rømmedipp|peppersaus
+sjokolade:Smash|Troika|Japp|Kvikk Lunsj|Stratos|Firkløver|New Energy|Cuba
+sykehus:portør|operasjonssal|blodtrykksapparat|dryppstativ|akuttmottak
+verktoymerke:Milwaukee|Makita|DeWalt|Ryobi|Hilti|Bosch|Bahco
+etternavn:Eikanger|Hansen|Haugen|Åsheim|Nordli|Sæther
+alpinanlegg:Trysil|Hemsedal|Hafjell|Kvitfjell|Marikollen|Varingskollen|Oslo Skisenter|Skeikampen
+batteri:fjernkontroll|høreapparat|hodelykt|tannbørste|røykvarsler
+bensin:pølse|spylervæske|motorolje|bilvask|kaffe|isskrape
+fiksjonsdyr:Fantorangen|Donald Duck|Pumbaa|Nasse Nøff|Dumbo|Flode
+gang:skohorn|dørmatte|skohylle|knaggrekke|paraplystativ
+harrypotter:Galtvort|Gygrid|Hermine Grang|Ronny Wiltersen|Rumpeldunk|Dementor|Humlesnurr|Diagonallmenningen|Fordelingshatten
+kjopesenter:Strømmen Storsenter|Metro Senter|Triaden|Lillestrøm Torv|Sandvika Storsenter|Jessheim Storsenter|Storo Storsenter|Lagunen
+lego:LEGO Ninjago|LEGO Friends|LEGO Technic|LEGO City|LEGO Bionicle|LEGO Dreamzzz
+lekeplass:huske|klatrestativ|sandkasse|sklie|balansestokk
+magisk:usynlighetskappe|tryllestav|tidsvender|teleportering|tankelesing
+norskoy:Senja|Galdhøpiggen|Geirangerfjorden|Magerøya|Gaustatoppen
+podkast:Avhørt|Friminutt|Radioresepsjonen|Papaya|Berrum & Beyer snakker om greier|Harm og Hegseth|Tusvik & Tønne|Dialogisk|Hele historien
+quizprogram:Alle mot alle|Nytt på nytt|Kongen befaler|Brille|QuizDan|På sporet
+rengjoring:nal|mikrofiberklut|grønnsåpe|støvsuger|skurekrem
+simpsons:Homer Simpson|Bart Simpson|Peter Griffin|Rick Sanchez|Stewie Griffin|Eric Cartman
+skolegard:Boksen går|Stiv heks|Haien kommer|Hauk og due|slåball|hoppestrikk|paradis
+svommehall:stupetårn|sklie|garderobe|svømmebriller|badering
+syttendemai:korps|bunad| barnetog|russ|flagg|iskrem|potetløp
+tvkanal:NRK1|NRK Super|TV 2 Zebra|TVNorge|TV 2 Sport 1|V sport 1
+verdensrommet:sort hull|hvit dverg|pulsar|asteroide|komet|Melkeveien
+kjentutover:Erling Braut Haaland|Henny Reistad|Jakob Ingebrigtsen|Viktor Hovland|Nora Mørk
+ordtak:Bedre sent enn aldri|Morgenstund har gull i munn|Ingen røyk uten ild|Alle gode ting er tre
+bibliotek:utlånsautomat|lånekort|bokhylle|lesesal|lydbok
+butikkting:prøverom|prislapp|kleshenger|alarmbrikke|utstillingsdukke
+dokumentar:Ibelin|Our Planet|Planet Earth|Blue Planet|Free Solo|Ukjent landskap
+filmyrke:rekvisitør|manusforfatter|lydtekniker|kostymedesigner|sufflør
+gadget:mobiltelefon|nettbrett|smartklokke|ørepropper|powerbank
+marioting:Luigi|Bowser|Yoshi|Toad|Prinsesse Peach|Waluigi|Koopa Troopa
+rimhus:mus|lus|brus|grus|rus|krus|sus
+rimsol:hatt|matt|natt|skatt|ratt|satt
+sitcom:Friends|The Office|Side om side|Modern Family|Helt perfekt
+smykke:armbånd|ørepynt|anheng|halssmykke|slipsnål|mansjettknapper
+solord:solkrem|solsikke|solbriller|solcellepanel|solnedgang|solstikk
+toord:snømann|snøball|snøfreser|snøskred|snøkrystall|snøbrett
+vannord:vannflaske|vannmelon|vannkoker|vannmølle|vannpistol|vannsklie

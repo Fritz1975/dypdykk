@@ -1,0 +1,5606 @@
+{
+ "pattedyr": {
+  "q": "Nevn et pattedyr",
+  "status": "dagens",
+  "size": 5178,
+  "tests": 30,
+  "rejected": [
+   "vandrefalk"
+  ],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fugl": {
+  "q": "Nevn en fugl",
+  "status": "dagens",
+  "size": 6665,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fisk": {
+  "q": "Nevn en fisk",
+  "status": "dagens",
+  "size": 12836,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "insekt": {
+  "q": "Nevn et insekt",
+  "status": "dagens",
+  "size": 104445,
+  "tests": 27,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "plante": {
+  "q": "Nevn en plante",
+  "status": "dagens",
+  "size": 43035,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sopp": {
+  "q": "Nevn en sopp",
+  "status": "kategori",
+  "size": 793,
+  "tests": 8,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "dinosaur": {
+  "q": "Nevn en dinosaur",
+  "status": "arkiv",
+  "size": 796,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "land": {
+  "q": "Nevn et land i verden",
+  "status": "dagens",
+  "size": 199,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "hovedstad": {
+  "q": "Nevn en hovedstad",
+  "status": "dagens",
+  "size": 205,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "byeuropa": {
+  "q": "Nevn en by i Europa",
+  "status": "dagens",
+  "size": 13532,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "italia": {
+  "q": "Nevn en by i Italia",
+  "status": "kategori",
+  "size": 1243,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "elv": {
+  "q": "Nevn en elv i Europa",
+  "status": "kategori",
+  "size": 16355,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fjell": {
+  "q": "Nevn et fjell i Norge",
+  "status": "dagens",
+  "size": 17296,
+  "tests": 8,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kommune": {
+  "q": "Nevn en norsk kommune",
+  "status": "dagens",
+  "size": 356,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "middelhav": {
+  "q": "Nevn en øy i Middelhavet",
+  "status": "kategori",
+  "size": 769,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "innsjo": {
+  "q": "Nevn en innsjø i Norge",
+  "status": "kategori",
+  "size": 10431,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "rett": {
+  "q": "Nevn en matrett eller matvare",
+  "status": "dagens",
+  "size": 4909,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "italiensk": {
+  "q": "Nevn en rett fra det italienske kjøkkenet",
+  "status": "dagens",
+  "size": 497,
+  "tests": 27,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "frukt": {
+  "q": "Nevn en frukt eller et bær",
+  "status": "dagens",
+  "size": 216,
+  "tests": 27,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "gronnsak": {
+  "q": "Nevn en grønnsak",
+  "status": "dagens",
+  "size": 205,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "ost": {
+  "q": "Nevn en ost",
+  "status": "dagens",
+  "size": 727,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "krydder": {
+  "q": "Nevn et krydder eller en krydderurt",
+  "status": "dagens",
+  "size": 229,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "cocktail": {
+  "q": "Nevn en cocktail eller blandingsdrink",
+  "status": "dagens",
+  "size": 322,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bakverk": {
+  "q": "Nevn et bakverk",
+  "status": "dagens",
+  "size": 391,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "animasjon": {
+  "q": "Nevn en animasjonsfilm",
+  "status": "dagens",
+  "size": 1336,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "spielberg": {
+  "q": "Nevn en film regissert av Steven Spielberg",
+  "status": "kategori",
+  "size": 37,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "norskfilm": {
+  "q": "Nevn en norsk spillefilm",
+  "status": "dagens",
+  "size": 1409,
+  "tests": 35,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bond": {
+  "q": "Nevn en skuespiller som har spilt i en James Bond-film",
+  "status": "kategori",
+  "size": 554,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "tvserie": {
+  "q": "Nevn en TV-serie",
+  "status": "dagens",
+  "size": 54161,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "band": {
+  "q": "Nevn et norsk band",
+  "status": "dagens",
+  "size": 821,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "instrument": {
+  "q": "Nevn et musikkinstrument",
+  "status": "dagens",
+  "size": 730,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sjanger": {
+  "q": "Nevn en musikksjanger",
+  "status": "dagens",
+  "size": 989,
+  "tests": 8,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "artist": {
+  "q": "Nevn en norsk artist eller musiker",
+  "status": "dagens",
+  "size": 2173,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "komponist": {
+  "q": "Nevn en komponist",
+  "status": "kategori",
+  "size": 23026,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "vinter": {
+  "q": "Nevn en norsk vinteridrettsutøver",
+  "status": "dagens",
+  "size": 1328,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "premier": {
+  "q": "Nevn en fotballklubb som har spilt i Premier League",
+  "status": "arkiv",
+  "size": 20,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "idrett": {
+  "q": "Nevn en idrett",
+  "status": "dagens",
+  "size": 1049,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sjakk": {
+  "q": "Nevn en sjakkspiller",
+  "status": "kategori",
+  "size": 1917,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fotballspiller": {
+  "q": "Nevn en fotballspiller",
+  "status": "dagens",
+  "size": 124810,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "grunnstoff": {
+  "q": "Nevn et grunnstoff",
+  "status": "arkiv",
+  "size": 118,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "mane": {
+  "q": "Nevn en måne i solsystemet",
+  "status": "arkiv",
+  "size": 318,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "nobelfysikk": {
+  "q": "Nevn en vinner av Nobelprisen i fysikk",
+  "status": "arkiv",
+  "size": 226,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "nobel": {
+  "q": "Nevn en Nobelprisvinner",
+  "status": "kategori",
+  "size": 893,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "stjernebilde": {
+  "q": "Nevn et stjernebilde",
+  "status": "arkiv",
+  "size": 91,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "forsker": {
+  "q": "Nevn en vitenskapsperson",
+  "status": "kategori",
+  "size": 25161,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sykdom": {
+  "q": "Nevn en sykdom",
+  "status": "dagens",
+  "size": 1981,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "mineral": {
+  "q": "Nevn et mineral eller en edelsten",
+  "status": "kategori",
+  "size": 733,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "konsoll": {
+  "q": "Nevn en spillkonsoll",
+  "status": "dagens",
+  "size": 389,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sprakprog": {
+  "q": "Nevn et programmeringsspråk",
+  "status": "kategori",
+  "size": 541,
+  "tests": 10,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bilmerke": {
+  "q": "Nevn et bilmerke",
+  "status": "dagens",
+  "size": 1033,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "romsonde": {
+  "q": "Nevn en romsonde eller et romteleskop",
+  "status": "arkiv",
+  "size": 320,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "forfatter": {
+  "q": "Nevn en norsk forfatter",
+  "status": "dagens",
+  "size": 1502,
+  "tests": 9,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "roman": {
+  "q": "Nevn en roman",
+  "status": "kategori",
+  "size": 1591,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "tegneserie": {
+  "q": "Nevn en tegneserie",
+  "status": "dagens",
+  "size": 1552,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "barnebok": {
+  "q": "Nevn en barnebokforfatter",
+  "status": "kategori",
+  "size": 1305,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "nintendo": {
+  "q": "Nevn et spill utgitt av Nintendo",
+  "status": "dagens",
+  "size": 885,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "brettspill": {
+  "q": "Nevn et brettspill",
+  "status": "dagens",
+  "size": 891,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "dataspill": {
+  "q": "Nevn et dataspill",
+  "status": "dagens",
+  "size": 30891,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "museum": {
+  "q": "Nevn et kunstmuseum",
+  "status": "kategori",
+  "size": 944,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "billedkunstner": {
+  "q": "Nevn en norsk billedkunstner",
+  "status": "kategori",
+  "size": 1134,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kunstretning": {
+  "q": "Nevn en kunstretning",
+  "status": "arkiv",
+  "size": 328,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "maleri": {
+  "q": "Nevn et kjent maleri",
+  "status": "kategori",
+  "size": 665,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "yrke": {
+  "q": "Nevn et yrke",
+  "status": "dagens",
+  "size": 1052,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "klaer": {
+  "q": "Nevn et klesplagg",
+  "status": "dagens",
+  "size": 986,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "verktoy": {
+  "q": "Nevn et verktøy",
+  "status": "dagens",
+  "size": 159,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "hoytid": {
+  "q": "Nevn en høytid eller merkedag",
+  "status": "dagens",
+  "size": 355,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sprak": {
+  "q": "Nevn et språk",
+  "status": "dagens",
+  "size": 2216,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "oppdager": {
+  "q": "Nevn en oppdagelsesreisende",
+  "status": "arkiv",
+  "size": 1190,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "slag": {
+  "q": "Nevn et slag som fant sted før 1900",
+  "status": "kategori",
+  "size": 1444,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sekk": {
+  "q": "Nevn noe du finner i en skolesekk",
+  "status": "kategori",
+  "size": 154,
+  "tests": 27,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kiosk": {
+  "q": "Nevn noe du kan kjøpe i en norsk kiosk",
+  "status": "kategori",
+  "size": 185,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "skuff": {
+  "q": "Nevn noe som ligger i en kjøkkenskuff",
+  "status": "kategori",
+  "size": 150,
+  "tests": 26,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "glemt": {
+  "q": "Nevn noe folk glemmer hjemme",
+  "status": "arkiv",
+  "size": 174,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "palegg": {
+  "q": "Nevn noe du kan ha på brødskiva",
+  "status": "kategori",
+  "size": 187,
+  "tests": 27,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bad": {
+  "q": "Nevn noe du finner på et bad",
+  "status": "kategori",
+  "size": 163,
+  "tests": 29,
+  "rejected": [
+   "flisekutter"
+  ],
+  "missing": [],
+  "ambiguous": []
+ },
+ "app": {
+  "q": "Nevn en app folk har på mobilen",
+  "status": "kategori",
+  "size": 498,
+  "tests": 35,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "godteri": {
+  "q": "Nevn en type godteri eller sjokolade",
+  "status": "dagens",
+  "size": 355,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "skuespiller": {
+  "q": "Nevn en skuespiller",
+  "status": "dagens",
+  "size": 64308,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "dataspillps": {
+  "q": "Nevn et spill til PlayStation",
+  "status": "dagens",
+  "size": 1488,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "guttenavn": {
+  "q": "Nevn et guttenavn",
+  "status": "dagens",
+  "size": 1416,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "dyr": {
+  "q": "Nevn et dyr",
+  "status": "dagens",
+  "size": 157190,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "drikke": {
+  "q": "Nevn noe man kan drikke",
+  "status": "dagens",
+  "size": 2255,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sanger": {
+  "q": "Nevn en sanger",
+  "status": "dagens",
+  "size": 45772,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fotballklubb": {
+  "q": "Nevn en fotballklubb",
+  "status": "dagens",
+  "size": 30890,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "marvel": {
+  "q": "Nevn en figur fra Marvel",
+  "status": "dagens",
+  "size": 204,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "skuespillerno": {
+  "q": "Nevn en norsk skuespiller",
+  "status": "kategori",
+  "size": 1846,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "skuespillersv": {
+  "q": "Nevn en svensk skuespiller",
+  "status": "kategori",
+  "size": 1500,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "skuespilleruk": {
+  "q": "Nevn en britisk skuespiller",
+  "status": "kategori",
+  "size": 1498,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "skuespillerus": {
+  "q": "Nevn en amerikansk skuespiller",
+  "status": "kategori",
+  "size": 1510,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "regissor": {
+  "q": "Nevn en filmregissør",
+  "status": "kategori",
+  "size": 22637,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "komiker": {
+  "q": "Nevn en komiker",
+  "status": "dagens",
+  "size": 6803,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "programleder": {
+  "q": "Nevn en programleder på TV eller radio",
+  "status": "kategori",
+  "size": 21100,
+  "tests": 8,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "film": {
+  "q": "Nevn en film",
+  "status": "dagens",
+  "size": 122141,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filmkomedie": {
+  "q": "Nevn en komedie",
+  "status": "dagens",
+  "size": 1723,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filmaction": {
+  "q": "Nevn en actionfilm",
+  "status": "dagens",
+  "size": 1505,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filmskrekk": {
+  "q": "Nevn en skrekkfilm",
+  "status": "dagens",
+  "size": 1448,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filmromantisk": {
+  "q": "Nevn en romantisk film",
+  "status": "dagens",
+  "size": 1525,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filmthriller": {
+  "q": "Nevn en thriller",
+  "status": "kategori",
+  "size": 1556,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filmscifi": {
+  "q": "Nevn en science fiction-film",
+  "status": "dagens",
+  "size": 3753,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filmfantasy": {
+  "q": "Nevn en fantasyfilm",
+  "status": "dagens",
+  "size": 1481,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filmkrim": {
+  "q": "Nevn en krimfilm",
+  "status": "dagens",
+  "size": 1576,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filmeventyr": {
+  "q": "Nevn en eventyrfilm",
+  "status": "dagens",
+  "size": 1536,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filmkrig": {
+  "q": "Nevn en krigsfilm",
+  "status": "dagens",
+  "size": 1495,
+  "tests": 8,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filmmusikal": {
+  "q": "Nevn en musikalfilm",
+  "status": "dagens",
+  "size": 1500,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filmdok": {
+  "q": "Nevn en dokumentarfilm",
+  "status": "kategori",
+  "size": 1766,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "film80": {
+  "q": "Nevn en film fra 1980-årene",
+  "status": "kategori",
+  "size": 2556,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "film90": {
+  "q": "Nevn en film fra 1990-årene",
+  "status": "kategori",
+  "size": 2808,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "film00": {
+  "q": "Nevn en film fra 2000-tallets første tiår",
+  "status": "kategori",
+  "size": 2892,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "film10": {
+  "q": "Nevn en film fra 2010-årene",
+  "status": "kategori",
+  "size": 3023,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "film20": {
+  "q": "Nevn en film fra 2020-årene",
+  "status": "kategori",
+  "size": 3485,
+  "tests": 8,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filmsvensk": {
+  "q": "Nevn en svensk film",
+  "status": "kategori",
+  "size": 1509,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filmdansk": {
+  "q": "Nevn en dansk film",
+  "status": "arkiv",
+  "size": 1503,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filmbritisk": {
+  "q": "Nevn en britisk film",
+  "status": "kategori",
+  "size": 1487,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filmdisney": {
+  "q": "Nevn en film fra Disney",
+  "status": "dagens",
+  "size": 462,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filmwarner": {
+  "q": "Nevn en film fra Warner Bros",
+  "status": "kategori",
+  "size": 1268,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filmuniversal": {
+  "q": "Nevn en film fra Universal",
+  "status": "kategori",
+  "size": 1302,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "serieskandi": {
+  "q": "Nevn en svensk eller dansk TV-serie",
+  "status": "kategori",
+  "size": 1481,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "seriedrama": {
+  "q": "Nevn en dramaserie",
+  "status": "dagens",
+  "size": 1717,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "seriekrim": {
+  "q": "Nevn en krimserie på TV",
+  "status": "dagens",
+  "size": 1481,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "serieanimert": {
+  "q": "Nevn en animert TV-serie",
+  "status": "arkiv",
+  "size": 1615,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "anime": {
+  "q": "Nevn en anime",
+  "status": "dagens",
+  "size": 2546,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "reality": {
+  "q": "Nevn et realityprogram",
+  "status": "dagens",
+  "size": 2184,
+  "tests": 35,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "rapper": {
+  "q": "Nevn en rapper",
+  "status": "dagens",
+  "size": 4248,
+  "tests": 8,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "popartist": {
+  "q": "Nevn en popartist eller popgruppe",
+  "status": "dagens",
+  "size": 1650,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "rockeband": {
+  "q": "Nevn et rockeband",
+  "status": "dagens",
+  "size": 2212,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "metalband": {
+  "q": "Nevn et metalband",
+  "status": "dagens",
+  "size": 1483,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bandverden": {
+  "q": "Nevn et band",
+  "status": "dagens",
+  "size": 49261,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bandus": {
+  "q": "Nevn et amerikansk band",
+  "status": "dagens",
+  "size": 1493,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "banduk": {
+  "q": "Nevn et britisk band",
+  "status": "dagens",
+  "size": 1490,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bandsvensk": {
+  "q": "Nevn en svensk artist eller gruppe",
+  "status": "kategori",
+  "size": 1500,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kpop": {
+  "q": "Nevn en sørkoreansk artist eller gruppe",
+  "status": "kategori",
+  "size": 1481,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "gitarist": {
+  "q": "Nevn en gitarist",
+  "status": "kategori",
+  "size": 9403,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "trommeslager": {
+  "q": "Nevn en trommeslager",
+  "status": "kategori",
+  "size": 2970,
+  "tests": 4,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "pianist": {
+  "q": "Nevn en pianist",
+  "status": "kategori",
+  "size": 15079,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "dj": {
+  "q": "Nevn en DJ eller musikkprodusent",
+  "status": "kategori",
+  "size": 1693,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "jazz": {
+  "q": "Nevn en jazzmusiker",
+  "status": "kategori",
+  "size": 2044,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "musiker": {
+  "q": "Nevn en kvinnelig sanger",
+  "status": "dagens",
+  "size": 2205,
+  "tests": 8,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sang": {
+  "q": "Nevn en låt",
+  "status": "kategori",
+  "size": 49526,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sang80": {
+  "q": "Nevn en låt fra 1980-årene",
+  "status": "kategori",
+  "size": 1588,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sang90": {
+  "q": "Nevn en låt fra 1990-årene",
+  "status": "kategori",
+  "size": 1535,
+  "tests": 4,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sang00": {
+  "q": "Nevn en låt fra 2000-tallets første tiår",
+  "status": "kategori",
+  "size": 1496,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sang10": {
+  "q": "Nevn en låt fra 2010-årene",
+  "status": "kategori",
+  "size": 1455,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sang20": {
+  "q": "Nevn en låt fra 2020-årene",
+  "status": "kategori",
+  "size": 1479,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "album": {
+  "q": "Nevn et musikkalbum",
+  "status": "kategori",
+  "size": 123294,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "eurovision": {
+  "q": "Nevn en artist som har deltatt i Eurovision",
+  "status": "arkiv",
+  "size": 139,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "opera": {
+  "q": "Nevn en opera eller musikal",
+  "status": "kategori",
+  "size": 178,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "festival": {
+  "q": "Nevn en festival",
+  "status": "dagens",
+  "size": 3317,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "klubbengland": {
+  "q": "Nevn en engelsk fotballklubb",
+  "status": "dagens",
+  "size": 1252,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "klubbspania": {
+  "q": "Nevn en spansk fotballklubb",
+  "status": "kategori",
+  "size": 1248,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "klubbitalia": {
+  "q": "Nevn en italiensk fotballklubb",
+  "status": "kategori",
+  "size": 1091,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "klubbtyskland": {
+  "q": "Nevn en tysk fotballklubb",
+  "status": "kategori",
+  "size": 969,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "klubbnorge": {
+  "q": "Nevn en norsk idrettsklubb",
+  "status": "dagens",
+  "size": 9672,
+  "tests": 8,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fotballno": {
+  "q": "Nevn en norsk fotballspiller",
+  "status": "dagens",
+  "size": 2193,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fotballkvinne": {
+  "q": "Nevn en kvinnelig fotballspiller",
+  "status": "kategori",
+  "size": 2010,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fotballtrener": {
+  "q": "Nevn en fotballtrener",
+  "status": "kategori",
+  "size": 1916,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fotballbrasil": {
+  "q": "Nevn en brasiliansk fotballspiller",
+  "status": "kategori",
+  "size": 1490,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fotballengland": {
+  "q": "Nevn en engelsk eller britisk fotballspiller",
+  "status": "kategori",
+  "size": 1494,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fotballspansk": {
+  "q": "Nevn en spansk fotballspiller",
+  "status": "kategori",
+  "size": 1499,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fotballtysk": {
+  "q": "Nevn en tysk fotballspiller",
+  "status": "kategori",
+  "size": 1501,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fotballfransk": {
+  "q": "Nevn en fransk fotballspiller",
+  "status": "kategori",
+  "size": 1501,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fotballitalia": {
+  "q": "Nevn en italiensk fotballspiller",
+  "status": "kategori",
+  "size": 1497,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "nba": {
+  "q": "Nevn en basketballspiller",
+  "status": "kategori",
+  "size": 32082,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "tennis": {
+  "q": "Nevn en tennisspiller",
+  "status": "kategori",
+  "size": 10909,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "formel1": {
+  "q": "Nevn en racerfører eller rallyfører",
+  "status": "kategori",
+  "size": 1559,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bokser": {
+  "q": "Nevn en bokser",
+  "status": "kategori",
+  "size": 11878,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "wrestler": {
+  "q": "Nevn en bryter, wrestler eller MMA-utøver",
+  "status": "kategori",
+  "size": 1701,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "handball": {
+  "q": "Nevn en håndballspiller",
+  "status": "kategori",
+  "size": 8982,
+  "tests": 14,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "ishockey": {
+  "q": "Nevn en ishockeyspiller",
+  "status": "kategori",
+  "size": 22862,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "svommer": {
+  "q": "Nevn en svømmer",
+  "status": "kategori",
+  "size": 13208,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "friidrett": {
+  "q": "Nevn en friidrettsutøver",
+  "status": "kategori",
+  "size": 3359,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "syklist": {
+  "q": "Nevn en syklist",
+  "status": "kategori",
+  "size": 22916,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "skihopper": {
+  "q": "Nevn en skihopper",
+  "status": "arkiv",
+  "size": 1498,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "skiskytter": {
+  "q": "Nevn en skiskytter",
+  "status": "kategori",
+  "size": 1496,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "langrenn": {
+  "q": "Nevn en langrennsløper",
+  "status": "kategori",
+  "size": 1885,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "alpinist": {
+  "q": "Nevn en alpinist",
+  "status": "kategori",
+  "size": 1727,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "skoyter": {
+  "q": "Nevn en skøyteløper",
+  "status": "arkiv",
+  "size": 1916,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "golfspiller": {
+  "q": "Nevn en golfspiller",
+  "status": "kategori",
+  "size": 4331,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "turner": {
+  "q": "Nevn en turner",
+  "status": "kategori",
+  "size": 1577,
+  "tests": 4,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "idrettno": {
+  "q": "Nevn en norsk idrettsutøver",
+  "status": "dagens",
+  "size": 2233,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "stadion": {
+  "q": "Nevn et stadion eller en idrettsarena",
+  "status": "dagens",
+  "size": 13081,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "dataspillxbox": {
+  "q": "Nevn et spill til Xbox",
+  "status": "dagens",
+  "size": 1509,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "dataspillpc": {
+  "q": "Nevn et PC-spill",
+  "status": "dagens",
+  "size": 1477,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "mobilspill": {
+  "q": "Nevn et mobilspill",
+  "status": "dagens",
+  "size": 1909,
+  "tests": 37,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "spillswitch": {
+  "q": "Nevn et spill til Nintendo Switch",
+  "status": "dagens",
+  "size": 1505,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "spillracing": {
+  "q": "Nevn et bil- eller racingspill",
+  "status": "dagens",
+  "size": 1470,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "spillskyte": {
+  "q": "Nevn et skytespill",
+  "status": "dagens",
+  "size": 1481,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "spillrolle": {
+  "q": "Nevn et rollespill på data",
+  "status": "kategori",
+  "size": 1490,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "spillplattform": {
+  "q": "Nevn et plattformspill",
+  "status": "kategori",
+  "size": 1473,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "spillstrategi": {
+  "q": "Nevn et strategispill på data",
+  "status": "kategori",
+  "size": 1485,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "spillsport": {
+  "q": "Nevn et sportsspill på data eller konsoll",
+  "status": "dagens",
+  "size": 2574,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "spillaction": {
+  "q": "Nevn et actioneventyrspill",
+  "status": "dagens",
+  "size": 1479,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "spill90": {
+  "q": "Nevn et dataspill fra 1990-årene",
+  "status": "kategori",
+  "size": 1488,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "spill00": {
+  "q": "Nevn et dataspill fra 2000-tallets første tiår",
+  "status": "kategori",
+  "size": 1495,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "spill10": {
+  "q": "Nevn et dataspill fra 2010-årene",
+  "status": "kategori",
+  "size": 1494,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "spillserie": {
+  "q": "Nevn en dataspillserie",
+  "status": "dagens",
+  "size": 1453,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kortspill": {
+  "q": "Nevn et spill man kan spille uten strøm",
+  "status": "dagens",
+  "size": 1793,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "spillfigur": {
+  "q": "Nevn en figur fra et dataspill",
+  "status": "dagens",
+  "size": 3468,
+  "tests": 35,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "pokemon": {
+  "q": "Nevn en Pokémon",
+  "status": "dagens",
+  "size": 1184,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "spillselskap": {
+  "q": "Nevn et selskap som lager dataspill",
+  "status": "kategori",
+  "size": 1464,
+  "tests": 8,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "dataspillno": {
+  "q": "Nevn et skrekk- eller overlevelsesspill",
+  "status": "kategori",
+  "size": 812,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "dc": {
+  "q": "Nevn en figur fra Batman, Superman eller andre DC-serier",
+  "status": "dagens",
+  "size": 1438,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "starwars": {
+  "q": "Nevn noe eller noen fra Star Wars",
+  "status": "dagens",
+  "size": 545,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "figur": {
+  "q": "Nevn en oppdiktet person eller figur",
+  "status": "dagens",
+  "size": 7938,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "tvfigur": {
+  "q": "Nevn en figur fra en TV-serie",
+  "status": "dagens",
+  "size": 1548,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filmfigur": {
+  "q": "Nevn en figur fra en film",
+  "status": "dagens",
+  "size": 1531,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "tegneseriefigur": {
+  "q": "Nevn en tegneseriefigur",
+  "status": "dagens",
+  "size": 3775,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "tolkien": {
+  "q": "Nevn noe eller noen fra Ringenes herre",
+  "status": "dagens",
+  "size": 1267,
+  "tests": 8,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bok": {
+  "q": "Nevn en bok",
+  "status": "kategori",
+  "size": 80349,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "romanbred": {
+  "q": "Nevn en roman fra 1900-tallet eller senere",
+  "status": "kategori",
+  "size": 1521,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "barnebokbred": {
+  "q": "Nevn en barnebok eller ungdomsbok",
+  "status": "dagens",
+  "size": 1620,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fantasybok": {
+  "q": "Nevn en fantasy- eller science fiction-bok",
+  "status": "kategori",
+  "size": 1493,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "forfatterverden": {
+  "q": "Nevn en forfatter",
+  "status": "dagens",
+  "size": 60935,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "forfatterus": {
+  "q": "Nevn en amerikansk forfatter",
+  "status": "kategori",
+  "size": 1507,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "forfatteruk": {
+  "q": "Nevn en britisk forfatter",
+  "status": "kategori",
+  "size": 1499,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "forfattersv": {
+  "q": "Nevn en svensk eller dansk forfatter",
+  "status": "kategori",
+  "size": 1322,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "dikter": {
+  "q": "Nevn en dikter",
+  "status": "kategori",
+  "size": 35051,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "manga": {
+  "q": "Nevn en manga",
+  "status": "kategori",
+  "size": 5238,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "avis": {
+  "q": "Nevn en avis",
+  "status": "dagens",
+  "size": 10762,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "blad": {
+  "q": "Nevn et blad eller magasin",
+  "status": "dagens",
+  "size": 10692,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "skuespill": {
+  "q": "Nevn et teaterstykke",
+  "status": "kategori",
+  "size": 1353,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "diktverk": {
+  "q": "Nevn et eventyr, sagn eller en myte",
+  "status": "dagens",
+  "size": 1306,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "byverden": {
+  "q": "Nevn en by i verden",
+  "status": "dagens",
+  "size": 68744,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "byusa": {
+  "q": "Nevn en by i USA",
+  "status": "dagens",
+  "size": 7799,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "byfrankrike": {
+  "q": "Nevn en by eller kommune i Frankrike",
+  "status": "kategori",
+  "size": 1642,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "byspania": {
+  "q": "Nevn en by eller kommune i Spania",
+  "status": "kategori",
+  "size": 1715,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bystorbritannia": {
+  "q": "Nevn en by i Storbritannia",
+  "status": "kategori",
+  "size": 1491,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bysverige": {
+  "q": "Nevn en by eller et tettsted i Sverige",
+  "status": "dagens",
+  "size": 1611,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bydanmark": {
+  "q": "Nevn en by i Danmark",
+  "status": "kategori",
+  "size": 1462,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "byasia": {
+  "q": "Nevn en by i Asia",
+  "status": "kategori",
+  "size": 10950,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "byafrika": {
+  "q": "Nevn en by i Afrika",
+  "status": "kategori",
+  "size": 3783,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bysoramerika": {
+  "q": "Nevn en by i Sør-Amerika",
+  "status": "kategori",
+  "size": 3807,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "innsjoverden": {
+  "q": "Nevn en innsjø",
+  "status": "kategori",
+  "size": 195020,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "vulkan": {
+  "q": "Nevn en vulkan",
+  "status": "kategori",
+  "size": 1491,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "nasjonalpark": {
+  "q": "Nevn en nasjonalpark",
+  "status": "kategori",
+  "size": 2695,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fjord": {
+  "q": "Nevn en norsk fjord",
+  "status": "dagens",
+  "size": 1173,
+  "tests": 8,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kystnorge": {
+  "q": "Nevn en norsk dal, foss eller isbre",
+  "status": "kategori",
+  "size": 21717,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "verdensarv": {
+  "q": "Nevn et sted på UNESCOs verdensarvliste",
+  "status": "kategori",
+  "size": 1450,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "delstat": {
+  "q": "Nevn en delstat, provins eller region i et land",
+  "status": "kategori",
+  "size": 1335,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "flyplass": {
+  "q": "Nevn en flyplass",
+  "status": "kategori",
+  "size": 29812,
+  "tests": 8,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "stasjonnorge": {
+  "q": "Nevn en togstasjon i Norge",
+  "status": "kategori",
+  "size": 885,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "hav": {
+  "q": "Nevn et hav, en bukt eller et sund",
+  "status": "dagens",
+  "size": 2300,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "oslo": {
+  "q": "Nevn et sted i Oslo",
+  "status": "dagens",
+  "size": 333,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bergen": {
+  "q": "Nevn et sted eller en bygning i Vestland",
+  "status": "kategori",
+  "size": 1457,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bro": {
+  "q": "Nevn en bro eller et tårn",
+  "status": "kategori",
+  "size": 43263,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "skyskraper": {
+  "q": "Nevn en skyskraper eller kjent bygning",
+  "status": "dagens",
+  "size": 1474,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "slott": {
+  "q": "Nevn et slott, palass eller en borg",
+  "status": "dagens",
+  "size": 31185,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kirke": {
+  "q": "Nevn en kirke eller katedral",
+  "status": "dagens",
+  "size": 165606,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kirkenorge": {
+  "q": "Nevn en kirke i Norge",
+  "status": "kategori",
+  "size": 1652,
+  "tests": 8,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "museumno": {
+  "q": "Nevn et museum",
+  "status": "dagens",
+  "size": 11775,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fornoyelse": {
+  "q": "Nevn en fornøyelsespark eller dyrepark",
+  "status": "dagens",
+  "size": 1520,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kunstner": {
+  "q": "Nevn en kunstmaler",
+  "status": "kategori",
+  "size": 84438,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "arkitekt": {
+  "q": "Nevn en arkitekt",
+  "status": "kategori",
+  "size": 34085,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fotograf": {
+  "q": "Nevn en fotograf",
+  "status": "kategori",
+  "size": 19077,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "motedesigner": {
+  "q": "Nevn et mote- eller klesmerke eller en motedesigner",
+  "status": "kategori",
+  "size": 1622,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "dans": {
+  "q": "Nevn en dans",
+  "status": "dagens",
+  "size": 1515,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "gud": {
+  "q": "Nevn en gud eller gudinne",
+  "status": "dagens",
+  "size": 1476,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "mytologi": {
+  "q": "Nevn en skikkelse fra mytologien",
+  "status": "dagens",
+  "size": 1498,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "gresk": {
+  "q": "Nevn en skikkelse fra gresk mytologi",
+  "status": "kategori",
+  "size": 1359,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bibel": {
+  "q": "Nevn en person fra Bibelen",
+  "status": "kategori",
+  "size": 868,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "religion": {
+  "q": "Nevn en religion eller trosretning",
+  "status": "dagens",
+  "size": 1517,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "jentenavn": {
+  "q": "Nevn et jentenavn",
+  "status": "dagens",
+  "size": 3799,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "mobler": {
+  "q": "Nevn et møbel eller noe man innreder med",
+  "status": "dagens",
+  "size": 357,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kjoretoy": {
+  "q": "Nevn et kjøretøy",
+  "status": "dagens",
+  "size": 1626,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bygning": {
+  "q": "Nevn en type bygning eller rom",
+  "status": "dagens",
+  "size": 905,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "redskap": {
+  "q": "Nevn et apparat eller en maskin",
+  "status": "dagens",
+  "size": 1548,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "husholdning": {
+  "q": "Nevn noe du bruker på kjøkkenet",
+  "status": "kategori",
+  "size": 1509,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "hodeplagg": {
+  "q": "Nevn noe du kan ha på kroppen",
+  "status": "dagens",
+  "size": 983,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "leke": {
+  "q": "Nevn en leke eller lek",
+  "status": "dagens",
+  "size": 2635,
+  "tests": 34,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "farge": {
+  "q": "Nevn en farge",
+  "status": "dagens",
+  "size": 766,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "valuta": {
+  "q": "Nevn en valuta eller mynt",
+  "status": "dagens",
+  "size": 1289,
+  "tests": 27,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "merkevare": {
+  "q": "Nevn en merkevare",
+  "status": "kategori",
+  "size": 6873,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "butikk": {
+  "q": "Nevn en butikk eller butikkjede",
+  "status": "dagens",
+  "size": 2138,
+  "tests": 37,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "politiker": {
+  "q": "Nevn en politiker",
+  "status": "dagens",
+  "size": 36376,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "politikerno": {
+  "q": "Nevn en norsk politiker",
+  "status": "dagens",
+  "size": 2190,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kjendisno": {
+  "q": "Nevn en kjent nordmann som lever i dag",
+  "status": "dagens",
+  "size": 2234,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "nordmann": {
+  "q": "Nevn en kjent nordmann",
+  "status": "kategori",
+  "size": 2198,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "svenske": {
+  "q": "Nevn en kjent svenske",
+  "status": "kategori",
+  "size": 2044,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "danske": {
+  "q": "Nevn en kjent danske",
+  "status": "kategori",
+  "size": 2039,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "tysker": {
+  "q": "Nevn en kjent tysker",
+  "status": "kategori",
+  "size": 2023,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "franskmann": {
+  "q": "Nevn en kjent franskmann",
+  "status": "kategori",
+  "size": 2011,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "italiener": {
+  "q": "Nevn en kjent italiener",
+  "status": "kategori",
+  "size": 2004,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "brite": {
+  "q": "Nevn en kjent brite",
+  "status": "kategori",
+  "size": 2012,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "amerikaner": {
+  "q": "Nevn en kjent amerikaner",
+  "status": "kategori",
+  "size": 2082,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "spanjol": {
+  "q": "Nevn en kjent spanjol",
+  "status": "kategori",
+  "size": 1996,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "russer": {
+  "q": "Nevn en kjent russer",
+  "status": "kategori",
+  "size": 2013,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kjent50": {
+  "q": "Nevn en kjent person født i 1950-årene",
+  "status": "kategori",
+  "size": 2199,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kjent60": {
+  "q": "Nevn en kjent person født i 1960-årene",
+  "status": "kategori",
+  "size": 2197,
+  "tests": 4,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kjent70": {
+  "q": "Nevn en kjent person født i 1970-årene",
+  "status": "kategori",
+  "size": 2195,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kjent80": {
+  "q": "Nevn en kjent person født i 1980-årene",
+  "status": "kategori",
+  "size": 2206,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kjent90": {
+  "q": "Nevn en kjent person født i 1990-årene",
+  "status": "kategori",
+  "size": 2196,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kjent00": {
+  "q": "Nevn en kjent person født i 2000 eller senere",
+  "status": "kategori",
+  "size": 2198,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fodtoslo": {
+  "q": "Nevn en kjent person fra Oslo",
+  "status": "kategori",
+  "size": 1503,
+  "tests": 3,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fodtbergen": {
+  "q": "Nevn en kjent person fra Bergen eller Trondheim",
+  "status": "kategori",
+  "size": 1037,
+  "tests": 3,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fodtlondon": {
+  "q": "Nevn en kjent person født i London",
+  "status": "kategori",
+  "size": 1504,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fodtnewyork": {
+  "q": "Nevn en kjent person født i New York",
+  "status": "kategori",
+  "size": 1511,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fodtla": {
+  "q": "Nevn en kjent person født i California",
+  "status": "kategori",
+  "size": 1507,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fodtparis": {
+  "q": "Nevn en kjent person født i Paris",
+  "status": "kategori",
+  "size": 1504,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnjohn": {
+  "q": "Nevn en kjent person som heter John til fornavn",
+  "status": "arkiv",
+  "size": 1784,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navndavid": {
+  "q": "Nevn en kjent person som heter David til fornavn",
+  "status": "arkiv",
+  "size": 1513,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnmichael": {
+  "q": "Nevn en kjent person som heter Michael eller Mikael til fornavn",
+  "status": "arkiv",
+  "size": 1611,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnrobert": {
+  "q": "Nevn en kjent person som heter Robert til fornavn",
+  "status": "arkiv",
+  "size": 1561,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnthomas": {
+  "q": "Nevn en kjent person som heter Thomas til fornavn",
+  "status": "arkiv",
+  "size": 1909,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnpeter": {
+  "q": "Nevn en kjent person som heter Peter eller Petter til fornavn",
+  "status": "arkiv",
+  "size": 2138,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnpaul": {
+  "q": "Nevn en kjent person som heter Paul til fornavn",
+  "status": "arkiv",
+  "size": 1756,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnjames": {
+  "q": "Nevn en kjent person som heter James til fornavn",
+  "status": "arkiv",
+  "size": 1449,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnwilliam": {
+  "q": "Nevn en kjent person som heter William til fornavn",
+  "status": "arkiv",
+  "size": 1515,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navncharles": {
+  "q": "Nevn en kjent person som heter Charles eller Karl til fornavn",
+  "status": "arkiv",
+  "size": 2058,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navngeorge": {
+  "q": "Nevn en kjent person som heter George eller Georg til fornavn",
+  "status": "arkiv",
+  "size": 1605,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnmartin": {
+  "q": "Nevn en kjent person som heter Martin til fornavn",
+  "status": "arkiv",
+  "size": 1702,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnalexander": {
+  "q": "Nevn en kjent person som heter Alexander eller Aleksander til fornavn",
+  "status": "arkiv",
+  "size": 1603,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navndaniel": {
+  "q": "Nevn en kjent person som heter Daniel til fornavn",
+  "status": "arkiv",
+  "size": 1580,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnrichard": {
+  "q": "Nevn en kjent person som heter Richard til fornavn",
+  "status": "arkiv",
+  "size": 1511,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnanna": {
+  "q": "Nevn en kjent person som heter Anna, Anne eller Ann til fornavn",
+  "status": "arkiv",
+  "size": 2097,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnmaria": {
+  "q": "Nevn en kjent person som heter Maria, Marie eller Mary til fornavn",
+  "status": "arkiv",
+  "size": 1901,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnelisabeth": {
+  "q": "Nevn en kjent person som heter Elisabeth, Elizabeth eller Lisa til fornavn",
+  "status": "arkiv",
+  "size": 1752,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnjohan": {
+  "q": "Nevn en kjent person som heter Johan eller Johannes til fornavn",
+  "status": "arkiv",
+  "size": 2150,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnerik": {
+  "q": "Nevn en kjent person som heter Erik eller Eric til fornavn",
+  "status": "arkiv",
+  "size": 1928,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnchris": {
+  "q": "Nevn en kjent person som heter Chris, Christian eller Kristian til fornavn",
+  "status": "arkiv",
+  "size": 2111,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnjan": {
+  "q": "Nevn en kjent person som heter Jan eller Jens til fornavn",
+  "status": "arkiv",
+  "size": 2138,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnfrank": {
+  "q": "Nevn en kjent person som heter Frank, Fred eller Fredrik til fornavn",
+  "status": "arkiv",
+  "size": 1865,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnandre": {
+  "q": "Nevn en kjent person som heter Andreas, Andrew eller André til fornavn",
+  "status": "arkiv",
+  "size": 2032,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnjose": {
+  "q": "Nevn en kjent person som heter Carlos, José eller Juan til fornavn",
+  "status": "arkiv",
+  "size": 1491,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnhenrik": {
+  "q": "Nevn en kjent person som heter Henrik, Henry eller Harry til fornavn",
+  "status": "arkiv",
+  "size": 1836,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnjulia": {
+  "q": "Nevn en kjent person som heter Julia, Julie, Laura eller Emma til fornavn",
+  "status": "arkiv",
+  "size": 1609,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnsara": {
+  "q": "Nevn en kjent person som heter Sara, Sarah, Eva eller Nina til fornavn",
+  "status": "arkiv",
+  "size": 1724,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnjoseph": {
+  "q": "Nevn en kjent person som heter Joseph, Josef eller Joe til fornavn",
+  "status": "arkiv",
+  "size": 1514,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navnstephen": {
+  "q": "Nevn en kjent person som heter Stephen, Steven, Steve eller Stefan til fornavn",
+  "status": "arkiv",
+  "size": 1471,
+  "tests": 0,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sprakafrika": {
+  "q": "Nevn et språk fra Afrika eller Asia",
+  "status": "kategori",
+  "size": 1498,
+  "tests": 8,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "rovdyr": {
+  "q": "Nevn et rovdyr",
+  "status": "dagens",
+  "size": 423,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "primat": {
+  "q": "Nevn en ape, en gnager eller en hare",
+  "status": "dagens",
+  "size": 525,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "hunderase": {
+  "q": "Nevn en hunderase",
+  "status": "dagens",
+  "size": 952,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "hesterase": {
+  "q": "Nevn en rase av hest, ku eller katt",
+  "status": "kategori",
+  "size": 1295,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "smafugl": {
+  "q": "Nevn en spurvefugl",
+  "status": "dagens",
+  "size": 1500,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "vannfugl": {
+  "q": "Nevn en vannfugl eller en rovfugl",
+  "status": "dagens",
+  "size": 1112,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "blomst": {
+  "q": "Nevn en blomst",
+  "status": "dagens",
+  "size": 1615,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "alkohol": {
+  "q": "Nevn en alkoholholdig drikk",
+  "status": "dagens",
+  "size": 1524,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "brusmerke": {
+  "q": "Nevn en brus, energidrikk eller et vannmerke",
+  "status": "arkiv",
+  "size": 105,
+  "tests": 10,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "dessert": {
+  "q": "Nevn en dessert eller kake",
+  "status": "dagens",
+  "size": 1011,
+  "tests": 27,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "suppe": {
+  "q": "Nevn en suppe, saus eller gryterett",
+  "status": "dagens",
+  "size": 384,
+  "tests": 27,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "brod": {
+  "q": "Nevn et brød, en sandwich eller en pai",
+  "status": "dagens",
+  "size": 373,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "restaurant": {
+  "q": "Nevn en restaurantkjede eller kafékjede",
+  "status": "dagens",
+  "size": 2674,
+  "tests": 34,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "mateuropa": {
+  "q": "Nevn en matrett fra Europa",
+  "status": "dagens",
+  "size": 1533,
+  "tests": 27,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kjottrett": {
+  "q": "Nevn en matrett med kjøtt, fisk eller egg",
+  "status": "dagens",
+  "size": 658,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kokk": {
+  "q": "Nevn en kokk",
+  "status": "kategori",
+  "size": 665,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "program": {
+  "q": "Nevn et dataprogram eller en app",
+  "status": "dagens",
+  "size": 955,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "nettsted": {
+  "q": "Nevn en nettside eller nettjeneste",
+  "status": "arkiv",
+  "size": 8810,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "mobil": {
+  "q": "Nevn en mobiltelefon eller et nettbrett",
+  "status": "dagens",
+  "size": 1518,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bilmodell": {
+  "q": "Nevn en bilmodell",
+  "status": "dagens",
+  "size": 14797,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "motorsykkel": {
+  "q": "Nevn en motorsykkel, moped eller scooter",
+  "status": "dagens",
+  "size": 1706,
+  "tests": 10,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fly": {
+  "q": "Nevn en flytype",
+  "status": "kategori",
+  "size": 4968,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "helikopter": {
+  "q": "Nevn et militært kjøretøy eller våpen",
+  "status": "kategori",
+  "size": 1165,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "flyselskap": {
+  "q": "Nevn et flyselskap",
+  "status": "dagens",
+  "size": 4807,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "skip": {
+  "q": "Nevn et skip eller en båt",
+  "status": "kategori",
+  "size": 25440,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "tekselskap": {
+  "q": "Nevn et teknologiselskap",
+  "status": "dagens",
+  "size": 1808,
+  "tests": 8,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "elektronikk": {
+  "q": "Nevn en elektronisk dings",
+  "status": "dagens",
+  "size": 1600,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "oppfinner": {
+  "q": "Nevn en oppfinner eller ingeniør",
+  "status": "kategori",
+  "size": 2107,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "romfart": {
+  "q": "Nevn en astronaut, rakett eller romferge",
+  "status": "kategori",
+  "size": 1238,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "grunder": {
+  "q": "Nevn en gründer eller næringslivstopp",
+  "status": "kategori",
+  "size": 2195,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "medisin": {
+  "q": "Nevn en medisin eller et legemiddel",
+  "status": "dagens",
+  "size": 1450,
+  "tests": 8,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filosof": {
+  "q": "Nevn en filosof",
+  "status": "kategori",
+  "size": 17930,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "matematiker": {
+  "q": "Nevn en matematiker eller fysiker",
+  "status": "kategori",
+  "size": 28392,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "nobelbred": {
+  "q": "Nevn en lege, biolog eller kjemiker",
+  "status": "kategori",
+  "size": 2199,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "enhet": {
+  "q": "Nevn en måleenhet",
+  "status": "dagens",
+  "size": 1491,
+  "tests": 9,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bakterie": {
+  "q": "Nevn en bakterie eller et virus",
+  "status": "kategori",
+  "size": 1487,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "krig": {
+  "q": "Nevn en krig eller konflikt",
+  "status": "kategori",
+  "size": 1457,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "konge": {
+  "q": "Nevn en konge, dronning, keiser eller fyrste",
+  "status": "dagens",
+  "size": 1503,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kongelig": {
+  "q": "Nevn en kongelig eller adelig",
+  "status": "kategori",
+  "size": 1480,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "general": {
+  "q": "Nevn en general, admiral eller militær leder",
+  "status": "kategori",
+  "size": 2192,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "rike": {
+  "q": "Nevn et rike eller land som ikke finnes lenger",
+  "status": "kategori",
+  "size": 1432,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "helgen": {
+  "q": "Nevn en helgen, pave eller religiøs leder",
+  "status": "kategori",
+  "size": 1507,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "middelalder": {
+  "q": "Nevn en person som levde i middelalderen",
+  "status": "kategori",
+  "size": 1589,
+  "tests": 4,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "antikken": {
+  "q": "Nevn en person som levde for over 1500 år siden",
+  "status": "kategori",
+  "size": 1497,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "person1800": {
+  "q": "Nevn en kjent person som levde på 1800-tallet",
+  "status": "kategori",
+  "size": 1852,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "ulykke": {
+  "q": "Nevn en ulykke, katastrofe eller terrorhandling",
+  "status": "kategori",
+  "size": 1656,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "ww2": {
+  "q": "Nevn en person som deltok i andre verdenskrig",
+  "status": "kategori",
+  "size": 1735,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "slag1900": {
+  "q": "Nevn et slag eller en militær operasjon",
+  "status": "kategori",
+  "size": 1581,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "revolusjonaer": {
+  "q": "Nevn en revolusjonær, aktivist eller frihetskjemper",
+  "status": "kategori",
+  "size": 1554,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "diplomat": {
+  "q": "Nevn en kjent kvinne fra historien",
+  "status": "kategori",
+  "size": 2172,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "ballspill": {
+  "q": "Nevn et ballspill",
+  "status": "dagens",
+  "size": 115,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bankforsikring": {
+  "q": "Nevn en bank eller et forsikringsselskap",
+  "status": "dagens",
+  "size": 188,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "barnerom": {
+  "q": "Nevn noe du finner på et barnerom",
+  "status": "kategori",
+  "size": 226,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "barnesang": {
+  "q": "Nevn en barnesang",
+  "status": "kategori",
+  "size": 113,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "barnetv": {
+  "q": "Nevn et barneprogram på TV",
+  "status": "dagens",
+  "size": 192,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bydelerverden": {
+  "q": "Nevn et sted i London, Paris eller New York",
+  "status": "kategori",
+  "size": 1229,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bynorden": {
+  "q": "Nevn et sted i Norge",
+  "status": "dagens",
+  "size": 231403,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "camping": {
+  "q": "Du våkner på en campingplass og titter ut. Hva finner du der?",
+  "status": "arkiv",
+  "size": 126,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "dyrepark": {
+  "q": "Nevn et dyr du kan se i en dyrepark",
+  "status": "dagens",
+  "size": 218,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "egenskap": {
+  "q": "Nevn et ord som beskriver personligheten til noen",
+  "status": "arkiv",
+  "size": 229,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "elvverden": {
+  "q": "Nevn en elv",
+  "status": "kategori",
+  "size": 157731,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "eurovisionlat": {
+  "q": "Nevn en Eurovision-låt",
+  "status": "dagens",
+  "size": 197,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "familiemedlem": {
+  "q": "Nevn et ord for noen i familien eller i et forhold",
+  "status": "dagens",
+  "size": 158,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "ferie": {
+  "q": "Du skal på ferie og pakker kofferten. Hva legger du oppi?",
+  "status": "arkiv",
+  "size": 182,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filmmusikk": {
+  "q": "Nevn en sang fra en film eller musikal",
+  "status": "kategori",
+  "size": 243,
+  "tests": 30,
+  "rejected": [],
+  "missing": [
+   "reisen til julestjernen"
+  ],
+  "ambiguous": []
+ },
+ "filmserie": {
+  "q": "Nevn en filmserie med flere filmer",
+  "status": "dagens",
+  "size": 255,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filmskurk": {
+  "q": "Nevn en skurk fra film, TV eller spill",
+  "status": "dagens",
+  "size": 256,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fiske": {
+  "q": "Du skal på fisketur. Hva trenger du?",
+  "status": "arkiv",
+  "size": 143,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fjellverden": {
+  "q": "Nevn et fjell eller en fjellkjede",
+  "status": "dagens",
+  "size": 373175,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "flyplassting": {
+  "q": "Nevn noe du finner på en flyplass",
+  "status": "kategori",
+  "size": 127,
+  "tests": 26,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "folelse": {
+  "q": "Nevn en følelse",
+  "status": "arkiv",
+  "size": 177,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "form": {
+  "q": "Nevn en form eller et mønster",
+  "status": "dagens",
+  "size": 164,
+  "tests": 27,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fortnite": {
+  "q": "Nevn noe fra Fortnite",
+  "status": "dagens",
+  "size": 357,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "friluft": {
+  "q": "Du skal på telttur. Hva tar du med?",
+  "status": "arkiv",
+  "size": 164,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "frisyre": {
+  "q": "Nevn en frisyre eller skjeggtype",
+  "status": "dagens",
+  "size": 140,
+  "tests": 26,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "gammeltmobilspill": {
+  "q": "Hvilket mobilspill spilte du før?",
+  "status": "arkiv",
+  "size": 299,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "garasje": {
+  "q": "Nevn noe du finner i en garasje",
+  "status": "kategori",
+  "size": 227,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "gard": {
+  "q": "Du er på besøk på en bondegård. Hva finner du der?",
+  "status": "kategori",
+  "size": 147,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "hage": {
+  "q": "Nevn noe du finner i en hage",
+  "status": "kategori",
+  "size": 222,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "havdyra": {
+  "q": "Nevn et dyr som lever i havet",
+  "status": "dagens",
+  "size": 200,
+  "tests": 27,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "himmel": {
+  "q": "Du ligger på ryggen i gresset og ser opp. Hva kan du se på himmelen?",
+  "status": "kategori",
+  "size": 120,
+  "tests": 27,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "hobby": {
+  "q": "Nevn en hobby",
+  "status": "arkiv",
+  "size": 256,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "hotellkjede": {
+  "q": "Nevn et hotell eller en hotellkjede",
+  "status": "dagens",
+  "size": 295,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "hotellrom": {
+  "q": "Nevn noe du finner på et hotellrom",
+  "status": "kategori",
+  "size": 148,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "hvitevare": {
+  "q": "Nevn et merke på kjøkkenmaskiner eller hvitevarer",
+  "status": "dagens",
+  "size": 186,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "jul": {
+  "q": "Nevn noe som har med jul å gjøre",
+  "status": "kategori",
+  "size": 165,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "julefilm": {
+  "q": "Du skal se en julefilm eller juleserie. Hva setter du på?",
+  "status": "dagens",
+  "size": 149,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "julesang": {
+  "q": "Nevn en julesang",
+  "status": "kategori",
+  "size": 109,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kampsport": {
+  "q": "Nevn en kampsport eller et kampsportuttrykk",
+  "status": "dagens",
+  "size": 199,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "karaoke": {
+  "q": "Mikrofonen er din på karaokekvelden. Hvilken sang velger du?",
+  "status": "arkiv",
+  "size": 236,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "katterase": {
+  "q": "Nevn en katterase",
+  "status": "kategori",
+  "size": 86,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kjaledyr": {
+  "q": "Nevn et kjæledyr",
+  "status": "dagens",
+  "size": 111,
+  "tests": 27,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kjoleskap": {
+  "q": "Nevn noe du finner i et kjøleskap",
+  "status": "kategori",
+  "size": 252,
+  "tests": 27,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "klasserom": {
+  "q": "Nevn noe du finner i et klasserom",
+  "status": "kategori",
+  "size": 183,
+  "tests": 27,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "klesmerke": {
+  "q": "Nevn et klesmerke",
+  "status": "dagens",
+  "size": 381,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "klokkemerke": {
+  "q": "Nevn et klokkemerke",
+  "status": "dagens",
+  "size": 168,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "konsertting": {
+  "q": "Nevn noe du ser eller finner på en konsert",
+  "status": "arkiv",
+  "size": 190,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kontor": {
+  "q": "Nevn noe du finner på et kontor",
+  "status": "kategori",
+  "size": 214,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kortspilla": {
+  "q": "Nevn et kortspill",
+  "status": "dagens",
+  "size": 165,
+  "tests": 26,
+  "rejected": [
+   "ruter knekt"
+  ],
+  "missing": [],
+  "ambiguous": []
+ },
+ "krimforfatter": {
+  "q": "Nevn en krimforfatter",
+  "status": "kategori",
+  "size": 1435,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kroppsdel": {
+  "q": "Nevn en kroppsdel",
+  "status": "dagens",
+  "size": 227,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "leketoymerke": {
+  "q": "Nevn et leketøymerke",
+  "status": "dagens",
+  "size": 211,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "minecraft": {
+  "q": "Nevn noe fra Minecraft",
+  "status": "dagens",
+  "size": 424,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "mobilabonnement": {
+  "q": "Nevn et mobilselskap eller et strømselskap",
+  "status": "dagens",
+  "size": 135,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "morgen": {
+  "q": "Vekkerklokka ringer. Hva gjør du før du går ut døra?",
+  "status": "arkiv",
+  "size": 123,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": [
+   "ta på deo"
+  ]
+ },
+ "musikkord": {
+  "q": "Nevn et ord som har med musikk å gjøre",
+  "status": "arkiv",
+  "size": 321,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "natursted": {
+  "q": "Nevn en type natur du kan finne ute i landskapet",
+  "status": "kategori",
+  "size": 98,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "nettbutikk": {
+  "q": "Nevn en nettbutikk",
+  "status": "dagens",
+  "size": 283,
+  "tests": 34,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "nettleserspill": {
+  "q": "Nevn et spill du kan spille i nettleseren",
+  "status": "dagens",
+  "size": 273,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "norskdyr": {
+  "q": "Nevn et dyr som finnes i Norge",
+  "status": "dagens",
+  "size": 239,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "norskmatmerke": {
+  "q": "Nevn et norsk matmerke",
+  "status": "dagens",
+  "size": 200,
+  "tests": 35,
+  "rejected": [
+   "mør"
+  ],
+  "missing": [],
+  "ambiguous": []
+ },
+ "norsksang": {
+  "q": "Nevn en norsk sang",
+  "status": "arkiv",
+  "size": 430,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "norskserie": {
+  "q": "Nevn en norsk TV-serie",
+  "status": "dagens",
+  "size": 203,
+  "tests": 34,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "olympisk": {
+  "q": "Nevn en idrett eller øvelse i OL",
+  "status": "dagens",
+  "size": 161,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "oynorge": {
+  "q": "Nevn en øy i Norge",
+  "status": "dagens",
+  "size": 13033,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "oyverden": {
+  "q": "Nevn en øy",
+  "status": "kategori",
+  "size": 122374,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "parfyme": {
+  "q": "Nevn en parfyme eller et parfymemerke",
+  "status": "dagens",
+  "size": 561,
+  "tests": 36,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "partylat": {
+  "q": "Nevn en sang som får folk ut på dansegulvet",
+  "status": "arkiv",
+  "size": 239,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "pris": {
+  "q": "Nevn en pris, medalje eller utmerkelse",
+  "status": "kategori",
+  "size": 1893,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "redd": {
+  "q": "Hva er folk redde for?",
+  "status": "arkiv",
+  "size": 179,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "reisemal": {
+  "q": "Nevn et reisemål nordmenn drar til på ferie",
+  "status": "arkiv",
+  "size": 365,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "roblox": {
+  "q": "Nevn et Roblox-spill",
+  "status": "dagens",
+  "size": 301,
+  "tests": 34,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "samle": {
+  "q": "Nevn noe folk samler på",
+  "status": "arkiv",
+  "size": 191,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "seriekomi": {
+  "q": "Nevn en komiserie",
+  "status": "dagens",
+  "size": 1502,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "serieuk": {
+  "q": "Nevn en britisk TV-serie",
+  "status": "kategori",
+  "size": 1456,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "serieus": {
+  "q": "Nevn en amerikansk TV-serie",
+  "status": "dagens",
+  "size": 1477,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "skjonnhet": {
+  "q": "Nevn et sminke- eller hudpleiemerke",
+  "status": "dagens",
+  "size": 249,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "skog": {
+  "q": "Du går tur i skogen. Hva kan du finne der?",
+  "status": "arkiv",
+  "size": 174,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "skolefag": {
+  "q": "Nevn et skolefag eller noe man kan studere",
+  "status": "dagens",
+  "size": 202,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "skomerke": {
+  "q": "Nevn et skomerke",
+  "status": "dagens",
+  "size": 247,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sommeraktivitet": {
+  "q": "Det er sommerferie og sol. Hva kan du gjøre?",
+  "status": "arkiv",
+  "size": 153,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": [
+   "dra på tur",
+   "plukke markblomster"
+  ]
+ },
+ "sosialtmedium": {
+  "q": "Nevn et sosialt medium eller en meldingsapp",
+  "status": "dagens",
+  "size": 179,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "soverom": {
+  "q": "Nevn noe du finner på et soverom",
+  "status": "kategori",
+  "size": 200,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sportsmerke": {
+  "q": "Nevn et sportsmerke eller friluftsmerke",
+  "status": "dagens",
+  "size": 306,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sportsutstyr": {
+  "q": "Nevn et stykke sportsutstyr",
+  "status": "dagens",
+  "size": 221,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "statue": {
+  "q": "Nevn en statue, skulptur eller et monument",
+  "status": "kategori",
+  "size": 14894,
+  "tests": 5,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "strand": {
+  "q": "Nevn noe du ser eller har med deg på stranda",
+  "status": "arkiv",
+  "size": 136,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "streamer": {
+  "q": "Nevn en streamer eller profesjonell e-sportsspiller",
+  "status": "kategori",
+  "size": 369,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "strommetjeneste": {
+  "q": "Nevn en strømmetjeneste",
+  "status": "dagens",
+  "size": 163,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "stue": {
+  "q": "Nevn noe du finner i en stue",
+  "status": "kategori",
+  "size": 208,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "superhelt": {
+  "q": "Nevn en superhelt",
+  "status": "dagens",
+  "size": 805,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sykkelmerke": {
+  "q": "Nevn et sykkelmerke",
+  "status": "dagens",
+  "size": 198,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "teknologimerke": {
+  "q": "Nevn et merke som lager elektronikk",
+  "status": "dagens",
+  "size": 274,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "tilpc": {
+  "q": "Nevn noe du kan koble til en datamaskin",
+  "status": "dagens",
+  "size": 152,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "trening": {
+  "q": "Nevn en treningsøvelse",
+  "status": "dagens",
+  "size": 166,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "treningssenter": {
+  "q": "Nevn noe du finner på et treningssenter",
+  "status": "dagens",
+  "size": 153,
+  "tests": 29,
+  "rejected": [
+   "gymmers"
+  ],
+  "missing": [],
+  "ambiguous": []
+ },
+ "turist": {
+  "q": "Nevn en turistattraksjon",
+  "status": "dagens",
+  "size": 1850,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "tvprogram": {
+  "q": "Nevn et TV-program",
+  "status": "dagens",
+  "size": 3924,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "utsette": {
+  "q": "Hva pleier folk å utsette?",
+  "status": "arkiv",
+  "size": 149,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "vaskerom": {
+  "q": "Nevn noe du finner på et vaskerom",
+  "status": "kategori",
+  "size": 151,
+  "tests": 26,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "vinteraktivitet": {
+  "q": "Nevn noe man kan gjøre om vinteren",
+  "status": "arkiv",
+  "size": 136,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "youtuber": {
+  "q": "Nevn en YouTuber",
+  "status": "kategori",
+  "size": 378,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "barnetvfigur": {
+  "q": "Nevn en figur fra barne-TV",
+  "status": "dagens",
+  "size": 244,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bat": {
+  "q": "Nevn noe du finner om bord i en båt",
+  "status": "dagens",
+  "size": 177,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bilting": {
+  "q": "Nevn noe du finner i en bil",
+  "status": "kategori",
+  "size": 177,
+  "tests": 27,
+  "rejected": [
+   "pommes frites under setet"
+  ],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bokstavaa": {
+  "q": "Nevn et ord som begynner på Å",
+  "status": "dagens",
+  "size": 309,
+  "tests": 27,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bokstavq": {
+  "q": "Nevn et ord eller navn som begynner på Q, W, X eller Z",
+  "status": "kategori",
+  "size": 217,
+  "tests": 27,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "brus": {
+  "q": "Nevn en brus",
+  "status": "dagens",
+  "size": 194,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bryllup": {
+  "q": "Nevn noe som hører til i et bryllup",
+  "status": "arkiv",
+  "size": 164,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "burger": {
+  "q": "Nevn noe man har på en burger",
+  "status": "dagens",
+  "size": 211,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bursdagsmat": {
+  "q": "Nevn noe som serveres i barnebursdag",
+  "status": "arkiv",
+  "size": 135,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "byggeplass": {
+  "q": "Nevn noe du finner på en byggeplass",
+  "status": "kategori",
+  "size": 176,
+  "tests": 27,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bytyskland": {
+  "q": "Nevn en by i Tyskland",
+  "status": "kategori",
+  "size": 1638,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "dagligvare": {
+  "q": "Nevn noe du kan kjøpe i en matbutikk",
+  "status": "kategori",
+  "size": 439,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "disneyfigur": {
+  "q": "Nevn en Disney-figur",
+  "status": "dagens",
+  "size": 257,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "drommejobb": {
+  "q": "Hva drømmer barn om å bli når de blir store?",
+  "status": "arkiv",
+  "size": 179,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "energidrikk": {
+  "q": "Nevn en energidrikk eller sportsdrikk",
+  "status": "dagens",
+  "size": 164,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "forstehjelp": {
+  "q": "Noen har skåret seg. Nevn noe du finner i førstehjelpsskrinet",
+  "status": "kategori",
+  "size": 87,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "frokost": {
+  "q": "Hva spiser folk til frokost?",
+  "status": "arkiv",
+  "size": 165,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "frokostblanding": {
+  "q": "Nevn en frokostblanding eller noe man har på den",
+  "status": "kategori",
+  "size": 151,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "godis": {
+  "q": "Du står foran smågodthylla. Hva havner i posen?",
+  "status": "arkiv",
+  "size": 189,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "grillmat": {
+  "q": "Grillen er varm. Hva legger du på den eller ved siden av?",
+  "status": "arkiv",
+  "size": 163,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "gruppe": {
+  "q": "Nevn en gruppe eller et band mange har hørt om",
+  "status": "arkiv",
+  "size": 322,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "halloween": {
+  "q": "Du skal på kostymefest. Hva kler du deg ut som?",
+  "status": "arkiv",
+  "size": 239,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "hygieneprodukt": {
+  "q": "Nevn et merke på såpe, sjampo, tannkrem eller vaskemiddel",
+  "status": "dagens",
+  "size": 224,
+  "tests": 34,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "hytte": {
+  "q": "Nevn noe du finner på en hytte",
+  "status": "kategori",
+  "size": 185,
+  "tests": 26,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "iskrem": {
+  "q": "Nevn en is",
+  "status": "dagens",
+  "size": 232,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "julemat": {
+  "q": "Nevn noe man spiser i julen",
+  "status": "kategori",
+  "size": 176,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "juleting": {
+  "q": "Nevn noe du pynter med til jul",
+  "status": "kategori",
+  "size": 104,
+  "tests": 26,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kake": {
+  "q": "Nevn en kake",
+  "status": "dagens",
+  "size": 199,
+  "tests": 26,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kaldt": {
+  "q": "Nevn noe som er kaldt",
+  "status": "arkiv",
+  "size": 172,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kjeks": {
+  "q": "Nevn en kjeks",
+  "status": "dagens",
+  "size": 145,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kjokken": {
+  "q": "Nevn noe du finner på et kjøkken",
+  "status": "kategori",
+  "size": 2523,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "logo": {
+  "q": "Nevn et merke som har et dyr eller en figur i logoen",
+  "status": "arkiv",
+  "size": 239,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "lomme": {
+  "q": "Du stikker hånden i en gammel jakkelomme. Hva finner du?",
+  "status": "arkiv",
+  "size": 173,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "luksusmerke": {
+  "q": "Nevn et luksusmerke",
+  "status": "dagens",
+  "size": 193,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "middag": {
+  "q": "Hva blir det til middag i dag?",
+  "status": "arkiv",
+  "size": 1469,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "norskkjendis": {
+  "q": "Nevn en kjent person fra norsk TV eller underholdning",
+  "status": "dagens",
+  "size": 271,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "paske": {
+  "q": "Nevn noe som har med påske å gjøre",
+  "status": "kategori",
+  "size": 125,
+  "tests": 27,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "pizzatopping": {
+  "q": "Nevn noe man har på pizza",
+  "status": "kategori",
+  "size": 163,
+  "tests": 27,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "saus": {
+  "q": "Nevn en saus eller dipp",
+  "status": "dagens",
+  "size": 173,
+  "tests": 26,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sjokolade": {
+  "q": "Nevn en sjokolade",
+  "status": "dagens",
+  "size": 276,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "smorbrod": {
+  "q": "Du lager salat. Hva har du i den?",
+  "status": "arkiv",
+  "size": 203,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "snacks": {
+  "q": "Du skal se film i sofaen. Hva har du i skåla?",
+  "status": "arkiv",
+  "size": 188,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": [
+   "popkorn"
+  ]
+ },
+ "superkraft": {
+  "q": "Nevn en superkraft",
+  "status": "arkiv",
+  "size": 132,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sykehus": {
+  "q": "Nevn noe eller noen du finner på et sykehus",
+  "status": "kategori",
+  "size": 181,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "taco": {
+  "q": "Det er fredag og tacoen står på bordet. Hva er i skålene?",
+  "status": "arkiv",
+  "size": 131,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "turmat": {
+  "q": "Dere har pakket sekken for en dag i skogen. Hva spiser dere?",
+  "status": "arkiv",
+  "size": 160,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "varmdrikke": {
+  "q": "Du kommer inn fra kulda. Hva varmt vil du drikke?",
+  "status": "arkiv",
+  "size": 118,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "varmt": {
+  "q": "Nevn noe som er varmt",
+  "status": "arkiv",
+  "size": 170,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "verktoymerke": {
+  "q": "Nevn et merke på verktøy, maskiner eller redskap",
+  "status": "dagens",
+  "size": 234,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "veske": {
+  "q": "Vesken din velter på bussen. Hva triller ut?",
+  "status": "arkiv",
+  "size": 188,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "etternavn": {
+  "q": "Nevn et etternavn",
+  "status": "dagens",
+  "size": 117305,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "slang": {
+  "q": "Nevn et slangord",
+  "status": "arkiv",
+  "size": 251,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": [
+   "keen"
+  ]
+ },
+ "alpinanlegg": {
+  "q": "Nevn et norsk skisted eller alpinanlegg",
+  "status": "dagens",
+  "size": 146,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "batteri": {
+  "q": "Nevn noe som bruker batterier",
+  "status": "kategori",
+  "size": 180,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bensin": {
+  "q": "Nevn noe du kan kjøpe på en bensinstasjon",
+  "status": "kategori",
+  "size": 213,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "boppel": {
+  "q": "Nevn noe man kaster eller kildesorterer",
+  "status": "arkiv",
+  "size": 195,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bursdag": {
+  "q": "Du er i bursdag. Hva gjør dere?",
+  "status": "arkiv",
+  "size": 120,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "dialektord": {
+  "q": "Nevn et dialektord",
+  "status": "arkiv",
+  "size": 181,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "dyrt": {
+  "q": "Nevn noe som er dyrt",
+  "status": "arkiv",
+  "size": 223,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "emoji": {
+  "q": "Nevn en emoji",
+  "status": "arkiv",
+  "size": 666,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "farlig": {
+  "q": "Nevn et farlig dyr",
+  "status": "arkiv",
+  "size": 142,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fiksjonsdyr": {
+  "q": "Nevn et kjent dyr fra film, TV, bøker eller tegneserier",
+  "status": "dagens",
+  "size": 261,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "fotballord": {
+  "q": "Nevn et ord som har med fotball å gjøre",
+  "status": "arkiv",
+  "size": 199,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "gang": {
+  "q": "Du åpner ytterdøra og går inn. Nevn noe som står eller henger i gangen",
+  "status": "kategori",
+  "size": 173,
+  "tests": 26,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "gave": {
+  "q": "Nevn noe man gir i gave",
+  "status": "arkiv",
+  "size": 225,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": [
+   "hjemmelaget kort"
+  ]
+ },
+ "gront": {
+  "q": "Nevn noe som er grønt",
+  "status": "arkiv",
+  "size": 217,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "gult": {
+  "q": "Nevn noe som er gult",
+  "status": "arkiv",
+  "size": 196,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "harrypotter": {
+  "q": "Nevn en figur, ting eller et sted fra Harry Potter",
+  "status": "dagens",
+  "size": 220,
+  "tests": 34,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "idrettsuttrykk": {
+  "q": "Nevn noe dommeren eller treneren kan rope",
+  "status": "arkiv",
+  "size": 148,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "innedag": {
+  "q": "Det regner hele dagen. Hva kan du gjøre inne eller ute?",
+  "status": "arkiv",
+  "size": 128,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": [
+   "gå tur med paraply"
+  ]
+ },
+ "kjopesenter": {
+  "q": "Nevn et norsk kjøpesenter",
+  "status": "dagens",
+  "size": 129,
+  "tests": 33,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "klissete": {
+  "q": "Nevn noe som er klissete",
+  "status": "arkiv",
+  "size": 170,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "lager": {
+  "q": "Nevn noe som lager lyd",
+  "status": "arkiv",
+  "size": 233,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": [
+   "mage"
+  ]
+ },
+ "lego": {
+  "q": "Nevn et LEGO-tema eller en LEGO-serie",
+  "status": "dagens",
+  "size": 197,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "lekeplass": {
+  "q": "Nevn noe du finner på en lekeplass",
+  "status": "kategori",
+  "size": 103,
+  "tests": 26,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "lukt": {
+  "q": "Nevn noe som lukter sterkt",
+  "status": "arkiv",
+  "size": 211,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": [
+   "skitne sokker"
+  ]
+ },
+ "magisk": {
+  "q": "Nevn en magisk gjenstand eller evne fra film, bøker eller spill",
+  "status": "dagens",
+  "size": 196,
+  "tests": 26,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "meme": {
+  "q": "Nevn et kjent meme eller en internettrend",
+  "status": "arkiv",
+  "size": 240,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "mobilting": {
+  "q": "Nevn noe du kan gjøre med mobilen",
+  "status": "arkiv",
+  "size": 174,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "mykt": {
+  "q": "Nevn noe som er mykt",
+  "status": "arkiv",
+  "size": 200,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "nettord": {
+  "q": "Nevn et ord man bruker på nettet",
+  "status": "arkiv",
+  "size": 307,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "norskoy": {
+  "q": "Nevn en norsk øy, fjord eller et fjell",
+  "status": "dagens",
+  "size": 31773,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "nyttar": {
+  "q": "Nevn noe som har med nyttårsaften å gjøre",
+  "status": "arkiv",
+  "size": 113,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "podkast": {
+  "q": "Nevn en podkast",
+  "status": "dagens",
+  "size": 149,
+  "tests": 34,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "quizprogram": {
+  "q": "Nevn et underholdningsprogram på TV",
+  "status": "dagens",
+  "size": 159,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "rengjoring": {
+  "q": "Det er vaskedag hjemme. Nevn noe du bruker når du vasker huset",
+  "status": "kategori",
+  "size": 129,
+  "tests": 26,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "rod": {
+  "q": "Nevn noe som er rødt",
+  "status": "arkiv",
+  "size": 171,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "rund": {
+  "q": "Nevn noe som er rundt",
+  "status": "arkiv",
+  "size": 200,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "selskap": {
+  "q": "Nevn et selskap eller en bedrift",
+  "status": "dagens",
+  "size": 100440,
+  "tests": 7,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "simpsons": {
+  "q": "Nevn en figur fra en animert TV-serie for familien eller voksne",
+  "status": "dagens",
+  "size": 185,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "skolegard": {
+  "q": "Nevn en lek man kan leke i skolegården",
+  "status": "kategori",
+  "size": 114,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sommerferie": {
+  "q": "Nevn noe som minner deg om sommerferien",
+  "status": "arkiv",
+  "size": 145,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "svommehall": {
+  "q": "Du er i en svømmehall eller et badeland. Hva finner du der?",
+  "status": "kategori",
+  "size": 118,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "syttendemai": {
+  "q": "Nevn noe som har med 17. mai å gjøre",
+  "status": "kategori",
+  "size": 118,
+  "tests": 26,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "tung": {
+  "q": "Nevn noe som er for tungt å løfte alene",
+  "status": "arkiv",
+  "size": 183,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "tvkanal": {
+  "q": "Nevn en TV-kanal",
+  "status": "dagens",
+  "size": 179,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "verdensrommet": {
+  "q": "Nevn noe som finnes i verdensrommet",
+  "status": "dagens",
+  "size": 146,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "barndomslek": {
+  "q": "Nevn noe du gjorde som barn",
+  "status": "arkiv",
+  "size": 162,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "engelskord": {
+  "q": "Nevn et engelsk ord nordmenn bruker når de snakker norsk",
+  "status": "arkiv",
+  "size": 299,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "helg": {
+  "q": "Nevn noe man gjør i helgen",
+  "status": "arkiv",
+  "size": 146,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "hilsen": {
+  "q": "Nevn en måte å si hei eller ha det på",
+  "status": "arkiv",
+  "size": 154,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kjentutover": {
+  "q": "Nevn en kjent idrettsutøver",
+  "status": "dagens",
+  "size": 407,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "kompliment": {
+  "q": "Nevn et ord som beskriver en snill eller flink person",
+  "status": "arkiv",
+  "size": 273,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "medalje": {
+  "q": "Nevn noe man kan konkurrere i som ikke er en vanlig idrett",
+  "status": "arkiv",
+  "size": 191,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": [
+   "armbryting",
+   "kappspising"
+  ]
+ },
+ "ordtak": {
+  "q": "Nevn et ordtak eller kjent uttrykk",
+  "status": "dagens",
+  "size": 199,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "selskapnorge": {
+  "q": "Nevn en norsk bedrift",
+  "status": "dagens",
+  "size": 6929,
+  "tests": 9,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "ski": {
+  "q": "Du skal ut på skitur. Hva trenger du?",
+  "status": "arkiv",
+  "size": 117,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "unnskyldning": {
+  "q": "Du kommer for sent. Hva skylder du på?",
+  "status": "arkiv",
+  "size": 130,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "barndomsspill": {
+  "q": "Hvilket dataspill spilte du som barn?",
+  "status": "arkiv",
+  "size": 294,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "bibliotek": {
+  "q": "Nevn noe du finner på et bibliotek",
+  "status": "kategori",
+  "size": 169,
+  "tests": 29,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "butikkting": {
+  "q": "Nevn noe du finner i en klesbutikk",
+  "status": "kategori",
+  "size": 183,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "dokumentar": {
+  "q": "Nevn en dokumentar eller et naturprogram",
+  "status": "dagens",
+  "size": 193,
+  "tests": 31,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "esport": {
+  "q": "Nevn et dataspill man kan spille mot venner",
+  "status": "arkiv",
+  "size": 244,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "familiefilm": {
+  "q": "Det er filmkveld med hele familien. Hvilken film ser dere?",
+  "status": "arkiv",
+  "size": 187,
+  "tests": 25,
+  "rejected": [],
+  "missing": [
+   "et fett liv"
+  ],
+  "ambiguous": []
+ },
+ "filmting": {
+  "q": "Du er på kino. Hva ser du rundt deg?",
+  "status": "arkiv",
+  "size": 122,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "filmyrke": {
+  "q": "Nevn noen som jobber med film eller teater",
+  "status": "dagens",
+  "size": 139,
+  "tests": 26,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "gadget": {
+  "q": "Nevn en dings du kan lade",
+  "status": "kategori",
+  "size": 178,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "gate": {
+  "q": "Du går nedover en gate i byen. Hva ser du?",
+  "status": "arkiv",
+  "size": 201,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "glede": {
+  "q": "Hva gjør folk glade?",
+  "status": "arkiv",
+  "size": 188,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "gratis": {
+  "q": "Nevn noe som er gratis",
+  "status": "arkiv",
+  "size": 193,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "innstilling": {
+  "q": "Du slår på datamaskinen. Hva finner du på skjermen?",
+  "status": "arkiv",
+  "size": 195,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "irriterende": {
+  "q": "Nevn noe som er irriterende",
+  "status": "arkiv",
+  "size": 179,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": [
+   "folk som bråker"
+  ]
+ },
+ "marioting": {
+  "q": "Nevn en figur eller ting fra Mario-spillene",
+  "status": "dagens",
+  "size": 280,
+  "tests": 32,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "navndyr": {
+  "q": "Du har fått et nytt kjæledyr. Hva skal det hete?",
+  "status": "arkiv",
+  "size": 392,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "post": {
+  "q": "Nevn noe man kan sende eller få i posten",
+  "status": "arkiv",
+  "size": 189,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": [
+   "stemmekort"
+  ]
+ },
+ "restaurantting": {
+  "q": "Du er ute og spiser på restaurant. Hva ser du rundt deg?",
+  "status": "arkiv",
+  "size": 160,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "rimhus": {
+  "q": "Nevn et ord som rimer på hus",
+  "status": "kategori",
+  "size": 186,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "rimsol": {
+  "q": "Nevn et ord som rimer på katt",
+  "status": "kategori",
+  "size": 198,
+  "tests": 25,
+  "rejected": [
+   "bestefarhatt"
+  ],
+  "missing": [],
+  "ambiguous": []
+ },
+ "sitcom": {
+  "q": "Nevn en humorserie",
+  "status": "dagens",
+  "size": 207,
+  "tests": 30,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "smykke": {
+  "q": "Nevn et smykke eller noe man pynter seg med",
+  "status": "dagens",
+  "size": 170,
+  "tests": 28,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "solord": {
+  "q": "Nevn et ord som begynner på sol",
+  "status": "dagens",
+  "size": 154,
+  "tests": 26,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "spillting": {
+  "q": "Du plukker opp noe i et dataspill. Hva er det?",
+  "status": "arkiv",
+  "size": 226,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "teknologiord": {
+  "q": "Nevn et ord som har med datamaskiner eller internett å gjøre",
+  "status": "arkiv",
+  "size": 348,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "tidsord": {
+  "q": "Nevn et ord som har med tid å gjøre",
+  "status": "arkiv",
+  "size": 239,
+  "tests": 25,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "toord": {
+  "q": "Nevn et ord som begynner på snø",
+  "status": "dagens",
+  "size": 147,
+  "tests": 26,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "vannord": {
+  "q": "Nevn et ord som begynner på vann",
+  "status": "dagens",
+  "size": 170,
+  "tests": 26,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "boknorsk": {
+  "q": "Nevn en bok som finnes på norsk",
+  "status": "dagens",
+  "size": 14506,
+  "tests": 6,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ },
+ "landsdomene": {
+  "q": "Nevn et landsdomene med to bokstaver",
+  "status": "dagens",
+  "size": 248,
+  "tests": 8,
+  "rejected": [],
+  "missing": [],
+  "ambiguous": []
+ }
+}
