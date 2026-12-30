@@ -21,6 +21,10 @@ for(const f of fs.readdirSync(M.ROOT+'/tools/test').filter(f=>f.endsWith('.txt')
  let active=0,unreachable=0,total=0,ok=0,missing=0,count=0,keys=0,covered=0;const names=new Set();
  for(const {id,k,n,retired} of M.idx()){
   const b=await actual.loadBank(id);assert(b.extended,id);
+  if(id==='landsdomene'){
+   for(const x of b.a)for(const text of [x.name,x.name.slice(1).toUpperCase()])assert.equal(actual.judge(b,text)?.a?.q,x.q,text);
+   for(const text of ['.com','vg.no','.zz','Norge','noo','us!','n o'])assert(!actual.judge(b,text),text);
+  }
   if(id==='klubbnorge'){
    const club=name=>actual.judge(b,name)?.a?.q;
    for(const name of ['Båtsfjord Sjakklubb','Rælingen Klatreklubb','Lillestrøm Håndballklubb','Rælingen HK','Båtsfjord SK'])assert(club(name),name);

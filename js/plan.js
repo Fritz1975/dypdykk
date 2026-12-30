@@ -53,7 +53,7 @@ const PLAN={start:'2026-12-27',ids:[
 ["reality","frukt","byverden","politikerno","forfatter"], // 2027-02-15
 ["land","mobilspill","plante","klesmerke","filmmusikal"], // 2027-02-16
 ["artist","spillswitch","hoytid","mateuropa","filmaction"], // 2027-02-17
-["insekt","redskap","nettsted","komiker","banduk"], // 2027-02-18
+["insekt","redskap","landsdomene","komiker","banduk"], // 2027-02-18
 ["vinter","farge","simpsons","sykdom","fornoyelse"], // 2027-02-19
 ["elektronikk","bygning","seriekrim","spillracing","sjanger"], // 2027-02-20
 ["drikke","superhelt","norskoy","kortspill","selskapnorge"], // 2027-02-21
@@ -98,7 +98,7 @@ const PLAN={start:'2026-12-27',ids:[
 ["reality","mobilspill","idrett","hygieneprodukt","ost"], // 2027-04-01
 ["oslo","klesmerke","mateuropa","plante","norskfilm"], // 2027-04-02
 ["spillswitch","kjeks","komiker","artist","redskap"], // 2027-04-03
-["frukt","farge","nettsted","filmskurk","land"], // 2027-04-04
+["frukt","farge","landsdomene","filmskurk","land"], // 2027-04-04
 ["bakverk","spillracing","treningssenter","bygning","filmmusikal"], // 2027-04-05
 ["seriekrim","drikke","verktoymerke","fornoyelse","forfatter"], // 2027-04-06
 ["fortnite","insekt","vinter","filmromantisk","selskapnorge"], // 2027-04-07
@@ -155,7 +155,7 @@ const PLAN={start:'2026-12-27',ids:[
 ["serieus","kroppsdel","jentenavn","alkohol","boknorsk"], // 2027-05-28
 ["serieanimert","kjendisno","hunderase","popartist","kjeks"], // 2027-05-29
 ["roblox","byeuropa","barnetvfigur","dyr","klubbengland"], // 2027-05-30
-["nettsted","tvprogram","fotballno","fortnite","bibel"], // 2027-05-31
+["landsdomene","tvprogram","fotballno","fortnite","bibel"], // 2027-05-31
 ["kake","valuta","blomst","elektronikk","filmserie"], // 2027-06-01
 ["hoytid","treningssenter","filmkomedie","spillaction","vannfugl"], // 2027-06-02
 ["religion","festival","bat","pokemon","suppe"], // 2027-06-03
@@ -202,7 +202,7 @@ const PLAN={start:'2026-12-27',ids:[
 ["klubbengland","burger","fortnite","tegneserie","filmkrig"], // 2027-07-14
 ["elektronikk","roblox","luksusmerke","fotballno","bibel"], // 2027-07-15
 ["ordtak","mobilabonnement","spillaction","kjeks","oynorge"], // 2027-07-16
-["tvprogram","valuta","festival","pokemon","nettsted"], // 2027-07-17
+["tvprogram","valuta","festival","pokemon","landsdomene"], // 2027-07-17
 ["blomst","byeuropa","kake","fiksjonsdyr","politiker"], // 2027-07-18
 ["bat","popartist","energidrikk","anime","konge"], // 2027-07-19
 ["norskserie","dc","merkevare","nintendo","vannfugl"], // 2027-07-20
@@ -249,7 +249,7 @@ const PLAN={start:'2026-12-27',ids:[
 ["kjeks","tvprogram","festival","elektronikk","valuta"], // 2027-08-30
 ["politiker","pokemon","italiensk","serieanimert","blomst"], // 2027-08-31
 ["film","kake","norskdyr","klubbengland","byeuropa"], // 2027-09-01
-["bankforsikring","norskserie","nettsted","roblox","fjord"], // 2027-09-02
+["bankforsikring","norskserie","landsdomene","roblox","fjord"], // 2027-09-02
 ["bat","suppe","nintendo","sykkelmerke","enhet"], // 2027-09-03
 ["form","merkevare","sitcom","artist","vannfugl"], // 2027-09-04
 ["vinter","spillfigur","hygieneprodukt","blad","bibel"], // 2027-09-05
@@ -308,7 +308,7 @@ const PLAN={start:'2026-12-27',ids:[
 ["dyrepark","anime","energidrikk","marioting","gud"], // 2027-10-28
 ["hotellkjede","dokumentar","stadion","diktverk","bibel"], // 2027-10-29
 ["klaer","strommetjeneste","ballspill","bilmerke","enhet"], // 2027-10-30
-["yrke","nettsted","iskrem","bokstavaa","simpsons"], // 2027-10-31
+["yrke","landsdomene","iskrem","bokstavaa","simpsons"], // 2027-10-31
 ["verktoy","sprak","harrypotter","seriekomi","bandus"], // 2027-11-01
 ["saus","dans","ordtak","popartist","oynorge"], // 2027-11-02
 ["slott","leke","tegneserie","film","gronnsak"], // 2027-11-03
@@ -357,7 +357,7 @@ const PLAN={start:'2026-12-27',ids:[
 ["saus","sprak","verktoy","filmserie","stadion"], // 2027-12-16
 ["gronnsak","ballspill","seriekomi","leke","boknorsk"], // 2027-12-17
 ["skuespiller","dessert","sportsutstyr","spillsport","gud"], // 2027-12-18
-["dataspillps","instrument","tvfigur","nettsted","fjord"], // 2027-12-19
+["dataspillps","instrument","tvfigur","landsdomene","fjord"], // 2027-12-19
 ["slott","artist","iskrem","barnetv","bysverige"], // 2027-12-20
 ["politikerno","dans","quizprogram","brettspill","enhet"], // 2027-12-21
 ["familiemedlem","brus","filmscifi","toord","bandus"], // 2027-12-22

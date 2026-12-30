@@ -544,8 +544,8 @@ new ResizeObserver(hh).observe(h);addEventListener('scroll',()=>h.classList.togg
 document.getElementById('lg').innerHTML=LOGO;
 
 </script>
-<script src="js/plan.js?v=37"></script>
-<script src="js/app.js?v=61"></script>
+<script src="js/plan.js?v=38"></script>
+<script src="js/app.js?v=62"></script>
 <script src="js/online.js?v=46"></script>
 <script src="js/duell.js?v=36"></script>
 <script>
@@ -1185,6 +1185,11 @@ function extraFor(b){
  extraKeys.set(b,map);return map
 }
 judge=function(b,input){
+ if(b.id==='landsdomene'){
+  const match=/^\.?([a-z]{2})$/i.exec(input.trim());
+  const a=match&&b.map.get(match[1].toLowerCase());
+  return a?{a,kind:'exact'}:null;
+ }
  if(b.id==='nettsted'||b.id==='nettbutikk')input=input.trim().replace(/^https?:\/\//i,'').replace(/^www\./i,'').replace(/\/+$/,'');
  if(b.id==='emoji')input=emojiNames.get(input.trim().replace(/[\uFE0F\u{1F3FB}-\u{1F3FF}]/gu,''))||input;
  const literal=b.literalTitles?.get(input.trim().toLowerCase().replace(/\s+/g,''));
