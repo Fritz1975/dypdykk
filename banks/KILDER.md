@@ -11,3 +11,9 @@ Tilleggene er filtrerte navnelister. ID-en skiller kildene, og skrivemåter dele
 Bearbeidede utdrag fra DBpedia og Wikipedia er tilgjengelige under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 Når en tilleggsbank endres, oppdater extraFiles i index.html med de første ti tegnene i SHA-256 for JSON-filen. Kjør deretter node tools/pakk-banker.cjs og node tools/coverage.cjs fra prosjektroten. De store bankene har en komprimert kopi med samme versjon. Testen sammenligner dem byte for byte.
+
+## Norske titler og dagsrunder 30. desember
+
+Boktitler er hentet fra [Nasjonalbibliotekets katalog](https://api.nb.no/catalog/v1/items) og redaksjonelle lister. Utvalget omfatter blant annet bøker med ISBN og registrert forfatter på bokmål og nynorsk i deler av katalogen for 2021–2026. Utvalget er ufullstendig. Hovedtitler er slått sammen på normalisert navn. Undertitler er lagt til som alternative skrivemåter der det var mulig. Boknorsk gjelder språk og omfatter oversatte verk.
+
+Andre tillegg bygger blant annet på butikkoversikter fra norske kjøpesentre og bearbeidede uttrekk fra Wikipedia-bidragsytere under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), blant annet [norske barnebøker](https://no.wikipedia.org/wiki/Kategori:Norske_barnebøker), [realityprogrammer](https://en.wikipedia.org/wiki/List_of_reality_television_programs), [brettspill](https://en.wikipedia.org/wiki/List_of_board_games), [mobilspill](https://en.wikipedia.org/wiki/List_of_iOS_games) og [fjorder](https://no.wikipedia.org/wiki/Liste_over_fjorder_i_Norge).

@@ -10,13 +10,14 @@ const idx = JSON.parse(fs.readFileSync(ROOT + 'banks/index.json')), by = new Map
 const oslo = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Oslo' }).format(new Date()), fra = process.argv[2] || add(oslo, 1);
 const BRUKT = JSON.parse(fs.readFileSync(ROOT + 'tools/brukt.json'));
 const HOLDES = new Set(fs.existsSync(ROOT + 'tools/kvalitet/holdt.txt') ? fs.readFileSync(ROOT + 'tools/kvalitet/holdt.txt', 'utf8').split(/\s+/) : []);   // B-spørsmål tatt ut etter test
-const pool = idx.filter(b => 'SAB'.includes(b.k) && !b.retired && !UTENFOR.has(b.id) && b.n >= 100 && !HOLDES.has(b.id) && VURD[b.id]).map(b => b.id), T = id => by.get(id).type, K = id => by.get(id).cat;
+const pool = idx.filter(b => b.id !== "bok" && 'SAB'.includes(b.k) && !b.retired && !UTENFOR.has(b.id) && b.n >= 100 && !HOLDES.has(b.id) && VURD[b.id]).map(b => b.id), T = id => by.get(id).type, K = id => by.get(id).cat;
 const lik = OVERLAPP(pool, id => JSON.parse(fs.readFileSync(ROOT + `banks/${id}.json`)));
 const gammel = new Function(fs.readFileSync(ROOT + 'js/plan.js', 'utf8') + ';return PLAN')().ids;
 const behold = Math.max(0, Math.min(gammel.length, Math.round((Date.parse(fra) - Date.parse(START)) / 864e5)));
 const dagnr = d => Math.round((Date.parse(d) - Date.parse(START)) / 864e5), hash = s => { let h = 7; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 2654435761) >>> 0; h ^= h >>> 15; return Math.imul(h, 2246822519) >>> 0 };
 function lagPlan(fro, PAUSE) {
-  const plan = gammel.slice(0, behold), sist = new Map(), famS = new Map(), bruk = new Map(), katS = new Map(); let fornavn = -99;
+  // Behold resten av kalenderen ved bytte av bokbank. Historiske runder bruker originalbanken.
+  const plan = gammel.slice(0, behold).map((ids,n) => add(START,n) > oslo ? ids.map(id=>id==='bok'?'boknorsk':id) : ids), sist = new Map(), famS = new Map(), bruk = new Map(), katS = new Map(); let fornavn = -99;
   const merk = (id, n) => { sist.set(id, n); famS.set(fam(id, by), n); katS.set(K(id), n); bruk.set(id, (bruk.get(id) || 0) + 1); if (FORNAVN.test(id)) fornavn = n };
   for (const [d, ids] of Object.entries(BRUKT)) ids.forEach(id => by.has(id) && merk(id, dagnr(d))); plan.forEach((ids, n) => ids.forEach(id => by.has(id) && merk(id, n)));
   const antK = {}; pool.forEach(id => antK[K(id)] = (antK[K(id)] || 0) + 1);
