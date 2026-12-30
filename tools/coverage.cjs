@@ -14,7 +14,7 @@ for(const f of fs.readdirSync(M.ROOT+'/tools/test').filter(f=>f.endsWith('.txt')
  const hit=line.match(/^([a-z0-9]+):\s*(.+)/);if(hit)test.set(hit[1],hit[2].split(',').map(x=>x.trim()).filter(Boolean));
 }
 (async()=>{
- let total=0,ok=0,missing=0,count=0,keys=0,covered=0;const names=new Set();
+ let active=0,unreachable=0,total=0,ok=0,missing=0,count=0,keys=0,covered=0;const names=new Set();
  for(const {id,k,n,retired} of M.idx()){
   const b=await actual.loadBank(id);assert(b.extended,id);
   if(id==='emoji')for(const v of ['😂','👍🏽','🇳🇴'])assert(actual.judge(b,v)?.a,v);
@@ -65,11 +65,17 @@ for(const f of fs.readdirSync(M.ROOT+'/tools/test').filter(f=>f.endsWith('.txt')
    flyplass:'Torp|Værnes|Flesland|Gardermoen|TRF|TRD',
    handball:'Torbjørn Bergerud|Tobias Grøndahl',
    restaurant:'Baker Nordby|Åpent Bakeri|Kaffebønna|Kanelsnurren|Baker Klausen|WB Samson|Peppes|Bastard Burgers|Fattigmann|Kverneriet|Råde Bakeri|Bislett Kebab House|Dromedar',
-   leke:'Bionicle|Kanonball|Boksen går|Hot Wheels',
-   bok:'Snøsøsteren|Vaffelhjarte|Ti kniver i hjertet',
+   norskfilm:'Jentetur|Velkommen til familien|Velkomen til familien|Jenteturr|Fritt vilt|Hør hera|Tina og Bettina 2',
+   mobilspill:'Snake|Hay Day|Subway Surfers|Bounce|Space Impact|Clash Royale',
+   reality:'Spillet|Kompani Lauritzen|Farmen|71 grader nord|Boksen',
+   butikk:'Follestad|Rema 1000|Apotek 1|Normal|Gullfunn|Norli',
+   burger:'Chilimayo|Baconmarmelade|Sprøstekt løk|Jarlsberg|Kantarell',
+   fjord:'Verdalsfjorden|Adventfjorden|Sognefjord|Hjørundfjorden|Lysefjorden',
+   leke:'Slå på ring|Baby Born|Stiv heks|Kongen befaler|Bionicle|Kanonball|Boksen går|Hot Wheels',
+   bok:'Tante Ulrikkes vei|Maskeblomstfamilien|Kongeriket|Kabalmysteriet|Luridiumstyven|Mors gaver|Snøsøsteren|Vaffelhjarte|Ti kniver i hjertet',
    filmscifi:'Interstellar|Dune 2|Tilbake til fremtiden',
-   nettsted:'Dypdykk.no|Tidsdykk.no|Helsenorge|SNL',
-   spillfigur:'Waluigi|Squirtle|Fishstick|Daxter',
+   nettsted:'https://www.dypdykk.no/|rb.no|Aunivers|Salaby|Visma InSchool|Dypdykk.no|Tidsdykk.no|Helsenorge|SNL',
+   spillfigur:'Snorlax|Piper|Reodor Felgen|Reyna|Waluigi|Squirtle|Fishstick|Daxter',
    tvserie:"Skam|Rådebank|Raadebank|Side om side|Førstegangstjenesten|Nytt på nytt|Lilyhammer|Hjem til jul|Pørni|Exit|Ragnarok|Vikingane|Norsemen|Makta|Flus|Dagsrevyen|Klassen|Lik meg|Hvite gutter|Helt perfekt|Kongen befaler|Fleksnes fataliteter|Fleksnes|Hotel Cæsar|Hotel Caesar|Neste sommer|Kampen for tilværelsen|Dag|Jul i Blåfjell|Snøfall|The Last of Us|The Office|Stranger Things|The Boys|The Walking Dead|The Bear|Wednesday|Game of Thrones|GOT|Outer Banks|OBX",
    fisk:"Laks|Ørret|Aure|Sei|Torsk|Makrell|Kveite|Abbor|Røye|Breiflabb|Gullfisk|Sik|Steinbit|Sjøørret|Skrei|Uer|Tunfisk|Sverdfisk|Berggylte|Gjedde|Mort|Gjørs|Suter|Karuss|Sørv|Brasme|Harr|Lake|Ørekyt|Hork|Hvithai|Klovnefisk",
    spillsport:"FIFA|FIFA 23|EA Sports FC 24|FC 24|FC24|EA Sports FC 25|FC 25|FC25|EA Sports FC 26|FC 26|FC26|Wii Sports|Wii Sports Resort|Nintendo Switch Sports|Rocket League|NBA 2K|Football Manager|FM|Football Manager 2024|FM24|Steep|Riders Republic|Skate 3|Tony Hawk's Pro Skater|SSX|eFootball|Pro Evolution Soccer|PES|F1 24|NHL 24|Madden NFL 24|Punch-Out!!|Mario Tennis Aces|Mario Golf: Super Rush",
@@ -90,16 +96,20 @@ for(const f of fs.readdirSync(M.ROOT+'/tools/test').filter(f=>f.endsWith('.txt')
    console.log('bank',id,b.a.length+(b.catalogue?.size||0));
   }
   if(n<30||k==='D'||retired)continue;
-  if(test.has(id))covered++;
+  active++;if(test.has(id))covered++;
   for(const v of test.get(id)||[]){total++;const j=actual.judge(b,v);if(j?.a)ok++;else if(!j?.amb){missing++;if(process.argv.includes('-v'))console.log(id,v)}}
   keys+=b.map.size+(b.catalogue?.size||0);
   count+=b.a.length+(b.catalogue?.size||0);
-  for(const x of b.a)names.add(M.norm(x.name));
+  for(const x of b.a){
+    const k=M.norm(x.name);names.add(k);
+    if(k&&!b.map.has(k)&&!b.amb.has(k)&&!b.catalogue?.has(k)&&!actual.judge(b,x.name)?.a)unreachable++;
+  }
   if(b.catalogue)for(const [key,row] of b.catalogue){
    assert.equal(actual.judge(b,row[1])?.a?.q,typeof row[0]==='number'?'Q'+row[0]:row[0],id+' '+key);
    names.add(key)
   }
  }
+ assert.equal(unreachable,0);
  assert(names.size>=1500000, "Under 1 500 000 normaliserte navn i aktive banker");
- console.log({covered,total,ok,missing,count,keys,names:names.size})
+ console.log({active,unreachable,covered,total,ok,missing,count,keys,names:names.size})
 })()
