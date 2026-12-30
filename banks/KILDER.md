@@ -27,3 +27,17 @@ Verktøyet tools/felles-svar.cjs viser hvilke oppføringer som kan supplere bred
 Tillegg med prefikset no27 omfatter redaksjonelle prøvesvar, overføring av romantitler fra romanbred, bearbeidede stedsnavn fra [GeoNames NO og cities500](https://download.geonames.org/export/dump/) (CC BY 4.0) og titler fra Wikipedia-bidragsyternes [amerikanske filmlister](https://en.wikipedia.org/wiki/Lists_of_American_films) for 1980–2026 (CC BY-SA 4.0). Navn og titler er filtrert og slått sammen etter normalisering.
 
 Kjør `node --max-old-space-size=5200 tools/banktilsyn.cjs` for å oppdatere tools/kvalitet/rapport.json. Status viser bruken i 2027-planen, kategorispill eller arkivet. Prøvene tester godkjenning og avvisning. De måler ikke alle mulige svar eller om alle treff har riktig poengverdi.
+
+## Dagens fem 31. desember
+
+Reality, mobilspill, burger, butikk og fjord er utvidet. Prefiksene viser kilden:
+
+- kv – [Kartverkets stedsnavn](https://ws.geonorge.no/stedsnavn/v1/) (CC BY 4.0). Alle steder av typen fjord i Norge og på Svalbard, samt vik, våg, sund og botn med fjord, vuotna eller vuonna i navnet.
+- osm og osmn – © [OpenStreetMap-bidragsyterne](https://www.openstreetmap.org/copyright), butikknavn i Norge. Dette utdraget er tilgjengelig under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
+- nsi og Q-ID-er i butikk – [Name Suggestion Index](https://github.com/osmlab/name-suggestion-index) og [Wikidata](https://www.wikidata.org/) (CC0).
+- br – [Enhetsregisteret](https://data.brreg.no/enhetsregisteret/api/underenheter) (NLOD), detaljhandel med minst fem ansatte. Selskapsform og avdelingsnavn er fjernet.
+- app – titler fra App Stores åpne topplister for spill i Norge, Sverige, Danmark, Tyskland, Storbritannia og USA.
+- wp – titler fra kategorier på norsk, svensk, dansk og engelsk Wikipedia.
+- mat – andre matbanker i Dypdykk. no31 – redaksjonelle svar og skrivemåter.
+
+Kjente kjeder samler navnene på avdelingene sine i ett svar.
