@@ -225,11 +225,14 @@ const S={run:ld('run',null)};
 const saveRun=()=>{sv('run',S.run);window.claude?.hot?.snapshot?.(()=>({run:S.run}))};
 function dailyOverview(){
  const day=today();
- const {el}=dialog(`<h2>Dagens dykk</h2><div id="tb"></div>
- <p><a href="#admin-spillere" class="btn teal sm">Administrer spillere</a></p>
- <div class="qlist">${dailyIds(day).map((id,i)=>`<div class="qrow"><span class="num">${i+1}</span><b>${esc(meta(id).q)}</b></div>`).join('')}</div>
- <div id="da"></div>`,'Dagens dykk');
- el.classList.add('sheet');boardBox(el.querySelector('#tb'),day,10);dayAnswers(el.querySelector('#da'),day)
+ const {el}=dialog(`<h2>Dagens dykk</h2><p class="muted">${dnice(day)}</p>
+ <div class="quick-dive">
+  <div class="quick-score"><div class="flow-box"><span class="muted">Dypeste dykk</span><strong data-best>–</strong></div></div>
+  <section class="quick-board"><h3>Toppliste</h3><div id="tb"></div></section>
+  <section class="quick-answers"><h3>Dagens spørsmål</h3>${dailyIds(day).map((id,i)=>`<div class="daily-question"><small>${i+1}</small>${esc(meta(id).q)}</div>`).join('')}</section>
+  <div class="quick-actions"><a href="#admin-spillere" class="btn teal sm">Administrer spillere</a></div>
+ </div><div id="da"></div>`,'Dagens dykk');
+ el.classList.add('sheet','daily-sheet');boardBox(el.querySelector('#tb'),day,10);dayAnswers(el.querySelector('#da'),day)
 }
 async function start(kind,key,ids,label,opt={}){
   if(kind==='daily'){
@@ -273,11 +276,11 @@ addEventListener('hashchange',render);
 // Etter fullført dagsdykk: vis resultatet, svarene og topplisten, og la spilleren dykke på nytt som øving
 function showToday(){const p=P(),dn=p.done[today()],h=p.hist.find(x=>x.kind==='daily'&&x.key===today()&&!x.practice);
   const{close}=dialog(`<h2 style="margin:0">Dagens dykk</h2><p class="muted">${esc(dailyName(dailyIds(today())))} · ${dnice(today())}</p>
-   <p style="font:800 44px/1 Unbounded,sans-serif;margin:14px 0 4px;color:var(--turkis)">${fmt(dn.pts)} m</p><p class="small muted">${zoneOf(dn.pts)[0]}</p>
+   <p class="saved-depth" style="font:800 44px/1 Unbounded,sans-serif;margin:14px 0 4px;color:var(--turkis)">${fmt(dn.pts)} m</p><p class="small muted">${zoneOf(dn.pts)[0]}</p>
    ${h?`<div class="qlist">${h.ans.map((a,i)=>`<div class="qrow"><span class="num">${i+1}</span><div><b>${esc(meta(a.id)?.q||'')}</b><br>${a.name?`<b>${esc(a.name)}</b> <span class="badge t-${a.tier}">${TIER[a.tier].n}</span>`:'<span class="muted">Ingen svar</span>'}</div><span class="p">+${a.pts} m</span></div>`).join('')}</div>`:''}
    <div id="tb" style="margin-top:18px"></div><div id="da"></div>
    <button class="btn cta" id="again" style="width:100%;margin-top:18px">Spill på nytt (øving)</button><p class="small muted" style="text-align:center">Et nytt forsøk teller ikke – resultatet ditt over står.</p>`,'Dagens dykk');
-  $('.panel').classList.add('sheet');window.boardBox?.($('#tb'),today(),10);window.dayAnswers?.($('#da'),today());
+  $('.panel').classList.add('sheet','daily-sheet');window.boardBox?.($('#tb'),today(),10);window.dayAnswers?.($('#da'),today());
   $('#again').onclick=()=>{close();start('daily',today(),dailyIds(today()),dailyName(dailyIds(today())))}}
 function playNow(){const r=S.run;if(r&&r.phase!=='end'&&(r.kind!=='daily'||r.key===today())){location.hash='spill';return}start('daily',today(),dailyIds(today()),dailyName(dailyIds(today())))}
 

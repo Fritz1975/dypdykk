@@ -618,6 +618,23 @@ body:has(#app>.play){padding-top:0!important}
 .quick-score .dive-lights{background:linear-gradient(110deg,transparent 15%,#74f9ed10 15% 25%,transparent 25% 32%,#74f9ed0a 32% 54%,transparent 54%),linear-gradient(#167889,#0c4365 38%,#05132e 92%);border-top:2px solid #72efe8}
 .dive-lights circle{filter:drop-shadow(0 0 3px #ffbb32)}
 .quick-score .dive-lights svg{width:100%}
+ .panel.daily-sheet{inset:0;margin:auto;width:min(1140px,96vw);height:fit-content;max-height:96dvh;border-radius:24px;padding:clamp(16px,2vw,28px);background:linear-gradient(150deg,#0c3656,#081e37);border:1px solid #ffffff26;overscroll-behavior:contain}
+.daily-sheet h2{margin:0;font-size:clamp(22px,3vw,32px)}
+.daily-sheet>p.muted{font-size:14px;margin:4px 0 14px}
+.daily-sheet .x{padding:6px 14px}
+.daily-sheet .quick-board{grid-column:2;grid-row:1}
+.daily-sheet [data-best],.daily-sheet .saved-depth{display:block;font:800 clamp(32px,4vw,52px)/1.25 Unbounded,sans-serif!important;color:#91ffea}
+.daily-sheet #again{width:auto!important;margin:0!important}
+.daily-sheet .quick-actions{clear:both}
+.daily-question{padding:10px 12px;border-radius:12px;background:#ffffff0d;overflow-wrap:anywhere;font-weight:700;font-size:15px}
+.daily-question small{display:block;color:#79f7e3;font-weight:800;margin-bottom:4px}
+.daily-sheet #da:empty{display:none}
+@media(max-width:760px){
+ .panel.daily-sheet{inset:auto 0 0;width:100%;border-radius:22px 22px 0 0;padding-bottom:calc(18px + env(safe-area-inset-bottom))}
+ .daily-sheet .quick-answers:has(.daily-question){grid-template-columns:1fr}
+ .daily-question small{display:inline;margin-right:10px}
+ .daily-sheet .quick-actions .btn{flex-basis:100%}
+}
 </style></head>
 <body>
 <header><div class="wrap">
@@ -657,7 +674,7 @@ document.getElementById('lg').innerHTML=LOGO;
 
 </script>
 <script src="js/plan.js?v=39"></script>
-<script src="js/app.js?v=67"></script>
+<script src="js/app.js?v=68"></script>
 <script src="js/online.js?v=48"></script>
 <script src="js/duell.js?v=36"></script>
 <script>
@@ -1413,10 +1430,11 @@ function lightChart(host,rows){
  const stage=host?.closest('#rc,.panel')?.querySelector('.flow-box');
  if(!stage||!Array.isArray(rows)||stage.querySelector('.dive-lights'))return;
  const valid=rows.filter(x=>Number.isFinite(x.pts)&&x.pts>=0&&x.pts<=5000);
- const mine=valid.find(x=>x.me),others=valid.filter(x=>!x.me);
+ const viewer=stage.querySelector('[data-best]')?.hasAttribute?.('data-best');
+ const mine=!viewer&&valid.find(x=>x.me),others=viewer?valid:valid.filter(x=>!x.me);
  const layout=stage.closest?.('.quick-dive');
  const local=layout?.querySelector('.bigd')?.textContent.match(/[0-9][0-9\s]*/);
- const depth=mine?.pts??(local?Number(local[0].replace(/\s/g,'')):null);
+ const depth=viewer?null:mine?.pts??(local?Number(local[0].replace(/\s/g,'')):null);
  if(!valid.length||(!layout&&!mine))return;
  const sea=host.closest('.res')?.querySelector('#st .sea .divers');
  if(sea){
@@ -1473,9 +1491,11 @@ function summary(host,day,record){
 }
 const boardBase=boardBox;
 boardBox=async function(el,day,max){
- const compact=el?.closest('.res.day')||(el?.id==='tb'&&el.closest('.panel')?.querySelector('#again'));
+ const compact=el?.closest('.res.day')||(el?.id==='tb'&&el.closest('.daily-sheet'));
  const capacity=()=>innerWidth<=760?5:Math.max(5,Math.min(20,Math.floor((innerHeight-(innerHeight<=820?435:455))/50)));
  const dives=await boardBase(el,day,compact?capacity():max);
+ const best=el?.closest('.daily-sheet')?.querySelector('[data-best]');
+ if(best)best.textContent=dives?.length?fmt(dives[0].pts)+' m':'–';
  if(compact&&dives?.length){
   let lastLimit;
   const render=()=>{
@@ -1590,14 +1610,23 @@ function quickDive(root,board,answers,top,full){
 }
 const showBase=showToday;
 showToday=function(){
- showBase();const board=$('.panel #tb'),list=$('.panel .qlist');
- if(!board)return;
+ showBase();
+ const panel=$('.daily-sheet'),board=panel?.querySelector('#tb'),top=panel?.querySelector('.saved-depth');
+ if(!board||!top)return;
+ const list=panel.querySelector('.qlist')||document.createElement('div');
+ if(!list.parentNode)board.after(list);
  summary(board.previousElementSibling,today(),false);
- if(list){
-  splitCompare(list,today(),list.children);
-  const panel=board.closest('.panel'),h=P().hist.find(x=>x.kind==='daily'&&x.key===today()&&!x.practice);
-  quickDive(panel,board,h?.ans||[],panel?.querySelector('p[style*="44px"]'),list);
- }
+ const h=P().hist.find(x=>x.kind==='daily'&&x.key===today()&&!x.practice);
+ if(h)splitCompare(list,today(),list.children);
+ quickDive(panel,board,h?.ans||[],top,list);
+ const actions=panel.querySelector('.quick-actions'),again=panel.querySelector('#again');
+ actions.append(again,panel.querySelector('a[href="#kontakt"]'));
+ const details=panel.querySelector('.dive-more'),extras=panel.querySelector('.flow-actions');
+ if(extras)details.append(extras);
+ details.append(panel.querySelector('#da'));
+ if(!h)details.querySelector('summary').textContent='Dette svarte Norge';
+
+
 };
 const drawBase=drawCard;
 drawCard=function(r){
