@@ -72,7 +72,7 @@ let GK=null,GKd='';
 function godkjente(){if(!sb)return Promise.resolve([]);if(!GK||GKd!==today()){GKd=today();GK=rpc('approved_answers').catch(e=>{console.warn('Godkjente forslag kunne ikke hentes',e);GK=null;return[]})}
   return Promise.race([GK,new Promise(r=>setTimeout(r,1500,[]))])}
 async function rpc(f,a){const{data,error}=await sb.rpc(f,a);if(error)throw new Error(error.message);return data}
-const OFF=`<div class="card"><h3>Ikke tilgjengelig i denne visningen</h3><p>Her får ikke Dypdykk kontakt med spillserveren, for eksempel i forhåndsvisningen i Claude, som blokkerer eksterne servere. Alt annet virker, og dykkene dine lagres på denne enheten.</p></div>`;
+const OFF='<p class="muted">Kunne ikke koble til spillserveren. Prøv igjen om litt.</p>';
 const SUITK=Object.keys(SUITS);
 const uniq=(a,k)=>{const s=new Set;return a.filter(x=>{const v=k(x);return s.has(v)?0:s.add(v)})};
 
@@ -255,13 +255,22 @@ async function dayAnswers(el,day){if(!el||!NET.ok)return;
         return `<li${me?' class="me"':''}><i style="width:${pc}%"></i><span>${esc(x.answer)}${me?' (ditt svar)':''}</span><span>${pc} %</span></li>`}).join('')}</ol></div>`:''}).join('');
     if(html)el.innerHTML=`<h2 style="margin-top:28px">Dette svarte Norge</h2><p class="small muted">Fra ${fmt(Math.max(...rows.map(x=>x.total)))} dykkere${day===today()?' så langt i dag':''}. Viser svar som minst to har gitt.</p>${html}`}
   catch(e){console.warn('Svarene kunne ikke hentes',e)}}
-async function boardBox(el,day,max){if(!el)return;if(!NET.ok){el.innerHTML=OFF;return}
-  try{const[rows,n]=await Promise.all([rpc('day_board',{p_day:day}),rpc('day_count',{p_day:day})]);if(!el.isConnected)return;
-    el.innerHTML=`<p class="small muted">${dnice(day)} · ${fmt(n)} ${n===1?'dykker':'dykkere'} har fullført dykket. Alle som har spilt er med – gjester vises som «Gjest #nummer» til de lager konto. Lik dybde gir delt plass. Dykk på nøyaktig 5 000 meter vises ikke, etter spillregelen.</p>
+async function boardBox(el,day,max){
+  if(!el)return;
+  const retry=()=>{
+   el.innerHTML='<p>Kunne ikke hente topplisten.</p><button class="btn teal sm">Prøv igjen</button>';
+   el.querySelector('button').onclick=()=>{if(!NET.ok)location.reload();else window.boardBox(el,day,max)};
+  };
+  el.innerHTML='<p role="status">Henter topplisten …</p>';
+  try{await S.netReady}catch{}
+  if(!el.isConnected)return;
+  if(!NET.ok)return retry();
+  try{const[rows,n]=await Promise.all([rpc('day_board',{p_day:day}),rpc('day_count',{p_day:day}).catch(()=>null)]);if(!el.isConnected)return;
+    el.innerHTML=`<p class="small muted">${dnice(day)}${n==null?'':' · '+fmt(n)+(n===1?' dykker':' dykkere')+' har fullført dykket.'} Alle som har spilt er med – gjester vises som «Gjest #nummer» til de lager konto. Lik dybde gir delt plass. Dykk på nøyaktig 5 000 meter vises ikke, etter spillregelen.</p>
       ${rows.length?boardShort(rows,max):'<p class="muted">Ingen på topplisten ennå.</p>'}
       ${isAcct()?'':'<p><button class="btn teal" data-acct>Opprett konto for å få navnet ditt på listen</button></p>'}`;
     el.querySelectorAll('[data-acct]').forEach(b=>b.onclick=()=>acct('ny'));boardMore(el,rows,'Dagens dykk · '+dnice(day));return rows}
-  catch(e){el.innerHTML=`<p class="warn">Topplisten kunne ikke hentes nå.</p>`}}
+  catch(e){if(el.isConnected)retry()}}
 
 // Kategoritopplister: beste øvingsdykk med tidspress per spiller, i dag og denne uka (mandag–søndag)
 // «Hva synes du om Dypdykk?» vises etter dagens dykk fra og med første til og med siste dag, til spilleren har svart eller takket nei.

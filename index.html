@@ -537,10 +537,10 @@ body:has(#app>.play){padding-top:0!important}
 @media(prefers-reduced-motion:no-preference){.dive-note,.dive-lights{animation:flow-up .4s ease-out}}
 </style><style>
 /* Dagens resultat */
-.res.day:has(.quick-dive)>.stage{height:clamp(74px,14svh,150px);min-height:0}
+.res.day:has(.quick-dive)>.stage{display:none}
 .res.day:has(.quick-dive) .seq.end{display:none}
-.res.day #rc:has(.quick-dive){margin-top:-24px;padding:clamp(14px,2vw,24px)}
-.quick-dive{display:grid;grid-template-columns:1fr 1fr;gap:16px 24px;align-items:start}
+.res.day #rc:has(.quick-dive){margin-top:22px;padding:clamp(14px,2vw,24px)}
+.quick-dive{display:grid;grid-template-columns:1.1fr 1fr;gap:16px 24px;align-items:start}
 .quick-dive>*{min-width:0}
 .quick-dive .rtop{display:block}
 .quick-dive .gauge-mini,.quick-dive .zone-n{display:none}
@@ -550,11 +550,11 @@ body:has(#app>.play){padding-top:0!important}
 .quick-dive .flow-box p{margin:3px 0}
 .quick-dive .flow-box small{display:none}
 .quick-dive .beat-line{font-size:clamp(17px,1.5vw,22px)}
-.quick-dive .dive-lights{grid-column:2;grid-row:1;margin:0;align-self:stretch;display:grid;align-content:center;text-align:center}
-.quick-dive .dive-lights svg{height:clamp(90px,16vh,152px)}
+.quick-dive .dive-lights{margin:12px 0 0;text-align:center;font-size:13px;padding:8px 10px}
+.quick-dive .dive-lights svg{height:clamp(110px,19vh,190px)}
 .quick-board,.quick-answers{border-top:1px solid var(--line);padding-top:12px;grid-row:2}
-.quick-board{grid-column:1}
-.quick-answers{grid-column:2}
+.quick-board{grid-column:2;grid-row:1;border:0;padding:0}
+.quick-answers{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
 .quick-dive h3{margin:0 0 8px;font-size:19px}
 .quick-dive :is(#bd,#tb){margin:0!important}
 .quick-dive :is(#bd,#tb)>p.small.muted,.quick-dive :is(#bd,#tb)>p:has([data-acct]),.quick-dive .board .p .muted{display:none}
@@ -569,32 +569,43 @@ body:has(#app>.play){padding-top:0!important}
 .quick-line i{width:9px;height:9px;flex:none;border-radius:50%;background:#9ebed4}
 .quick-line i.mindre{background:#50e3d6}.quick-line i.sjelden{background:#be96ff}.quick-line i.gull{background:#ffd166}
 .quick-line span{min-width:0;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.quick-line b{flex:none;margin-left:auto;white-space:nowrap;color:#74f4e5}
+.quick-line b{flex:none;white-space:nowrap;color:#74f4e5}
 .quick-actions{grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap}
 .quick-actions .btn{min-height:40px;padding:10px 18px;font-size:15px;flex:1 1 auto}
 .dive-more{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}
 .dive-more>summary{color:#9deeea;font-weight:800;cursor:pointer;padding:6px 0}
-@media(max-width:760px){
- .quick-dive{display:flex;flex-direction:column;gap:12px;align-items:stretch}
- .quick-dive .dive-lights{display:none}
- .quick-dive .quick-line{min-height:30px;font-size:15px}
- .quick-dive .board li{padding:3px 6px}
- .quick-dive .quick-actions .btn{padding:8px 10px;font-size:14px}
- .quick-dive .quick-board,.quick-dive .quick-answers{padding-top:8px}
- .res.day:has(.quick-dive)>.stage{height:34px}
- .res.day #rc:has(.quick-dive){padding:12px}
- .quick-dive .quick-line{display:grid;grid-template-columns:9px minmax(0,1fr) auto;gap:6px}
- .quick-dive .quick-line b{font-size:14px}
- .quick-dive .quick-board .board li{padding:2px 5px}
- .quick-dive .quick-score .flow-box{font-size:14px}
-}
+
+.quick-dive .quick-board h3{display:flex;align-items:center;gap:10px;font-size:21px;margin-bottom:12px}
+.quick-board h3:before{content:"";width:10px;height:10px;border-radius:50%;background:#ffd166;box-shadow:0 0 14px #ffcc55}
+.quick-dive .quick-board .board li{padding:7px 10px}
+.quick-dive .quick-board .board li.me{background:#105255;border-color:#42e3d1}
+.quick-board button:not([data-acct]){width:100%;margin-top:6px}
+.quick-dive .quick-answers h3{grid-column:1/-1;font-size:16px;margin:0}
+.quick-line{display:grid;grid-template-columns:10px minmax(0,1fr);gap:3px 8px;background:#ffffff09;border-radius:12px;padding:10px 12px}
+.quick-line b{grid-column:2;font-size:14px}
+.quick-actions .inv{background:#1bcac3;color:#052037;box-shadow:none}
+.quick-score .flow-box:empty{display:none}
+.quick-score .bigd{letter-spacing:-.03em}
+.quick-score .dive-lights{background:radial-gradient(ellipse at 20% 0%,#207789,transparent 65%),linear-gradient(#0a516b,#07152f 85%)}
 @media(min-width:761px) and (max-height:820px){
- .res.day:has(.quick-dive)>.stage{height:52px}
- .res.day #rc:has(.quick-dive){padding:15px 22px}
- .quick-dive{gap:10px 24px}
- .quick-dive .board li{padding-block:3px}
- .quick-dive .dive-lights svg{height:96px}
+ .quick-dive{gap:10px 20px}
+ .res.day #rc:has(.quick-dive){padding:16px;margin-top:12px}
+ .quick-dive .quick-board .board li{padding-block:4px}
+ .quick-dive .dive-lights svg{height:105px}
  .quick-dive .bigd b{font-size:46px}
+ .quick-line{padding:6px 10px}
+}
+@media(max-width:760px){
+ .res.day #rc:has(.quick-dive){margin-top:12px;padding:14px}
+ .quick-dive{display:flex;flex-direction:column;align-items:stretch;gap:12px}
+ .quick-dive .dive-lights svg{height:106px}
+ .quick-dive .quick-board .board li{padding:3px 6px}
+ .quick-dive .quick-board h3{font-size:17px;margin:0 0 6px}
+ .quick-dive .quick-actions .btn{padding:8px 10px;font-size:14px}
+ .quick-dive .quick-answers{gap:3px;font-size:14px}
+ .quick-line{display:flex;flex-direction:column;padding:6px 0;gap:4px}
+ .quick-line span{max-width:100%;font-size:12px}
+ .quick-line b{font-size:12px;margin:0}
 }
 </style></head>
 <body>
@@ -635,8 +646,8 @@ document.getElementById('lg').innerHTML=LOGO;
 
 </script>
 <script src="js/plan.js?v=39"></script>
-<script src="js/app.js?v=66"></script>
-<script src="js/online.js?v=47"></script>
+<script src="js/app.js?v=67"></script>
+<script src="js/online.js?v=48"></script>
 <script src="js/duell.js?v=36"></script>
 <script>
 /* Dypdykk – havliv. Bare i forsiden, egne solodykk og journalen. */
@@ -1403,14 +1414,16 @@ function lightChart(host,rows){
   sea.insertAdjacentHTML('beforebegin','<g aria-hidden="true" pointer-events="none">'+lights+'</g>');
  }
  const chart=document.createElement('div');chart.className='dive-lights';
+ const swimmer=typeof diver==='function'?'<g transform="translate(259 0) scale(.23)">'+diver('chart-diver','gul')+'</g>':'';
  const max=Math.max(500,...valid.map(x=>x.pts)),y=m=>8+118*m/max;
  chart.innerHTML='<svg viewBox="0 0 320 140" role="img" aria-label="Din dybde i gult og andre dykk på topplisten i turkis">'+
   '<path d="M0 '+y(mine.pts)+'h320" stroke="#ffd166" stroke-dasharray="3 5" opacity=".65"/>'+
   others.map((x,i)=>'<circle cx="'+(12+(i*113+41)%255)+'" cy="'+y(x.pts)+'" r="2.7" fill="#86fff3"/>').join('')+
+  '<g transform="translate(0 '+y(mine.pts)+')">'+swimmer+'</g>'+
   '<circle cx="281" cy="'+y(mine.pts)+'" r="5" fill="#ffd166"/><text x="291" y="'+(y(mine.pts)+4)+'" fill="#ffd166" font-size="12">Du</text></svg>'+
   'Lys fra '+(others.length===1?'én annen':others.length+' andre')+' på topplisten';
  const layout=stage.closest?.('.quick-dive');
- if(layout)layout.querySelector('.quick-board').before(chart);
+ if(layout)layout.querySelector('.quick-score').append(chart);
  else stage.append(chart);
  stage.hidden=false;
 }
@@ -1428,10 +1441,11 @@ function summary(host,day,record){
  const text=document.createElement('div');text.textContent=relative;block.append(text);
  async function refresh(){
   if(!block.isConnected)return;
+  await S.netReady;
   const [data,ranked]=await Promise.all([stats(day,day).catch(()=>[]),rpc('dive_places',{from_day:day,to_day:day}).catch(()=>[])]);
   const r=data[0],rank=ranked?.[0];
-  if(!block.isConnected||!r)return;
-  const beat=pctBeat(r),unique=uniqueCount(r);
+  if(!block.isConnected)return;
+  const beat=r?pctBeat(r):null,unique=uniqueCount(r);
   const lines=[];
   if(beat!=null)lines.push('<strong class="beat-line">Du dykket dypere enn '+beat+' % av '+(day===today()?'dagens dykkere':'dykkerne den dagen')+'.</strong>');
   if(rank?.place)lines.push(fmt(rank.place)+'. plass av '+fmt(rank.total)+' på topplisten'+(rank.gap?' · '+fmt(rank.gap)+' m til neste plassering':''));
@@ -1445,15 +1459,19 @@ function summary(host,day,record){
 }
 const boardBase=boardBox;
 boardBox=async function(el,day,max){
- const compact=el?.id==='bd'||(el?.id==='tb'&&el.closest('.panel')?.querySelector('#again'));
- const dives=await boardBase(el,day,compact?3:max);
+ const compact=el?.closest('.res.day')||(el?.id==='tb'&&el.closest('.panel')?.querySelector('#again'));
+ const dives=await boardBase(el,day,compact?5:max);
  const more=compact&&el.querySelector('[data-more]');
- if(more)more.textContent='Hele topplisten';
+ if(more)more.textContent='Hele topplisten ›';
+ if(compact&&dives?.length&&!more){
+  const all=document.createElement('button');all.className='btn ghost sm';all.textContent='Hele topplisten ›';
+  all.onclick=()=>boardFull(dives,'Dagens dykk · '+dnice(day));el.append(all);
+ }
  if(el?.isConnected)lightChart(el,dives);
  const mine=el?.querySelector('.board li.me');
  if(!mine||!el.isConnected)return;
  mine.setAttribute('aria-current','true');
- if([...el.querySelectorAll('li')].indexOf(mine)>3){
+ if(!compact&&[...el.querySelectorAll('li')].indexOf(mine)>3){
   const btn=action(el,'Finn min plass',()=>mine.scrollIntoView({behavior:calm()?'instant':'smooth',block:'center'}),'teal');
   el.querySelector('ol').before(btn)
  }

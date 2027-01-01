@@ -620,8 +620,10 @@ async function boot(d){
   if(S.run&&S.run.phase!=='end'&&S.run.kind==='daily'&&S.run.key!==today())S.run=null;
   loadOrd();$('#playnow').onclick=e=>{e.preventDefault();playNow()};
   // Rom og sider med serverdata venter på spillserveren; resten vises med en gang
+  // Ved rask indekslasting kan nettmodulen fortsatt være på vei inn.
+  if(document.readyState==='loading')await new Promise(resolve=>document.addEventListener('DOMContentLoaded',resolve,{once:true}));
   const net=S.netReady=window.netInit?.()||Promise.resolve(),h=location.hash.slice(1);
-  if(/^(gd|duell|gruppe)-/.test(h)||h==='spill')await net;
+  if(/^(gd|duell|gruppe)-/.test(h)||h==='spill'||h==='resultat')await net.catch(()=>{});
   render();await net;
   if(window.NET?.ok&&/^(hjem|toppliste|journal|venner|gruppedykk|lagspill|profil|besok|meldinger|admin.*)?$/.test(location.hash.slice(1)))render()}
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
