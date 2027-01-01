@@ -673,7 +673,7 @@ new ResizeObserver(hh).observe(h);addEventListener('scroll',()=>h.classList.togg
 
 <footer><div class="wrap small muted">
   <p class="sisterline">Prøv også <a href="https://tidsdykk.no/"><b>Tidsdykk</b></a> – grav deg ned gjennom historien, ett jordlag om gangen.</p>
-  <div class="frow"><a class="btn ghost sm" href="#kontakt">Kontakt oss</a><button class="btn ghost sm" id="sndf"></button><label class="chk" style="margin:0"><input type="checkbox" id="fx"> Skru av dekorative effekter</label>
+  <div class="frow"><a class="btn ghost sm" href="#foresla">Foreslå et spørsmål</a><a class="btn ghost sm" href="#kontakt">Kontakt oss</a><button class="btn ghost sm" id="sndf"></button><label class="chk" style="margin:0"><input type="checkbox" id="fx"> Skru av dekorative effekter</label>
    <details class="more"><summary aria-label="Vis mer informasjon og lenker"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v6M12 7.2v.1" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg> Mer</summary>
     <p>Dypdykk bruker svarbanker hentet fra <a href="https://www.wikidata.org">Wikidata</a> (fri lisens, CC0), egne lister og åpne data fra SSB (tabell 10501, 10467 og 12891), U.S. Census Bureau (2010) og Brønnøysundregistrene (Enhetsregisteret, NLOD). Norske boktitler er blant annet hentet fra <a href="https://www.nb.no/">Nasjonalbiblioteket</a>. Flere kilder er <a href="https://www.geonames.org/">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), <a href="https://www.kartverket.no/">Kartverket</a> (CC BY 4.0), © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-bidragsyterne</a> (ODbL), <a href="https://www.gutenberg.org/">Project Gutenberg</a> og <a href="https://downloads.dbpedia.org/2016-10/">DBpedia 2016-10</a>. Utvalgte og bearbeidede navn fra DBpedia og <a href="https://en.wikipedia.org/wiki/Lists_of_films_by_country">Wikipedia-bidragsytere</a> deles under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Wikidata-svarene er kontrollert automatisk mot kriteriene i hvert spørsmål, ikke lest gjennom av et menneske hvert for seg. Sjeldenheten er et redaksjonelt anslag til det finnes nok spillerdata.</p>
     <p>Vi teller besøk og omtrentlig sted (by eller land) ut fra nettadressen din. IP-adressen lagres ikke i tellingen, og tallene kobles ikke til deg.</p>
@@ -1063,7 +1063,11 @@ function recap(){
   }
  };sel.onchange()
 }
-V.kontakt=()=>{
+V.foresla=()=>contactForm('Dypdykk');
+V['foresla-tidsdykk']=()=>contactForm('Tidsdykk');
+V.kontakt=()=>contactForm();
+function contactForm(game){
+ const sendLabel=game?'Send forslag':'Send melding';
  app.innerHTML=`<section class="sec"><div class="wrap contact-wrap"><h1>Skriv til oss</h1>
  <p class="muted">Har du en idé, funnet en feil eller fått et svar avvist? Fortell oss hva som skjedde. Vi kan svare deg på e-post.</p>
  <form class="contact-form">
@@ -1076,20 +1080,48 @@ V.kontakt=()=>{
  <details class="small muted"><summary>Personvern</summary>Henvendelsen lagres i Supabase sammen med tidspunkt og bruker-ID. Bare administratoren har tilgang i spillet. Ikke send passord eller sensitive opplysninger. Du kan be om sletting via dette skjemaet.</details>
  <button class="btn cta" type="submit">Send melding</button><p role="status"></p></form></div></section>`;
  const form=app.querySelector('form'),btn=form.querySelector('button'),status=form.querySelector('[role=status]');
- form.elements.topic.onchange=e=>form.elements.message.placeholder=({'Teknisk feil':'Hva skjedde? Hvilken enhet og nettleser brukte du?','Spørsmål og svarbank':'Hvilket spørsmål fikk du, og hva svarte du?','Forbedringsforslag':'Hva ville gjort Dypdykk enda bedre?'})[e.target.value]||'Hva vil du fortelle oss?';
+ if(game){
+  app.querySelector('h1').textContent='Foreslå et spørsmål';
+  app.querySelector('.contact-wrap > p').textContent='Hva bør vi spørre om i '+game+'? Tenk på et spørsmål som er lett å forstå, men som har mange mulige svar.';
+  form.elements.topic.value='Spørsmål og svarbank';
+  form.elements.topic.closest('label').remove();
+  const question=form.elements.subject,examples=form.elements.message;
+  question.previousElementSibling.textContent='Ditt spørsmål til '+game;
+  question.placeholder=game==='Tidsdykk'?'Nevn en oppfinnelse fra 1800-tallet':'Nevn en norsk spillefilm';
+  examples.previousElementSibling.textContent='Eksempler på svar (valgfritt)';
+  examples.required=false;
+  examples.placeholder='Har du et sjeldent svar? Ta det gjerne med!';
+  form.prepend(question.closest('label'),examples.closest('label'));
+  btn.textContent=sendLabel;
+ }
+ if(!game)form.elements.topic.onchange=e=>form.elements.message.placeholder=({'Teknisk feil':'Hva skjedde? Hvilken enhet og nettleser brukte du?','Spørsmål og svarbank':'Hvilket spørsmål fikk du, og hva svarte du?','Forbedringsforslag':'Hva ville gjort Dypdykk enda bedre?'})[e.target.value]||'Hva vil du fortelle oss?';
  form.onsubmit=async e=>{
   e.preventDefault();if(btn.disabled)return;
   const data=Object.fromEntries([...new FormData(form)].map(([k,v])=>[k,v.trim()]));
+  if(game){
+   if(!data.subject){status.textContent='Skriv inn spørsmålet ditt.';return}
+   data.topic='Spørsmål og svarbank';
+   data.message='Forslag til '+game+'\n\n'+data.subject+(data.message?'\n\nEksempler på svar\n'+data.message:'');
+   if(data.message.length>4000){status.textContent='Forkort eksemplene litt og prøv igjen.';return}
+   data.subject=('Spørsmålsforslag · '+game+' · '+data.subject).slice(0,140);
+  }
   if(Object.values(data).some(v=>!v)){status.textContent='Fyll ut alle feltene.';return}
   btn.disabled=true;btn.textContent='Sender …';
   try{
+   await S.netReady;
    if(!NET.ok)throw Error();
    await ensureUser();
    const ok=await rpc('contact_send',{sender:data.sender,email:data.email,topic:data.topic,subject:data.subject,message:data.message,consent:data.consent==='on'});
    if(ok!==true){status.textContent='Du har sendt flere meldinger på kort tid. Prøv igjen om litt.';return}
-   form.innerHTML='<div role="status" tabindex="-1"><h2>Takk for meldingen!</h2><p>Vi har mottatt henvendelsen din.</p><a class="btn teal" href="#hjem">Til forsiden</a></div>';form.firstChild.focus()
+   form.innerHTML='<div role="status" tabindex="-1"><h2>Takk for meldingen!</h2><p>Vi har mottatt henvendelsen din.</p><a class="btn teal" href="#hjem">Til forsiden</a></div>';if(game){
+    form.querySelector('h2').textContent='Takk for forslaget!';
+    form.querySelector('p').textContent='Vi har mottatt spørsmålet ditt til '+game+'.';
+    const back=form.querySelector('a');back.textContent='Tilbake til '+game;
+    if(game==='Tidsdykk')back.href='https://tidsdykk.no/';
+   }
+   form.firstChild.focus()
   }catch{status.textContent='Vi kunne ikke bekrefte at meldingen kom fram. Sjekk e-postadressen og forbindelsen, og prøv igjen.'}
-  finally{btn.disabled=false;btn.textContent='Send melding'}
+  finally{btn.disabled=false;btn.textContent=sendLabel}
  };
 };
 window.adminInbox=root=>{
@@ -1686,7 +1718,8 @@ showToday=function(){
  if(h)splitCompare(list,today(),list.children);
  quickDive(panel,board,h?.ans||[],top,list);
  const actions=panel.querySelector('.quick-actions'),again=panel.querySelector('#again');
- actions.append(again,panel.querySelector('a[href="#kontakt"]'));
+ const suggest=document.createElement('a');suggest.href='#foresla';suggest.className='btn ghost sm';suggest.textContent='Foreslå et spørsmål';
+ actions.append(again,suggest,panel.querySelector('a[href="#kontakt"]'));
  const details=panel.querySelector('.dive-more'),extras=panel.querySelector('.flow-actions');
  if(extras)details.append(extras);
  details.append(panel.querySelector('#da'));
