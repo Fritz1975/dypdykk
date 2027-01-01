@@ -322,7 +322,7 @@ jentenavn:Ylva|Synne|Vilde|Ragnhild|Saga|Live
 mobler:skjenk|puff|sjeselong|nattbord|stuebord|skohylle
 kjoretoy:sparkesykkel|mopedbil|snøscooter|firehjuling|beltevogn
 bygning:naust|stabbur|redskapsbod|vaskerom|loftstue
-redskap:kjøkkenmaskin|riskoker|melkeskummer|robotgressklipper|tepperenser
+redskap:huske|smith maskin|smith-maskin|beinpress|nedtrekksmaskin|kabelmaskin|karusell|sklie|trampoline|hoppetusse|snøkanon|tatoveringsmaskin|cpap|ekg-apparat|rulletrapp|vakuumpakker|lamineringsmaskin|stiftemaskin|slush maskin|klomaskin|kjøkkenmaskin|riskoker|melkeskummer|robotgressklipper|tepperenser
 husholdning:potetmoser|hvitløkspresse|rivjern|brødkniv|kjøkkenvekt
 hodeplagg:bunad|buff|balaklava|sydvest|ørevarmere|hårbøyle
 leke:Stiv heks|Boksen går|Rødt lys|Hauk og due|Haien kommer|Beyblade|Squishmallows|Labubu|Magnetfliser

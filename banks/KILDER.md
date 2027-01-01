@@ -41,3 +41,9 @@ Reality, mobilspill, burger, butikk og fjord er utvidet. Prefiksene viser kilden
 - mat – andre matbanker i Dypdykk. no31 – redaksjonelle svar og skrivemåter.
 
 Kjente kjeder samler navnene på avdelingene sine i ett svar.
+
+## 2. januar 2027: apparat eller maskin
+
+- ob – [Norsk ordbank](https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-5/), bokmål 2005 (CC BY 4.0). Et utvalg av sammensatte ord på maskin, apparat, pumpe, måler og liknende.
+- Q-ID-er – maskintyper og apparattyper i [Wikidata](https://www.wikidata.org/) (CC0).
+- bk – bankene for verktøy og datautstyr i Dypdykk. no2 – redaksjonelle svar og skrivemåter.
