@@ -607,6 +607,17 @@ body:has(#app>.play){padding-top:0!important}
  .quick-line span{max-width:100%;font-size:12px}
  .quick-line b{font-size:12px;margin:0}
 }
+@media(min-width:761px){
+ .res.day:has(.quick-dive){min-height:calc(100dvh - 70px)}
+ .quick-dive{align-items:stretch}
+ .quick-score{display:flex;flex-direction:column}
+ .quick-score .dive-lights{position:relative;flex:1 0 150px;display:flex;align-items:flex-end;justify-content:center}
+ .quick-score .dive-lights svg{position:absolute;inset:4px 0 auto;height:calc(100% - 32px)}
+ .quick-dive .quick-board .board li{padding-block:clamp(4px,calc(1vh - 3px),8px)}
+}
+.quick-score .dive-lights{background:linear-gradient(110deg,transparent 15%,#74f9ed10 15% 25%,transparent 25% 32%,#74f9ed0a 32% 54%,transparent 54%),linear-gradient(#167889,#0c4365 38%,#05132e 92%);border-top:2px solid #72efe8}
+.dive-lights circle{filter:drop-shadow(0 0 3px #ffbb32)}
+.quick-score .dive-lights svg{width:100%}
 </style></head>
 <body>
 <header><div class="wrap">
@@ -1403,7 +1414,10 @@ function lightChart(host,rows){
  if(!stage||!Array.isArray(rows)||stage.querySelector('.dive-lights'))return;
  const valid=rows.filter(x=>Number.isFinite(x.pts)&&x.pts>=0&&x.pts<=5000);
  const mine=valid.find(x=>x.me),others=valid.filter(x=>!x.me);
- if(!mine||!others.length)return;
+ const layout=stage.closest?.('.quick-dive');
+ const local=layout?.querySelector('.bigd')?.textContent.match(/[0-9][0-9\s]*/);
+ const depth=mine?.pts??(local?Number(local[0].replace(/\s/g,'')):null);
+ if(!valid.length||(!layout&&!mine))return;
  const sea=host.closest('.res')?.querySelector('#st .sea .divers');
  if(sea){
   // Bruk samme dybdeskala som dykkeren. Hele feltet vises også i minikartet.
@@ -1414,15 +1428,15 @@ function lightChart(host,rows){
   sea.insertAdjacentHTML('beforebegin','<g aria-hidden="true" pointer-events="none">'+lights+'</g>');
  }
  const chart=document.createElement('div');chart.className='dive-lights';
- const swimmer=typeof diver==='function'?'<g transform="translate(259 0) scale(.23)">'+diver('chart-diver','gul')+'</g>':'';
- const max=Math.max(500,...valid.map(x=>x.pts)),y=m=>8+118*m/max;
- chart.innerHTML='<svg viewBox="0 0 320 140" role="img" aria-label="Din dybde i gult og andre dykk på topplisten i turkis">'+
-  '<path d="M0 '+y(mine.pts)+'h320" stroke="#ffd166" stroke-dasharray="3 5" opacity=".65"/>'+
-  others.map((x,i)=>'<circle cx="'+(12+(i*113+41)%255)+'" cy="'+y(x.pts)+'" r="2.7" fill="#86fff3"/>').join('')+
-  '<g transform="translate(0 '+y(mine.pts)+')">'+swimmer+'</g>'+
-  '<circle cx="281" cy="'+y(mine.pts)+'" r="5" fill="#ffd166"/><text x="291" y="'+(y(mine.pts)+4)+'" fill="#ffd166" font-size="12">Du</text></svg>'+
-  'Lys fra '+(others.length===1?'én annen':others.length+' andre')+' på topplisten';
- const layout=stage.closest?.('.quick-dive');
+ const swimmer=typeof diver==='function'?'<g transform="scale(.23)">'+diver('chart-diver','gul')+'</g>':'';
+ const max=Math.max(500,depth,...valid.map(x=>x.pts)),y=m=>15+110*m/max;
+ const dots=others.map((x,i)=>'<circle cx="'+(44+(i*113)%184)+'" cy="'+y(x.pts)+'" r="2.8" fill="#ffdb71"><title>'+x.pts+' m</title></circle>').join('');
+ chart.innerHTML='<svg viewBox="0 0 320 140" role="img" aria-label="Gullprikkene viser dykk på topplisten. Jo dypere, jo flere meter.">'+
+  [0,.5,1].map(f=>'<path d="M38 '+y(max*f)+'h282" stroke="#ffffff26"/><text x="1" y="'+(y(max*f)+3)+'" font-size="9" fill="#caf7ff">'+Math.round(max*f)+' m</text>').join('')+
+  dots+(depth==null?'':'<path d="M38 '+y(depth)+'h244" stroke="#89fff2" stroke-dasharray="3 5"/>'+
+  '<g transform="translate(255 '+y(depth)+')">'+swimmer+'</g>'+
+  '<circle cx="281" cy="'+y(depth)+'" r="5" fill="#70fff1" stroke="white"/><text x="291" y="'+(y(depth)+4)+'" fill="#acfff8" font-weight="bold" font-size="12">Du</text>')+'</svg>'+
+  'Gullprikker · '+others.length+' dykk på topplisten';
  if(layout)layout.querySelector('.quick-score').append(chart);
  else stage.append(chart);
  stage.hidden=false;
@@ -1460,7 +1474,24 @@ function summary(host,day,record){
 const boardBase=boardBox;
 boardBox=async function(el,day,max){
  const compact=el?.closest('.res.day')||(el?.id==='tb'&&el.closest('.panel')?.querySelector('#again'));
- const dives=await boardBase(el,day,compact?5:max);
+ const capacity=()=>innerWidth<=760?5:Math.max(5,Math.min(20,Math.floor((innerHeight-(innerHeight<=820?435:455))/50)));
+ const dives=await boardBase(el,day,compact?capacity():max);
+ if(compact&&dives?.length){
+  let lastLimit;
+  const render=()=>{
+   if(lastLimit===capacity())return;
+   const limit=lastLimit=capacity(),pos=dives.findIndex(x=>x.me);
+   const count=pos>=limit?limit-1:limit;
+   const lists=el.querySelectorAll('ol.board');
+   lists[0].innerHTML=boardRows(dives,count);
+   lists[1]?.remove();
+   if(pos>=limit)lists[0].insertAdjacentHTML('afterend','<ol class="board">'+boardRows([dives[pos]],1)+'</ol>');
+   el.querySelector('li.me')?.setAttribute('aria-current','true');
+  };
+  render();
+  const resize=()=>{if(el.isConnected)render();else window.removeEventListener('resize',resize)};
+  window.addEventListener('resize',resize);
+ }
  const more=compact&&el.querySelector('[data-more]');
  if(more)more.textContent='Hele topplisten ›';
  if(compact&&dives?.length&&!more){
