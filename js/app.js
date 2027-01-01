@@ -341,15 +341,16 @@ V.spill=()=>{
   if(r.phase==='end'){location.hash='resultat';return}
   if(!r.ids.every(id=>BANK[id]?.extended)){app.innerHTML='<p class="wrap sec">Henter svarbankene …</p>';Promise.all(r.ids.map(loadBank)).then(render,()=>{app.innerHTML='<div class="wrap sec"><p>Svarbankene kunne ikke lastes.</p><a class="btn" href="#hjem">Til forsiden</a></div>'});return}
   const p=P(),id=r.ids[r.i],b=BANK[id],m=meta(id),A=r.ans[r.i];
-  app.innerHTML=`<div class="play"><div class="pfold"><div class="wrap"><div class="pbar"><b>Spørsmål ${r.i+1} av ${r.ids.length}</b>${marks(r,r.i)}<span class="ptot" id="ptot">${fmt(r.pts-(A?A.pts:0))} m</span></div>
+  app.innerHTML=`<div class="play"><div class="pfold"><div class="wrap"><div class="pbar"><a class="leave-dive" href="#hjem" aria-label="Til forsiden">‹</a><b>Spørsmål ${r.i+1} av ${r.ids.length}</b>${marks(r,r.i)}<span class="ptot" id="ptot">${fmt(r.pts-(A?A.pts:0))} m</span></div>
     <div class="qcard"><div class="qtop"><div class="qmeta"><span class="pill soft">${icon(m.cat).replace('<svg','<svg width="20" height="20"')}${CATS[m.cat].n}</span></div>${r.notime?'<span class="pill soft">Uten tidspress</span>':`<div class="timer" id="tm"><svg viewBox="0 0 54 54"><circle cx="27" cy="27" r="23" fill="none" stroke="var(--line)" stroke-width="6"/><circle id="tr" cx="27" cy="27" r="23" fill="none" stroke="var(--turkis)" stroke-width="6" stroke-linecap="round" stroke-dasharray="144.5"/></svg><b id="tn">25</b></div>`}</div>
     <h2 class="qtext">${esc(b.q)}</h2><p class="small muted" style="margin:0">Svar med: ${esc(b.hint)}</p>
     <div id="body"></div><p class="sr" id="tlive" aria-live="polite"></p></div></div>
     <section class="stage" id="st"></section><div class="wrap pstat" aria-hidden="true"><div><span>Dybde</span><b id="pdep">${fmt(r.pts-(A?A.pts:0))} m</b></div><div><span>Sone</span><b id="pzone">${zoneOf(r.pts-(A?A.pts:0))[0]}</b></div><div><span>Spørsmål</span><b>${r.i+1}/${r.ids.length}</b></div></div></div>
     <div class="wrap"><aside class="side"><div class="card small"><b>Kriterier</b><br>${esc(b.def)}</div><div class="card small"><b>${esc(r.label)}</b><br>${r.practice?'Øvingsdykk: teller ikke i streak, rekord eller toppliste.':'Teller i streak, rekord og på topplisten.'} Sjeldne svar tar deg dypere: 100, 200, 400 eller 1 000 meter.</div></aside></div></div>`;
-  const stg=$('#st'),mob=matchMedia('(max-width:760px)').matches;curMap=makeSea(stg,{figs:[['me',coatOf(p)]],rope:false,camK:mob?.74:.42,sky:mob});
+  const stg=$('#st'),mob=matchMedia('(max-width:760px)').matches;curMap=makeSea(stg,{figs:[['me',coatOf(p)]],rope:false,camK:.76,sky:true,scale:mob?.9:.77});
   // Dykkeren står på dybden før dette spørsmålet; et godkjent svar tar den ned med en gang
   curMap.place('me',r.pts-(A?A.pts:0));curMap.follow('me');
+  markDive(curMap,r.ans.slice(0,r.i));
   A?feedback(false):ask()};
 const pstat=m=>{$('#pdep')&&($('#pdep').textContent=fmt(m)+' m',$('#pzone').textContent=zoneOf(m)[0])};
 function ask(){
@@ -378,6 +379,30 @@ function ask(){
   function miss(v){const n=norm(v),first=!r.miss.includes(n);if(first){r.miss.push(n);saveRun()}
     curMap?.pose('me','d-puzzle',1200);snd('feil');
     $('#msg').innerHTML=`<span class="warn">«${esc(v)}» står ikke i svarbanken${first?'':' (allerede prøvd)'}.</span> Prøv igjen.`;inp.select()}}
+function markDive(map,answers){
+ const layer=map.svg.querySelector('.divers');
+ if(!layer)return;
+ let depth=0;
+ for(const [i,answer] of answers.entries()){
+  depth+=answer.pts;
+  if(!answer.a||!answer.pts)continue;
+  const chars=Array.from(answer.a.name),name=chars.slice(0,17).join('')+(chars.length>17?'…':'');
+  const x=i%2?655:345;
+  layer.insertAdjacentHTML('beforebegin',`<g aria-hidden="true" class="dive-sign" transform="translate(${x} ${yOf(depth)+44})">
+    <path d="M0 0v27m-15 0h30" stroke="#83d3d3" stroke-width="4"/>
+    <rect x="-85" y="-23" width="170" height="41" rx="9" fill="#092941" stroke="#74eee0"/>
+    <text y="-6">${esc(name)}</text><text y="10" fill="#83f6dd" font-size="11">${fmt(depth)} m</text></g>`);
+ }
+}
+function sayAnswer(map,name){
+ const diver=map.svg.querySelector('.divers #me');if(!diver)return;
+ diver.querySelector('.dive-note')?.remove();
+ const chars=Array.from(name),short=chars.slice(0,23).join('')+(chars.length>23?'…':'');
+ diver.insertAdjacentHTML('beforeend',`<g aria-hidden="true" class="dive-note" transform="translate(28 -78)">
+  <rect x="-133" y="-22" width="266" height="42" rx="21"/>
+  <path d="M14 18l12 13 4-13" fill="#edfffc"/>
+  <text y="5">${esc(short)}</text></g>`);
+}
 function lock(a,input,corrected){
   const r=S.run;clearInterval(S.tick);clearTimeout(S.vent);
   const left=r.notime?0:Math.max(0,r.dl-Date.now()),tier=a?a.tier:'ingen',pts=TIER[tier].p;
@@ -392,7 +417,9 @@ async function feedback(fresh){
     <p class="depthnow">Dybde nå: <b>${fmt(r.pts)} m</b> · ${zoneOf(r.pts)[0]}</p>
     <div><button class="btn cta" id="next">${last?'Se hvor dypt du kom':'Neste spørsmål'}</button></div></div>`;
   $('#next').onclick=()=>{if(last){r.phase='end';saveRun();finish();location.hash='resultat'}else{r.i++;saveRun();render()}};
-  if(fresh){$('#next').focus();if(A.a){snd(A.tier==='gull'?'perle':'boble');if(A.tier==='gull')goldFx();curMap.label('me',`+${A.pts} m`);await curMap.move('me',r.pts);
+  const sea=curMap;
+  if(A.a)sayAnswer(sea,A.a.name);
+  if(fresh){$('#next').focus({preventScroll:true});if(A.a){snd(A.tier==='gull'?'perle':'boble');if(A.tier==='gull')goldFx();await sea.move('me',r.pts);if(sea!==curMap)return;
     if(A.tier==='gull'||A.tier==='sjelden')curMap.burst('me',A.tier==='gull'?'#FFD166':'#18C9C2')}}
   else curMap.place('me',r.pts),curMap.follow('me')}
 function finish(){
@@ -414,6 +441,7 @@ V.resultat=()=>{
   app.innerHTML=`<div class="res${!r.practice&&r.kind==='daily'?' day':''}"><section class="stage" id="st"><div class="seq" id="seq">${marks(r,0)}<div class="depth" aria-live="polite"><b id="dn">0</b> m<span id="dz">Solsonen</span></div><button class="btn glass sm" id="skip">Hopp over</button></div></section>
    <div class="wrap"><div class="rcard" id="rc"></div></div></div>`;
   const stg=$('#st');curMap=makeSea(stg,{figs:[['me',coatOf(p)]],trail:trailOf(p),zoneTag:true,camK:.4});
+  markDive(curMap,r.ans);
   const seen=r.shown||calm();r.shown=1;saveRun();
   const dn=$('#dn'),dz=$('#dz');
   const show=()=>{dn.textContent=fmt(r.pts);dz.textContent=z[0];$('#seq .marks').outerHTML=marks(r,r.ids.length);$('#skip').remove();curMap.place('me',r.pts);curMap.light(r.pts);curMap.follow('me');

@@ -260,7 +260,7 @@ async function boardBox(el,day,max){if(!el)return;if(!NET.ok){el.innerHTML=OFF;r
     el.innerHTML=`<p class="small muted">${dnice(day)} · ${fmt(n)} ${n===1?'dykker':'dykkere'} har fullført dykket. Alle som har spilt er med – gjester vises som «Gjest #nummer» til de lager konto. Lik dybde gir delt plass. Dykk på nøyaktig 5 000 meter vises ikke, etter spillregelen.</p>
       ${rows.length?boardShort(rows,max):'<p class="muted">Ingen på topplisten ennå.</p>'}
       ${isAcct()?'':'<p><button class="btn teal" data-acct>Opprett konto for å få navnet ditt på listen</button></p>'}`;
-    el.querySelectorAll('[data-acct]').forEach(b=>b.onclick=()=>acct('ny'));boardMore(el,rows,'Dagens dykk · '+dnice(day))}
+    el.querySelectorAll('[data-acct]').forEach(b=>b.onclick=()=>acct('ny'));boardMore(el,rows,'Dagens dykk · '+dnice(day));return rows}
   catch(e){el.innerHTML=`<p class="warn">Topplisten kunne ikke hentes nå.</p>`}}
 
 // Kategoritopplister: beste øvingsdykk med tidspress per spiller, i dag og denne uka (mandag–søndag)

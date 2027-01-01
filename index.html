@@ -506,7 +506,36 @@ footer .btn{min-height:36px}.frow{display:flex;gap:14px;align-items:center;flex-
 .ddsetup details{margin-top:19px;color:#c3dbea;font-size:.94rem}
 .ddsetup summary{cursor:pointer;color:#89ede4;font-weight:700}
 </style>
-</head>
+<style>
+.play .pfold{position:relative;isolation:isolate;min-height:max(100svh,640px);padding-top:16px}
+#app>.play{padding-top:0}
+.play .pfold>.wrap:first-child{position:relative;z-index:2;max-width:820px;margin:0 auto;padding:0 16px}
+.play .pfold>#st{position:absolute;inset:0;z-index:0;margin:0;min-height:0;height:100%!important}
+.play .pfold .pbar{margin-bottom:10px;background:#092540ed}
+.play .pfold .qcard{padding:clamp(14px,2.3vw,24px);background:#08243df2}
+.play .pfold .qtext{font-size:clamp(23px,3.4vw,38px);margin:8px 0}
+.play .pfold>.pstat{display:none}
+.play .pfold{padding-bottom:245px}
+.play .pfold .timer{width:46px;height:46px}
+.play .pfold .timer svg{width:100%;height:100%}
+body:has(#app>.play) header{display:none!important}
+body:has(#app>.play){padding-top:0!important}
+#app>.play .pfold>.wrap:first-child{margin-top:0!important}
+.play .pbar .marks{min-width:0;gap:3px}
+.play .pbar .marks i{flex-shrink:1}
+
+.play .pbar .leave-dive{color:white;text-decoration:none;display:grid;place-items:center;width:36px;height:36px;font-size:24px;border-radius:50%;background:#ffffff18}
+.play .pbar .ptot{white-space:nowrap}
+@media(max-width:520px){.play .pbar>b{display:none}.play .pfold>.wrap:first-child{padding:0 10px}.play .pfold{padding-top:10px;min-height:max(100svh,630px)}}
+.dive-note{pointer-events:none;font:800 16px system-ui,sans-serif;fill:#08243d;text-anchor:middle}
+.dive-note rect{fill:#edfffc;stroke:#4be7dc;stroke-width:2}
+.dive-sign{font:700 13px system-ui,sans-serif;fill:white;text-anchor:middle}
+.flow-box .beat-line{font-size:clamp(19px,2.3vw,28px);line-height:1.25;letter-spacing:-.02em}
+.dive-lights{margin:14px 0 0;border-radius:18px;background:linear-gradient(#10677a,#0a334d 45%,#051427);padding:12px 16px;overflow:hidden;color:#c9eafa;font-size:14px}
+.dive-lights svg{display:block;width:100%;height:140px}
+.dive-lights circle{filter:drop-shadow(0 0 3px #71fff6)}
+@media(prefers-reduced-motion:no-preference){.dive-note,.dive-lights{animation:flow-up .4s ease-out}}
+</style></head>
 <body>
 <header><div class="wrap">
   <a class="logo" href="#hjem" aria-label="Dypdykk, til forsiden"><span id="lg"></span>Dypdykk</a>
@@ -545,8 +574,8 @@ document.getElementById('lg').innerHTML=LOGO;
 
 </script>
 <script src="js/plan.js?v=39"></script>
-<script src="js/app.js?v=64"></script>
-<script src="js/online.js?v=46"></script>
+<script src="js/app.js?v=65"></script>
+<script src="js/online.js?v=47"></script>
 <script src="js/duell.js?v=36"></script>
 <script>
 /* Dypdykk – havliv. Bare i forsiden, egne solodykk og journalen. */
@@ -806,7 +835,8 @@ function answerCounts(list,day,answers){
     const a=r?.answers?.find(x=>x.id===answer.id&&x.name===answer.name);
     const text=countLine(a,day===today());
     if(!text){line.remove();continue}
-    line.textContent=text;line.classList.toggle('solo',a.n===1&&a.total>1);
+    const level=crowdLevel(a.n,a.total);
+    line.textContent=(level?'Blant spillerne · '+level+' · ':'')+text;line.classList.toggle('solo',a.n===1&&a.total>1);
     if(!line.isConnected)anchor.after(line);
    }
   }catch{}
@@ -964,8 +994,16 @@ const perfumeSets=[
 ];
 const escArtists='ABBA;Loreen;Alexander Rybak;Bobbysocks;Secret Garden;KEiiNO;Alessandra;Subwoolfer;Gåte;TIX;JOWST;Agnete;Mørland;Debrah Scarlett;Carl Espen;Margaret Berger;Tooji;Stella Mwangi;Didrik Solli-Tangen;Maria Haukaas Storeng;Guri Schanke;Christine Guldbrandsen;Wig Wam;Knut Anders Sørum;Jostein Hasselgård;Haldor Lægreid;Charmed;Stig van Eijk;Lars Fredriksen;Tor Endresen;Elisabeth Andreassen;Jan Werner Danielsen;Silje Vige;Merethe Trøan;Just 4 Fun;Ketil Stokkan;Britt Synnøve Johansen;Karoline Krüger;Kate Gulbrandsen;Jahn Teigen;Anita Skorgan;Finn Kalvik;Sverre Kjelsberg;Mattis Hætta;Bendik Singers;Kirsti Sparboe;Wenche Myhre;Nora Brockstedt;Hanne Krogh;Céline Dion;Johnny Logan;Lordi;Måneskin;Conchita Wurst;Duncan Laurence;Nemo;Käärijä;Baby Lasagna;Joost Klein;Rosa Linn;Verka Serduchka;Katrina and the Waves;Netta;Salvador Sobral;Jamala;Kalush Orchestra;Måns Zelmerlöw;Emmelie de Forest;Lena Meyer-Landrut;Dima Bilan;Marija Šerifović;Helena Paparizou;Ruslana;Sertab Erener;Olsen Brothers;Dana International;Carola;Bucks Fizz;Sandra Kim;Toto Cutugno;Mocedades;Cliff Richard;Olivia Newton-John;Julio Iglesias;Domenico Modugno;France Gall;Sandie Shaw;Lulu;Nicole;Vicky Leandros;Cascada;Blue;Bonnie Tyler;Flo Rida;Sam Ryder;Mae Muller;Olly Alexander;Chanel;Elena Tsagrinou;Eleni Foureira;Mahmood;Blanco;Daði Freyr;Hatari;Go_A;The Roop;Gjon’s Tears;Barbara Pravi;Konstrakta;S10;Cornelia Jakobs;Eric Saade;The Ark;Charlotte Perrelli;Sanna Nielsen;Benjamin Ingrosso;John Lundvik;Robin Bengtsson;Frans;Tusse;Marcus & Martinus;Guy Sebastian;Dami Im;Voyager;Kate Miller-Heidke;Bambie Thug;Windows95man;Slimane;Angelina Mango;Marina Satti;Jerry Heil;Alyona Alyona;Tommy Cash;JJ;KAJ;Kyle Alessandro;Erika Vikman;Klavdia;Yuval Raphael'.split(';');
 const acceptedForms={
+ idrett:['Isstokk|Isstokkskyting|Isstokksport','Skiballett|Ski ballett','Hundekjøring|Hundesledekjøring','Strandhåndball|Beachhåndball|Beach handball'],
+ rett:['Bánh mì|banh mi','Bun bo hue|Bún bò Huế','Tteokbokki|Topokki','Smashburger|Smash burger','Bao buns|Bao bun','Pani puri|Panipuri'],
+ anime:['Delicious in Dungeon|Dungeon Meshi','Attack on Titan|Shingeki no Kyojin','Spirited Away|Chihiro og heksene'],
+ kjoretoy:['Longtail-sykkel|Longtailsykkel','Lettmotorsykkel|Lett MC|lettmc','Sidevognsmotorsykkel|Motorsykkel med sidevogn'],
+ stadion:['Hamar OL-amfi|CC Amfi|Hamar OL amfi','Unity Arena|Telenor Arena','Fjellhamar Arena|Fjellhamararena'],
+ artist:['Stig Brenner|Unge Ferrari','Karpe|Karpe Diem'],
+ drikke:['Islatte|Is-latte|Iced latte','Matcha latte|Matchalatte'],
+
  bok:['Harry Potter og de vises stein|Harry Potter og de vises sten','Vaffelhjarte|Vaffelhjerte','Tante Ulrikkes vei|Tante Ulrikkes veg','Hør her’a!|Hør hera','Gutta i trehuset med 13 etasjer|Gutta i trehuset','Døden på Oslo S|Døden på Oslo sentralstasjon','Den lille larven Aldrimett|Den lille larven aldri mett','Den store Gatsby|The Great Gatsby','Sult|Hunger','Mio, min Mio|Mio min Mio'],
- leke:['Boksen går|Boks går','Bro bro brille|Bro bro brille klokka ringer elleve','Rubiks kube|Rubiks kuben|Rubiks cube','Hoppe paradis|Hoppeparadis','Politi og røver|Politi og røvere','Stiv heks|Stivheks','Kongen befaler|Simon says'],
+ leke:['Slå på ringen|Slå på ring','Haien kommer|Haien kommer-leken','Hoppe strikk|Hoppestrikk','Hoppe tau|Hoppetau','Boksen går|Boks går','Bro bro brille|Bro bro brille klokka ringer elleve','Rubiks kube|Rubiks kuben|Rubiks cube','Hoppe paradis|Hoppeparadis','Politi og røver|Politi og røvere','Stiv heks|Stivheks','Kongen befaler|Simon says'],
  spillfigur:['Carl Johnson|CJ|C J','Franklin Clinton|Franklin GTA','Trevor Philips|Trevor Phillips','Simon Riley|Simon Ghost Riley','Agent 47|Agent47','Reodor Felgen|Reodor','Steve|Minecraft Steve','Alex|Minecraft Alex','Super Mario|Mario Mario','Princess Peach|Prinsesse Peach','Donkey Kong|Donkeykong','Pikachu|Pikatchu','Master Chief|John 117','KAY/O|Kayo'],
  nettsted:['Romerikes Blad|rb.no','Bergens Tidende|bt.no','Adresseavisen|adressa.no','Aftenposten|aftenposten.no','NRK|nrk.no','Store norske leksikon|snl.no','VG|vg.no','Dypdykk|dypdykk.no','Tidsdykk|tidsdykk.no','Utdanningsdirektoratet|udir.no','Skatteetaten|skatteetaten.no','Lånekassen|lanekassen.no','Statens vegvesen|vegvesen.no','Helsenorge|helsenorge.no','Spond|spond.com','Visma InSchool|Visma In School','MatPrat|matprat.no','Handball.no|Håndball.no'],
  reality:['71 grader nord|71° nord|71 nord','Kompani Lauritzen|Kompani Lauritsen','Farmen kjendis|Kjendisfarmen','Paradise Hotel|Paradise hotell','Mesternes mester|Mesternes Mester Norge'],
@@ -988,7 +1026,7 @@ const acceptedForms={
  treningssenter:['Svette folk|Svette mennesker'],bryllup:['Ja-ord|Jaord'],kaldt:['Finnmarksvidda'],
  lomme:['Kondom'],snacks:['Bamsemums'],superkraft:['Superpust|Frysepust|Ispust'],bursdag:['Bowling|Bowle'],
  innedag:['Være på mobilen|Scrolle på TikTok|Scrolle TikTok'],meme:['Tide Pod Challenge'],
- skolegard:['Sisten på stativet|Stativsisten','Ballspill mot vegg|Veggball'],
+ skolegard:['Slå på ringen|Slå på ring','Sisten på stativet|Stativsisten','Ballspill mot vegg|Veggball'],
  sommerferie:['Bobil|Bobilferie'],svommehall:['Skiftekabin|Skiftekabiner'],helg:['Være fyllesyk|Fyllesyk'],
  hilsen:['Med vennlig hilsen|Mvh'],kompliment:['Gullklump'],sommeraktivitet:['Lese i hengekøya|Lese bok i hengekøya'],
  parfyme:['YSL MYSLF|MYSLF|Yves Saint Laurent MYSLF','Le Male Elixir|Jean Paul Gaultier Elixir|Jean Paul Le Male Elixir','Le Male|Jean Paul Gaultier Le Male EDT','Le Beau|Jean Paul Gaultier Le Beau EDT','9PM|Afnan 9 PM','Acqua di Gio|Armani Aqua di Gio','Stronger With You Intensely|Armani Stronger With You Intensely','Le Beau Paradise Garden|Jean Paul Gaultier Le Beau Paradise Garden','Eros Flame|Versace Eros Flame','Sauvage Elixir|Dior Sauvage Elixir','Dior Homme Intense|DHI']
@@ -1052,8 +1090,8 @@ function improveBank(b,rows=[]){
  b.tt=null;improved.add(b);return b;
 }
 
-const extraFiles={"film":"41230b9f22","dataspill":"c2e41bd590","tvserie":"d85b88c065","fotballspiller":"8098635b5a","fotballklubb":"635ead1e90","skuespiller":"c82fdbf633","sang":"47fe766715","byverden":"d90a89d9b7","byeuropa":"fd5a134214","bandverden":"89d4fdbf88","forfatterverden":"2acd89b461","dyr":"5d641305d8","pattedyr":"5337d4e48b","fugl":"29e57b2263","plante":"9c78942299","yrke":"2d8339fb3a","drikke":"556d9a1c74","rett":"41a964add3","godteri":"553290dc6d","figur":"d3274d492d","merkevare":"32df62567f","bok":"f718dc28f3","fjellverden":"753b591558","elvverden":"a16c9f539b","innsjoverden":"43b8fc1076","museumno":"23de9d2c58","oyverden":"b1bf482d67","sprak":"61a8b1efcc","idrett":"41fea64074","kjokken":"98f81e90f0","middag":"aaa0e4e0c9","superhelt":"28d9477fee","kunstner":"087016242f","sanger":"d29b85cac2","fisk":"d9d59e103e","spillsport":"ad6dcf9a3c","dessert":"ab938e3240","jentenavn":"78cdd0fd5b","politiker":"a69a0d0241","regissor":"e9bf399b41","komponist":"da40e5216a","restaurant":"3c0d6d5a37","nettsted":"a08a7b5a21","spillfigur":"0f1113a357","leke":"88b3681394","filmscifi":"789e677787","handball":"d42021b48d","tennis":"fb1adb244b","bokser":"e0a2149780","golfspiller":"8ca0ecafb3","nba":"cbd90747b4","ishockey":"a7c057e11a","selskap":"757d5e6d25","byusa":"411b8b4385","guttenavn":"d084d018be","etternavn":"28ce60177c","arkitekt":"07bfde2a6c","fotograf":"0ef90fa187","flyplass":"abfb04daa6","stadion":"1601869546","matematiker":"bbfcbce7c9","dikter":"4d04e88cbc","kirke":"e8b4f3eda1","svommer":"6e812d9d49","syklist":"b2e7b209aa","friidrett":"17bff28c4b","gitarist":"fd80cee8a0","trommeslager":"059fe75486","pianist":"7ee6766891","bro":"b91e4fdee0","slott":"9cae56aac6","selskapnorge":"ce2a8137cc","filosof":"5f18f0772f","komiker":"be6c02860a","rapper":"dbd7bb4f66","album":"1ab00a811c","blad":"1c4f3c4ef0","avis":"e1bbad4fcd","bilmodell":"b610cf33b6","flyselskap":"f83c18b0b6","nasjonalpark":"81bcbc10ca","fly":"1a875cbf65","serieanimert":"434eee9186","anime":"c1116ac91e","manga":"e7e640cc0c","tegneseriefigur":"c19f52dba6","programleder":"ff93b33505","festival":"1e522eb188","kortspill":"7f8810277c","statue":"e4d27b3bb3","tekselskap":"42f2c0a7b3","klesmerke":"5d8c864d70","motedesigner":"59b7d9477a","parfyme":"34a309121a","sjokolade":"7b17a971c8","motorsykkel":"a718dac286","butikk":"b3eb470ce7","mobilspill":"b852bc5383","reality":"cc305804dc","burger":"952a686ed3","fjord":"e5d637ff8d","insekt":"1b9460cf36","elv":"f532f1be76","fjell":"dca6b01dae","innsjo":"e84c1c6acd","norskfilm":"2af07b1c1b","sjakk":"d985491567","forsker":"f43d90fca3","klubbnorge":"dedc6fba3f","kirkenorge":"321465ca1a","skip":"7ac41aac50","bynorden":"49290e7184","oynorge":"78ea3c0f30","norskoy":"d2bee498b6","barnebokbred":"06311f87cf","tvprogram":"d1bfa123f5","italia":"6ce1d67b11","bond":"13c71cc320","sjanger":"8552f158eb","nobel":"ca71cc5026","forfatter":"3da8f276b2","roman":"defe6e597d","barnebok":"9372f7e495","maleri":"fc8d82c0aa","filmkrim":"f8ae58d899","filmkrig":"a7cb4bec84","film80":"06ed8fe9e3","film90":"ee2c16a1c0","film00":"de0459b684","film10":"e4371e9212","film20":"2908792daf","filmwarner":"49df898142","filmuniversal":"ee1ce313ce","banduk":"046041ddec","bandsvensk":"e7a996b8ea","fotballkvinne":"fdc5fcc983","wrestler":"4769d3418a","spillselskap":"abb4cb1fd8","romanbred":"a182c99874","fantasybok":"3486fe2d23","forfatteruk":"1c883394fe","forfattersv":"a16109f125","skuespill":"17feb5bdcc","byfrankrike":"f0bee3b2b5","byspania":"3efff3937b","bysverige":"9d88435cca","bydanmark":"950991c7c8","byasia":"54a6680b1c","byafrika":"4606f724d9","bysoramerika":"e46bea68e2","kystnorge":"634eaf9ec2","verdensarv":"851475d429","stasjonnorge":"3136e225df","hav":"cb0cfa06ab","nordmann":"db7d141927","italiener":"a214783b7f","fodtlondon":"ab8f31da55","brusmerke":"8ea3e92dbe","kokk":"c91f9a36cc","helikopter":"91b8898184","romfart":"55cce443bd","nobelbred":"1b6162b3b8","bakterie":"f980e092c9","kongelig":"c74a2c422f","person1800":"d9b381e168","ulykke":"e9c17250be","revolusjonaer":"9b2b7cb632","diplomat":"ca3f822806","bydelerverden":"8d8d6596d2","krimforfatter":"7d4ab8213f","bytyskland":"47e9f9c36e","boknorsk":"5c8de647b0","gronnsak":"8bbc3f1e95","ost":"ca7b26f7a7","cocktail":"4a2da5aa06","bakverk":"5d38a66699","animasjon":"94a8e5307b","brettspill":"4edb6a3eb9","klaer":"4179c48c0a","verktoy":"f218f52042","sekk":"74210a47d4","kiosk":"4d81ce78c0","bad":"16f1419635","app":"be3151b235","filmkomedie":"bdd50bb3de","sang00":"2c682423ac","sang10":"0173074311","filmfigur":"fa813605de","bygning":"3c3b41bea5","redskap":"143702c0e7","farge":"6ef42f2ea8","kjendisno":"508984c36c","alkohol":"09e0edd91f","mateuropa":"9a1e100074","program":"9baa06a14a","barnerom":"c717ad2bfb","barnetv":"d54cd5c9ba","filmserie":"5fa9d256f6","frisyre":"ba0f9c0c88","garasje":"6652438111","gard":"65a612433a","julefilm":"f29ed692a4","kortspilla":"bdebb6bb4b","minecraft":"97929b4f79","nettbutikk":"f16e714708","nettleserspill":"3f190efbfb","norskserie":"d76e3b1450","olympisk":"367b2bbb53","seriekomi":"88e933659e","skolefag":"e893c1c14e","skomerke":"f447b7a694","sportsutstyr":"77bd50d9e0","streamer":"6cec180d2f","stue":"d4b1a55a47","sykkelmerke":"6fca0c96d2","tilpc":"76e8f1134f","barnetvfigur":"2a0bf9699b","bokstavaa":"feb8a664ab","byggeplass":"747b5ab70f","energidrikk":"04826240cf","forstehjelp":"4effcb0c7c","hytte":"cfa6674b0d","iskrem":"3c4cfcf98c","kjeks":"44b751a32c","norskkjendis":"b412d966cd","alpinanlegg":"1c1f1b8e91","fiksjonsdyr":"6f73ba126a","harrypotter":"3c21da8819","kjopesenter":"651b6cf7de","podkast":"5b77506356","quizprogram":"38284ef07f","dokumentar":"9cbbd22017","filmfantasy":"3580bce762","trening":"3133a58c02","kjoretoy":"5eadbf9324"};
-const packedFiles={"film":"41230b9f22","tvserie":"d85b88c065","fotballspiller":"8098635b5a","skuespiller":"c82fdbf633","sang":"47fe766715","byverden":"d90a89d9b7","forfatterverden":"2acd89b461","dyr":"5d641305d8","plante":"9c78942299","bok":"f718dc28f3","fjellverden":"753b591558","elvverden":"a16c9f539b","innsjoverden":"43b8fc1076","oyverden":"b1bf482d67","kunstner":"087016242f","selskap":"757d5e6d25","etternavn":"28ce60177c","kirke":"e8b4f3eda1","album":"1ab00a811c","insekt":"1b9460cf36","bynorden":"49290e7184"};
+const extraFiles={"film":"41230b9f22","dataspill":"c2e41bd590","tvserie":"d85b88c065","fotballspiller":"8098635b5a","fotballklubb":"635ead1e90","skuespiller":"c82fdbf633","sang":"47fe766715","byverden":"d90a89d9b7","byeuropa":"fd5a134214","bandverden":"6c021661c7","forfatterverden":"2acd89b461","dyr":"5d641305d8","pattedyr":"5337d4e48b","fugl":"29e57b2263","plante":"9c78942299","yrke":"2d8339fb3a","drikke":"0611d33cad","rett":"353db16380","godteri":"553290dc6d","figur":"d3274d492d","merkevare":"32df62567f","bok":"f718dc28f3","fjellverden":"753b591558","elvverden":"a16c9f539b","innsjoverden":"43b8fc1076","museumno":"23de9d2c58","oyverden":"b1bf482d67","sprak":"61a8b1efcc","idrett":"0ba6fadd6c","kjokken":"98f81e90f0","middag":"aaa0e4e0c9","superhelt":"28d9477fee","kunstner":"087016242f","sanger":"d29b85cac2","fisk":"d9d59e103e","spillsport":"ad6dcf9a3c","dessert":"ab938e3240","jentenavn":"78cdd0fd5b","politiker":"a69a0d0241","regissor":"e9bf399b41","komponist":"da40e5216a","restaurant":"3c0d6d5a37","nettsted":"a08a7b5a21","spillfigur":"0f1113a357","leke":"bfc5c56b82","filmscifi":"789e677787","handball":"d42021b48d","tennis":"fb1adb244b","bokser":"e0a2149780","golfspiller":"8ca0ecafb3","nba":"cbd90747b4","ishockey":"a7c057e11a","selskap":"757d5e6d25","byusa":"411b8b4385","guttenavn":"d084d018be","etternavn":"28ce60177c","arkitekt":"07bfde2a6c","fotograf":"0ef90fa187","flyplass":"abfb04daa6","stadion":"167c539846","matematiker":"bbfcbce7c9","dikter":"4d04e88cbc","kirke":"e8b4f3eda1","svommer":"6e812d9d49","syklist":"b2e7b209aa","friidrett":"17bff28c4b","gitarist":"fd80cee8a0","trommeslager":"059fe75486","pianist":"7ee6766891","bro":"b91e4fdee0","slott":"9cae56aac6","selskapnorge":"ce2a8137cc","filosof":"5f18f0772f","komiker":"be6c02860a","rapper":"dbd7bb4f66","album":"1ab00a811c","blad":"1c4f3c4ef0","avis":"e1bbad4fcd","bilmodell":"b610cf33b6","flyselskap":"f83c18b0b6","nasjonalpark":"81bcbc10ca","fly":"1a875cbf65","serieanimert":"434eee9186","anime":"c1116ac91e","manga":"e7e640cc0c","tegneseriefigur":"c19f52dba6","programleder":"ff93b33505","festival":"1e522eb188","kortspill":"7f8810277c","statue":"e4d27b3bb3","tekselskap":"42f2c0a7b3","klesmerke":"5d8c864d70","motedesigner":"59b7d9477a","parfyme":"34a309121a","sjokolade":"7b17a971c8","motorsykkel":"a718dac286","butikk":"b3eb470ce7","mobilspill":"b852bc5383","reality":"cc305804dc","burger":"952a686ed3","fjord":"e5d637ff8d","insekt":"e7c6d97f60","elv":"f532f1be76","fjell":"dca6b01dae","innsjo":"e84c1c6acd","norskfilm":"2af07b1c1b","sjakk":"d985491567","forsker":"f43d90fca3","klubbnorge":"dedc6fba3f","kirkenorge":"321465ca1a","skip":"7ac41aac50","bynorden":"49290e7184","oynorge":"78ea3c0f30","norskoy":"d2bee498b6","barnebokbred":"06311f87cf","tvprogram":"d1bfa123f5","italia":"6ce1d67b11","bond":"13c71cc320","sjanger":"8552f158eb","nobel":"ca71cc5026","forfatter":"3da8f276b2","roman":"defe6e597d","barnebok":"9372f7e495","maleri":"fc8d82c0aa","filmkrim":"f8ae58d899","filmkrig":"a7cb4bec84","film80":"06ed8fe9e3","film90":"ee2c16a1c0","film00":"de0459b684","film10":"e4371e9212","film20":"2908792daf","filmwarner":"49df898142","filmuniversal":"ee1ce313ce","banduk":"046041ddec","bandsvensk":"e7a996b8ea","fotballkvinne":"fdc5fcc983","wrestler":"4769d3418a","spillselskap":"abb4cb1fd8","romanbred":"a182c99874","fantasybok":"3486fe2d23","forfatteruk":"1c883394fe","forfattersv":"a16109f125","skuespill":"17feb5bdcc","byfrankrike":"f0bee3b2b5","byspania":"3efff3937b","bysverige":"9d88435cca","bydanmark":"950991c7c8","byasia":"54a6680b1c","byafrika":"4606f724d9","bysoramerika":"e46bea68e2","kystnorge":"634eaf9ec2","verdensarv":"851475d429","stasjonnorge":"3136e225df","hav":"cb0cfa06ab","nordmann":"db7d141927","italiener":"a214783b7f","fodtlondon":"ab8f31da55","brusmerke":"8ea3e92dbe","kokk":"c91f9a36cc","helikopter":"91b8898184","romfart":"55cce443bd","nobelbred":"1b6162b3b8","bakterie":"f980e092c9","kongelig":"c74a2c422f","person1800":"d9b381e168","ulykke":"e9c17250be","revolusjonaer":"9b2b7cb632","diplomat":"ca3f822806","bydelerverden":"8d8d6596d2","krimforfatter":"7d4ab8213f","bytyskland":"47e9f9c36e","boknorsk":"5c8de647b0","gronnsak":"8bbc3f1e95","ost":"ca7b26f7a7","cocktail":"4a2da5aa06","bakverk":"5d38a66699","animasjon":"94a8e5307b","brettspill":"4edb6a3eb9","klaer":"4179c48c0a","verktoy":"f218f52042","sekk":"74210a47d4","kiosk":"4d81ce78c0","bad":"16f1419635","app":"be3151b235","filmkomedie":"bdd50bb3de","sang00":"2c682423ac","sang10":"0173074311","filmfigur":"fa813605de","bygning":"3c3b41bea5","redskap":"a2d4a0101b","farge":"6ef42f2ea8","kjendisno":"508984c36c","alkohol":"09e0edd91f","mateuropa":"9a1e100074","program":"9baa06a14a","barnerom":"c717ad2bfb","barnetv":"d54cd5c9ba","filmserie":"5fa9d256f6","frisyre":"ba0f9c0c88","garasje":"6652438111","gard":"65a612433a","julefilm":"f29ed692a4","kortspilla":"bdebb6bb4b","minecraft":"97929b4f79","nettbutikk":"f16e714708","nettleserspill":"3f190efbfb","norskserie":"d76e3b1450","olympisk":"367b2bbb53","seriekomi":"88e933659e","skolefag":"e893c1c14e","skomerke":"f447b7a694","sportsutstyr":"77bd50d9e0","streamer":"6cec180d2f","stue":"d4b1a55a47","sykkelmerke":"6fca0c96d2","tilpc":"76e8f1134f","barnetvfigur":"2a0bf9699b","bokstavaa":"feb8a664ab","byggeplass":"747b5ab70f","energidrikk":"04826240cf","forstehjelp":"4effcb0c7c","hytte":"cfa6674b0d","iskrem":"3c4cfcf98c","kjeks":"44b751a32c","norskkjendis":"b412d966cd","alpinanlegg":"1c1f1b8e91","fiksjonsdyr":"6f73ba126a","harrypotter":"3c21da8819","kjopesenter":"651b6cf7de","podkast":"5b77506356","quizprogram":"38284ef07f","dokumentar":"9cbbd22017","filmfantasy":"3580bce762","trening":"3133a58c02","kjoretoy":"ac1dab096c","artist":"95967fe935"};
+const packedFiles={"film":"41230b9f22","tvserie":"d85b88c065","fotballspiller":"8098635b5a","skuespiller":"c82fdbf633","sang":"47fe766715","byverden":"d90a89d9b7","forfatterverden":"2acd89b461","dyr":"5d641305d8","plante":"9c78942299","bok":"f718dc28f3","fjellverden":"753b591558","elvverden":"a16c9f539b","innsjoverden":"43b8fc1076","oyverden":"b1bf482d67","kunstner":"087016242f","selskap":"757d5e6d25","etternavn":"28ce60177c","kirke":"e8b4f3eda1","album":"1ab00a811c","insekt":"e7c6d97f60","bynorden":"49290e7184"};
 const pendingBanks=new Map(),loadBase=loadBank;
 async function extendedRows(id){
  if(!Object.hasOwn(extraFiles,id))return {};
@@ -1279,7 +1317,39 @@ finish=function(){
 };
 const weeklyDay=d=>addDays(d,-((new Date(d+'T12:00:00Z').getUTCDay()+6)%7));
 const uniqueCount=r=>r?.answers?.filter(a=>a.name&&a.total>1&&a.n===1).length||0;
-const pctBeat=r=>r.players>1?Math.round(100*r.beaten/(r.players-1)):null;
+function pctBeat({players,beaten}){
+ if(!Number.isSafeInteger(players)||players<2||!Number.isSafeInteger(beaten)||beaten<0||beaten>=players)return null;
+ return beaten===players-1?100:Math.min(99,Math.round(100*beaten/(players-1)));
+}
+function crowdLevel(n,total){
+ if(!Number.isInteger(n)||!Number.isInteger(total)||total<20||n<1||n>total)return '';
+ const ratio=n/total;
+ return n===1?'Helt alene':ratio<=.02?'Supernisje':ratio<=.05?'Nisje':ratio<=.1?'Sjeldent':ratio<=.25?'Mindre vanlig':'Vanlig';
+}
+function lightChart(host,rows){
+ const stage=host?.closest('#rc,.panel')?.querySelector('.flow-box');
+ if(!stage||!Array.isArray(rows)||stage.querySelector('.dive-lights'))return;
+ const valid=rows.filter(x=>Number.isFinite(x.pts)&&x.pts>=0&&x.pts<=5000);
+ const mine=valid.find(x=>x.me),others=valid.filter(x=>!x.me);
+ if(!mine||!others.length)return;
+ const sea=host.closest('.res')?.querySelector('#st .sea .divers');
+ if(sea){
+  // Bruk samme dybdeskala som dykkeren. Hele feltet vises også i minikartet.
+  const lights=others.map((row,i)=>{
+   const x=500+(i%2?1:-1)*(108+(i*47)%178);
+   return '<g transform="translate('+x+' '+yOf(row.pts)+')"><circle r="12" fill="#6affdf" opacity=".16"/><circle r="5" fill="#adfff5" opacity=".6"/><circle r="2.5" fill="#fff"/></g>';
+  }).join('');
+  sea.insertAdjacentHTML('beforebegin','<g aria-hidden="true" pointer-events="none">'+lights+'</g>');
+ }
+ const chart=document.createElement('div');chart.className='dive-lights';
+ const max=Math.max(500,...valid.map(x=>x.pts)),y=m=>8+118*m/max;
+ chart.innerHTML='<svg viewBox="0 0 320 140" role="img" aria-label="Din dybde i gult og andre dykk på topplisten i turkis">'+
+  '<path d="M0 '+y(mine.pts)+'h320" stroke="#ffd166" stroke-dasharray="3 5" opacity=".65"/>'+
+  others.map((x,i)=>'<circle cx="'+(12+(i*113+41)%255)+'" cy="'+y(x.pts)+'" r="2.7" fill="#86fff3"/>').join('')+
+  '<circle cx="281" cy="'+y(mine.pts)+'" r="5" fill="#ffd166"/><text x="291" y="'+(y(mine.pts)+4)+'" fill="#ffd166" font-size="12">Du</text></svg>'+
+  'Lys fra '+(others.length===1?'én annen':others.length+' andre')+' på topplisten';
+ stage.append(chart);stage.hidden=false;
+}
 const sessionMoves=new Set();
 function summary(host,day,record){
  if(!host)return;
@@ -1299,19 +1369,20 @@ function summary(host,day,record){
   if(!block.isConnected||!r)return;
   const beat=pctBeat(r),unique=uniqueCount(r);
   const lines=[];
-  if(beat!=null)lines.push('<strong>Du dykket dypere enn '+beat+' % av de andre.</strong>');
+  if(beat!=null)lines.push('<strong class="beat-line">Du dykket dypere enn '+beat+' % av '+(day===today()?'dagens dykkere':'dykkerne den dagen')+'.</strong>');
   if(rank?.place)lines.push(fmt(rank.place)+'. plass av '+fmt(rank.total)+' på topplisten'+(rank.gap?' · '+fmt(rank.gap)+' m til neste plassering':''));
   if(unique)lines.push('Bare du svarte slik på '+unique+' av '+r.answers.length+' spørsmål.');
   if(relative)lines.push(relative);
   text.innerHTML=lines.map(s=>'<p>'+s+'</p>').join('')+(day===today()&&lines.length?'<small class="muted">Så langt i dag</small>':'');
-  block.hidden=!lines.length&&!record;
+  block.hidden=!lines.length&&!record&&!block.querySelector('.dive-lights');
   if(day===today()&&block.isConnected)setTimeout(refresh,60000)
  }
  Promise.resolve(S.sub).then(refresh,()=>{})
 }
 const boardBase=boardBox;
 boardBox=async function(el,day,max){
- await boardBase(el,day,max);
+ const dives=await boardBase(el,day,max);
+ if(el?.isConnected)lightChart(el,dives);
  const mine=el?.querySelector('.board li.me');
  if(!mine||!el.isConnected)return;
  mine.setAttribute('aria-current','true');
