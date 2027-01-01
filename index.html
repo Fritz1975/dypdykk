@@ -635,6 +635,27 @@ body:has(#app>.play){padding-top:0!important}
  .daily-question small{display:inline;margin-right:10px}
  .daily-sheet .quick-actions .btn{flex-basis:100%}
 }
+ .hstage .treasure-box{position:absolute;bottom:2%;right:10%;width:clamp(80px,8vw,124px);padding:0;border:none;background:none;cursor:pointer;touch-action:manipulation;filter:drop-shadow(0 0 10px #ffda6355)}
+.treasure-box svg{display:block;width:100%;overflow:visible}
+.treasure-box .tiny-pearl{opacity:0;filter:drop-shadow(0 0 6px #fffaa1)}
+.treasure-box .gold-lid{transform-origin:-27px -4px}
+.pearl-prize{width:min(390px,92vw);border-radius:28px;padding:44px 24px 24px;text-align:center;color:#f4fbff;border:1px solid #77dfef66;background:radial-gradient(circle at 50% 26%,#22687b,#0b2946 60%,#081d36)}
+.pearl-prize::backdrop{background:#021323bb;backdrop-filter:blur(6px)}
+.pearl-prize h2{font-size:25px;margin:30px 0 8px}
+.pearl-prize p{color:#c4e0ef;margin:0 auto 24px;max-width:26ch}
+.pearl-prize form{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.pearl-orb{margin:auto;width:82px;height:82px;border-radius:50%;background:radial-gradient(circle at 32% 24%,white 5%,#fffaec 16%,#fddaea 43%,#9a9fda 65%,#a2fff7 80%);box-shadow:0 0 32px #95fffb99,0 0 0 12px #a9faff12,0 0 0 25px #a9faff08}
+@media(prefers-reduced-motion:no-preference){
+ body:not(.nofx) .treasure-box:not(:disabled):hover svg{transform:translateY(-4px) scale(1.08)}
+ body:not(.nofx) .treasure-box:active svg{scale:.9}
+ body:not(.nofx) .treasure-box .glint{animation:twinkle-loot 3s infinite}
+ .unlocked .gold-lid{transition:transform .48s cubic-bezier(.2,.95,.4,1.3);transform:rotate(-60deg)}
+ .unlocked .tiny-pearl{animation:rise-loot .76s both}
+ body:not(.nofx) .pearl-orb{animation:reveal-loot .54s cubic-bezier(.2,.9,.4,1.4)}
+}
+@keyframes twinkle-loot{0%,60%,100%{opacity:0}80%{opacity:1}}
+@keyframes rise-loot{0%,25%{opacity:0}65%{opacity:1}100%{opacity:1;transform:translateY(-45px)}}
+@keyframes reveal-loot{from{opacity:0;transform:translateY(24px) scale(.28)}}
 </style></head>
 <body>
 <header><div class="wrap">
@@ -768,6 +789,64 @@ function timeSea(svg,h){
  rays.insertAdjacentHTML('afterend','<g class="reef-light" pointer-events="none" transform="translate('+(innerWidth>=860?805:575)+' '+(Math.max(85,top+62))+')"><g opacity=".85">'+moon+'</g>'+jellies+'</g>');
  if(!calm())svg.querySelectorAll('.drift').forEach((e,i)=>e.animate([{transform:'translateY(0)'},{transform:'translateY(-21px)'}],{duration:3200+i*450,direction:'alternate',iterations:Infinity}));
 }
+function oceanVisits(svg,after){
+ let last=-1;
+ function visit(){
+  if(document.hidden||calm()||document.querySelector('.panel,dialog[open]')||svg.getBoundingClientRect().bottom<0)return after(5000,visit);
+  const v=svg.viewBox.baseVal;
+  const choices=[0,1,2,3,5].filter(i=>i!==last);
+  last=choices[Math.floor(Math.random()*choices.length)];
+  const sign=Math.random()<.5?1:-1;
+  const size=Math.min(v.width/340,v.height/225)*[.56,.66,.85,1.28,0,.8][last];
+  const x=v.x+v.width/2,dx=sign*(v.width/2+size*60),y=v.y+v.height*(.72+Math.random()*.12);
+  const visitor=document.createElementNS('http://www.w3.org/2000/svg','g');
+  visitor.setAttribute('pointer-events','none');
+  visitor.innerHTML=`<g transform="scale(${sign*size} ${size})" opacity=".88">${seaLife[last][2]}</g>`;
+  svg.querySelector('.divers').before(visitor);
+  const duration=last===3?19500:12500;
+  const swim=visitor.animate(Array.from({length:41},(_,i)=>{
+   const phase=i*Math.PI/10;
+   return {transform:`translate(${x+dx*(i/20-1)}px,${y+v.height*.035*Math.sin(phase)}px) rotate(${sign*6*Math.cos(phase)}deg)`};
+  }),duration);
+  const clear=()=>visitor.remove();
+  swim.finished.then(clear,clear);
+  after(duration+12000+Math.random()*14000,visit);
+ }
+ after(4500,visit)
+}
+function placeTreasure(stage){
+ const button=document.createElement('button');
+ button.className='treasure-box';button.setAttribute('aria-label','Åpne skattekisten');
+ button.innerHTML=`<svg viewBox="-45 -52 90 80" aria-hidden="true">
+ <ellipse cy="19" rx="32" ry="5" fill="#052d47" opacity=".36"/>
+ <g class="gold-lid"><path d="M-27 -4v-9q0-12 12-12h30q12 0 12 12v9Z" fill="#bc5830" stroke="#ffc354" stroke-width="3"/>
+ <path d="M-17 -25v20M17 -25v20" stroke="#ffe382" stroke-width="5"/></g>
+ <ellipse cy="-6" rx="27" ry="5" fill="#50263a"/>
+ <circle class="tiny-pearl" r="9" fill="#fffce5"/>
+ <rect x="-27" y="-4" width="54" height="22" rx="4" fill="#8c412b" stroke="#fcb548" stroke-width="3"/>
+ <path d="M-17 -4v22M17 -4v22" stroke="#ffce61" stroke-width="5"/>
+ <rect x="-6" y="-9" width="12" height="15" rx="3" fill="#ffdc68"/><path d="M0 -5v7" stroke="#492737" stroke-width="3"/>
+ <path class="glint" fill="#fffbc5" d="M23 -37l2 9 8 2-8 2-2 9-2-9-8-2 8-2Z"/></svg>`;
+ stage.append(button);
+ button.onclick=async()=>{
+  if(button.disabled)return;
+  button.disabled=true;
+  const q=P();q.havLog??={};q.havLog.chest??=today();saveP(q);
+  if(!calm()){
+   snd('boble');
+   button.classList.add('unlocked');
+   await new Promise(resolve=>setTimeout(resolve,760));
+  }
+  button.remove();
+  if(!stage.isConnected||document.querySelector('.panel,dialog[open]'))return;
+  const d=document.createElement('dialog');d.className='pearl-prize';
+  d.setAttribute('aria-labelledby','pearl-title');
+  d.innerHTML='<div class="pearl-orb" aria-hidden="true"></div><h2 id="pearl-title">Du fant en perle!</h2><p>Perlen er lagret i Havfunn i dykkerjournalen.</p><form method="dialog"><button class="btn teal" value="see">Se havfunn</button><button class="btn ghost" value="close">Lukk</button></form>';
+  document.body.append(d);
+  d.onclose=()=>{d.remove();if(d.returnValue==='see')finds()};
+  d.showModal();
+ };
+}
 let taps=0;
 function mascot(){
  const svg=document.querySelector('.hero .sea'),g=svg?.querySelector('.divers .dv');if(!g||g.dataset.ready)return;
@@ -837,23 +916,10 @@ function mascot(){
  }
  svg.querySelector('.sky0')?.nextElementSibling?.classList.add('surf-back');
  light();after(2800,loop);after(7200,ambient);after(1500,blinks);
- const chestX=innerWidth>=860?862:Math.min(710,svg.viewBox.baseVal.x+svg.viewBox.baseVal.width-56);
- const chestY=svg.viewBox.baseVal.y+svg.viewBox.baseVal.height-36;
- if(!p.havLog?.chest)svg.insertAdjacentHTML('beforeend','<g class="loot" transform="translate('+chestX+' '+chestY+')"><rect x="-23" y="-12" width="46" height="26" rx="4" fill="#8d5234" stroke="#ffbf62" stroke-width="2"/><path class="lid" fill="#b46739" stroke="#ffbf62" stroke-width="2" d="M-23 -5v-6q0 -11 10 -11h26q10 0 10 11v6Z"/><path stroke="#ffc862" stroke-width="5" d="M-15 -20v33M15 -20v33"/><rect x="-4" y="-8" width="8" height="10" rx="2" fill="#fcda79"/></g>');
+ oceanVisits(svg,after);
+ if(!p.havLog?.chest)placeTreasure(svg.closest('.hstage'));
  svg.addEventListener('click',e=>{
    const t=e.target;
-   const chest=t.closest('.loot');
-   if(chest){
-    if(chest.dataset.open)return;
-    chest.dataset.open='1';chest.style.pointerEvents='none';
-    const q=P();q.havLog??={};q.havLog.chest??=today();saveP(q);
-    if(calm()||!chest.animate)chest.remove();
-    else{
-     move(chest.querySelector('.lid'),[{transform:'translateY(0)'},{transform:'translateY(-13px)'}],580);
-     move(chest,[{opacity:1},{opacity:1,offset:.4},{opacity:0}],580).finished.then(()=>chest.remove(),()=>chest.remove());
-    }
-    toast('Du fant en skjult perle! Se Havfunn i journalen.');return;
-   }
    const bub=t.closest('.bb');
    if(bub){
     if(!calm()){bub.style.visibility='hidden';after(650,()=>bub.style.visibility='');snd('boble')}
@@ -1828,13 +1894,7 @@ function homeLife(){
   mouth.setAttribute('cx','56');mouth.setAttribute('cy','-2');mouth.setAttribute('r','2');mouth.setAttribute('fill','#07243a');head.append(mouth);
   motion(mouth,[{scale:'.2'},{scale:'1.6'},{scale:'.2'}],1800);mouth.style.transformBox='fill-box';mouth.style.transformOrigin='center';setTimeout(()=>mouth.remove(),1800)
  },6200);
- if(Math.random()<.04){
-  const whale=document.createElementNS('http://www.w3.org/2000/svg','g');
-  whale.setAttribute('opacity','.22');whale.setAttribute('pointer-events','none');whale.innerHTML='<g transform="scale(4)">'+seaLife[3][2]+'</g>';
-  svg.querySelector('.rays')?.after(whale);
-  const swim=motion(whale,[{transform:'translate(-420px,300px)'},{transform:'translate(1500px,205px)'}],24000);
-  swim?.finished.then(()=>whale.remove(),()=>whale.remove())
- }
+
 }
 $('.logo')?.addEventListener('click',e=>{
  if(calm())return;
